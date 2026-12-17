@@ -1,0 +1,2 @@
+# unstuck
+Technological advancement
