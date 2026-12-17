@@ -42,6 +42,8 @@ window. [Historical comparisons](reports/productivity_windows.csv) and the
 behind the discussion. Separate [total factor productivity evidence](reports/pilot.md#beyond-the-first-pilot)
 tests growth after accounting for combined capital and labor inputs. Its full
 1948-2025 history is checked against direct BLS observations from 1987 onward.
+[The TFP figure](publication/substack/total_factor_productivity.png) retains the
+same five- and ten-year sensitivity comparison, with its own sector coverage.
 Sectoral breadth and causal attribution remain open questions.
 
 **Energy and household costs:** [generation and retail-price evidence](reports/pilot.md)
@@ -53,12 +55,16 @@ The [Berkeley Lab cost data](data/processed/solar_capex_annual.csv) add installe
 PV plant costs; [LCOE estimates](data/processed/solar_lcoe_estimates_annual.csv)
 are explicitly modeled, not observed retail prices. Both retain the source's
 2024-2025 preliminary-data qualification.
+The [installation-cost figure](publication/substack/solar_costs.png) marks the
+preliminary points with open circles and dashes rather than treating them as final.
 
 **Biotechnology and health:** [sequencing production costs](publication/substack/sequencing.png)
 document a large technical advance, including the 2008 platform/coverage change.
 They are not clinical prices or evidence that sequencing caused better health.
 [Observed cancer mortality](data/processed/cancer_mortality_annual.csv) supplies
 a separate national outcome measure, age-adjusted to the 2000 U.S. population.
+The [mortality figure](publication/substack/cancer_mortality.png) plots observed
+death rates, not publisher-modeled trends or projected death counts.
 Treatment uptake, other diseases and causal links to new technologies still
 require evidence.
 

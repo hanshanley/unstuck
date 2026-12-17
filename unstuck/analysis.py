@@ -456,9 +456,15 @@ See `data/README.md` for definitions and reproduction commands.
 
 ![Five- and ten-year U.S. productivity growth](../publication/substack/productivity.png)
 
+![Total factor productivity growth](../publication/substack/total_factor_productivity.png)
+
 ![Generation share and real retail price](../publication/substack/electricity.png)
 
+![Solar installation costs with preliminary points marked](../publication/substack/solar_costs.png)
+
 ![NHGRI genome sequencing production costs](../publication/substack/sequencing.png)
+
+![Observed age-adjusted U.S. all-cancer mortality](../publication/substack/cancer_mortality.png)
 
 Primary sources: [BLS public API](https://www.bls.gov/developers/),
 [EIA electricity data](https://www.eia.gov/electricity/data.php), and

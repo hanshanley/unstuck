@@ -1,7 +1,7 @@
 {
   "file": "unstuck-pilot.zip",
-  "sha256": "b3b8c1d263f591129a24fb910be904722ba6620aaa72ec829e7c319729b37845",
-  "bytes": 4621096,
+  "sha256": "d915325eb75c92431a019a5fdafcf024f18f040de7a88292d59bd863d6470faf",
+  "bytes": 8403072,
   "code_sha256": "d263755ab9eeeaeb6e293898a5ab2984ee5e3882eafa273b6ec5b4aa6ccfa5fc",
   "files": [
     {
@@ -16,13 +16,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "a90d2885b8665eefb1eb75cd91d32607694205af441fffe1117f8d48ef015da1",
-      "bytes": 6186
+      "sha256": "9a0787dbdefc5b14774f95669a6aa2764249b6216cc2f3b21541263b6039b3a2",
+      "bytes": 6658
     },
     {
       "path": "data/README.md",
-      "sha256": "a01f295578ce14366781c409bce92b0c78defb328b8e6aaf1113a2ea49073628",
-      "bytes": 10429
+      "sha256": "85cbd285bce01cc5647592b5a6729d66cd8b0c4e4baf91ed3743447f6d485368",
+      "bytes": 11054
     },
     {
       "path": "data/processed/cancer_mortality_annual.csv",
@@ -211,8 +211,13 @@
     },
     {
       "path": "publication/captions.json",
-      "sha256": "fe3090fdf35435acb092f88597d02b9bb05909e88e52b37ffbf18a26352633b3",
-      "bytes": 2224
+      "sha256": "a4770299cf20ddfabc284d1cc2610f2f7fa1117a1abadddbe4b6b33151602254",
+      "bytes": 5075
+    },
+    {
+      "path": "publication/data/cancer_mortality.csv",
+      "sha256": "d2fafe6e3684cacfa845ef7263df41fc4b7163b0d359b9fb84579c681d9d1ace",
+      "bytes": 4458
     },
     {
       "path": "publication/data/electricity.csv",
@@ -230,9 +235,29 @@
       "bytes": 6283
     },
     {
+      "path": "publication/data/solar_costs.csv",
+      "sha256": "40ffedfa274b955ef78aebdc9b04f601e3f9f3c8a374aaa650f3203265bc04fb",
+      "bytes": 1807
+    },
+    {
+      "path": "publication/data/total_factor_productivity.csv",
+      "sha256": "f5b0f7f2be56e56f20a15924b9f4e979c4837f94b4bc1372a0f2c32d9a65f453",
+      "bytes": 2966
+    },
+    {
       "path": "publication/manifest.json",
-      "sha256": "0d47e0ca50b5a14dfe56a9c6ffb26c0b8ff6d6e696450464f033259ae950d2da",
-      "bytes": 9613
+      "sha256": "ab0d5b507eba2305d7e204874bf6a02e172ed9c34eecd6a322b5e4ccd4b21554",
+      "bytes": 19137
+    },
+    {
+      "path": "publication/marginoferror/cancer_mortality.png",
+      "sha256": "35ff1f3560f976aa69341725c67be59343f9dbfb04bcba11582e060698643475",
+      "bytes": 138983
+    },
+    {
+      "path": "publication/marginoferror/cancer_mortality.svg",
+      "sha256": "58cd1939549badce12068475586bfeb9a6e15156890d18655768d52f5aef1119",
+      "bytes": 28515
     },
     {
       "path": "publication/marginoferror/electricity.png",
@@ -265,6 +290,36 @@
       "bytes": 45520
     },
     {
+      "path": "publication/marginoferror/solar_costs.png",
+      "sha256": "03cd4d1d72ad030eae387898cbebcdc66cd689b2ad23fe182adfe9838151c888",
+      "bytes": 137109
+    },
+    {
+      "path": "publication/marginoferror/solar_costs.svg",
+      "sha256": "1de26f230f2d8f40340045485424a3d5c740a72057c34403372c60510120d8ef",
+      "bytes": 42583
+    },
+    {
+      "path": "publication/marginoferror/total_factor_productivity.png",
+      "sha256": "6fb63d2d59fcfe4d749ed333f24462adf126f479b21ea3c237961281212dfb39",
+      "bytes": 196781
+    },
+    {
+      "path": "publication/marginoferror/total_factor_productivity.svg",
+      "sha256": "631192469232779a16f4cc90bf9ca41548c175bcb5930c1945c289ec36c59b56",
+      "bytes": 50917
+    },
+    {
+      "path": "publication/page_background/cancer_mortality.png",
+      "sha256": "22f851a2c0e9c0a7ba606c928a739df026c4b0678d1835f66b182c98f04f01f3",
+      "bytes": 139127
+    },
+    {
+      "path": "publication/page_background/cancer_mortality.svg",
+      "sha256": "5f311c4720a4dab10ad165d75ee2ee7a9615be36c83e5a2a27c167d616244faf",
+      "bytes": 28515
+    },
+    {
       "path": "publication/page_background/electricity.png",
       "sha256": "fa17e1fe7d9863909d75d6bd7080614f475f4dfedb7a34d2fba3e62ecd3bbded",
       "bytes": 161216
@@ -293,6 +348,36 @@
       "path": "publication/page_background/sequencing.svg",
       "sha256": "931db1981717fdb2efae8936c5166260aa44520dbc1e63ef8c4621a33de8bba4",
       "bytes": 45520
+    },
+    {
+      "path": "publication/page_background/solar_costs.png",
+      "sha256": "98a7f323c8bfa5321c893298baf15f327ea9e162c46c85cca7022bf0a715a7f7",
+      "bytes": 137329
+    },
+    {
+      "path": "publication/page_background/solar_costs.svg",
+      "sha256": "412d9d6e56cdca4892fce6913277d35c098fc8a70cff79937c6a82ecfdfa045b",
+      "bytes": 42583
+    },
+    {
+      "path": "publication/page_background/total_factor_productivity.png",
+      "sha256": "edffaeddb8dd38d36db2b936a55df3b450d7fa9278e32e12fa2e6a132381e13b",
+      "bytes": 196736
+    },
+    {
+      "path": "publication/page_background/total_factor_productivity.svg",
+      "sha256": "bd4e62c74d93e028520227f319b7235e3b542e785d2c83589d98c0575a283053",
+      "bytes": 50917
+    },
+    {
+      "path": "publication/previews/marginoferror/cancer_mortality-1200.png",
+      "sha256": "b3685de77011348ff47a70c337e2d0c62db95e2fd77a31ba11c8f5790ff8db93",
+      "bytes": 175263
+    },
+    {
+      "path": "publication/previews/marginoferror/cancer_mortality-640.png",
+      "sha256": "7041bd1bf685a060b284cac19724b7314a6b1e75de0a4e31a4916628e5e26716",
+      "bytes": 71664
     },
     {
       "path": "publication/previews/marginoferror/electricity-1200.png",
@@ -325,6 +410,36 @@
       "bytes": 77989
     },
     {
+      "path": "publication/previews/marginoferror/solar_costs-1200.png",
+      "sha256": "1e503fb76eb98cec05bbff84314687e5d769687c090bf9aeefc857864e991fa7",
+      "bytes": 182242
+    },
+    {
+      "path": "publication/previews/marginoferror/solar_costs-640.png",
+      "sha256": "71b83535e313ec93050e4f8156fda7f772cf6048e91a2c0cb256793bd25a2b80",
+      "bytes": 75194
+    },
+    {
+      "path": "publication/previews/marginoferror/total_factor_productivity-1200.png",
+      "sha256": "6a0451f9cec4c170d652131a654b7c34798775edfeb8cdd90f286fa0889103ed",
+      "bytes": 228914
+    },
+    {
+      "path": "publication/previews/marginoferror/total_factor_productivity-640.png",
+      "sha256": "8c09a322fc58b753d175069be78eb0737bec638d621ef55711a1256da0b34ca3",
+      "bytes": 93028
+    },
+    {
+      "path": "publication/previews/page_background/cancer_mortality-1200.png",
+      "sha256": "1a692183df97c5f65c15d94efad07423dbb0ffdcf73079f58c497903b20d01d7",
+      "bytes": 174713
+    },
+    {
+      "path": "publication/previews/page_background/cancer_mortality-640.png",
+      "sha256": "70b630f0e37907c2eacb9dd7869a7e132cd8b384fbb619851567091cd8e9a921",
+      "bytes": 68951
+    },
+    {
       "path": "publication/previews/page_background/electricity-1200.png",
       "sha256": "0d527d3275d0e672dc979399b1985b86f021489fdfac29c7d32472abd1d6de79",
       "bytes": 202220
@@ -353,6 +468,36 @@
       "path": "publication/previews/page_background/sequencing-640.png",
       "sha256": "ab5bba7921a2d01cbc51e33b4aa90d9ad7a3289aeb41d77a3e84f5660fe9087b",
       "bytes": 76022
+    },
+    {
+      "path": "publication/previews/page_background/solar_costs-1200.png",
+      "sha256": "ddb8235d98d700e28e65ac4601d46107c18d90b74ceb4d9cee6949b6605edf75",
+      "bytes": 182587
+    },
+    {
+      "path": "publication/previews/page_background/solar_costs-640.png",
+      "sha256": "58470e23c0d66b65c580657d90a42e0b36f4fc162c810e6a80f26df9e13f7845",
+      "bytes": 72855
+    },
+    {
+      "path": "publication/previews/page_background/total_factor_productivity-1200.png",
+      "sha256": "e1604c4727bfe936ca8faeabec1c6c193458b09d4fe7da151606a3ac054fbeff",
+      "bytes": 227457
+    },
+    {
+      "path": "publication/previews/page_background/total_factor_productivity-640.png",
+      "sha256": "0a051547cbc37b5427522f9dd38ef23ac7fdadc52c662bf865fe492b45379a58",
+      "bytes": 88594
+    },
+    {
+      "path": "publication/previews/substack/cancer_mortality-1200.png",
+      "sha256": "286a72b9a5acfb4092eaba930a2ba5dce041ddeb4872e2735a463efe341b3cf7",
+      "bytes": 170098
+    },
+    {
+      "path": "publication/previews/substack/cancer_mortality-640.png",
+      "sha256": "9e7b621830f5a6e9f96b36b3baa7ef58e229b68e3cf9c61da81fbdae32c94eae",
+      "bytes": 71551
     },
     {
       "path": "publication/previews/substack/electricity-1200.png",
@@ -385,6 +530,36 @@
       "bytes": 77905
     },
     {
+      "path": "publication/previews/substack/solar_costs-1200.png",
+      "sha256": "f1768f0bd2aaf50bde1d9cf3ab0ab97edd6fdee95a7aaf0e2f26c9a8e7ad40f0",
+      "bytes": 177004
+    },
+    {
+      "path": "publication/previews/substack/solar_costs-640.png",
+      "sha256": "0d76ca1a085282ab89106f10c37b3a608cad194046eaaea8fc285c2c9572dcf5",
+      "bytes": 74798
+    },
+    {
+      "path": "publication/previews/substack/total_factor_productivity-1200.png",
+      "sha256": "bb46f3e85b7e2079b42c9511455f5b6648c5dc60efd08051d7036c80bbb81618",
+      "bytes": 223707
+    },
+    {
+      "path": "publication/previews/substack/total_factor_productivity-640.png",
+      "sha256": "c00fc78c52bff0a458866645189affb615426de078c7b78808f68cf54ee84d7d",
+      "bytes": 93349
+    },
+    {
+      "path": "publication/substack/cancer_mortality.png",
+      "sha256": "f928c1f3ffcc9857e3db6c4479be9acec16b166c13b21cdb40f297dba60d97d0",
+      "bytes": 135501
+    },
+    {
+      "path": "publication/substack/cancer_mortality.svg",
+      "sha256": "fb6c98a1ece664b1d74db335add7b03b31811998bafb81278c109eef7ae1fd76",
+      "bytes": 28515
+    },
+    {
       "path": "publication/substack/electricity.png",
       "sha256": "fbb3a1ff39ed5372a3c7f36072915a0a09b1791beb22d6616ddc6cd0d2d51893",
       "bytes": 157051
@@ -415,6 +590,26 @@
       "bytes": 45520
     },
     {
+      "path": "publication/substack/solar_costs.png",
+      "sha256": "65945c53f6ce1b9c69f86c75c16f2312fdeae35c6e6be123d309ea452de702f9",
+      "bytes": 133366
+    },
+    {
+      "path": "publication/substack/solar_costs.svg",
+      "sha256": "c87db18d21f1fd2b8a49bcff5abbb3130c208c9f4d5bfb7e5b6d1eb8309eef01",
+      "bytes": 42583
+    },
+    {
+      "path": "publication/substack/total_factor_productivity.png",
+      "sha256": "cc551bc84dbc8590bd573539d8785361f6a557563dc8eb28e8124ec9e79e6931",
+      "bytes": 189738
+    },
+    {
+      "path": "publication/substack/total_factor_productivity.svg",
+      "sha256": "391e4c45075a56719ee95e1bbfea46a159796c402be42a8cd2bc3a0c2422a408",
+      "bytes": 50917
+    },
+    {
       "path": "pyproject.toml",
       "sha256": "35a69bed023e1d242020d729399afb185fc671f7804c3695283e51bf9776dc78",
       "bytes": 486
@@ -426,7 +621,7 @@
     },
     {
       "path": "reports/manifest.json",
-      "sha256": "ab6f06cc9b7d7432d955c3ea343604131f5780e4fdbfda7853b33085f8d64798",
+      "sha256": "7d6716a6aa19b9947b2d262182120c3973a97f141270d16df1d5dd572b5ca0d3",
       "bytes": 1217
     },
     {
@@ -436,8 +631,8 @@
     },
     {
       "path": "reports/pilot.md",
-      "sha256": "a79e3428c60ff7d7d46c8cd1d280559d231cd508d12f828cc5e390fd4d1356d6",
-      "bytes": 9647
+      "sha256": "4dc2f95d2ef70e64d84653221f9c2ca8903bccea39dafd9c84e3d0d2a8eef021",
+      "bytes": 9938
     },
     {
       "path": "reports/productivity_windows.csv",
@@ -476,8 +671,8 @@
     },
     {
       "path": "tests/test_charts.py",
-      "sha256": "446d30372d4a19f3f729655024208c5b71e18cb64002d1e6ea6476099569038c",
-      "bytes": 1113
+      "sha256": "8e18242a8fb2165a58e707428813e490b6dac94b46f54f43df5249980d9e1ae3",
+      "bytes": 3488
     },
     {
       "path": "tests/test_data.py",
@@ -501,18 +696,23 @@
     },
     {
       "path": "unstuck/analysis.py",
-      "sha256": "e03459f766f73ebbda39a0ff9fff352fafbb338fad0c2d588a216a8553f5a5d1",
-      "bytes": 22889
+      "sha256": "2c07f37499e801b11b83230522ec030bea668536bd3a66ad3b1020553ac0446e",
+      "bytes": 23180
     },
     {
       "path": "unstuck/charts.py",
-      "sha256": "9cfd0c79721654db7da483bdba973b212e506eafffbe876c11000bece1dd8b99",
-      "bytes": 17379
+      "sha256": "4f53a7657a2529a197384aca0400315f6d6d2426b4d1b9ecf85264ac50b18fda",
+      "bytes": 17388
     },
     {
       "path": "unstuck/data.py",
       "sha256": "02778372331ba235586c1d3905fb25e51544992fffcc397a93d36c9ad8ba2579",
       "bytes": 11991
+    },
+    {
+      "path": "unstuck/extra_charts.py",
+      "sha256": "008b9d72356bfc2078cdf3d38e4b5f983722fd9cec7b2badac48f958883fe626",
+      "bytes": 9298
     },
     {
       "path": "unstuck/extra_data.py",
@@ -531,8 +731,8 @@
     },
     {
       "path": "unstuck/vizstyle.py",
-      "sha256": "98adc58aeeb7c053a45c0962c94d24ebb6bff7461788d9ec50963dbef8a5810e",
-      "bytes": 2337
+      "sha256": "3be831d664ac8ecb89bd59c65d4169556c066902dc69229996f1e7638d25533e",
+      "bytes": 2671
     }
   ]
 }

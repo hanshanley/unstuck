@@ -19,6 +19,16 @@ external workbook. `fetch --refresh` reacquires and recaptures it from:
 
 https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_datafile.xlsx
 
+Berkeley Lab's *Utility-Scale Solar, 2026 Data Update* is credited to Joachim
+Seel, Julie Mulvaney Kemp and coauthors, and The Regents of the University of
+California / LBNL, under CC BY 4.0:
+https://creativecommons.org/licenses/by/4.0/.
+The Introduction capture retains the original attribution and notice. Our
+changes are extraction to JSON, normalization to CSV, comparisons and figures;
+published numeric values are not rounded during extraction. Cached workbook
+formula results are retained as source values, not independently recomputed.
+The offline replay reproduces our analysis, not Berkeley Lab's full LCOE model.
+
 `processed/` contains complete normalized histories for the selected measures.
 Its manifest records source-manifest and transformation-code hashes, row counts,
 coverage, units, and missing values. Blank numeric cells mean unavailable, never

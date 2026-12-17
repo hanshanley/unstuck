@@ -17,6 +17,7 @@ from PIL import Image, PngImagePlugin
 
 from .analysis import read_table, verify_analysis
 from .data import number, write_csv
+from .extra_charts import cancer_mortality_chart, solar_cost_chart, tfp_chart
 from .sources import ROOT, sha256
 from .vizstyle import (
     ACCENT,
@@ -25,19 +26,11 @@ from .vizstyle import (
     EXPORT_DPI,
     MUTED,
     TEXT,
+    canvas,
     end_label,
     house_style,
     paper_copy,
-    source_note,
 )
-
-
-def canvas(title: str, subtitle: str, note: str) -> plt.Figure:
-    fig = plt.figure(figsize=(11, 6), dpi=EXPORT_DPI)
-    fig.text(0.5, 0.97, title, fontsize=18.5, fontweight="bold", va="top", ha="center")
-    fig.text(0.5, 0.897, subtitle, fontsize=12, color=MUTED, va="top", ha="center")
-    source_note(fig, note)
-    return fig
 
 
 def audit_text(fig: plt.Figure) -> None:
@@ -333,6 +326,17 @@ def sequencing_chart(root: Path, summary: dict) -> tuple[plt.Figure, list[dict],
     )
 
 
+def chart_specs() -> list[tuple]:
+    return [
+        ("productivity", productivity_chart),
+        ("electricity", energy_chart),
+        ("sequencing", sequencing_chart),
+        ("total_factor_productivity", tfp_chart),
+        ("solar_costs", solar_cost_chart),
+        ("cancer_mortality", cancer_mortality_chart),
+    ]
+
+
 def charts(root: Path = ROOT) -> dict:
     verify_analysis(root)
     summary = json.loads((root / "reports" / "pilot.json").read_text())
@@ -341,11 +345,7 @@ def charts(root: Path = ROOT) -> dict:
     house_style()
     outputs = []
     descriptions = {}
-    for name, plot in [
-        ("productivity", productivity_chart),
-        ("electricity", energy_chart),
-        ("sequencing", sequencing_chart),
-    ]:
+    for name, plot in chart_specs():
         fig, rows, caption, alt = plot(root, summary)
         outputs.extend(export(fig, name, out))
         data_path = out / "data" / f"{name}.csv"
@@ -359,9 +359,11 @@ def charts(root: Path = ROOT) -> dict:
         "analysis_manifest_sha256": sha256(root / "reports" / "manifest.json"),
         "processed_manifest_sha256": sha256(root / "data" / "processed" / "manifest.json"),
         "code_sha256": {
-            name: sha256(ROOT / "unstuck" / name) for name in ("charts.py", "vizstyle.py")
+            name: sha256(ROOT / "unstuck" / name)
+            for name in ("charts.py", "extra_charts.py", "vizstyle.py")
         },
         "export_dpi": EXPORT_DPI,
+        "chart_names": [name for name, _ in chart_specs()],
         "style_reference": "UK Decline README and vizstyle; self-contained local implementation",
         "paper_variant_svg_content_matches": True,
         "files": outputs,
@@ -389,7 +391,7 @@ def verify_charts(root: Path = ROOT) -> dict:
             raise ValueError(f"{item['path']}: chart artifact checksum mismatch")
         if "source_png" in item and sha256(out / item["source_png"]) != item["source_png_sha256"]:
             raise ValueError(f"{item['path']}: stale preview")
-    for name in ("productivity", "electricity", "sequencing"):
+    for name, _ in chart_specs():
         variants = [
             (out / theme / f"{name}.svg").read_text().replace(background.lower(), "PAPER")
             for theme, background in BACKGROUNDS.items()

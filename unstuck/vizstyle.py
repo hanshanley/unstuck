@@ -56,6 +56,14 @@ def source_note(fig: plt.Figure, text: str) -> Text:
     )
 
 
+def canvas(title: str, subtitle: str, note: str) -> plt.Figure:
+    fig = plt.figure(figsize=(11, 6), dpi=EXPORT_DPI)
+    fig.text(0.5, 0.97, title, fontsize=18.5, fontweight="bold", va="top", ha="center")
+    fig.text(0.5, 0.897, subtitle, fontsize=12, color=MUTED, va="top", ha="center")
+    source_note(fig, note)
+    return fig
+
+
 def end_label(ax, x, y, text: str, color: str, *, fontsize: float = 10.5) -> Text:
     return ax.text(
         x,
