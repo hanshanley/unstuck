@@ -55,6 +55,14 @@ The [sector comparison](publication/substack/sector_contributions.png),
 [complete industry growth table](reports/industry_productivity_windows.csv)
 accompany the report, with every current industry retained.
 
+Direct outcome checks sit alongside the accounts: [home-building duration](publication/substack/construction_time.png)
+from 1971, [airline fares relative to overall prices](publication/substack/airline_fares.png)
+from 1964, and the [computer-investment price benchmark](publication/substack/computer_prices.png)
+from 1959. These cover specific activities, not every service within a sector,
+and neither cheaper fares nor an accounting residual identifies a causal
+technology effect. The sector report retains definitions, endpoint sensitivities
+and the distinction between hardware prices and AI capabilities.
+
 ## Explore the evidence
 
 **Economy and productivity:** the [pilot report](reports/pilot.md) compares recent
@@ -101,7 +109,8 @@ not forecasts of how long a birth cohort will actually live.
 
 The [research design](research/README.md) defines capability, deployment and public
 benefit as separate tests. The [evidence matrix](reports/evidence_matrix.csv)
-records remaining gaps, including computing and AI, transport, and construction.
+records remaining gaps, including fixed-task computing costs, AI adoption,
+journey times, fixed-quality building costs and access.
 
 ## Working with the charts
 

@@ -1,11 +1,12 @@
 {
-  "analysis_manifest_sha256": "10c3674c5debc41d5dd752218d19ec3ebe14ac491fc7ac63cacd8bb0101ac615",
-  "processed_manifest_sha256": "08b0c6a6b47ba49d3527748e6d474feae3957f6cc5bf79163ec240ee0de1e0a8",
+  "analysis_manifest_sha256": "4f024f1f0792824a34f286cf029409bd32eaf90f21a10da39a05cb2eef75605d",
+  "processed_manifest_sha256": "cc50aadbecbedf78429f54cf199d892abf76a487a9afddb4bc1f0fcd7155ec60",
   "code_sha256": {
-    "charts.py": "11d398141c33a5b58f214f157ea84bed0b90f2ba2b9651d9ebcca356a0c23e74",
+    "charts.py": "e8bc56b6f99eaabe4ef0a9b2e7d7194e4d013324ed93d1ff6362dd302092121c",
     "extra_charts.py": "008b9d72356bfc2078cdf3d38e4b5f983722fd9cec7b2badac48f958883fe626",
     "postwar_charts.py": "cdc04e72248b8922aa1254e11024ce6830981b9ac83b6ebd113d9329a1ae7ea1",
     "sector_charts.py": "f8b0fb3763bf5edbe97c9e28679a5900843b92124d08bb0ce6ed887ae3f0322c",
+    "outcome_charts.py": "e28717ee75a672a260b2d2ef212f16cef8a464092603ccdd3f5de6c5007d6d00",
     "vizstyle.py": "d720483a155865e22fbc02c162772980dbc4eec8f5fdf81fcc2b13bf854f4d06"
   },
   "export_dpi": 200,
@@ -20,7 +21,10 @@
     "life_expectancy",
     "postwar_energy",
     "sector_contributions",
-    "sector_history"
+    "sector_history",
+    "construction_time",
+    "airline_fares",
+    "computer_prices"
   ],
   "style_reference": "UK Decline README and vizstyle; self-contained local implementation",
   "paper_variant_svg_content_matches": true,
@@ -796,8 +800,218 @@
       "sha256": "df33391c8de9fc0c74412b4d937c217c25b55341fb0a323838610626ffb05534"
     },
     {
+      "path": "substack/construction_time.png",
+      "sha256": "7b46540dabe24b88be0b9d4e29468e13a1afc63b17a8e16df52b2c898e708804"
+    },
+    {
+      "path": "substack/construction_time.svg",
+      "sha256": "190641ee7e22e68005abfcb6522bf0d585e32573346699f97de08448277172fd"
+    },
+    {
+      "path": "previews/substack/construction_time-1200.png",
+      "sha256": "841841a1ea0194f2d82c9ad3d87d445b917297979e37db4a299aa71c851c5381",
+      "source_png": "substack/construction_time.png",
+      "source_png_sha256": "7b46540dabe24b88be0b9d4e29468e13a1afc63b17a8e16df52b2c898e708804",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/construction_time-640.png",
+      "sha256": "d6d55724c166639e80ccbe1ef2d448c6fbc182227809831ecffef6f39acf7986",
+      "source_png": "substack/construction_time.png",
+      "source_png_sha256": "7b46540dabe24b88be0b9d4e29468e13a1afc63b17a8e16df52b2c898e708804",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/construction_time.png",
+      "sha256": "1bcfe7ff82198511841ed8a2cda80f8dabc80df7d19fcc3b13b800a15502bb34"
+    },
+    {
+      "path": "marginoferror/construction_time.svg",
+      "sha256": "92798af38e474270c19c80f40e3c00af7dc771576a3006071e0281a8e125903d"
+    },
+    {
+      "path": "previews/marginoferror/construction_time-1200.png",
+      "sha256": "9378565d3c1905e353ce6126cc7d0161d99bed6859e4b13a3ac76b68bb8ed35b",
+      "source_png": "marginoferror/construction_time.png",
+      "source_png_sha256": "1bcfe7ff82198511841ed8a2cda80f8dabc80df7d19fcc3b13b800a15502bb34",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/construction_time-640.png",
+      "sha256": "f6749e23286b4225b6f67193425b8e8706359ed6b8e8b84e8bc7ee2994a3117b",
+      "source_png": "marginoferror/construction_time.png",
+      "source_png_sha256": "1bcfe7ff82198511841ed8a2cda80f8dabc80df7d19fcc3b13b800a15502bb34",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/construction_time.png",
+      "sha256": "93c593bdb34528f3e5f8cfd829a538cfa126f921524e6f590bfbfcc9c3b04b4d"
+    },
+    {
+      "path": "page_background/construction_time.svg",
+      "sha256": "dcf5b60e4dabe03d8d632ca36a8e5e57094da8f3085b01741f23637f3d11041a"
+    },
+    {
+      "path": "previews/page_background/construction_time-1200.png",
+      "sha256": "5dc9407150eddf97dc3af66eeb930b9e26672988d64b30a8351db1860b99133a",
+      "source_png": "page_background/construction_time.png",
+      "source_png_sha256": "93c593bdb34528f3e5f8cfd829a538cfa126f921524e6f590bfbfcc9c3b04b4d",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/construction_time-640.png",
+      "sha256": "ec018cab9c8381ce9e7a0efcf4cb8153449b05cd548a3218444681a269888115",
+      "source_png": "page_background/construction_time.png",
+      "source_png_sha256": "93c593bdb34528f3e5f8cfd829a538cfa126f921524e6f590bfbfcc9c3b04b4d",
+      "preview_width": 640
+    },
+    {
+      "path": "data/construction_time.csv",
+      "sha256": "948fb684207cbd056debb256f86478fafb9aba976952b63547292da0886377bc"
+    },
+    {
+      "path": "substack/airline_fares.png",
+      "sha256": "45955c0f7d4e762b638122c48d4af316103ec24886fe9df729791181b79776fb"
+    },
+    {
+      "path": "substack/airline_fares.svg",
+      "sha256": "d4ce6feb3cef500befec9878dd0905d31edef0c805c97bfd60c680fd13e23d4b"
+    },
+    {
+      "path": "previews/substack/airline_fares-1200.png",
+      "sha256": "df2fa5b1bcaaa637edb534fa22eef9ec83f2304df6412fe6c8cfc22b5c15c41a",
+      "source_png": "substack/airline_fares.png",
+      "source_png_sha256": "45955c0f7d4e762b638122c48d4af316103ec24886fe9df729791181b79776fb",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/airline_fares-640.png",
+      "sha256": "f0a16dddc8579bbdbe42469bb75e5e8d232b05adeb08f89f7b783dbd211ba3a2",
+      "source_png": "substack/airline_fares.png",
+      "source_png_sha256": "45955c0f7d4e762b638122c48d4af316103ec24886fe9df729791181b79776fb",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/airline_fares.png",
+      "sha256": "25d2dcb0ed35a453845e6504231f6ef53971cab18d536f4ff9600f47de1cecd5"
+    },
+    {
+      "path": "marginoferror/airline_fares.svg",
+      "sha256": "0222d1eec6e4a8fbea4ed0ebfb108b0bc88ca94fe72e1b98aeb63d5799dbb844"
+    },
+    {
+      "path": "previews/marginoferror/airline_fares-1200.png",
+      "sha256": "16e475baa4c5df1c25944bd32d3870fb3a5daf34c702767cbde8645becf42d36",
+      "source_png": "marginoferror/airline_fares.png",
+      "source_png_sha256": "25d2dcb0ed35a453845e6504231f6ef53971cab18d536f4ff9600f47de1cecd5",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/airline_fares-640.png",
+      "sha256": "521f3e0fac6c37e977340c819676a63b2b1cb572466554f95f65dca977aa6af1",
+      "source_png": "marginoferror/airline_fares.png",
+      "source_png_sha256": "25d2dcb0ed35a453845e6504231f6ef53971cab18d536f4ff9600f47de1cecd5",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/airline_fares.png",
+      "sha256": "7e842835a0b7e8a7795a79da349b2fd95c69927373acfeee3338581b96258950"
+    },
+    {
+      "path": "page_background/airline_fares.svg",
+      "sha256": "ad5c8ca32cfb8193881022a7d62eb0de04028c09f71ca81825025394ceee1f6e"
+    },
+    {
+      "path": "previews/page_background/airline_fares-1200.png",
+      "sha256": "33a21b0a42509aad58d56d7e53cc1f9f979748965351687f6e28b907a4be6ee2",
+      "source_png": "page_background/airline_fares.png",
+      "source_png_sha256": "7e842835a0b7e8a7795a79da349b2fd95c69927373acfeee3338581b96258950",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/airline_fares-640.png",
+      "sha256": "aacc667bb622c1fb346af426e950b540544650571e2c6539e36710d4f52eae97",
+      "source_png": "page_background/airline_fares.png",
+      "source_png_sha256": "7e842835a0b7e8a7795a79da349b2fd95c69927373acfeee3338581b96258950",
+      "preview_width": 640
+    },
+    {
+      "path": "data/airline_fares.csv",
+      "sha256": "6266049ed5c525ca8756e17c7c5a8a9ef7ab4a0277904fb7239c5e1df6243280"
+    },
+    {
+      "path": "substack/computer_prices.png",
+      "sha256": "8ed869dfec1fae76410cdde438ef64eb42113de1ef4b14b4e68fc5a208084581"
+    },
+    {
+      "path": "substack/computer_prices.svg",
+      "sha256": "a5938c92399e779fb9ead3be63f39de18ced8b16789573464ec410e4ca5a7f99"
+    },
+    {
+      "path": "previews/substack/computer_prices-1200.png",
+      "sha256": "9886d40f386cf3b5c95cc7f72ccd987614eee62af4fd55ce175694ff082a3d3c",
+      "source_png": "substack/computer_prices.png",
+      "source_png_sha256": "8ed869dfec1fae76410cdde438ef64eb42113de1ef4b14b4e68fc5a208084581",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/computer_prices-640.png",
+      "sha256": "5a51f9ba3948e0887dfe3f6a52f2c057e3ddaf8480a75a7c0858ae483bba1dbc",
+      "source_png": "substack/computer_prices.png",
+      "source_png_sha256": "8ed869dfec1fae76410cdde438ef64eb42113de1ef4b14b4e68fc5a208084581",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/computer_prices.png",
+      "sha256": "dc91d899eb1844c5287cd040b30ff822b0f2a988f8d3c32690ef8a4629f0f1a9"
+    },
+    {
+      "path": "marginoferror/computer_prices.svg",
+      "sha256": "e6b03efb254eabccfbd2be71f8102d4b39b2ee03f5da9c4667c88a709044e5ea"
+    },
+    {
+      "path": "previews/marginoferror/computer_prices-1200.png",
+      "sha256": "74ce739ab8557b4af67193f44a6ff20a3ccb0233d238064788aa3529c8b3cc7f",
+      "source_png": "marginoferror/computer_prices.png",
+      "source_png_sha256": "dc91d899eb1844c5287cd040b30ff822b0f2a988f8d3c32690ef8a4629f0f1a9",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/computer_prices-640.png",
+      "sha256": "8939066392e631031a02b41d16906d576a6ca6cc2182e5c75688da44658148a0",
+      "source_png": "marginoferror/computer_prices.png",
+      "source_png_sha256": "dc91d899eb1844c5287cd040b30ff822b0f2a988f8d3c32690ef8a4629f0f1a9",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/computer_prices.png",
+      "sha256": "b1600a092e68a00a20a1dc015442422aba2250f90892c57ff1402901d67c3056"
+    },
+    {
+      "path": "page_background/computer_prices.svg",
+      "sha256": "70b1ae7e2676c3040a4bf004c2215d12c8b3c7b2d75ffbc4116180727bcadf12"
+    },
+    {
+      "path": "previews/page_background/computer_prices-1200.png",
+      "sha256": "f3b1f6395ae3e51253ae037a87f1ab412ed98f891f790c519bd6438473b22cd0",
+      "source_png": "page_background/computer_prices.png",
+      "source_png_sha256": "b1600a092e68a00a20a1dc015442422aba2250f90892c57ff1402901d67c3056",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/computer_prices-640.png",
+      "sha256": "8d1317583c34c05249bd447a54f7f75c8c671c68932a13f06a8184fdd52a8c42",
+      "source_png": "page_background/computer_prices.png",
+      "source_png_sha256": "b1600a092e68a00a20a1dc015442422aba2250f90892c57ff1402901d67c3056",
+      "preview_width": 640
+    },
+    {
+      "path": "data/computer_prices.csv",
+      "sha256": "c89e0792e14554c7fdbf36e080f265f39afb2bb95a180a2e14983109cbb4f356"
+    },
+    {
       "path": "captions.json",
-      "sha256": "b91cc8955d08755892fd84705d49ed1143c693fa95bbb7e69442d8ce60e1e767"
+      "sha256": "747bb8cd2144819ee859aaed16e97422acacefd7e71898c377f15ae26eec7654"
     }
   ]
 }

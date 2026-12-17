@@ -1,5 +1,5 @@
 {
-  "snapshot_retrieved_at_utc": "2026-12-17T18:24:15.288188+00:00",
+  "snapshot_retrieved_at_utc": "2026-12-17T19:26:17.178644+00:00",
   "productivity": {
     "latest_complete_year": 2025,
     "windows": [
@@ -301,6 +301,36 @@
         "study_window_observations": 81,
         "frequency": "published annual",
         "qualification": "2025 October unavailable; published annual value is retained"
+      },
+      {
+        "measure": "One-unit building duration",
+        "first_source_period": "1971",
+        "analysed_from": "1971",
+        "latest_source_period": "2025",
+        "source_observations": 55,
+        "study_window_observations": 55,
+        "frequency": "annual completion cohorts",
+        "qualification": "New private buildings in permit-issuing places; not permitting time or output/hour"
+      },
+      {
+        "measure": "Airline fares relative to CPI",
+        "first_source_period": "1964",
+        "analysed_from": "1964",
+        "latest_source_period": "2025",
+        "source_observations": 62,
+        "study_window_observations": 62,
+        "frequency": "published annual indexes",
+        "qualification": "Published M13; sparse early fare sampling; 2025 October unavailable"
+      },
+      {
+        "measure": "Computer investment price",
+        "first_source_period": "1959",
+        "analysed_from": "1959",
+        "latest_source_period": "2025",
+        "source_observations": 67,
+        "study_window_observations": 67,
+        "frequency": "annual price index",
+        "qualification": "BEA investment price index, not fixed-task computing cost or AI capability"
       },
       {
         "measure": "Integrated industry productivity",
@@ -724,6 +754,36 @@
         "industries_available_2019_2024": 2,
         "measurement_caution": true
       }
-    ]
+    ],
+    "domain_outcomes": {
+      "construction": {
+        "first_year": 1971,
+        "latest_year": 2025,
+        "baseline_year": 2011,
+        "baseline_value": 6.6,
+        "latest_value": 7.4,
+        "change_since_2011_pct": 12.121212121212132,
+        "peak_year": 2023,
+        "peak_value": 8.6
+      },
+      "airfares": {
+        "first_year": 1964,
+        "latest_year": 2025,
+        "baseline_year": 2011,
+        "baseline_value": 100.0,
+        "latest_value": 58.85930769235439,
+        "change_since_2011_pct": -41.14069230764561,
+        "last_full_monthly_coverage_year": 2024,
+        "change_to_full_coverage_endpoint_pct": -38.31075300688782
+      },
+      "computer_prices": {
+        "first_year": 1959,
+        "latest_year": 2025,
+        "baseline_year": 2011,
+        "baseline_value": 104.181,
+        "latest_value": 103.929,
+        "change_since_2011_pct": -0.241886716387818
+      }
+    }
   }
 }

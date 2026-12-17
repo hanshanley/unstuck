@@ -338,6 +338,60 @@ def source_requests(end_year: int) -> list[dict]:
             "rights": "Federal government article; cite BEA and its authors.",
         }
     )
+    sources.extend(
+        [
+            {
+                "id": "census_construction_methods",
+                "file": "census_construction_methods.html",
+                "url": "https://www.census.gov/construction/nrc/data/time.html",
+                "publisher": "U.S. Census Bureau",
+                "title": "Construction duration: population and month conventions",
+                "format": "html",
+                "expected_markers": ["permit-issuing", "1.5 months", "2.5 months"],
+                "rights": "Federal government methods; cite Census.",
+            },
+            {
+                "id": "census_construction_time",
+                "file": "census_construction_time.xlsx",
+                "url": "https://www.census.gov/construction/nrc/xls/avg_starttocomp_cust.xlsx",
+                "documentation_url": "https://www.census.gov/construction/nrc/data/time.html",
+                "publisher": "U.S. Census Bureau and Department of Housing and Urban Development",
+                "title": "Survey of Construction: average start-to-completion months, all regions",
+                "format": "xlsx",
+                "rights": "Federal government data; cite Census and HUD.",
+            },
+            {
+                "id": "fred_computer_prices",
+                "file": "fred_computer_prices.html",
+                "url": "https://fred.stlouisfed.org/data/B935RG3A086NBEA.txt",
+                "publisher": "U.S. Bureau of Economic Analysis, distributed by FRED",
+                "title": "Private fixed investment: computers/peripherals, price index",
+                "format": "html",
+                "expected_markers": ["B935RG3A086NBEA", "Annual", "2017=100"],
+                "rights": "Federal government data; cite BEA and FRED.",
+            },
+        ]
+    )
+    for start in range(1964, 2026, 10):
+        end = min(start + 9, 2025)
+        sources.append(
+            {
+                "id": f"bls_airfares_{start}_{end}",
+                "file": f"bls_airfares_{start}_{end}.json",
+                "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+                "request_json": {
+                    "seriesid": ["CUUR0000SETG01"],
+                    "startyear": str(start),
+                    "endyear": str(end),
+                    "annualaverage": True,
+                },
+                "publisher": "U.S. Bureau of Labor Statistics",
+                "title": "Airline fares CPI-U, U.S. city average, NSA; published M13 annuals",
+                "documentation_url": "https://www.bls.gov/cpi/factsheets/airline-fares.htm",
+                "format": "json",
+                "rights": "Federal government data; cite BLS.",
+            }
+        )
     return sources
 
 

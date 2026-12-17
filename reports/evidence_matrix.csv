@@ -3,5 +3,5 @@ Productivity,1945-onward real GDP/person; labor productivity and private nonfarm
 Sector production account,63 industries / 20 sectors; within-industry growth and contributions,"Causality, service quality and harmonized postwar sector data"
 Energy,"Postwar generation/person and prices; PV capex, modeled LCOE and deployment","Full system costs, reliability, rooftop solar, income access, causal attribution"
 Biotechnology,1945-onward period life expectancy; sequencing costs and cancer mortality,"Treatment uptake, other diseases, causal links to sequencing and new therapies"
-Computing and AI,"Hardware, software/data and systems-design industry measures","Fixed-task cost and quality, actual use, realized productivity"
-Transport and construction,"Industry-account measures, not direct delivery or journey outcomes","Delivered service costs, productivity, completion times, access"
+Computing and AI,Industry measures and BEA computer/peripheral investment price index,"Fixed-task cost and quality, actual use, realized productivity"
+Transport and construction,Industry accounts; one-unit build duration and relative airline fares,"Fixed-quality building costs, journey times, access, full freight"

@@ -163,6 +163,30 @@ def postwar_context(processed: Path) -> dict:
             "published annual",
             "2025 October unavailable; published annual value is retained",
         ),
+        (
+            "One-unit building duration",
+            "construction_time_annual",
+            "mean_months_start_to_completion",
+            None,
+            "annual completion cohorts",
+            "New private buildings in permit-issuing places; not permitting time or output/hour",
+        ),
+        (
+            "Airline fares relative to CPI",
+            "airline_fares_annual",
+            "relative_fare_price_2011_100",
+            None,
+            "published annual indexes",
+            "Published M13; sparse early fare sampling; 2025 October unavailable",
+        ),
+        (
+            "Computer investment price",
+            "computer_investment_prices_annual",
+            "published_price_index_2017_100",
+            None,
+            "annual price index",
+            "BEA investment price index, not fixed-task computing cost or AI capability",
+        ),
     ]:
         rows = [
             row for row in read_table(processed / f"{name}.csv") if number(row[field]) is not None
@@ -500,13 +524,13 @@ def analyze(root: Path = ROOT) -> dict:
         },
         {
             "domain": "Computing and AI",
-            "measured": "Hardware, software/data and systems-design industry measures",
+            "measured": "Industry measures and BEA computer/peripheral investment price index",
             "not_yet_measured": "Fixed-task cost and quality, actual use, realized productivity",
         },
         {
             "domain": "Transport and construction",
-            "measured": "Industry-account measures, not direct delivery or journey outcomes",
-            "not_yet_measured": "Delivered service costs, productivity, completion times, access",
+            "measured": "Industry accounts; one-unit build duration and relative airline fares",
+            "not_yet_measured": "Fixed-quality building costs, journey times, access, full freight",
         },
     ]
     write_csv(reports / "productivity_windows.csv", windows)
@@ -876,8 +900,8 @@ causal identification. No composite progress score is calculated.
         text += f"| {row['domain']} | {row['measured']} | {row['not_yet_measured']} |\n"
     text += """
 Before a society-wide verdict, pre-specify breadth and persistence criteria,
-acquire transport and construction counterexamples, and connect frontier gains
-to adoption and distributional outcomes. Full energy-system costs, treatment
+extend transport/construction outcomes beyond fares and build duration, and
+connect frontier gains to adoption and distributional outcomes. Full energy-system costs, treatment
 uptake and other disease outcomes, firm-level diffusion and sector service quality remain
 priorities. The pilot has not established those links; their absence here is
 not evidence that the underlying progress is absent.

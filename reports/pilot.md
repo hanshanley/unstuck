@@ -270,6 +270,9 @@ CSV records each series' qualifications as well as its dates.
 | Solar plant capital cost | 2007 | 2007 | 2025 | annual project samples |
 | Cancer mortality | 1975 | 1975 | 2024 | annual |
 | All-items CPI deflator | 1945 | 1945 | 2025 | published annual |
+| One-unit building duration | 1971 | 1971 | 2025 | annual completion cohorts |
+| Airline fares relative to CPI | 1964 | 1964 | 2025 | published annual indexes |
+| Computer investment price | 1959 | 1959 | 2025 | annual price index |
 | Integrated industry productivity | 1997 | 1997 | 2024 | industry-year panel |
 | Historical sector contributions | 1947-1963 | 1947 | 2007-2016 | published sector-period averages |
 
@@ -297,12 +300,12 @@ causal identification. No composite progress score is calculated.
 | Sector production account | 63 industries / 20 sectors; within-industry growth and contributions | Causality, service quality and harmonized postwar sector data |
 | Energy | Postwar generation/person and prices; PV capex, modeled LCOE and deployment | Full system costs, reliability, rooftop solar, income access, causal attribution |
 | Biotechnology | 1945-onward period life expectancy; sequencing costs and cancer mortality | Treatment uptake, other diseases, causal links to sequencing and new therapies |
-| Computing and AI | Hardware, software/data and systems-design industry measures | Fixed-task cost and quality, actual use, realized productivity |
-| Transport and construction | Industry-account measures, not direct delivery or journey outcomes | Delivered service costs, productivity, completion times, access |
+| Computing and AI | Industry measures and BEA computer/peripheral investment price index | Fixed-task cost and quality, actual use, realized productivity |
+| Transport and construction | Industry accounts; one-unit build duration and relative airline fares | Fixed-quality building costs, journey times, access, full freight |
 
 Before a society-wide verdict, pre-specify breadth and persistence criteria,
-acquire transport and construction counterexamples, and connect frontier gains
-to adoption and distributional outcomes. Full energy-system costs, treatment
+extend transport/construction outcomes beyond fares and build duration, and
+connect frontier gains to adoption and distributional outcomes. Full energy-system costs, treatment
 uptake and other disease outcomes, firm-level diffusion and sector service quality remain
 priorities. The pilot has not established those links; their absence here is
 not evidence that the underlying progress is absent.

@@ -10,5 +10,8 @@ Sequencing production cost,2001-09-30,2001-09-30,2022-05-31,78,78,irregular snap
 Solar plant capital cost,2007,2007,2025,19,19,annual project samples,Sparse early years; 2024-2025 preliminary
 Cancer mortality,1975,1975,2024,50,50,annual,2000 age standard; observed rates only
 All-items CPI deflator,1945,1945,2025,81,81,published annual,2025 October unavailable; published annual value is retained
+One-unit building duration,1971,1971,2025,55,55,annual completion cohorts,New private buildings in permit-issuing places; not permitting time or output/hour
+Airline fares relative to CPI,1964,1964,2025,62,62,published annual indexes,Published M13; sparse early fare sampling; 2025 October unavailable
+Computer investment price,1959,1959,2025,67,67,annual price index,"BEA investment price index, not fixed-task computing cost or AI capability"
 Integrated industry productivity,1997,1997,2024,1764,1764,industry-year panel,"63 industries; integrated gross-output concept, not official BLS"
 Historical sector contributions,1947-1963,1947,2007-2016,63,54,published sector-period averages,2020 experimental research vintage; no link to current account

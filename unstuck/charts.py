@@ -18,6 +18,7 @@ from PIL import Image, PngImagePlugin
 from .analysis import read_table, verify_analysis
 from .data import number, write_csv
 from .extra_charts import cancer_mortality_chart, solar_cost_chart, tfp_chart
+from .outcome_charts import computer_chart, construction_chart, fare_chart
 from .postwar_charts import energy_history_chart, gdp_history_chart, life_history_chart
 from .sector_charts import sector_contribution_chart, sector_history_chart
 from .sources import ROOT, sha256
@@ -362,6 +363,9 @@ def chart_specs() -> list[tuple]:
         ("postwar_energy", energy_history_chart),
         ("sector_contributions", sector_contribution_chart),
         ("sector_history", sector_history_chart),
+        ("construction_time", construction_chart),
+        ("airline_fares", fare_chart),
+        ("computer_prices", computer_chart),
     ]
 
 
@@ -393,6 +397,7 @@ def charts(root: Path = ROOT) -> dict:
                 "extra_charts.py",
                 "postwar_charts.py",
                 "sector_charts.py",
+                "outcome_charts.py",
                 "vizstyle.py",
             )
         },

@@ -288,6 +288,195 @@
       "sha256": "6ccce654c49b31cb89c11734e4bd403196f852a063f00ab09289c45c5fd09aa7"
     },
     {
+      "id": "bls_airfares_1964_1973",
+      "file": "bls_airfares_1964_1973.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "CUUR0000SETG01"
+        ],
+        "startyear": "1964",
+        "endyear": "1973",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Airline fares CPI-U, U.S. city average, NSA; published M13 annuals",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T16:37:01.304218+00:00",
+      "upstream_sha256": "2f2adcf43cc1cf83493bd54f0224e3e9f3285b5676f06bafa286b4a5985834c4",
+      "upstream_bytes": 7452,
+      "request_sha256": "f7f80c73665c5fe69295546ad82b6cd73df1d4afbae3614dc9a5a75342a62576",
+      "bytes": 7452,
+      "sha256": "2f2adcf43cc1cf83493bd54f0224e3e9f3285b5676f06bafa286b4a5985834c4",
+      "documentation_url": "https://www.bls.gov/cpi/factsheets/airline-fares.htm"
+    },
+    {
+      "id": "bls_airfares_1974_1983",
+      "file": "bls_airfares_1974_1983.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "CUUR0000SETG01"
+        ],
+        "startyear": "1974",
+        "endyear": "1983",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Airline fares CPI-U, U.S. city average, NSA; published M13 annuals",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T19:20:47.578017+00:00",
+      "upstream_sha256": "fa7d01c3990be44f242c4f0ea4a940e207eb1336bc719a1badbdf5b9a2c5463e",
+      "upstream_bytes": 11202,
+      "request_sha256": "ccd1cab7990c3b9f47b9680bd6ce2a838a4fa5302def96324d54e57a1936eb2d",
+      "bytes": 11202,
+      "sha256": "fa7d01c3990be44f242c4f0ea4a940e207eb1336bc719a1badbdf5b9a2c5463e",
+      "documentation_url": "https://www.bls.gov/cpi/factsheets/airline-fares.htm"
+    },
+    {
+      "id": "bls_airfares_1984_1993",
+      "file": "bls_airfares_1984_1993.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "CUUR0000SETG01"
+        ],
+        "startyear": "1984",
+        "endyear": "1993",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Airline fares CPI-U, U.S. city average, NSA; published M13 annuals",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T19:20:47.689943+00:00",
+      "upstream_sha256": "5257448e05798b2cd3d1235afaa9bc4fb1b95603a31362c812f476d9259f9dae",
+      "upstream_bytes": 11326,
+      "request_sha256": "dc318c6b7e7cc0e584aa239a32ceca17caaca2f516e2f5ffe530a06762a3bcf0",
+      "bytes": 11326,
+      "sha256": "5257448e05798b2cd3d1235afaa9bc4fb1b95603a31362c812f476d9259f9dae",
+      "documentation_url": "https://www.bls.gov/cpi/factsheets/airline-fares.htm"
+    },
+    {
+      "id": "bls_airfares_1994_2003",
+      "file": "bls_airfares_1994_2003.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "CUUR0000SETG01"
+        ],
+        "startyear": "1994",
+        "endyear": "2003",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Airline fares CPI-U, U.S. city average, NSA; published M13 annuals",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T19:20:47.836007+00:00",
+      "upstream_sha256": "8e8d23d282186e473320a900d31022d88f4a726de7a2d63de2af2ae5183d0c74",
+      "upstream_bytes": 11326,
+      "request_sha256": "8a8318af96f70cbae2543a2f218a5db6d95294e937a71b6b08acf191e11ad910",
+      "bytes": 11326,
+      "sha256": "8e8d23d282186e473320a900d31022d88f4a726de7a2d63de2af2ae5183d0c74",
+      "documentation_url": "https://www.bls.gov/cpi/factsheets/airline-fares.htm"
+    },
+    {
+      "id": "bls_airfares_2004_2013",
+      "file": "bls_airfares_2004_2013.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "CUUR0000SETG01"
+        ],
+        "startyear": "2004",
+        "endyear": "2013",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Airline fares CPI-U, U.S. city average, NSA; published M13 annuals",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T19:20:47.957896+00:00",
+      "upstream_sha256": "24596962228624bc3c25d11a5b49b99049be1c3281c7453aaaa9d46335f1ce43",
+      "upstream_bytes": 11508,
+      "request_sha256": "0cdc1c136f19e2b1065b3ab8a46ae8166d0fadd287190742d83d67b9e6cd2e8e",
+      "bytes": 11508,
+      "sha256": "24596962228624bc3c25d11a5b49b99049be1c3281c7453aaaa9d46335f1ce43",
+      "documentation_url": "https://www.bls.gov/cpi/factsheets/airline-fares.htm"
+    },
+    {
+      "id": "bls_airfares_2014_2023",
+      "file": "bls_airfares_2014_2023.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "CUUR0000SETG01"
+        ],
+        "startyear": "2014",
+        "endyear": "2023",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Airline fares CPI-U, U.S. city average, NSA; published M13 annuals",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T19:20:48.120459+00:00",
+      "upstream_sha256": "2a09344355299c11e9f02ba332c419cabf7e0a2c754c11d24834084484551c4e",
+      "upstream_bytes": 11586,
+      "request_sha256": "db164ca7c2264fb8c548482be573396ea5ea7deb80f4e09c320beeb3ce4afcff",
+      "bytes": 11586,
+      "sha256": "2a09344355299c11e9f02ba332c419cabf7e0a2c754c11d24834084484551c4e",
+      "documentation_url": "https://www.bls.gov/cpi/factsheets/airline-fares.htm"
+    },
+    {
+      "id": "bls_airfares_2024_2025",
+      "file": "bls_airfares_2024_2025.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "CUUR0000SETG01"
+        ],
+        "startyear": "2024",
+        "endyear": "2025",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Airline fares CPI-U, U.S. city average, NSA; published M13 annuals",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T16:45:22.782656+00:00",
+      "upstream_sha256": "c358d0b7a0336e0ed62a24ab7a02689e7cb5805dea5bea637abc7615b8334e73",
+      "upstream_bytes": 2488,
+      "request_sha256": "cdc42a38f4df3b6cce8f6695a3e7d101c3b18066f7bcc1ae6906fe959fa0646c",
+      "bytes": 2488,
+      "sha256": "c358d0b7a0336e0ed62a24ab7a02689e7cb5805dea5bea637abc7615b8334e73",
+      "documentation_url": "https://www.bls.gov/cpi/factsheets/airline-fares.htm"
+    },
+    {
       "id": "bls_cpi_1945_1946",
       "file": "bls_cpi_1945_1946.json",
       "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
@@ -414,6 +603,48 @@
       "sha256": "af8252beb9db80da27858544bd0f9b1bc3357ecd19d61859a8193554c2911595"
     },
     {
+      "id": "census_construction_methods",
+      "file": "census_construction_methods.html",
+      "url": "https://www.census.gov/construction/nrc/data/time.html",
+      "publisher": "U.S. Census Bureau",
+      "title": "Construction duration: population and month conventions",
+      "format": "html",
+      "expected_markers": [
+        "permit-issuing",
+        "1.5 months",
+        "2.5 months"
+      ],
+      "rights": "Federal government methods; cite Census.",
+      "resolved_url": "https://www.census.gov/construction/nrc/data/time.html",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Thu, 17 Dec 2026 13:30:48 GMT",
+      "retrieved_at_utc": "2026-12-17T19:26:17.178644+00:00",
+      "upstream_sha256": "37c6429ab9b0ac4650673750d62b770c4bb6cf819ff14e1ab2edad775a6c22db",
+      "upstream_bytes": 74987,
+      "request_sha256": "ea9bc6282fcd1e150590fe8a992f8a70f27a0e61804ed59c7c02933a35c6760d",
+      "bytes": 74987,
+      "sha256": "37c6429ab9b0ac4650673750d62b770c4bb6cf819ff14e1ab2edad775a6c22db"
+    },
+    {
+      "id": "census_construction_time",
+      "file": "census_construction_time.xlsx",
+      "url": "https://www.census.gov/construction/nrc/xls/avg_starttocomp_cust.xlsx",
+      "documentation_url": "https://www.census.gov/construction/nrc/data/time.html",
+      "publisher": "U.S. Census Bureau and Department of Housing and Urban Development",
+      "title": "Survey of Construction: average start-to-completion months, all regions",
+      "format": "xlsx",
+      "rights": "Federal government data; cite Census and HUD.",
+      "resolved_url": "https://www.census.gov/construction/nrc/xls/avg_starttocomp_cust.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": "Thu, 17 Dec 2026 16:33:37 GMT",
+      "retrieved_at_utc": "2026-12-17T16:33:37.108978+00:00",
+      "upstream_sha256": "ac2d6c5abad5615aa531cb9f8843c9c8bb9e861094ee11f2c4573de49b01961c",
+      "upstream_bytes": 34701,
+      "request_sha256": "20c79300b086559c55170515d307c1d317fcef333133a4e566d65114a31fe319",
+      "bytes": 34701,
+      "sha256": "ac2d6c5abad5615aa531cb9f8843c9c8bb9e861094ee11f2c4573de49b01961c"
+    },
+    {
       "id": "eia_generation",
       "file": "eia_generation.csv",
       "url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A",
@@ -526,6 +757,29 @@
       "request_sha256": "5f160cb806fdd398907dc070b65528c624a0aad616a4f978b8c8528f3757b7ba",
       "bytes": 46290,
       "sha256": "b8be6c0c62a7ffd3cfb4d8e677b7eb736c38a8e7ac1e6666350e06439e474a17"
+    },
+    {
+      "id": "fred_computer_prices",
+      "file": "fred_computer_prices.html",
+      "url": "https://fred.stlouisfed.org/data/B935RG3A086NBEA.txt",
+      "publisher": "U.S. Bureau of Economic Analysis, distributed by FRED",
+      "title": "Private fixed investment: computers/peripherals, price index",
+      "format": "html",
+      "expected_markers": [
+        "B935RG3A086NBEA",
+        "Annual",
+        "2017=100"
+      ],
+      "rights": "Federal government data; cite BEA and FRED.",
+      "resolved_url": "https://fred.stlouisfed.org/data/B935RG3A086NBEA",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T16:33:37.248870+00:00",
+      "upstream_sha256": "86b8fd5081172fdddf8af7478106005d990f2bfedd5c2de4448ddcfc695cee78",
+      "upstream_bytes": 43136,
+      "request_sha256": "cf64652bca6c0e27f185f6bd2f9ba3ee2ff62c82909ff44f338ff71853e8a8ef",
+      "bytes": 43136,
+      "sha256": "86b8fd5081172fdddf8af7478106005d990f2bfedd5c2de4448ddcfc695cee78"
     },
     {
       "id": "fred_real_gdp",

@@ -25,6 +25,47 @@ def format_value(value: float | None, *, signed: bool = False, digits: int = 2) 
     return f"{value:+.{digits}f}" if signed else f"{value:.{digits}f}"
 
 
+def outcome_summary(processed: Path) -> dict:
+    result = {}
+    for key, name, field in [
+        ("construction", "construction_time_annual", "mean_months_start_to_completion"),
+        ("airfares", "airline_fares_annual", "relative_fare_price_2011_100"),
+        ("computer_prices", "computer_investment_prices_annual", "published_price_index_2017_100"),
+    ]:
+        rows = read_table(processed / f"{name}.csv")
+        values = {int(row["year"]): number(row[field]) for row in rows}
+        available = {year: value for year, value in values.items() if value is not None}
+        end = max(available)
+        if available.get(2011, 0) <= 0 or any(value <= 0 for value in available.values()):
+            raise ValueError(f"{name}: invalid outcome comparison levels")
+        result[key] = {
+            "first_year": min(available),
+            "latest_year": end,
+            "baseline_year": 2011,
+            "baseline_value": values[2011],
+            "latest_value": values[end],
+            "change_since_2011_pct": 100 * (values[end] / values[2011] - 1),
+        }
+        if key == "construction":
+            peak = max(available, key=available.get)
+            result[key].update(peak_year=peak, peak_value=available[peak])
+        if key == "airfares":
+            complete = [
+                row
+                for row in rows
+                if row["fare_available_monthly_observations"] == "12"
+                and row["cpi_available_monthly_observations"] == "12"
+                and number(row[field]) is not None
+            ]
+            sensitivity = max(complete, key=lambda row: int(row["year"]))
+            result[key].update(
+                last_full_monthly_coverage_year=int(sensitivity["year"]),
+                change_to_full_coverage_endpoint_pct=100
+                * (float(sensitivity[field]) / values[2011] - 1),
+            )
+    return result
+
+
 def analyze_sectors(root: Path) -> tuple[dict, list[dict]]:
     processed, reports = root / "data/processed", root / "reports"
     industry_rows = read_table(processed / "industry_productivity_annual.csv")
@@ -183,6 +224,7 @@ def analyze_sectors(root: Path) -> tuple[dict, list[dict]]:
         "breadth": breadth,
         "industries_with_higher_tfp_growth_than_2011_2019": len(higher),
         "sector_snapshot": snapshots,
+        "domain_outcomes": outcome_summary(processed),
     }
     write_csv(reports / "industry_productivity_windows.csv", windows)
     write_csv(reports / "sector_contribution_windows.csv", sector_windows)
@@ -205,6 +247,9 @@ def analyze_sectors(root: Path) -> tuple[dict, list[dict]]:
 
 
 def sector_report(summary: dict, industries: list[dict], sector_windows: list[dict]) -> str:
+    construction, airfares, computers = (
+        summary["domain_outcomes"][key] for key in ("construction", "airfares", "computer_prices")
+    )
     latest = next(
         row
         for row in summary["breadth"]
@@ -353,7 +398,7 @@ unique official "AI industry" and these results do not identify an AI effect.
                 f"{format_value(row['share_of_account_nominal_value_added_pct_at_end'])}% |\n"
             )
         text += "\n"
-    text += """
+    text += f"""
 ## Historical context from 1947
 
 The overall study is framed from 1945; the historical sector research starts in
@@ -377,6 +422,72 @@ and deployment measure different outcomes. A health-sector accounting residual
 does not identify the effect of genomics, nor does a manufacturing growth rate
 measure all physical technological progress. Economic sectors and technology
 domains do not line up one-to-one.
+
+### Construction: delivery duration
+
+Census/HUD's published national one-unit total rose from
+**{construction["baseline_value"]:.1f} months in 2011** to
+**{construction["latest_value"]:.1f} in {construction["latest_year"]}**
+({construction["change_since_2011_pct"]:+.1f}%), below the series peak of
+{construction["peak_value"]:.1f} in {construction["peak_year"]}. These are new
+private buildings completed in permit-issuing places, grouped by completion
+year. The total includes built-for-rent units; it is not an average of the
+displayed builder subgroups. The observed history begins in 1971, not 1945.
+
+This is a delivery-time outcome, not output/hour or a fixed-quality
+construction cost. Project mix, size, financing, weather and capacity affect
+duration. It excludes time before the start of construction. Census uses
+published month conventions, not exact elapsed-day measurements; historical
+uncertainty bands are not available in this workbook. Annual changes are not
+treated as significance tests or causal effects of technology.
+
+![One-unit construction duration](../publication/substack/construction_time.png)
+
+### Passenger aviation: relative fares
+
+The published airline-fare CPI divided by all-items CPI, rebased to 2011=100,
+is **{airfares["latest_value"]:.1f} in {airfares["latest_year"]}**
+({airfares["change_since_2011_pct"]:+.1f}% since 2011). The
+{airfares["last_full_monthly_coverage_year"]} endpoint with 12 available monthly
+observations gives **{airfares["change_to_full_coverage_endpoint_pct"]:+.1f}%**.
+Published BLS `M13` annuals are used throughout, including sparse early sampling
+from 1964. October 2025 is unavailable for both fare and all-items CPI; the
+official annual indexes are retained, not replaced by an analyst monthly mean.
+
+This is a relative consumer-price index, not dollars per trip, a fare quote,
+passenger-mile cost, travel time, access, income affordability or evidence
+about all freight/warehousing. Competition, regulation, taxes, energy and
+service quality also matter; lower relative fares do not isolate innovation.
+The long history is the published CPI ratio, not a reconstruction under one
+constant collection/weighting method. Current BLS pricing includes applicable
+taxes and fees, with a first checked bag assigned to a carrier-specific share
+of quotes; carry-on and extra checked bags and frequent-flyer discounts are
+not tracked. See the [BLS method](https://www.bls.gov/cpi/factsheets/airline-fares.htm).
+
+![Airline fares relative to all-items prices](../publication/substack/airline_fares.png)
+
+### Computing hardware: a price benchmark, not an AI score
+
+BEA's quality-adjusted chained price index for computers and peripherals in
+private fixed investment spans 1959-{computers["latest_year"]}. In its published
+2017=100 units it moves from **{computers["baseline_value"]:.3f} in 2011** to
+**{computers["latest_value"]:.3f} in {computers["latest_year"]}**
+({computers["change_since_2011_pct"]:+.2f}%). The dramatic historical decline
+must not be assumed to continue at the same pace after 2011 in this series.
+
+The chart uses the published price index, with no CPI deflation. It is not a
+retail price, fixed-task compute-per-dollar benchmark, frontier GPU price,
+software capability or measure of AI adoption. Quality adjustment and changing
+equipment composition matter. Computing-related activity also crosses
+manufacturing, information and professional services; no single sector is
+"all computing."
+
+![Computer investment price index](../publication/substack/computer_prices.png)
+
+Alongside the previous energy and health measures, these additions broaden
+the outcome evidence. The portfolio still lacks comprehensive sector-specific
+welfare/delivery measures. These are explicit examples, not a representative
+sample of all technologies or a scorecard that declares society unstuck.
 
 ## Data and reproduction
 

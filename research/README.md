@@ -137,12 +137,14 @@ sensitivity rather than chosen to obtain a preferred verdict.
 5. **Publication:** produce an evidence-led essay, a reproducible chart set,
    complete analysis-data downloads, and a limitations/methods explanation.
 
-The initial chart set should cover the productivity timeline; energy costs
-versus deployment and household outcomes; sequencing costs versus clinical
-outcomes; computing progress versus realized use; and a sector evidence matrix
-that includes transport and construction. The three pilot figures cover only
-the available portions of this agenda; system costs, clinical outcomes,
-computing, transport, and construction still require data and analysis.
+The initial three-figure pilot covered productivity, electricity and sequencing.
+The current evidence adds the 1945 macro/health frame, observed cancer mortality,
+solar costs, all 63 integrated-account industries in 20 sectors, and separate
+historical sector research from 1947. Direct sector checks now include one-unit
+building duration, relative airline fares and computer-investment prices.
+These are not interchangeable measures. Full system costs, treatment uptake,
+fixed-task computing performance, AI adoption, journey times, fixed-quality
+construction costs and distributional outcomes still require evidence.
 
 Keep raw sources, cleaned data, transformations, and figures separate. Large or
 redistribution-restricted data should use an appropriate external archive and

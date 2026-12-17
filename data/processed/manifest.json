@@ -1,11 +1,12 @@
 {
-  "raw_manifest_sha256": "4794396d7fcfecb22092d8246f88eb5225ed70c56831c7f18f215a0ca20c7099",
+  "raw_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
   "code_sha256": {
-    "sources.py": "48cad4f81610f943ba954aaef12837d284c0b8ee66afc87c114b16efb8aa2540",
-    "data.py": "914cff627d809b725b6adc294da64b02f56ae217b6c64bad5b6fbf00cf0928fd",
+    "sources.py": "a864f27fcfd1e80d90e4d7a3aed30ed383718962d8e3d46632fee41d8ee783d9",
+    "data.py": "afca26adac773abe8b2029068b62d83dcee18480f227d508bf0c949f53400ffc",
     "extra_data.py": "f10a880afa64587e25ed2b56de15b90c4d94baf65f1d5232a050b2038ef33b59",
     "postwar_data.py": "d3b55400f7a8a35458096a39a0ab5bc62124905dce4ea3d2a67d237bce0da0e8",
-    "sector_data.py": "5fa7e7384897bc8f95ac5cb923cb86b2f5371ff6c41d8d91c1aa12872a4cd663"
+    "sector_data.py": "5fa7e7384897bc8f95ac5cb923cb86b2f5371ff6c41d8d91c1aa12872a4cd663",
+    "outcome_data.py": "1288b39514859b18a48736b1075541d7d2ffe3b31fb14d1ba922ed9292b99a5b"
   },
   "files": [
     {
@@ -214,6 +215,33 @@
       "first_period": null,
       "last_period": null,
       "units": "Accounting/unit checks, not independent validation of the economic model",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/construction_time_annual.csv",
+      "sha256": "948fb684207cbd056debb256f86478fafb9aba976952b63547292da0886377bc",
+      "rows": 55,
+      "first_period": 1971,
+      "last_period": 2025,
+      "units": "Published average months: start to completion, one-unit buildings, completion cohort",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/airline_fares_annual.csv",
+      "sha256": "6266049ed5c525ca8756e17c7c5a8a9ef7ab4a0277904fb7239c5e1df6243280",
+      "rows": 62,
+      "first_period": 1964,
+      "last_period": 2025,
+      "units": "Published annual fare CPI / all-items CPI, rebased 2011=100; no monthly averaging",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/computer_investment_prices_annual.csv",
+      "sha256": "c89e0792e14554c7fdbf36e080f265f39afb2bb95a180a2e14983109cbb4f356",
+      "rows": 67,
+      "first_period": 1959,
+      "last_period": 2025,
+      "units": "BEA chained price index, computers/peripherals private fixed investment, 2017=100",
       "missing_values": {}
     }
   ]

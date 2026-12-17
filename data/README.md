@@ -59,6 +59,9 @@ endings or whitespace; those bytes are part of the archived source checksum.
 | `sector_industry_map.csv` | Complete publisher production-account concordance, explicit description aliases, broad-sector assignments and selected measurement-caution flags. Codes and original concordance descriptions are retained rather than fuzzy-matched. |
 | `sector_historical_contributions.csv` | Published Table 11.7 period averages for nine broad groups, 1947-2016, in the experimental 2020 research vintage. This is separate from the current 1997-2024 data. |
 | `sector_data_checks.csv` | Source unit/rounding checks, within-industry accounting equations, and industry/group-to-aggregate reconciliations. These validate internal accounting, not economic causality or the model's truth. |
+| `construction_time_annual.csv` | Census/HUD published national one-unit total, average start-to-completion months, completion-year cohorts in permit-issuing places, 1971-2025. Includes built-for-rent units; not a subgroup mean. |
+| `airline_fares_annual.csv` | BLS published M13 airline-fare CPI divided by same-year all-items CPI and rebased 2011=100, 1964-2025. Both published indexes, monthly availability, original missing-month notes and source IDs are retained. |
+| `computer_investment_prices_annual.csv` | BEA annual quality-adjusted computers/peripherals private fixed-investment chained price index, 2017=100, 1959-2025, via FRED. No CPI deflation or inference about AI capability. |
 
 ## Sector comparisons
 
@@ -141,6 +144,57 @@ in appropriations**, leaving 11 available monthly indexes. That qualification
 is propagated into real-price data, captions and the report, with the 2024
 12-month-coverage endpoint shown as a sensitivity. It does not imply missing
 EIA retail prices, and no October CPI is imputed.
+
+## Direct sector outcomes and prices
+
+The sector report pairs accounting evidence with three deliberately distinct
+outcomes; they are not averaged into a progress score.
+
+`construction_time_annual.csv` retains the Census/HUD Survey of Construction
+published national **one-unit total**, 1971-2025, including built-for-rent units
+not displayed separately. It is not the mean of the builder-type columns.
+These are new private buildings in permit-issuing places, classified by
+**completion year**, not a start cohort or all U.S. construction. Mean months
+from start to completion exclude permitting/pre-start delay. Size, mix,
+weather, financing and capacity also matter. Census observes months, not exact
+days: same-month completion is assigned one month, next-month completion 1.5,
+and second-month completion 2.5. The complete regional workbook and methods
+page are archived. The RSE row refers to the latest year, not a historical
+uncertainty series; it is not misread as another observation or copied to every
+year. No significance test of annual differences is claimed. Source:
+https://www.census.gov/construction/nrc/data/time.html.
+
+`airline_fares_annual.csv` uses BLS's **published M13 annual indexes** for
+CUUR0000SETG01, not an average of available monthly fare prices. The relative
+price is `100 * (fare_t / CPI_t) / (fare_2011 / CPI_2011)`, joining the same
+year's all-items CUUR0000SA0. Missing deflators leave missing relative prices.
+Annual fare observations start in 1964; early monthly sampling is sparse.
+Both series lack October 2025, with the original lapse-in-appropriations
+footnotes and monthly availability retained. The official annual values are
+used without imputing October; the report also shows the 2024 endpoint with
+12 available monthly observations. This measures fares relative to the
+general consumer-price level, not dollars/trip, passenger-mile cost, a live
+quote, travel time, income affordability or all transport. Competition,
+regulation, fuel, tax and service changes preclude a causal innovation claim.
+The historical ratio retains published CPI methods, not a constant-method
+backcast. Current BLS fares include applicable taxes, fuel/airport/security
+fees and a first checked bag for a carrier-specific share of quotes. Carry-on
+and extra checked bags and frequent-flyer discounts are not tracked. These
+definitions qualify the consumer-price measure; they do not turn it into a
+fixed-service journey-cost measure. Method reference:
+https://www.bls.gov/cpi/factsheets/airline-fares.htm.
+
+`computer_investment_prices_annual.csv` retains the complete BEA annual chained
+price index B935RG3A086NBEA, distributed by FRED, 1959-2025, **2017=100**. The
+chart is logarithmic and applies no CPI deflation. This is a quality-adjusted
+private fixed-investment price measure for computers/peripherals, not retail
+dollars, fixed-task compute per dollar, frontier GPU pricing, software
+capability or AI adoption. Long historical declines are not extrapolated into
+the nearly flat 2011-2025 nominal-index window. Source:
+https://fred.stlouisfed.org/series/B935RG3A086NBEA.
+
+These sources begin after 1945 and are never backfilled. All source responses,
+not metadata alone, and all plotted data are in the complete download.
 
 ## Interpretation limits
 

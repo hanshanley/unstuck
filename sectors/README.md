@@ -334,6 +334,72 @@ does not identify the effect of genomics, nor does a manufacturing growth rate
 measure all physical technological progress. Economic sectors and technology
 domains do not line up one-to-one.
 
+### Construction: delivery duration
+
+Census/HUD's published national one-unit total rose from
+**6.6 months in 2011** to
+**7.4 in 2025**
+(+12.1%), below the series peak of
+8.6 in 2023. These are new
+private buildings completed in permit-issuing places, grouped by completion
+year. The total includes built-for-rent units; it is not an average of the
+displayed builder subgroups. The observed history begins in 1971, not 1945.
+
+This is a delivery-time outcome, not output/hour or a fixed-quality
+construction cost. Project mix, size, financing, weather and capacity affect
+duration. It excludes time before the start of construction. Census uses
+published month conventions, not exact elapsed-day measurements; historical
+uncertainty bands are not available in this workbook. Annual changes are not
+treated as significance tests or causal effects of technology.
+
+![One-unit construction duration](../publication/substack/construction_time.png)
+
+### Passenger aviation: relative fares
+
+The published airline-fare CPI divided by all-items CPI, rebased to 2011=100,
+is **58.9 in 2025**
+(-41.1% since 2011). The
+2024 endpoint with 12 available monthly
+observations gives **-38.3%**.
+Published BLS `M13` annuals are used throughout, including sparse early sampling
+from 1964. October 2025 is unavailable for both fare and all-items CPI; the
+official annual indexes are retained, not replaced by an analyst monthly mean.
+
+This is a relative consumer-price index, not dollars per trip, a fare quote,
+passenger-mile cost, travel time, access, income affordability or evidence
+about all freight/warehousing. Competition, regulation, taxes, energy and
+service quality also matter; lower relative fares do not isolate innovation.
+The long history is the published CPI ratio, not a reconstruction under one
+constant collection/weighting method. Current BLS pricing includes applicable
+taxes and fees, with a first checked bag assigned to a carrier-specific share
+of quotes; carry-on and extra checked bags and frequent-flyer discounts are
+not tracked. See the [BLS method](https://www.bls.gov/cpi/factsheets/airline-fares.htm).
+
+![Airline fares relative to all-items prices](../publication/substack/airline_fares.png)
+
+### Computing hardware: a price benchmark, not an AI score
+
+BEA's quality-adjusted chained price index for computers and peripherals in
+private fixed investment spans 1959-2025. In its published
+2017=100 units it moves from **104.181 in 2011** to
+**103.929 in 2025**
+(-0.24%). The dramatic historical decline
+must not be assumed to continue at the same pace after 2011 in this series.
+
+The chart uses the published price index, with no CPI deflation. It is not a
+retail price, fixed-task compute-per-dollar benchmark, frontier GPU price,
+software capability or measure of AI adoption. Quality adjustment and changing
+equipment composition matter. Computing-related activity also crosses
+manufacturing, information and professional services; no single sector is
+"all computing."
+
+![Computer investment price index](../publication/substack/computer_prices.png)
+
+Alongside the previous energy and health measures, these additions broaden
+the outcome evidence. The portfolio still lacks comprehensive sector-specific
+welfare/delivery measures. These are explicit examples, not a representative
+sample of all technologies or a scorecard that declares society unstuck.
+
 ## Data and reproduction
 
 The complete source workbooks, concordance, notes and original historical
