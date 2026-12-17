@@ -1,6 +1,7 @@
 domain,measured,not_yet_measured
-Productivity,1945-onward real GDP/person; labor productivity and private nonfarm TFP,"Sectoral breadth, distributional outcomes, causal AI contribution"
+Productivity,1945-onward real GDP/person; labor productivity and private nonfarm TFP,Distributional outcomes and causal technology/AI contribution
+Sector production account,63 industries / 20 sectors; within-industry growth and contributions,"Causality, service quality and harmonized postwar sector data"
 Energy,"Postwar generation/person and prices; PV capex, modeled LCOE and deployment","Full system costs, reliability, rooftop solar, income access, causal attribution"
 Biotechnology,1945-onward period life expectancy; sequencing costs and cancer mortality,"Treatment uptake, other diseases, causal links to sequencing and new therapies"
-Computing and AI,Not yet integrated,"Fixed-task cost and quality, actual use, realized productivity"
-Transport and construction,Not yet integrated,"Delivered service costs, productivity, completion times, access"
+Computing and AI,"Hardware, software/data and systems-design industry measures","Fixed-task cost and quality, actual use, realized productivity"
+Transport and construction,"Industry-account measures, not direct delivery or journey outcomes","Delivered service costs, productivity, completion times, access"

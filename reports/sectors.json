@@ -1,0 +1,275 @@
+{
+  "industry_count": 63,
+  "sector_count": 20,
+  "current_first_year": 1997,
+  "current_last_year": 2024,
+  "current_release": "2026-04-27",
+  "historical_first_year": 1947,
+  "historical_last_year": 2016,
+  "historical_vintage": "2020 experimental research",
+  "breadth": [
+    {
+      "period_start": 1997,
+      "period_end": 2011,
+      "available_industries": 63,
+      "positive_measured_tfp_industries": 44,
+      "negative_measured_tfp_industries": 19,
+      "aggregate_mean_tfp_contribution_pp": 0.6846428571428571
+    },
+    {
+      "period_start": 2011,
+      "period_end": 2019,
+      "available_industries": 63,
+      "positive_measured_tfp_industries": 39,
+      "negative_measured_tfp_industries": 24,
+      "aggregate_mean_tfp_contribution_pp": 0.464125
+    },
+    {
+      "period_start": 2019,
+      "period_end": 2024,
+      "available_industries": 63,
+      "positive_measured_tfp_industries": 37,
+      "negative_measured_tfp_industries": 26,
+      "aggregate_mean_tfp_contribution_pp": 0.8604
+    },
+    {
+      "period_start": 2021,
+      "period_end": 2024,
+      "available_industries": 63,
+      "positive_measured_tfp_industries": 31,
+      "negative_measured_tfp_industries": 32,
+      "aggregate_mean_tfp_contribution_pp": 0.6036666666666667
+    },
+    {
+      "period_start": 1997,
+      "period_end": 2024,
+      "available_industries": 63,
+      "positive_measured_tfp_industries": 41,
+      "negative_measured_tfp_industries": 22,
+      "aggregate_mean_tfp_contribution_pp": 0.6518518518518519
+    }
+  ],
+  "industries_with_higher_tfp_growth_than_2011_2019": 36,
+  "sector_snapshot": [
+    {
+      "sector_code": "11",
+      "sector": "Agriculture, forestry, fishing and hunting",
+      "industry_count": 2,
+      "nominal_account_value_added_share_pct_2024": 0.9203949815156105,
+      "tfp_contribution_pp_2011_2019": 0.012625,
+      "tfp_contribution_pp_2019_2024": 0.031,
+      "industries_positive_tfp_2019_2024": 2,
+      "industries_available_2019_2024": 2,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "21",
+      "sector": "Mining",
+      "industry_count": 3,
+      "nominal_account_value_added_share_pct_2024": 1.2770908371518208,
+      "tfp_contribution_pp_2011_2019": 0.09112500000000001,
+      "tfp_contribution_pp_2019_2024": 0.074,
+      "industries_positive_tfp_2019_2024": 2,
+      "industries_available_2019_2024": 3,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "22",
+      "sector": "Utilities",
+      "industry_count": 1,
+      "nominal_account_value_added_share_pct_2024": 1.384493723690748,
+      "tfp_contribution_pp_2011_2019": -0.024625,
+      "tfp_contribution_pp_2019_2024": -0.0019999999999999996,
+      "industries_positive_tfp_2019_2024": 0,
+      "industries_available_2019_2024": 1,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "23",
+      "sector": "Construction",
+      "industry_count": 1,
+      "nominal_account_value_added_share_pct_2024": 4.346414573072942,
+      "tfp_contribution_pp_2011_2019": 0.014249999999999999,
+      "tfp_contribution_pp_2019_2024": -0.0646,
+      "industries_positive_tfp_2019_2024": 0,
+      "industries_available_2019_2024": 1,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "31-33",
+      "sector": "Manufacturing",
+      "industry_count": 19,
+      "nominal_account_value_added_share_pct_2024": 9.526128439475405,
+      "tfp_contribution_pp_2011_2019": -0.0245,
+      "tfp_contribution_pp_2019_2024": 0.055200000000000006,
+      "industries_positive_tfp_2019_2024": 11,
+      "industries_available_2019_2024": 19,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "42",
+      "sector": "Wholesale trade",
+      "industry_count": 1,
+      "nominal_account_value_added_share_pct_2024": 4.659789517974858,
+      "tfp_contribution_pp_2011_2019": 0.0066250000000000015,
+      "tfp_contribution_pp_2019_2024": -0.11599999999999999,
+      "industries_positive_tfp_2019_2024": 0,
+      "industries_available_2019_2024": 1,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "44-45",
+      "sector": "Retail trade",
+      "industry_count": 1,
+      "nominal_account_value_added_share_pct_2024": 5.146167776370791,
+      "tfp_contribution_pp_2011_2019": 0.14075000000000001,
+      "tfp_contribution_pp_2019_2024": 0.11480000000000001,
+      "industries_positive_tfp_2019_2024": 1,
+      "industries_available_2019_2024": 1,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "48-49",
+      "sector": "Transportation and warehousing",
+      "industry_count": 8,
+      "nominal_account_value_added_share_pct_2024": 3.1951549460926483,
+      "tfp_contribution_pp_2011_2019": 0.013000000000000001,
+      "tfp_contribution_pp_2019_2024": -0.022600000000000002,
+      "industries_positive_tfp_2019_2024": 3,
+      "industries_available_2019_2024": 8,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "51",
+      "sector": "Information",
+      "industry_count": 4,
+      "nominal_account_value_added_share_pct_2024": 5.1676296650490325,
+      "tfp_contribution_pp_2011_2019": 0.08362499999999999,
+      "tfp_contribution_pp_2019_2024": 0.1636,
+      "industries_positive_tfp_2019_2024": 3,
+      "industries_available_2019_2024": 4,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "52",
+      "sector": "Finance and insurance",
+      "industry_count": 4,
+      "nominal_account_value_added_share_pct_2024": 7.290664655770128,
+      "tfp_contribution_pp_2011_2019": -0.08375,
+      "tfp_contribution_pp_2019_2024": -0.044800000000000006,
+      "industries_positive_tfp_2019_2024": 1,
+      "industries_available_2019_2024": 4,
+      "measurement_caution": true
+    },
+    {
+      "sector_code": "53",
+      "sector": "Real estate, rental and leasing",
+      "industry_count": 2,
+      "nominal_account_value_added_share_pct_2024": 13.550257596060224,
+      "tfp_contribution_pp_2011_2019": 0.027875,
+      "tfp_contribution_pp_2019_2024": 0.3156,
+      "industries_positive_tfp_2019_2024": 2,
+      "industries_available_2019_2024": 2,
+      "measurement_caution": true
+    },
+    {
+      "sector_code": "54",
+      "sector": "Professional, scientific and technical services",
+      "industry_count": 3,
+      "nominal_account_value_added_share_pct_2024": 7.724013927834658,
+      "tfp_contribution_pp_2011_2019": 0.125,
+      "tfp_contribution_pp_2019_2024": 0.24700000000000003,
+      "industries_positive_tfp_2019_2024": 3,
+      "industries_available_2019_2024": 3,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "55",
+      "sector": "Company management",
+      "industry_count": 1,
+      "nominal_account_value_added_share_pct_2024": 1.8095265556081508,
+      "tfp_contribution_pp_2011_2019": 0.051625,
+      "tfp_contribution_pp_2019_2024": 0.0672,
+      "industries_positive_tfp_2019_2024": 1,
+      "industries_available_2019_2024": 1,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "56",
+      "sector": "Administrative and waste services",
+      "industry_count": 2,
+      "nominal_account_value_added_share_pct_2024": 3.0005061948802236,
+      "tfp_contribution_pp_2011_2019": 0.0017500000000000007,
+      "tfp_contribution_pp_2019_2024": 0.026199999999999994,
+      "industries_positive_tfp_2019_2024": 1,
+      "industries_available_2019_2024": 2,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "61",
+      "sector": "Educational services",
+      "industry_count": 1,
+      "nominal_account_value_added_share_pct_2024": 1.112634234418956,
+      "tfp_contribution_pp_2011_2019": -0.01975,
+      "tfp_contribution_pp_2019_2024": 0.0014000000000000006,
+      "industries_positive_tfp_2019_2024": 1,
+      "industries_available_2019_2024": 1,
+      "measurement_caution": true
+    },
+    {
+      "sector_code": "62",
+      "sector": "Health care and social assistance",
+      "industry_count": 3,
+      "nominal_account_value_added_share_pct_2024": 7.326406659773232,
+      "tfp_contribution_pp_2011_2019": 0.009875,
+      "tfp_contribution_pp_2019_2024": 0.0638,
+      "industries_positive_tfp_2019_2024": 3,
+      "industries_available_2019_2024": 3,
+      "measurement_caution": true
+    },
+    {
+      "sector_code": "71",
+      "sector": "Arts, entertainment and recreation",
+      "industry_count": 2,
+      "nominal_account_value_added_share_pct_2024": 0.9899634049935484,
+      "tfp_contribution_pp_2011_2019": 0.0015,
+      "tfp_contribution_pp_2019_2024": -0.0013999999999999972,
+      "industries_positive_tfp_2019_2024": 1,
+      "industries_available_2019_2024": 2,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "72",
+      "sector": "Accommodation and food services",
+      "industry_count": 2,
+      "nominal_account_value_added_share_pct_2024": 2.7986856820802473,
+      "tfp_contribution_pp_2011_2019": 0.008,
+      "tfp_contribution_pp_2019_2024": 0.005199999999999998,
+      "industries_positive_tfp_2019_2024": 1,
+      "industries_available_2019_2024": 2,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "81",
+      "sector": "Other services",
+      "industry_count": 1,
+      "nominal_account_value_added_share_pct_2024": 2.0248996620828796,
+      "tfp_contribution_pp_2011_2019": 0.011,
+      "tfp_contribution_pp_2019_2024": -0.049600000000000005,
+      "industries_positive_tfp_2019_2024": 0,
+      "industries_available_2019_2024": 1,
+      "measurement_caution": false
+    },
+    {
+      "sector_code": "GOV",
+      "sector": "Government",
+      "industry_count": 2,
+      "nominal_account_value_added_share_pct_2024": 16.749176966103896,
+      "tfp_contribution_pp_2011_2019": 0.018125000000000002,
+      "tfp_contribution_pp_2019_2024": -0.003599999999999998,
+      "industries_positive_tfp_2019_2024": 1,
+      "industries_available_2019_2024": 2,
+      "measurement_caution": true
+    }
+  ]
+}

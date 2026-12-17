@@ -33,7 +33,7 @@ def main() -> None:
         from .analysis import analyze
 
         analyze()
-        print("Wrote reports/pilot.md and complete analysis tables")
+        print("Wrote reports/pilot.md, sectors/README.md and complete analysis tables")
     elif args.command == "charts":
         from .charts import charts
 

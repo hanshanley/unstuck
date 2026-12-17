@@ -1,10 +1,11 @@
 {
-  "raw_manifest_sha256": "fe418a942a18b3af152d7701bb572820e7fe835e5ca997665d31f0c52c55be0c",
+  "raw_manifest_sha256": "4794396d7fcfecb22092d8246f88eb5225ed70c56831c7f18f215a0ca20c7099",
   "code_sha256": {
-    "sources.py": "015bd420aaeaca23a8764204ba6ea5f4b020810cdbf4dcaabc430e83e71cee11",
-    "data.py": "9c71b3c62eca69486ed37ec96fd9ccd4e9d775070fb5c68fb85f6d31bedb7856",
+    "sources.py": "48cad4f81610f943ba954aaef12837d284c0b8ee66afc87c114b16efb8aa2540",
+    "data.py": "914cff627d809b725b6adc294da64b02f56ae217b6c64bad5b6fbf00cf0928fd",
     "extra_data.py": "f10a880afa64587e25ed2b56de15b90c4d94baf65f1d5232a050b2038ef33b59",
-    "postwar_data.py": "d3b55400f7a8a35458096a39a0ab5bc62124905dce4ea3d2a67d237bce0da0e8"
+    "postwar_data.py": "d3b55400f7a8a35458096a39a0ab5bc62124905dce4ea3d2a67d237bce0da0e8",
+    "sector_data.py": "5fa7e7384897bc8f95ac5cb923cb86b2f5371ff6c41d8d91c1aa12872a4cd663"
   },
   "files": [
     {
@@ -155,6 +156,65 @@
         "price_dollar_base_year": 15,
         "price_deflator_available_monthly_observations": 15
       }
+    },
+    {
+      "path": "data/processed/industry_productivity_annual.csv",
+      "sha256": "d3ad8a63928162f2289d4fe4a68b06d5fbb50cad4712ed1686d6d4a65a349fcf",
+      "rows": 1764,
+      "first_period": 1997,
+      "last_period": 2024,
+      "units": "Integrated account; indexes 2017=100; LP is gross output/hour, not value added/hour",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/industry_growth_contributions_annual.csv",
+      "sha256": "d78a971f46a6831fb01e6c409203c53a431275b137668331bbed8f5a142a42a8",
+      "rows": 19008,
+      "first_period": 1998,
+      "last_period": 2024,
+      "units": "Published aggregate real-VA growth contributions (pp); ALL Value Added is percent",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/sector_growth_contributions_annual.csv",
+      "sha256": "4135c088ce94d51363d12127ae657ee35cfe775e8b24b1b91da4642971d11736",
+      "rows": 560,
+      "first_period": 1997,
+      "last_period": 2024,
+      "units": "20 groups: additive nominal VA and published contributions; no sector TFP index",
+      "missing_values": {
+        "capital_contribution_pp": 20,
+        "integrated_tfp_growth_contribution_pp": 20,
+        "labor_contribution_pp": 20,
+        "value_added_contribution_pp": 20
+      }
+    },
+    {
+      "path": "data/processed/sector_industry_map.csv",
+      "sha256": "fa2a85be2bc55fda842cd7b63d693554cc53eb2ba81d3ef33753c8e8156abf07",
+      "rows": 63,
+      "first_period": null,
+      "last_period": null,
+      "units": "Production-account concordance, explicit aliases and broad-sector grouping",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/sector_historical_contributions.csv",
+      "sha256": "b7de9e23016e10e7e4b1b7786554bedf77edaf972ae28ff5f118fdca069eaebc",
+      "rows": 217,
+      "first_period": 1947,
+      "last_period": 2016,
+      "units": "Published averages, experimental 2020 vintage; not spliced to current data",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/sector_data_checks.csv",
+      "sha256": "f82df31446f24982c73a9048c371c4934c4a117b739b5bb7917cffdd681a396f",
+      "rows": 5,
+      "first_period": null,
+      "last_period": null,
+      "units": "Accounting/unit checks, not independent validation of the economic model",
+      "missing_values": {}
     }
   ]
 }

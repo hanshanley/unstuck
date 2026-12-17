@@ -2,6 +2,7 @@
   <h1>Has Technological Progress Become Unstuck?</h1>
   <p>
     <a href="#us-since-1945">Overview</a> ·
+    <a href="#sector-by-sector">Sectors</a> ·
     <a href="#explore-the-evidence">Analyses</a> ·
     <a href="#setup">Setup</a> ·
     <a href="downloads/unstuck-pilot.zip">Complete download</a>
@@ -36,6 +37,24 @@ starts. The [coverage table](reports/historical_coverage.csv) records actual
 source starts. Later series are not backcast or filled with zero to manufacture
 a common 1945 history.
 
+## Sector by sector
+
+The [sector analysis](sectors/README.md) covers **63 industries in 20
+non-overlapping major sectors**, including manufacturing, construction,
+transport, utilities, agriculture, information, health, education and government.
+It separates within-industry productivity growth, nominal economic size and
+the publisher's additive contributions to economy-wide growth. It does not
+average industry indexes into a sector score or equate measured TFP with
+service quality or causal technological progress.
+
+The comparable current account spans **1997-2024**. Separate **1947-2016
+historical research tables** provide postwar context with their experimental,
+lower-confidence status explicit; the two vintages are never stitched together.
+The [sector comparison](publication/substack/sector_contributions.png),
+[historical matrix](publication/substack/sector_history.png), and
+[complete industry growth table](reports/industry_productivity_windows.csv)
+accompany the report, with every current industry retained.
+
 ## Explore the evidence
 
 **Economy and productivity:** the [pilot report](reports/pilot.md) compares recent
@@ -47,7 +66,7 @@ tests growth after accounting for combined capital and labor inputs. Its full
 1948-2025 history is checked against direct BLS observations from 1987 onward.
 [The TFP figure](publication/substack/total_factor_productivity.png) retains the
 same five- and ten-year sensitivity comparison, with its own sector coverage.
-Sectoral breadth and causal attribution remain open questions.
+Causal attribution and the links to wider service outcomes remain open questions.
 The [1945-onward macro context](publication/substack/real_gdp_per_capita.png)
 uses same-year BEA GDP and population, not median income or output per hour.
 

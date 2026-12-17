@@ -1,11 +1,12 @@
 {
-  "analysis_manifest_sha256": "29d56df4d1fe2b5f76116a1c7be8cb58760c0f0e03b64acb8c6ae3ba16923bab",
-  "processed_manifest_sha256": "3d0aefc6220f1ae1a0e7a3f42d39c8253f3a8f55dc0a7086955cc44ab1183e66",
+  "analysis_manifest_sha256": "10c3674c5debc41d5dd752218d19ec3ebe14ac491fc7ac63cacd8bb0101ac615",
+  "processed_manifest_sha256": "08b0c6a6b47ba49d3527748e6d474feae3957f6cc5bf79163ec240ee0de1e0a8",
   "code_sha256": {
-    "charts.py": "fa73a681b36d4e6caa3bcfbfcff6f54c7337dfb0faee3ad8149576b443a5b120",
+    "charts.py": "11d398141c33a5b58f214f157ea84bed0b90f2ba2b9651d9ebcca356a0c23e74",
     "extra_charts.py": "008b9d72356bfc2078cdf3d38e4b5f983722fd9cec7b2badac48f958883fe626",
     "postwar_charts.py": "cdc04e72248b8922aa1254e11024ce6830981b9ac83b6ebd113d9329a1ae7ea1",
-    "vizstyle.py": "a5617dfd1fd33774fd593dcd9e3a9e55b09e3ef6a507cb08a8b6ca9da823db46"
+    "sector_charts.py": "f8b0fb3763bf5edbe97c9e28679a5900843b92124d08bb0ce6ed887ae3f0322c",
+    "vizstyle.py": "d720483a155865e22fbc02c162772980dbc4eec8f5fdf81fcc2b13bf854f4d06"
   },
   "export_dpi": 200,
   "chart_names": [
@@ -17,7 +18,9 @@
     "cancer_mortality",
     "real_gdp_per_capita",
     "life_expectancy",
-    "postwar_energy"
+    "postwar_energy",
+    "sector_contributions",
+    "sector_history"
   ],
   "style_reference": "UK Decline README and vizstyle; self-contained local implementation",
   "paper_variant_svg_content_matches": true,
@@ -653,8 +656,148 @@
       "sha256": "584e62d4463d5e8dc8cc28f7cb3a942e26a752bcf3d84036b132d68f5d557fc3"
     },
     {
+      "path": "substack/sector_contributions.png",
+      "sha256": "be22147261b56e1d92ce4c28d522600a5bc330229235999d428c841692680213"
+    },
+    {
+      "path": "substack/sector_contributions.svg",
+      "sha256": "9bb8e6b1f572dc97592b6bfcdfb190d163395aec9013b7dbce323a38eac47ebe"
+    },
+    {
+      "path": "previews/substack/sector_contributions-1200.png",
+      "sha256": "cb8d9afcffe12325da838ab8b34aa7111e2b063c07b7d13d566aa21e8fe3315f",
+      "source_png": "substack/sector_contributions.png",
+      "source_png_sha256": "be22147261b56e1d92ce4c28d522600a5bc330229235999d428c841692680213",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/sector_contributions-640.png",
+      "sha256": "dd27d4d52a176927016fcd591499f5656c0804a442b13abfb249efff7f502028",
+      "source_png": "substack/sector_contributions.png",
+      "source_png_sha256": "be22147261b56e1d92ce4c28d522600a5bc330229235999d428c841692680213",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/sector_contributions.png",
+      "sha256": "9723ca034392d0d4ac03b2e0d350d84e90564b4fdeb51234edeae9fbd2706c26"
+    },
+    {
+      "path": "marginoferror/sector_contributions.svg",
+      "sha256": "5b5246d17aad5d8be2d350acbe463690361b5fdb7ae8fb1f85f2c32858214457"
+    },
+    {
+      "path": "previews/marginoferror/sector_contributions-1200.png",
+      "sha256": "4c65685a37011bdd2f95abf1a5356ffa76ee467eb19b89cb4cf9e26285dd4003",
+      "source_png": "marginoferror/sector_contributions.png",
+      "source_png_sha256": "9723ca034392d0d4ac03b2e0d350d84e90564b4fdeb51234edeae9fbd2706c26",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/sector_contributions-640.png",
+      "sha256": "cf0e7ddbab830ff0bdcb1ed87614beef7be85b2346e6a8e016407c63ab74f934",
+      "source_png": "marginoferror/sector_contributions.png",
+      "source_png_sha256": "9723ca034392d0d4ac03b2e0d350d84e90564b4fdeb51234edeae9fbd2706c26",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/sector_contributions.png",
+      "sha256": "687afe148b8574ce1848261f0e48ab793d69205f3b94fc45551dcc56e280db32"
+    },
+    {
+      "path": "page_background/sector_contributions.svg",
+      "sha256": "10ca58920b64ba45e7cfba0b9d32f08061b62f93931ed41ee4fb18a421935ef4"
+    },
+    {
+      "path": "previews/page_background/sector_contributions-1200.png",
+      "sha256": "c7524c168c1c7900f29e541f580b7ec919cbff171eb3e0b7ba6e135253a136fc",
+      "source_png": "page_background/sector_contributions.png",
+      "source_png_sha256": "687afe148b8574ce1848261f0e48ab793d69205f3b94fc45551dcc56e280db32",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/sector_contributions-640.png",
+      "sha256": "2e98178b407847206bb83e56475713bbe87647e115b9a85e50ea6cd5b0cd19a7",
+      "source_png": "page_background/sector_contributions.png",
+      "source_png_sha256": "687afe148b8574ce1848261f0e48ab793d69205f3b94fc45551dcc56e280db32",
+      "preview_width": 640
+    },
+    {
+      "path": "data/sector_contributions.csv",
+      "sha256": "fc2f39890f43897d69d4c9d04ba5a0130216aaaa939947d91736f38b0c0e59a0"
+    },
+    {
+      "path": "substack/sector_history.png",
+      "sha256": "b1d2db0113579586b32280cceb44943f1ea062d9b8f368f83ebc4aa622ea5077"
+    },
+    {
+      "path": "substack/sector_history.svg",
+      "sha256": "bbb0b5fbf11e7e95207ecb172b2ed4b5f3d542365d931720425ab916520cb166"
+    },
+    {
+      "path": "previews/substack/sector_history-1200.png",
+      "sha256": "7a42593b2a684dc403ccd52e9e4beb2191ae142c06d4f2250e00971944f78615",
+      "source_png": "substack/sector_history.png",
+      "source_png_sha256": "b1d2db0113579586b32280cceb44943f1ea062d9b8f368f83ebc4aa622ea5077",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/sector_history-640.png",
+      "sha256": "22d7f0dce2a751a8d6dc84b8cb08bfec979dd328a2643d24410a4a7e0cc0f07b",
+      "source_png": "substack/sector_history.png",
+      "source_png_sha256": "b1d2db0113579586b32280cceb44943f1ea062d9b8f368f83ebc4aa622ea5077",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/sector_history.png",
+      "sha256": "d65776d5a42b578767ab01c2537382d3519eb1a38c9df7ebd22d5349d9ae5574"
+    },
+    {
+      "path": "marginoferror/sector_history.svg",
+      "sha256": "2f65704a041fc4c1906b6898ac3c9ccf2fa54e6568b14b7c926ddbeec0340958"
+    },
+    {
+      "path": "previews/marginoferror/sector_history-1200.png",
+      "sha256": "9cae8d5490acf94881ca34868941fd0370da11fda562b0cd972f3b84a11c685d",
+      "source_png": "marginoferror/sector_history.png",
+      "source_png_sha256": "d65776d5a42b578767ab01c2537382d3519eb1a38c9df7ebd22d5349d9ae5574",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/sector_history-640.png",
+      "sha256": "59ee06072b8f904e89d4916543cdf25fdef92aee61496394105086d060984da9",
+      "source_png": "marginoferror/sector_history.png",
+      "source_png_sha256": "d65776d5a42b578767ab01c2537382d3519eb1a38c9df7ebd22d5349d9ae5574",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/sector_history.png",
+      "sha256": "3af785d72c4d206f2c20db8bdac24888c5aff4ffc458a590ec756963387f4cad"
+    },
+    {
+      "path": "page_background/sector_history.svg",
+      "sha256": "27800eb229c01bff5b8259b8a1815aa8c16c03391f4f488df4fee0f47aeffdc2"
+    },
+    {
+      "path": "previews/page_background/sector_history-1200.png",
+      "sha256": "4f1500c43653f37d675413167825065fa747ada348af0e3b9ae6f8fadaf11860",
+      "source_png": "page_background/sector_history.png",
+      "source_png_sha256": "3af785d72c4d206f2c20db8bdac24888c5aff4ffc458a590ec756963387f4cad",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/sector_history-640.png",
+      "sha256": "20e85a5bd692d5f3c91796b6049ef5aee9d26a000680ac4216dbe15b94f3fa77",
+      "source_png": "page_background/sector_history.png",
+      "source_png_sha256": "3af785d72c4d206f2c20db8bdac24888c5aff4ffc458a590ec756963387f4cad",
+      "preview_width": 640
+    },
+    {
+      "path": "data/sector_history.csv",
+      "sha256": "df33391c8de9fc0c74412b4d937c217c25b55341fb0a323838610626ffb05534"
+    },
+    {
       "path": "captions.json",
-      "sha256": "d9a66c55533042a85aae90785db77d981aeb419afcf6f1f46c20f628a8a45f46"
+      "sha256": "b91cc8955d08755892fd84705d49ed1143c693fa95bbb7e69442d8ce60e1e767"
     }
   ]
 }

@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html  lang="en" dir="ltr" prefix="content: https://purl.org/rss/1.0/modules/content/  dc: https://purl.org/dc/terms/  foaf: https://xmlns.com/foaf/0.1/  og: https://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: https://schema.org/  sioc: https://rdfs.org/sioc/ns#  sioct: https://rdfs.org/sioc/types#  skos: https://www.w3.org/2004/02/skos/core#  xsd: https://www.w3.org/2001/XMLSchema# ">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta charset="utf-8" />
+<link rel="canonical" href="https://apps.bea.gov/" />
+<link rel="shortlink" href="https://apps.bea.gov/" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="false" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<script src="https://code.jquery.com/jquery-3.2.1.min.js" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4=" crossorigin="anonymous"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<!--[if lte IE 8]>
+<script src="/_scripts/apps-scripts-ie8-shiv.js"></script>
+<![endif]-->
+<script>
+	$(document).ready(function () {
+		jQuery.extend(jQuery.expr[":"], { BEAExternal: function (e) { return "" != e.href.replace(/[ #]/g, "") && (!/^mailto\:/.test(e.href) && (/exit_site\.asp\?link=.+?\.gov/i.test(e.href) ? (e.href = /\?link=(.*)/i.exec(e.href)[1], !1) : /exit_site\.asp\?link=/i.test(e.href) ? (e.href = /\?link=(.*)/i.exec(e.href)[1], !0) : e.hostname != location.hostname && !/\.gov/i.test(e.hostname))) } }); $("a:BEAExternal").addClass("link-external").attr("rel", "external").on("click", function (e) { confirm("You are leaving the BEA web-site and going to a non-governmental web-site.") && (window.location = $(e.target).attr("href")), e.preventDefault(), e.stopPropagation() }), $('a[target*="_blank"]').addClass("link-new-window");
+
+		$('.panel-heading a').click(function() {
+			$('.panel-heading').removeClass('active');
+			//If the panel was open and would be closed by this click, do not active it
+			if(!$(this).closest('.panel').find('.panel-collapse').hasClass('in'))
+				$(this).parents('.panel-heading').addClass('active');
+		});
+	});
+</script>
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOC&subagency=BEA"></script>
+<link href="/_framework/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:300,400,400i,700" media="all" />
+<link rel="stylesheet" href="/_css/style.css" media="all" />
+
+<!-- Update metadata -->
+<meta name="description" content="Integrated BEA-BLS Industry-Level Production Account, 1997&ndash;2024: The Sources of U.S. Economic Growth During the Expansion of AI">
+<meta name="keywords" content="Survey of Current Business, SCB, April 2026, U.S. Bureau of Economic Analysis, BEA, Integrated ILPA, BEA-BLS Industry Level Production Account, BLS, U.S. Bureau of Labor Statistics, 1997–2024, sources of U.S. economic growth, AI expansion, industries, artificial intelligence, GDP by industry, gross domestic product by industry, TFP, total factor productivity">
+<meta name="author" content="By Corby Garner, Justin Harper, Matt Russell, and Jon Samuels, Bureau of Economic Analysis">
+<title>SCB, Integrated BEA-BLS Industry-Level Production Account, 1997&ndash;2024, April 2026</title>
+
+<link rel="stylesheet" type="text/css" media="screen" href="/scb/_css/lightbox.css">
+<link rel="stylesheet" type="text/css" media="screen" href="/scb/_css/scb-styles.css">
+<link rel="stylesheet" type="text/css" media="print" href="/scb/_css/scb-styles-print.css">
+<link rel="stylesheet" type="text/css" media="screen" href="/scb/_css/offcanvas-menu.css">
+<script src="/scb/_scripts/lightbox.js"></script> 
+<script src="/scb/_scripts/scb-javascripts.js"></script>
+</head>
+<body class="apps-bea-gov path-dummynotfoundhtm navbar-is-fixed-top has-glyphicons">
+<a href="#main-content" class="sr-only focusable skip-link"> Skip to main content </a>
+<header class="navbar shadow navbar-default navbar-fixed-top" id="navbar" role="banner" data-for="nav">
+     <div class="usa-banner">
+          <div class="usa-banner-header container">
+               <div class="usa-grid usa-banner-inner"> <img src="/sites/default/files/favicon-57.png" alt="U.S. flag">
+                    <p>An official website of the United States government</p>
+               </div>
+          </div>
+     </div>
+     <div class="container">
+          <div class="navbar-header"> <a class="navbar-brand" href="https://www.bea.gov/" aria-label="homepage link"> </a>
+               <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+          </div>
+          <div id="navbar-collapse" class="navbar-collapse collapse">
+               <div class="region region-navigation-collapsible">
+                    <nav role="navigation" aria-labelledby="block-beagov-theme-main-menu-menu" id="block-beagov-theme-main-menu" data-block-plugin-id="system_menu_block:main">
+                         <h2 class="sr-only" id="block-beagov-theme-main-menu-menu">Main navigation</h2>
+                         <!-- ========================================================================================== --> <!-- START | Site navigation dropdowns ======================================================== --> <!-- ========================================================================================== -->
+                         <ul region="navigation_collapsible" class="menu nav navbar-nav">
+                              <li class="expanded dropdown"> <a href="https://www.bea.gov/data" class="dropdown-toggle" data-target="#" data-hover="dropdown" aria-haspopup="true" aria-expanded="false"> Data <span class="caret"></span> </a>
+                                   <ul region="navigation_collapsible" class="menu dropdown-menu">
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/data/gdp" data-drupal-link-system-path="node/13541">by Topic</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/data/by-place-us" data-drupal-link-system-path="node/13656">by Place</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/data/economic-accounts" data-drupal-link-system-path="node/13646">by Economic Account</a> </li>
+                                   </ul>
+                              </li>
+                              <li class="expanded dropdown"> <a href="https://www.bea.gov/tools" class="dropdown-toggle" data-target="#" data-hover="dropdown" aria-haspopup="true" aria-expanded="false"> Tools <span class="caret"></span> </a>
+                                   <ul region="navigation_collapsible" class="menu dropdown-menu">
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/itable" data-drupal-link-system-path="node/33356">Interactive Data</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://apps.bea.gov/API/signup/">Application Programming Interface (API)</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://apps.bea.gov/iTable/?reqid=158&amp;step=1">Global Value Chain Analyzer</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://tools.bea.gov/pidv/">Income Distribution Analysis Tool (IDAT)</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://apps.bea.gov/international/factsheet/">Country Facts</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://apps.bea.gov/regional/bearfacts/">BEARFACTS</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://apps.bea.gov/industry/factsheet/">Industry Facts</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://apps.bea.gov/itable/?ReqID=99&amp;step=1">GDP &amp; Personal Income Mapping</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://apps.bea.gov/regional/rims/rimsii/">RIMS II</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://apps.bea.gov/efile">eFile</a> </li>
+                                   </ul>
+                              </li>
+                              <li class="expanded dropdown"> <a href="https://www.bea.gov/news" class="dropdown-toggle" data-target="#" data-hover="dropdown" aria-haspopup="true" aria-expanded="false"> News <span class="caret"></span> </a>
+                                   <ul region="navigation_collapsible" class="menu dropdown-menu">
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/news/glance" data-drupal-link-system-path="node/20292">Economy at a Glance</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/news/current-releases" data-drupal-link-system-path="news/current-releases">News Releases</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/news/schedule" data-drupal-link-system-path="news/schedule">Release Schedule</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/news/blog" data-drupal-link-system-path="news/blog">The BEA Wire | BEA's Official Blog</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://apps.bea.gov/scb/">Survey of Current Business</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/news/archive?field_related_product_target_id=All&amp;created_1=All&amp;title=" data-drupal-link-query="{&quot;created_1&quot;:&quot;All&quot;,&quot;field_related_product_target_id&quot;:&quot;All&quot;,&quot;title&quot;:&quot;&quot;}" data-drupal-link-system-path="news/archive">Archive</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/news/for-journalists" data-drupal-link-system-path="node/23916">For Journalists</a> </li>
+                                   </ul>
+                              </li>
+                              <li class="expanded dropdown"> <a href="https://www.bea.gov/research" class="dropdown-toggle" data-target="#" data-hover="dropdown" aria-haspopup="true" aria-expanded="false"> Research <span class="caret"></span> </a>
+                                   <ul region="navigation_collapsible" class="menu dropdown-menu">
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/research/offices-of-research" data-drupal-link-system-path="node/8126">Offices of Research</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/research/meet-the-researchers" data-drupal-link-system-path="research/meet-the-researchers">Meet the Researchers</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/research/papers" data-drupal-link-system-path="research/papers">Papers</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/research/special-sworn-researcher-program" data-drupal-link-system-path="node/8131">Special Sworn Researcher Program</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/research/special-sworn-researcher-program/papers" data-drupal-link-system-path="node/8211">Research Using Company-Level Data</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/research/fellowship-program" data-drupal-link-system-path="node/8136">Fellowship Program</a> </li>
+                                   </ul>
+                              </li>
+                              <li class="expanded dropdown"> <a href="https://www.bea.gov/resources" class="dropdown-toggle" data-target="#" data-hover="dropdown" aria-haspopup="true" aria-expanded="false"> Resources <span class="caret"></span> </a>
+                                   <ul region="navigation_collapsible" class="menu dropdown-menu">
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/resources/learning-center" data-drupal-link-system-path="node/14796">Learning Center</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/resources/methodologies" data-drupal-link-system-path="resources/methodologies">Methodologies</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/resources/multimedia" data-drupal-link-system-path="resources/multimedia">Multimedia</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://apps.bea.gov/scb/subjects.htm">Article Collections</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/congressional-users" title="congressional users">For Congressional Users</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/resources/for-developers" data-drupal-link-system-path="node/9396">For Developers</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/resources/learning-center/bea-in-the-classroom" data-drupal-link-system-path="node/22426">For Students</a> </li>
+                                   </ul>
+                              </li>
+                              <li class="expanded dropdown"> <a href="https://www.bea.gov/about" class="dropdown-toggle" data-target="#" data-hover="dropdown" aria-haspopup="true" aria-expanded="false"> About <span class="caret"></span> </a>
+                                   <ul region="navigation_collapsible" class="menu dropdown-menu">
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/about/who-we-are" data-drupal-link-system-path="node/24146">Who We Are</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/about/leadership" data-drupal-link-system-path="node/24691">BEA Leadership</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/about/innovation-bea" data-drupal-link-system-path="node/42904">Innovation at BEA</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/about/advisory-committees" data-drupal-link-system-path="node/6426">Advisory Committees</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/about/budget-and-performance" data-drupal-link-system-path="node/6431">Budget and Performance</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/about/policies-and-information" data-drupal-link-system-path="node/6436">Policies and Information</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/about/working-at-bea">Working at BEA</a> </li>
+                                   </ul>
+                              </li>
+                              <li class="expanded dropdown"> <a href="https://www.bea.gov/help" class="dropdown-toggle" data-target="#" data-hover="dropdown" aria-haspopup="true" aria-expanded="false"> Help <span class="caret"></span> </a>
+                                   <ul region="navigation_collapsible" class="menu dropdown-menu">
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/help/contact-us" data-drupal-link-system-path="node/9106">Contact Us</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/form/ask-an-expert" data-drupal-link-system-path="webform/ask_an_expert">Ask an Expert</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/help/information-for-survey-respondents" data-drupal-link-system-path="node/9356">For Survey Respondents</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/help/faq" data-drupal-link-system-path="help/faq">Frequently Asked Questions (FAQ)</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/help/glossary" data-drupal-link-system-path="help/glossary">Glossary</a> </li>
+                                        <li class="expanded dropdown"> <a href="https://www.bea.gov/help/guidelines-for-citing-bea" data-drupal-link-system-path="node/10936">Guidelines for Citing BEA</a> </li>
+                                   </ul>
+                              </li>
+                         </ul>
+                         <!-- ========================================================================================== --> <!-- END | Site navigation dropdowns ======================================================== --> <!-- ========================================================================================== --> 
+                    </nav>
+                    <section id="block-beagovsearchblock" class="block block-beagov-search block-beagov-search-block clearfix" data-block-plugin-id="beagov_search_block">
+                         <form id="search-block-form" class="navbar-form navbar-right" role="search" action="https://search.bea.gov/search" method="get" accept-charset="UTF-8" data-drupal-form-fields="edit-keys">
+                              <input id="affiliate" name="affiliate" type="hidden" value="u.s.bureauofeconomicanalysis" autocomplete="off" >
+                              <div class="form-group form-group-sm js-form-item form-item js-form-type-search form-item-keys js-form-item-keys form-no-label">
+                                   <input id="edit-keys" class="form-search form-control usagov-search-autocomplete ui-autocomplete-input" title="" data-drupal-selector="edit-keys" placeholder="Search" name="query" value="" type="search" aria-labelledby="btnSearch" autocomplete="off">
+                              </div>
+                              <button id="btnSearch" class="btn btn-default js-form-submit button" type="submit" aria-label="Search" value="Search" data-disable-with="Search"> <span class="glyphicon glyphicon-search" aria-hidden="true"></span> </button>
+                              <div id="edit-actions" class="form-actions form-group js-form-wrapper form-wrapper" data-drupal-selector="edit-actions"> </div>
+                         </form>
+                    </section>
+               </div>
+          </div>
+     </div>
+</header>
+<style data-for="header">
+  .panel-emergency{
+    border: solid 1px #f44336;
+    margin: 25px;
+    -webkit-box-shadow: 10px 10px 68px -9px rgba(0,0,0,0.75);
+    -moz-box-shadow: 10px 10px 68px -9px rgba(0,0,0,0.75);
+    box-shadow: 10px 10px 68px -9px rgba(0,0,0,0.75);
+  }
+  .panel-emergency .panel-body{
+    background-color: #f44336;
+    color: #ffffff !important;
+  }
+  .panel-emergency .panel-body h1{
+    color: #ffffff !important;
+    margin-top: 0px;
+	  font-size: 36px !important;
+	  font-weight: bold !important;
+  }
+  </style>
+<!-- <div class="container">
+  <div class="panel panel-emergency">
+    <div class="panel-body">
+      <h1>Notice</h1>
+      <p>Due to a lapse in appropriations, this website is not being updated.</p>
+ </div>
+  </div>
+</div>-->
+<div id="main-content" role="main" class="bea-application main-container container-fluid">
+
+
+<article id="scb" class="container">
+	
+	<!-- Masthead row -->
+	
+<div id="scb-masthead" class="row">
+
+<!-- Logo column -->
+	<div id="scb-logo" class="col-sm-4 col-xs-12">
+		<span class="center-position"></span><a href="/scb/index.htm"><img style="vertical-align: middle; max-height: 72px;" src="/scb/_images/scb-banner-logo.svg" alt="SCB, the Survey of Current Business"></a>
+	</div>
+
+<!-- Slogan/nav column -->
+	<div id="scb-slogan-nav-container" class="col-sm-8 col-xs-12">
+		<div id="scb-slogan-nav-row" class="row">
+			
+	<!-- Slogan -->
+			<div id="scb-slogan" class="col-xs-12">
+				<p>The Journal of the U.S. Bureau of Economic Analysis</p>
+			</div>
+			
+	<!-- Nav menu -->
+			<div class="scb-nav-first scb-nav col-xs-3 dropdown">
+				<a class="dropdown-toggle" data-toggle="dropdown" href="/scb/issues.htm">Browse <span class="caret"></span></a>
+				<ul class="dropdown-menu menu" style="width: 100%;">
+					<li><a href="/scb/issues.htm">Articles by Date</a></li>
+					<li><a href="/scb/subjects.htm">Articles by Subject</a></li>
+					<li><a href="/scb/infographics/index.htm">Infographics</a></li>
+					<li><a href="/scb/spotlights/index.htm">Research Spotlights</a></li>
+                    <li><a href="/scb/in-focus/gsc/index.htm">In Focus: Global<br>Supply Chains</a></li>
+				</ul>
+			</div>
+			<div class="scb-nav col-xs-3"><a href="/scb/about-the-scb.htm">About</a></div>
+			<div class="scb-nav col-xs-3"><a href="/scb/contact.htm">Contact</a></div>
+			<div class="scb-nav-last scb-nav col-xs-3"><a href="/scb/subscribe.htm">Subscribe</a></div>
+		</div>
+	</div>
+	
+</div>
+	<div id="scb-subnav" class="row">
+		<div class="col-xs-hidden col-sm-4"></div>
+		
+		<div class="col-xs-6 col-sm-4 nav-item">
+			
+			<!-- Update href and text for current month -->
+			<a href="/scb/issues/2026/04-april/index.htm"><i class="fa fa-angle-left" aria-hidden="true"></i> April 2026 Articles</a>
+		</div>
+		<div class="col-xs-6 col-sm-4 nav-item">
+			<!-- Choose one subject, delete the others: -->
+		<a href="/scb/subjects/industry.htm"><i class="fa fa-angle-left" aria-hidden="true"></i> Industry Articles</a>
+		</div>
+	</div>
+	
+	<!-- Update off canvas TOC menu -->
+	<div class="offcanvas-menu">
+		<input type="checkbox" id="toogle-menu" />
+		<label for="toogle-menu" class="toogle-open">
+			<span>Article Contents <i class="fa fa-angle-down" aria-hidden="true"></i></span>
+		</label>
+		<nav>
+			<div>
+				<label for="toogle-menu" class="toogle-close">
+					<span>Article Contents <i class="fa fa-angle-up" aria-hidden="true"></i></span>
+				</label>
+			</div>
+			<h3>Article Contents</h3>
+			<ul id="toc">
+				<li class="nav-item"><a class="nav-link" href="#scb">Introduction</a></li>
+				<li class="nav-item"><a class="nav-link" href="#section-2">The Sources of U.S. Economic Growth, 1997&ndash;2024</a></li>
+				<li class="nav-item"><a class="nav-link" href="#section-3">The Sources of Growth During the Onset of AI</a></li>
+			</ul>
+		</nav>
+	</div>
+
+		
+	<!-- Article contents -->	
+	<div id="scb-body" class="row"> 
+		<div class="col-xs-12">
+
+			<section id="intro">
+				<h1>Integrated BEA-BLS Industry-Level Production Account, 1997&ndash;2024</h1>
+				<h1 class="subtitle">The Sources of U.S. Economic Growth During the Expansion of AI</h1>
+				<p class="byline">By Corby Garner, Justin Harper, Matt Russell, and Jon Samuels<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="Garner and Russell are with the U.S. Bureau of Labor Statistics Office of Productivity and Technology. Harper and Samuels are with the U.S. Bureau of Economic Analysis National Economic Accounts Directorate."><i style="font-style: normal;"><sup>1</sup></i></abbr> &nbsp;&#124;&nbsp; April 27, 2026</p>
+				
+			
+				<p>In April 2026, the Integrated Industry-Level Production Account &#40;ILPA&#41; for the United States was updated to include new statistics for 2024 and revised statistics for 1997&ndash;2023. In this short article, the dataset is used to describe the sources of U.S. economic growth from the bottom up across industries over the 1997&ndash;2024 period and explore how artificial intelligence &#40;AI&#41;-related industries performed during the onset of the ongoing expansion of AI in the U.S. economy. </p>
+				<p>The ILPA represents an ongoing collaboration between the National Economic Accounts of the U.S. Bureau of Economic Analysis &#40;BEA&#41; and the Productivity Program of the U.S. Bureau of Labor Statistics &#40;BLS&#41;. The account combines industry-level output and intermediate inputs from BEA&#39;s Gross Domestic Product &#40;GDP&#41; by Industry Accounts, with capital input and labor data from the BLS Productivity Program, to create an internally consistent production account. It contains detailed data on output and inputs in current and constant prices as well as total factor productivity &#40;TFP&#41; growth by industry.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="The ILPA and integrated TFP measures presented in this article reflect output consistent with GDP for the total economy but differ in concepts and coverage from the <a class='pop-link' href='https://www.bls.gov/productivity/tables/'>official U.S. TFP measures from BLS</a>, which are available on the BLS website. With the May 2022 update, the terminology &ldquo;multifactor productivity&rdquo; was replaced by &ldquo;total factor productivity.&rdquo; This was a change in terminology only, with no changes in concepts or methods, following a decision in the BLS Productivity Program."><sup>2</sup></abbr> The foundations of this account are discussed in detail by Fleck et al. &#40;2014&#41;, with expanded discussion of sources and methods in Garner et al. &#40;2018, 2020&#41;. A main motivation for the account is it not only presents measures that show which industries expanded or contracted, but it contains information on the changes in the industry-specific production processes that drove these developments.</p>
+				<p>With this update to the statistics, the underlying data for gross output, intermediate inputs, and value added are now consistent with the results of the 2025 annual update of the Industry Economic Accounts, released on September 25, 2025.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="See &ldquo;<a class='pop-link' href='https://www.bea.gov/information-updates-national-regional-economic-accounts'>Information on 2025 Annual Updates to the National, Industry, and State and Local Economic Accounts</a>&rdquo; on the BEA website."><sup>3</sup></abbr> Data on capital and labor inputs have been updated to reflect the TFP estimates released by BLS in March of 2026.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="See the release &ldquo;<a class='pop-link' href='https://www.bls.gov/productivity/notices/2026/revised-total-factor-productivity-for-major-industries-2024.htm'>Revised Total Factor Productivity for Major Industries — 2024</a>&rdquo; on the BLS website."><sup>4</sup></abbr> The first year of data in the ILPA is now 1997 &#40;in most earlier vintages, it was 1987&#41;. This more limited time series reflects fewer years of historical data available in BEA&#39;s GDP by Industry Accounts after the release of the comprehensive update in September 2023.</p>
+				<p>An important feature of the ILPA is it presents an internally consistent accounting of the sources of economic growth. This approach, which originated with Jorgenson and Griliches &#40;1967&#41; at the aggregate level and was expanded to the industry level by Jorgenson, Gollop, and Fraumeni &#40;1987&#41;, is important because it separately accounts for changes in the composition of inputs used in production across industries and changes in TFP. The early studies using these methods were focused on analyzing the long-term sources of economic growth by attributing changes in real output growth to the contributions of changes in inputs and TFP, the so-called sources of growth, but more recent studies have used these accounts for studying medium-term &#40;and sometimes short-term&#41; fluctuations in the economy. For example, Jorgenson, Ho, and Stiroh &#40;2005&#41; identify subsample periods to analyze medium-term trends, including the information technology &#40;IT&#41; boom in the mid-1990s, and Garner et al. &#40;2022&#41; examine the Great Recession and the COVID&ndash;19 recession. In this article, the updated ILPA is employed to compare the period in the dataset that includes the onset of broad interest in using AI to the preceding period.</p>
+				<p>The remainder of this article is divided into two main sections. The first section presents results for the entire period covered by the account, 1997&ndash;2024, including descriptive statistics on the industry origins of the sources of economic growth. The second part presents results that focus on comparing the economy and the sources of economic growth as AI gained momentum to the preceding period.</p>
+			</section>
+			
+			<section id="section-2">
+				<div class="banner"><h2>The Sources of U.S. Economic Growth, 1997&ndash;2024</h2></div>
+				<p>Table 1 presents measures of the aggregate sources of U.S. economic growth between 1997 and 2024.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="Aggregate results are built up from the industry-level measures contained in the account. Aggregation over industries is discussed in Jorgenson et al. &#40;2007&#41;."><sup>5</sup></abbr> Within this account, aggregate real value-added growth is attributed via a growth accounting exercise to contributions from the growth of labor input, capital input, and TFP. A robust finding in the many updates of similar tabulations since the seminal work of Jorgenson and Griliches &#40;1967&#41; is that growth rate of capital input accounts for the largest share of U.S. economic growth over the long term. Jorgenson, Ho, and Stiroh &#40;2005&#41; referred to the result that input accumulation, especially capital input accumulation, accounted for the preponderance of U.S. economic growth as &ldquo;Solow&#39;s Surprise&rdquo; because it overturned the common thinking at the time &#40;based in part on Solow&#39;s work&#41; that technological change &#40;measured as TFP&#41; accounted for most of U.S. GDP growth. Understanding the mechanisms for economic growth has important implications for policymakers because misattributing the sources of growth obscures the relationship between policy choices and economic outcomes.</p>
+				
+				<div class="row">
+                    <div class="col-xs-12 scb-col gallery"> 
+                        <!-- Master Table Div and Table Place-Holder -->
+                        <div class="table-responsive">
+                                                           
+							<table id="CPSTable41883" class="scbtable"><caption>Table 1. Growth in Aggregate Value Added and the Sources of Growth<br /><span class="subcaption"></span></caption>
+<thead>
+
+	<tr>
+		<th id="H41883R1C1" scope="col">Component</th>
+		<th id="H41883R1C2" scope="col">1997&ndash;2024</th>
+		<th id="H41883R1C3" scope="col">1997&ndash;2021</th>
+		<th id="H41883R1C4" scope="col">2021&ndash;2024</th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<th scope="row" class="table-stubs">Value added</th>
+		<td headers="H41883R1C2" class="table-data">2.33</td>
+		<td headers="H41883R1C3" class="table-data">2.28</td>
+		<td headers="H41883R1C4" class="table-data">2.68</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-2">Capital</th>
+		<td headers="H41883R1C2" class="table-data">1.10</td>
+		<td headers="H41883R1C3" class="table-data">1.12</td>
+		<td headers="H41883R1C4" class="table-data">0.95</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">IT capital</th>
+		<td headers="H41883R1C2" class="table-data">0.22</td>
+		<td headers="H41883R1C3" class="table-data">0.24</td>
+		<td headers="H41883R1C4" class="table-data">0.10</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-6">Communications equipment</th>
+		<td headers="H41883R1C2" class="table-data">0.10</td>
+		<td headers="H41883R1C3" class="table-data">0.10</td>
+		<td headers="H41883R1C4" class="table-data">0.06</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-6">Computer hardware</th>
+		<td headers="H41883R1C2" class="table-data">0.12</td>
+		<td headers="H41883R1C3" class="table-data">0.13</td>
+		<td headers="H41883R1C4" class="table-data">0.04</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">R&amp;D capital</th>
+		<td headers="H41883R1C2" class="table-data">0.13</td>
+		<td headers="H41883R1C3" class="table-data">0.12</td>
+		<td headers="H41883R1C4" class="table-data">0.24</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Software capital</th>
+		<td headers="H41883R1C2" class="table-data">0.20</td>
+		<td headers="H41883R1C3" class="table-data">0.19</td>
+		<td headers="H41883R1C4" class="table-data">0.29</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Entertainment originals capital</th>
+		<td headers="H41883R1C2" class="table-data">0.02</td>
+		<td headers="H41883R1C3" class="table-data">0.02</td>
+		<td headers="H41883R1C4" class="table-data">0.00</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Other capital</th>
+		<td headers="H41883R1C2" class="table-data">0.52</td>
+		<td headers="H41883R1C3" class="table-data">0.55</td>
+		<td headers="H41883R1C4" class="table-data">0.31</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-6">Instruments and other office equipment</th>
+		<td headers="H41883R1C2" class="table-data">0.03</td>
+		<td headers="H41883R1C3" class="table-data">0.03</td>
+		<td headers="H41883R1C4" class="table-data">0.02</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-6">Other equipment</th>
+		<td headers="H41883R1C2" class="table-data">0.09</td>
+		<td headers="H41883R1C3" class="table-data">0.10</td>
+		<td headers="H41883R1C4" class="table-data">0.04</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-6">Structures, land, and inventories</th>
+		<td headers="H41883R1C2" class="table-data">0.35</td>
+		<td headers="H41883R1C3" class="table-data">0.36</td>
+		<td headers="H41883R1C4" class="table-data">0.26</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-6">Transportation equipment</th>
+		<td headers="H41883R1C2" class="table-data">0.06</td>
+		<td headers="H41883R1C3" class="table-data">0.07</td>
+		<td headers="H41883R1C4" class="table-data">&minus;0.01</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-2">Labor</th>
+		<td headers="H41883R1C2" class="table-data">0.58</td>
+		<td headers="H41883R1C3" class="table-data">0.51</td>
+		<td headers="H41883R1C4" class="table-data">1.13</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">College labor</th>
+		<td headers="H41883R1C2" class="table-data">0.59</td>
+		<td headers="H41883R1C3" class="table-data">0.57</td>
+		<td headers="H41883R1C4" class="table-data">0.78</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Noncollege labor</th>
+		<td headers="H41883R1C2" class="table-data">&minus;0.01</td>
+		<td headers="H41883R1C3" class="table-data">&minus;0.06</td>
+		<td headers="H41883R1C4" class="table-data">0.35</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-2">Integrated TFP growth</th>
+		<td headers="H41883R1C2" class="table-data">0.65</td>
+		<td headers="H41883R1C3" class="table-data">0.66</td>
+		<td headers="H41883R1C4" class="table-data">0.60</td>
+	</tr>
+</tbody>
+</table>
+							
+							<!-- Acronym list in one column, delete if two-column list used -->
+							<div class="footnotes">
+								<dl>
+									<dt>IT</dt><dd>Information technology</dd>
+									<dt>R&amp;D</dt><dd>Research and development</dd>
+									<dt>TFP</dt><dd>Total factor productivity</dd>
+								</dl>
+							</div>
+							
+							<!-- Acronym list in two columns, delete if one-column list used -->
+							
+							
+							<!-- Notes (and source info, if necessary) -->
+							<div class="footnotes">
+								<p>Notes. Average annual percentage growth. A contribution is a share-weighted growth rate.</p>
+								<p>U.S. Bureau of Economic Analysis</p>
+							</div>
+								
+                        </div><!-- /end table-responsive --> 
+                    </div><!-- /end table col --> 
+                </div><!-- /end table row --> 
+				
+				<p>Based on the current release of the ILPA, increases in capital in the U.S. economy accounted for the largest share of aggregate real value-added growth between 1997 and 2024, followed by growth in TFP, and then the growth of labor. Capital accumulation accounted for almost half of all U.S. economic growth, and TFP growth and labor input each contributed about a quarter.</p>
+				<p>An advantage of the ILPA is it permits a drill down within both the aggregate and industry-level sources of growth. Within the aggregate capital contribution, the categories that are published within the ILPA include nine different types of capital assets.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="The underlying detail used to measure capital corresponds to the classification in BEA&#39;s fixed asset accounts &#40;over 90 nonresidential fixed assets&#41;, plus land and inventories."><sup>6</sup></abbr> At the aggregate level, the largest capital contributor to the aggregate capital contribution was structures, land, and inventory accumulation. On the one hand, this is not surprising, because the other components of capital are much narrower than this broad category, but on the other, the accounting for these assets emphasizes the ongoing importance of these basic capital assets to long-term U.S. economic growth. The importance of the information technology economy, which accelerated in the mid 1990s, is evident in the significant contributions of IT capital and software over the 1997&ndash;2024 period. Importantly, the contributions included in table 1 capture how capital was used as an input on an ongoing basis. That is, the measures capture the entire accumulated past stock of capital investments that are used in production, rather than just the investment in new assets that appears on the expenditure side of the GDP account.</p>
+				<p>In the aggregate, there are two primary factors of production, capital and labor, that are the inputs into the production process and provide the drivers of economic growth.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="At the industry level, intermediate inputs are accounted for directly, but at the aggregate level, domestically produced intermediate input across the entire production chain is ultimately attributed to either capital or labor. Thus, at the aggregate level, the value of domestic production equals payments to aggregate capital and labor services."><sup>7</sup></abbr> In total, the contribution of capital input accounted for almost half of U.S. economic growth over this period, emphasizing the ongoing importance of investment to the U.S. economy. The ILPA presents two categories of labor input: workers with a bachelor&#39;s degree and above &#40;labeled as college workers&#41; and other workers.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="The underlying detail used to measure labor cross-classifies workers by level of educational attainment, age group, sex, and industry, but the published detail is aggregated over these groups."><sup>8</sup></abbr> Over the period as a whole, the contribution of workers without a college degree was negative.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="A contribution is defined as a nominal share-weighted growth rate. Thus, a fall in hours multiplied by the group&#39;s share results in a negative contribution."><sup>9</sup></abbr> This does not mean each worker without a college degree was a drag on U.S. economic growth; rather, total hours worked by this group declined, so their labor input did not contribute to the increase in aggregate real value added. The quality adjusted labor input for workers without a bachelor&#39;s degree also fell, and as a result their measured contribution to growth was negative. In effect, all labor input driven growth during this period came from workers with a college degree. In total, growth in labor input accounted for about one-quarter of aggregate economic growth. For the period the ILPA covers, TFP growth accounted for about the same proportion of aggregate growth as labor input. From an accounting perspective, this indicates that after the growth of capital and labor input is accounted for, about a quarter of U.S. economic growth was driven by TFP growth. From an economic perspective, under neoclassical assumptions, this indicates that improvements in production processes, quality change in outputs, and efficiency improvements were important drivers of economic growth, but not as important as the growth in inputs used in production.</p>
+				<p>The main purpose of the industry-level account is to illuminate the industry origins of these aggregate trends. Table 2 gives the industry contribution to aggregate real value-added growth for the 63 industries covered by the ILPA. Again, these industries span the entire economy so the industry contributions sum to the aggregate sources of growth in table 1.</p>
+				
+				<div class="row">
+                    <div class="col-xs-12 scb-col gallery"> 
+                        <!-- Master Table Div and Table Place-Holder -->
+                        <div class="table-responsive">
+                                                           
+							<table id="CPSTable41884" class="scbtable"><caption>Table 2. Industry Sources of Aggregate Value-Added Growth, 1997&ndash;2024<br /><span class="subcaption"></span></caption>
+<thead>
+
+	<tr>
+		<th id="H41884R1C1" scope="col">Industry</th>
+		<th id="H41884R1C2" scope="col">Value-added contribution</th>
+		<th id="H41884R1C3" scope="col">Capital contribution</th>
+		<th id="H41884R1C4" scope="col">Labor contribution</th>
+		<th id="H41884R1C5" scope="col">TFP growth</th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<th scope="row" class="table-stubs">Farms</th>
+		<td headers="H41884R1C2" class="table-data">0.018</td>
+		<td headers="H41884R1C3" class="table-data">0.003</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.001</td>
+		<td headers="H41884R1C5" class="table-data">0.016</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Forestry, fishing, and related activities</th>
+		<td headers="H41884R1C2" class="table-data">0.005</td>
+		<td headers="H41884R1C3" class="table-data">0.001</td>
+		<td headers="H41884R1C4" class="table-data">0.002</td>
+		<td headers="H41884R1C5" class="table-data">0.002</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Oil and gas extraction</th>
+		<td headers="H41884R1C2" class="table-data">0.048</td>
+		<td headers="H41884R1C3" class="table-data">&minus;0.002</td>
+		<td headers="H41884R1C4" class="table-data">0.000</td>
+		<td headers="H41884R1C5" class="table-data">0.050</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Mining, except oil and gas</th>
+		<td headers="H41884R1C2" class="table-data">&minus;0.003</td>
+		<td headers="H41884R1C3" class="table-data">0.003</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.001</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.005</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Support activities for mining</th>
+		<td headers="H41884R1C2" class="table-data">0.013</td>
+		<td headers="H41884R1C3" class="table-data">0.003</td>
+		<td headers="H41884R1C4" class="table-data">0.002</td>
+		<td headers="H41884R1C5" class="table-data">0.008</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Utilities</th>
+		<td headers="H41884R1C2" class="table-data">0.021</td>
+		<td headers="H41884R1C3" class="table-data">0.024</td>
+		<td headers="H41884R1C4" class="table-data">0.000</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.003</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Construction</th>
+		<td headers="H41884R1C2" class="table-data">0.006</td>
+		<td headers="H41884R1C3" class="table-data">0.022</td>
+		<td headers="H41884R1C4" class="table-data">0.041</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.057</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Wood products</th>
+		<td headers="H41884R1C2" class="table-data">0.002</td>
+		<td headers="H41884R1C3" class="table-data">0.001</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.002</td>
+		<td headers="H41884R1C5" class="table-data">0.003</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Nonmetallic mineral products</th>
+		<td headers="H41884R1C2" class="table-data">&minus;0.002</td>
+		<td headers="H41884R1C3" class="table-data">0.002</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.001</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.003</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Primary metals</th>
+		<td headers="H41884R1C2" class="table-data">0.011</td>
+		<td headers="H41884R1C3" class="table-data">0.000</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.005</td>
+		<td headers="H41884R1C5" class="table-data">0.016</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Fabricated metal products</th>
+		<td headers="H41884R1C2" class="table-data">&minus;0.009</td>
+		<td headers="H41884R1C3" class="table-data">0.004</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.004</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.009</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Machinery</th>
+		<td headers="H41884R1C2" class="table-data">0.002</td>
+		<td headers="H41884R1C3" class="table-data">0.005</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.006</td>
+		<td headers="H41884R1C5" class="table-data">0.003</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Computer and electronic products</th>
+		<td headers="H41884R1C2" class="table-data">0.166</td>
+		<td headers="H41884R1C3" class="table-data">0.016</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.020</td>
+		<td headers="H41884R1C5" class="table-data">0.169</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Electrical equipment, appliances, and components</th>
+		<td headers="H41884R1C2" class="table-data">&minus;0.002</td>
+		<td headers="H41884R1C3" class="table-data">0.001</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.003</td>
+		<td headers="H41884R1C5" class="table-data">0.000</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Motor vehicles, bodies and trailers, and parts</th>
+		<td headers="H41884R1C2" class="table-data">0.031</td>
+		<td headers="H41884R1C3" class="table-data">0.009</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.004</td>
+		<td headers="H41884R1C5" class="table-data">0.027</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Other transportation equipment</th>
+		<td headers="H41884R1C2" class="table-data">0.014</td>
+		<td headers="H41884R1C3" class="table-data">0.004</td>
+		<td headers="H41884R1C4" class="table-data">0.000</td>
+		<td headers="H41884R1C5" class="table-data">0.010</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Furniture and related products</th>
+		<td headers="H41884R1C2" class="table-data">&minus;0.003</td>
+		<td headers="H41884R1C3" class="table-data">0.001</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.003</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.001</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Miscellaneous manufacturing</th>
+		<td headers="H41884R1C2" class="table-data">0.010</td>
+		<td headers="H41884R1C3" class="table-data">0.004</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.001</td>
+		<td headers="H41884R1C5" class="table-data">0.007</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Food and beverage and tobacco products</th>
+		<td headers="H41884R1C2" class="table-data">0.010</td>
+		<td headers="H41884R1C3" class="table-data">0.010</td>
+		<td headers="H41884R1C4" class="table-data">0.004</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.004</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Textile mills and textile product mills</th>
+		<td headers="H41884R1C2" class="table-data">&minus;0.003</td>
+		<td headers="H41884R1C3" class="table-data">0.000</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.005</td>
+		<td headers="H41884R1C5" class="table-data">0.003</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Apparel and leather and allied products</th>
+		<td headers="H41884R1C2" class="table-data">&minus;0.004</td>
+		<td headers="H41884R1C3" class="table-data">0.000</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.006</td>
+		<td headers="H41884R1C5" class="table-data">0.002</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Paper products</th>
+		<td headers="H41884R1C2" class="table-data">&minus;0.006</td>
+		<td headers="H41884R1C3" class="table-data">&minus;0.001</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.005</td>
+		<td headers="H41884R1C5" class="table-data">0.000</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Printing and related support activities</th>
+		<td headers="H41884R1C2" class="table-data">0.000</td>
+		<td headers="H41884R1C3" class="table-data">0.000</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.007</td>
+		<td headers="H41884R1C5" class="table-data">0.007</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Petroleum and coal products</th>
+		<td headers="H41884R1C2" class="table-data">0.008</td>
+		<td headers="H41884R1C3" class="table-data">0.008</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.001</td>
+		<td headers="H41884R1C5" class="table-data">0.000</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Chemical products</th>
+		<td headers="H41884R1C2" class="table-data">0.032</td>
+		<td headers="H41884R1C3" class="table-data">0.047</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.002</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.014</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Plastics and rubber products</th>
+		<td headers="H41884R1C2" class="table-data">0.003</td>
+		<td headers="H41884R1C3" class="table-data">0.003</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.003</td>
+		<td headers="H41884R1C5" class="table-data">0.003</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Wholesale trade</th>
+		<td headers="H41884R1C2" class="table-data">0.072</td>
+		<td headers="H41884R1C3" class="table-data">0.053</td>
+		<td headers="H41884R1C4" class="table-data">0.018</td>
+		<td headers="H41884R1C5" class="table-data">0.002</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Retail trade</th>
+		<td headers="H41884R1C2" class="table-data">0.144</td>
+		<td headers="H41884R1C3" class="table-data">0.048</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.005</td>
+		<td headers="H41884R1C5" class="table-data">0.101</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Air transportation</th>
+		<td headers="H41884R1C2" class="table-data">0.004</td>
+		<td headers="H41884R1C3" class="table-data">0.002</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.001</td>
+		<td headers="H41884R1C5" class="table-data">0.003</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Rail transportation</th>
+		<td headers="H41884R1C2" class="table-data">0.001</td>
+		<td headers="H41884R1C3" class="table-data">0.000</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.003</td>
+		<td headers="H41884R1C5" class="table-data">0.003</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Water transportation</th>
+		<td headers="H41884R1C2" class="table-data">0.002</td>
+		<td headers="H41884R1C3" class="table-data">0.001</td>
+		<td headers="H41884R1C4" class="table-data">0.001</td>
+		<td headers="H41884R1C5" class="table-data">0.001</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Truck transportation</th>
+		<td headers="H41884R1C2" class="table-data">0.011</td>
+		<td headers="H41884R1C3" class="table-data">0.008</td>
+		<td headers="H41884R1C4" class="table-data">0.003</td>
+		<td headers="H41884R1C5" class="table-data">0.000</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Transit and ground passenger transportation</th>
+		<td headers="H41884R1C2" class="table-data">0.009</td>
+		<td headers="H41884R1C3" class="table-data">0.001</td>
+		<td headers="H41884R1C4" class="table-data">0.002</td>
+		<td headers="H41884R1C5" class="table-data">0.005</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Pipeline transportation</th>
+		<td headers="H41884R1C2" class="table-data">0.005</td>
+		<td headers="H41884R1C3" class="table-data">0.003</td>
+		<td headers="H41884R1C4" class="table-data">0.000</td>
+		<td headers="H41884R1C5" class="table-data">0.002</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Other transportation and support activities</th>
+		<td headers="H41884R1C2" class="table-data">0.008</td>
+		<td headers="H41884R1C3" class="table-data">0.003</td>
+		<td headers="H41884R1C4" class="table-data">0.010</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.004</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Warehousing and storage</th>
+		<td headers="H41884R1C2" class="table-data">0.014</td>
+		<td headers="H41884R1C3" class="table-data">0.001</td>
+		<td headers="H41884R1C4" class="table-data">0.013</td>
+		<td headers="H41884R1C5" class="table-data">0.000</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Publishing industries, except internet (includes software)</th>
+		<td headers="H41884R1C2" class="table-data">0.082</td>
+		<td headers="H41884R1C3" class="table-data">0.031</td>
+		<td headers="H41884R1C4" class="table-data">0.004</td>
+		<td headers="H41884R1C5" class="table-data">0.048</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Motion picture and sound recording industries</th>
+		<td headers="H41884R1C2" class="table-data">0.023</td>
+		<td headers="H41884R1C3" class="table-data">0.006</td>
+		<td headers="H41884R1C4" class="table-data">0.002</td>
+		<td headers="H41884R1C5" class="table-data">0.014</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Broadcasting and telecommunications</th>
+		<td headers="H41884R1C2" class="table-data">0.111</td>
+		<td headers="H41884R1C3" class="table-data">0.085</td>
+		<td headers="H41884R1C4" class="table-data">&minus;0.009</td>
+		<td headers="H41884R1C5" class="table-data">0.035</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Data processing, internet publishing, and other information services</th>
+		<td headers="H41884R1C2" class="table-data">0.101</td>
+		<td headers="H41884R1C3" class="table-data">0.059</td>
+		<td headers="H41884R1C4" class="table-data">0.017</td>
+		<td headers="H41884R1C5" class="table-data">0.025</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Federal Reserve banks, credit intermediation, and related activities</th>
+		<td headers="H41884R1C2" class="table-data">0.057</td>
+		<td headers="H41884R1C3" class="table-data">0.069</td>
+		<td headers="H41884R1C4" class="table-data">0.015</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.028</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Securities, commodity contracts, and investments</th>
+		<td headers="H41884R1C2" class="table-data">0.022</td>
+		<td headers="H41884R1C3" class="table-data">0.005</td>
+		<td headers="H41884R1C4" class="table-data">0.025</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.007</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Insurance carriers and related activities</th>
+		<td headers="H41884R1C2" class="table-data">0.078</td>
+		<td headers="H41884R1C3" class="table-data">0.048</td>
+		<td headers="H41884R1C4" class="table-data">0.020</td>
+		<td headers="H41884R1C5" class="table-data">0.011</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Funds, trusts, and other financial vehicles</th>
+		<td headers="H41884R1C2" class="table-data">&minus;0.003</td>
+		<td headers="H41884R1C3" class="table-data">0.003</td>
+		<td headers="H41884R1C4" class="table-data">0.001</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.006</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Real estate</th>
+		<td headers="H41884R1C2" class="table-data">0.296</td>
+		<td headers="H41884R1C3" class="table-data">0.188</td>
+		<td headers="H41884R1C4" class="table-data">0.013</td>
+		<td headers="H41884R1C5" class="table-data">0.096</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Rental and leasing services and lessors of intangible assets</th>
+		<td headers="H41884R1C2" class="table-data">0.033</td>
+		<td headers="H41884R1C3" class="table-data">0.041</td>
+		<td headers="H41884R1C4" class="table-data">0.001</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.008</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Legal services</th>
+		<td headers="H41884R1C2" class="table-data">0.002</td>
+		<td headers="H41884R1C3" class="table-data">0.010</td>
+		<td headers="H41884R1C4" class="table-data">0.006</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.014</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Computer systems design and related services</th>
+		<td headers="H41884R1C2" class="table-data">0.128</td>
+		<td headers="H41884R1C3" class="table-data">0.007</td>
+		<td headers="H41884R1C4" class="table-data">0.048</td>
+		<td headers="H41884R1C5" class="table-data">0.073</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Miscellaneous professional, scientific, and technical services</th>
+		<td headers="H41884R1C2" class="table-data">0.152</td>
+		<td headers="H41884R1C3" class="table-data">0.051</td>
+		<td headers="H41884R1C4" class="table-data">0.078</td>
+		<td headers="H41884R1C5" class="table-data">0.022</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Management of companies and enterprises</th>
+		<td headers="H41884R1C2" class="table-data">0.055</td>
+		<td headers="H41884R1C3" class="table-data">0.004</td>
+		<td headers="H41884R1C4" class="table-data">0.039</td>
+		<td headers="H41884R1C5" class="table-data">0.012</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Administrative and support services</th>
+		<td headers="H41884R1C2" class="table-data">0.084</td>
+		<td headers="H41884R1C3" class="table-data">0.029</td>
+		<td headers="H41884R1C4" class="table-data">0.035</td>
+		<td headers="H41884R1C5" class="table-data">0.020</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Waste management and remediation services</th>
+		<td headers="H41884R1C2" class="table-data">0.004</td>
+		<td headers="H41884R1C3" class="table-data">0.001</td>
+		<td headers="H41884R1C4" class="table-data">0.004</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.001</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Educational services</th>
+		<td headers="H41884R1C2" class="table-data">0.021</td>
+		<td headers="H41884R1C3" class="table-data">0.007</td>
+		<td headers="H41884R1C4" class="table-data">0.020</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.006</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Ambulatory health care services</th>
+		<td headers="H41884R1C2" class="table-data">0.124</td>
+		<td headers="H41884R1C3" class="table-data">0.015</td>
+		<td headers="H41884R1C4" class="table-data">0.079</td>
+		<td headers="H41884R1C5" class="table-data">0.030</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Hospitals and nursing and residential care</th>
+		<td headers="H41884R1C2" class="table-data">0.062</td>
+		<td headers="H41884R1C3" class="table-data">0.015</td>
+		<td headers="H41884R1C4" class="table-data">0.049</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.001</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Social assistance</th>
+		<td headers="H41884R1C2" class="table-data">0.018</td>
+		<td headers="H41884R1C3" class="table-data">0.001</td>
+		<td headers="H41884R1C4" class="table-data">0.018</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.001</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Performing arts, spectator sports, museums, and related activities</th>
+		<td headers="H41884R1C2" class="table-data">0.014</td>
+		<td headers="H41884R1C3" class="table-data">0.001</td>
+		<td headers="H41884R1C4" class="table-data">0.005</td>
+		<td headers="H41884R1C5" class="table-data">0.008</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Amusements, gambling, and recreation industries</th>
+		<td headers="H41884R1C2" class="table-data">0.004</td>
+		<td headers="H41884R1C3" class="table-data">0.003</td>
+		<td headers="H41884R1C4" class="table-data">0.004</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.003</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Accommodation</th>
+		<td headers="H41884R1C2" class="table-data">0.012</td>
+		<td headers="H41884R1C3" class="table-data">0.004</td>
+		<td headers="H41884R1C4" class="table-data">0.001</td>
+		<td headers="H41884R1C5" class="table-data">0.006</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Food services and drinking places</th>
+		<td headers="H41884R1C2" class="table-data">0.027</td>
+		<td headers="H41884R1C3" class="table-data">0.003</td>
+		<td headers="H41884R1C4" class="table-data">0.019</td>
+		<td headers="H41884R1C5" class="table-data">0.005</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Other services, except government</th>
+		<td headers="H41884R1C2" class="table-data">&minus;0.009</td>
+		<td headers="H41884R1C3" class="table-data">0.010</td>
+		<td headers="H41884R1C4" class="table-data">0.011</td>
+		<td headers="H41884R1C5" class="table-data">&minus;0.030</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Federal</th>
+		<td headers="H41884R1C2" class="table-data">0.057</td>
+		<td headers="H41884R1C3" class="table-data">0.037</td>
+		<td headers="H41884R1C4" class="table-data">0.017</td>
+		<td headers="H41884R1C5" class="table-data">0.003</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">State and local</th>
+		<td headers="H41884R1C2" class="table-data">0.137</td>
+		<td headers="H41884R1C3" class="table-data">0.079</td>
+		<td headers="H41884R1C4" class="table-data">0.051</td>
+		<td headers="H41884R1C5" class="table-data">0.006</td>
+	</tr>
+	<tr class="blankrow">
+		<th scope="row" class="table-stubs">&nbsp;</th>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Total</th>
+		<td headers="H41884R1C2" class="table-data">2.33</td>
+		<td headers="H41884R1C3" class="table-data">1.10</td>
+		<td headers="H41884R1C4" class="table-data">0.58</td>
+		<td headers="H41884R1C5" class="table-data">0.65</td>
+	</tr>
+</tbody>
+</table>
+							
+							<!-- Acronym list in one column, delete if two-column list used -->
+							<div class="footnotes">
+								<dl>
+									<dt>TFP</dt><dd>Total factor productivity</dd>
+								</dl>
+							</div>
+							
+							<!-- Acronym list in two columns, delete if one-column list used -->
+							
+							
+							<!-- Footnotes (remember to add same info to table text as popovers) -->
+							
+							
+							<!-- Notes (and source info, if necessary) -->
+							<div class="footnotes">
+								<p>Notes. Average annual percentage growth. A contribution is a share-weighted growth rate.</p>
+								<p>U.S. Bureau of Economic Analysis</p>
+							</div>
+								
+                        </div><!-- /end table-responsive --> 
+                    </div><!-- /end table col --> 
+                </div><!-- /end table row -->
+				
+				<p>The value-added contributions in table 2 basically correspond to the published GDP by Industry Accounts, but the ILPA enables presentation of the driving forces of the contributions by industry. For example, the two largest industry contributors to aggregate value-added growth over 1997&ndash;2024 were the real estate and the computer and electronic products sector, yet these two sectors exhibited noticeably different use of factors of production. More than half of the growth rate of value added in the real estate sector was driven by capital accumulation, whereas all of the growth in the computer and electronic products sector was driven by growth in TFP. In fact, the real estate sector had the largest capital contribution across all industries, and the computer and electronic products sector had the largest contribution of TFP. This highlights the importance of conducting macroeconomic analysis at the industry level because industry production processes are not all the same and often change over time. Another example of this is the third-largest industry contributor to aggregate real value-added growth, the miscellaneous professional, scientific, and technical services sector. This industry&#39;s growth involved significant contributions of both factors of production, capital and labor, and growth in TFP, demonstrating not all industry-specific growth is skewed toward one of the three sources of growth.</p>
+				<p>The tabulations in table 2 show the industry-specific bottom-up sources of growth for the period as a whole that are given in table 1. As already noted, growth in capital accounted for the largest portion of growth over the period. Table 2 shows the largest contributors to this total were real estate &#40;mentioned above&#41;; broadcasting and telecommunications; state and local government; and Federal Reserve banks, credit intermediation, and related activities. <a href="https://www.bea.gov/data/special-topics/integrated-industry-level-production-account-klems">Data tables</a> available on the BEA website provide additional information on the contributions of nine types of capital &#40;computer hardware; communications equipment; research and development; software; entertainment originals; instruments and other office equipment; &ldquo;other equipment&rdquo;; structures, land, and inventories; and transportation equipment&#41; used by each industry. For example, the real estate industry has large contributions from structures, while the broadcasting and telecommunications industry makes significant use of information technology equipment and software.</p>
+				<p>The top three of the four largest contributors to the aggregate labor input contribution between 1997 and 2024 came from service industries, and two of those four were from the health sector: ambulatory health care services; miscellaneous professional, scientific, and technical services; and hospitals and nursing and residential care facilities. Like capital, <a href="https://www.bea.gov/data/special-topics/integrated-industry-level-production-account-klems#collapse2">additional detail</a> is available on BEA&#39;s website that allows these contributions to be parsed into college and noncollege workers. Importantly, some industries had significant negative contributions from labor input growth over the period, for example, computer and electronic products and broadcasting and telecommunications. If this occurs as the industry is growing, like was the case for these two sectors, this is often a sign of major structural change as industries shift from direct hiring of workers to other production processes.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="For example via outsourcing, capital investment or improved efficiency."><sup>10</sup></abbr></p>
+				<p>The final column of table 2 gives the industry contributions to aggregate TFP growth over the period. The largest single contributor was the computer and electronic products sector. This single industry accounted for over a quarter of aggregate TFP between 1997 and 2024, even though it accounted for only about 1.5 percent of nominal value added. That is, this industry has a TFP contribution that is vastly disproportionate to its value-added share. The second-largest contribution came from the retail trade sector. This reflects relatively strong TFP growth in the sector and retail trade&#39;s relatively large weight in nominal terms.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="An industry contribution to aggregate TFP is its Domar-weight times TFP growth in the sector."><sup>11</sup></abbr> The two next-largest contributors to aggregate TFP growth were real estate and computer systems design and related services. It is worth mentioning that measured TFP in any industry also reflects measurement challenges within each industry since it is defined as a residual. The result for real estate, for example, may reflect a mismatch in prices for owner occupied housing, where on the output side prices are measured using rental price equivalents, and input prices of structures are measured via user costs of capital. It is also worth highlighting some industries have TFP growth that is measured to be negative. Between 1997 and 2024, for example, the construction sector is measured to be a significant drag on aggregate TFP growth. Recent papers, for example, Goolsbee and Syverson &#40;2023&#41;, investigate this phenomena, but so far no consensus has been reached on whether this is attributable to measurement challenges, regulatory influences, or a true decline in the technology used within the industry.</p>
+				<p>The industry-specific results in table 2 highlight the heterogeneity of contributions across detailed industries; table 3 presents a more aggregated tabulation that makes it easier to assess macroeconomic trends across major sectors and periods of time. For example, between 2021 and 2024, the economy grew faster, on average, than between 1997 and 2021.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="The choice of where to split the sample impacts exercises like this. This 2021 break point is chosen because AI entered the zeitgeist in 2022. Therefor, the 1997&ndash;2021 period includes the end of the IT boom, the Great Recession and recovery, and the covid recession and recovery."><sup>12</sup></abbr> Table 3 indicates the acceleration over this period was driven by an acceleration in the contribution of labor input growth to aggregate real value-added growth. Specifically, the labor input in the &ldquo;other services&rdquo; sector grew much more rapidly later in the period, and across all sectors except finance, insurance, real estate, rental and leasing, the labor input contribution was larger in the latter part of the sample. Comparing 2021&ndash;2024 to 1997&ndash;2021, both the contributions of capital input and TFP decelerated relative to earlier in the sample but with significant differences across sectors. TFP growth within manufacturing and construction decelerated, but the contributions to growth of TFP in most other sectors actually accelerated, with a sizable acceleration in other services TFP growth. The capital input deceleration was driven mainly by the finance, insurance, real estate, rental and leasing sector.</p>
+				
+				<div class="row">
+                    <div class="col-xs-12 scb-col gallery"> 
+                        <!-- Master Table Div and Table Place-Holder -->
+                        <div class="table-responsive">
+                                                           
+							<table id="CPSTable41885" class="scbtable"><caption>Table 3. Contributions to Aggregate Value-Added Growth<br/><span class="subcaption"></span></caption>
+<thead>
+
+	<tr>
+		<th id="H41885R1C1" scope="col">Component</th>
+		<th id="H41885R1C2" scope="col">1997&ndash;2024</th>
+		<th id="H41885R1C3" scope="col">1997&ndash;2021</th>
+		<th id="H41885R1C4" scope="col">2021&ndash;2024</th>
+	</tr>
+</thead>
+<tbody>
+	<tr class="bolded">
+		<th scope="row" class="table-stubs-4">Aggregate value-added growth</th>
+		<td headers="H41885R1C2" class="table-data">2.33</td>
+		<td headers="H41885R1C3" class="table-data">2.29</td>
+		<td headers="H41885R1C4" class="table-data">2.68</td>
+	</tr>
+	<tr class="blankrow">
+		<th scope="row" class="table-stubs">&nbsp;</th>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+	</tr>
+	<tr class="bolded stubonlyrow">
+		<th scope="row" class="table-stubs">Capital input</th>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Aggregate</th>
+		<td headers="H41885R1C2" class="table-data">1.10</td>
+		<td headers="H41885R1C3" class="table-data">1.12</td>
+		<td headers="H41885R1C4" class="table-data">0.95</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Agriculture, forestry, fishing, hunting, and mining</th>
+		<td headers="H41885R1C2" class="table-data">0.01</td>
+		<td headers="H41885R1C3" class="table-data">0.01</td>
+		<td headers="H41885R1C4" class="table-data">0.00</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Transportation, warehousing, and utilities</th>
+		<td headers="H41885R1C2" class="table-data">0.04</td>
+		<td headers="H41885R1C3" class="table-data">0.04</td>
+		<td headers="H41885R1C4" class="table-data">0.05</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Construction</th>
+		<td headers="H41885R1C2" class="table-data">0.02</td>
+		<td headers="H41885R1C3" class="table-data">0.02</td>
+		<td headers="H41885R1C4" class="table-data">0.02</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Manufacturing</th>
+		<td headers="H41885R1C2" class="table-data">0.11</td>
+		<td headers="H41885R1C3" class="table-data">0.12</td>
+		<td headers="H41885R1C4" class="table-data">0.09</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Trade</th>
+		<td headers="H41885R1C2" class="table-data">0.10</td>
+		<td headers="H41885R1C3" class="table-data">0.10</td>
+		<td headers="H41885R1C4" class="table-data">0.14</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Information</th>
+		<td headers="H41885R1C2" class="table-data">0.18</td>
+		<td headers="H41885R1C3" class="table-data">0.18</td>
+		<td headers="H41885R1C4" class="table-data">0.21</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Finance, insurance, real estate, and rental and leasing</th>
+		<td headers="H41885R1C2" class="table-data">0.35</td>
+		<td headers="H41885R1C3" class="table-data">0.38</td>
+		<td headers="H41885R1C4" class="table-data">0.18</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Other services</th>
+		<td headers="H41885R1C2" class="table-data">0.16</td>
+		<td headers="H41885R1C3" class="table-data">0.17</td>
+		<td headers="H41885R1C4" class="table-data">0.14</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Government</th>
+		<td headers="H41885R1C2" class="table-data">0.12</td>
+		<td headers="H41885R1C3" class="table-data">0.12</td>
+		<td headers="H41885R1C4" class="table-data">0.12</td>
+	</tr>
+	<tr class="bolded stubonlyrow">
+		<th scope="row" class="table-stubs">Labor input</th>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Aggregate</th>
+		<td headers="H41885R1C2" class="table-data">0.58</td>
+		<td headers="H41885R1C3" class="table-data">0.51</td>
+		<td headers="H41885R1C4" class="table-data">1.13</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Agriculture, forestry, fishing, hunting, and mining</th>
+		<td headers="H41885R1C2" class="table-data">0.00</td>
+		<td headers="H41885R1C3" class="table-data">0.00</td>
+		<td headers="H41885R1C4" class="table-data">0.01</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Transportation, warehousing, and utilities</th>
+		<td headers="H41885R1C2" class="table-data">0.03</td>
+		<td headers="H41885R1C3" class="table-data">0.02</td>
+		<td headers="H41885R1C4" class="table-data">0.08</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Construction</th>
+		<td headers="H41885R1C2" class="table-data">0.04</td>
+		<td headers="H41885R1C3" class="table-data">0.04</td>
+		<td headers="H41885R1C4" class="table-data">0.07</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Manufacturing</th>
+		<td headers="H41885R1C2" class="table-data">&minus;0.07</td>
+		<td headers="H41885R1C3" class="table-data">&minus;0.09</td>
+		<td headers="H41885R1C4" class="table-data">0.05</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Trade</th>
+		<td headers="H41885R1C2" class="table-data">0.01</td>
+		<td headers="H41885R1C3" class="table-data">0.01</td>
+		<td headers="H41885R1C4" class="table-data">0.03</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Information</th>
+		<td headers="H41885R1C2" class="table-data">0.01</td>
+		<td headers="H41885R1C3" class="table-data">0.01</td>
+		<td headers="H41885R1C4" class="table-data">0.03</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Finance, insurance, real estate, and rental and leasing</th>
+		<td headers="H41885R1C2" class="table-data">0.07</td>
+		<td headers="H41885R1C3" class="table-data">0.08</td>
+		<td headers="H41885R1C4" class="table-data">0.06</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Other services</th>
+		<td headers="H41885R1C2" class="table-data">0.42</td>
+		<td headers="H41885R1C3" class="table-data">0.39</td>
+		<td headers="H41885R1C4" class="table-data">0.61</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Government</th>
+		<td headers="H41885R1C2" class="table-data">0.07</td>
+		<td headers="H41885R1C3" class="table-data">0.05</td>
+		<td headers="H41885R1C4" class="table-data">0.20</td>
+	</tr>
+	<tr class="bolded stubonlyrow">
+		<th scope="row" class="table-stubs">Total factor productivity</th>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+		<td class="table-data">&nbsp;</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs">Aggregate</th>
+		<td headers="H41885R1C2" class="table-data">0.65</td>
+		<td headers="H41885R1C3" class="table-data">0.66</td>
+		<td headers="H41885R1C4" class="table-data">0.60</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Agriculture, forestry, fishing, hunting, and mining</th>
+		<td headers="H41885R1C2" class="table-data">0.07</td>
+		<td headers="H41885R1C3" class="table-data">0.06</td>
+		<td headers="H41885R1C4" class="table-data">0.15</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Transportation, warehousing, and utilities</th>
+		<td headers="H41885R1C2" class="table-data">0.01</td>
+		<td headers="H41885R1C3" class="table-data">0.01</td>
+		<td headers="H41885R1C4" class="table-data">&minus;0.03</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Construction</th>
+		<td headers="H41885R1C2" class="table-data">&minus;0.06</td>
+		<td headers="H41885R1C3" class="table-data">&minus;0.05</td>
+		<td headers="H41885R1C4" class="table-data">&minus;0.10</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Manufacturing</th>
+		<td headers="H41885R1C2" class="table-data">0.22</td>
+		<td headers="H41885R1C3" class="table-data">0.25</td>
+		<td headers="H41885R1C4" class="table-data">&minus;0.05</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Trade</th>
+		<td headers="H41885R1C2" class="table-data">0.10</td>
+		<td headers="H41885R1C3" class="table-data">0.10</td>
+		<td headers="H41885R1C4" class="table-data">0.09</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Information</th>
+		<td headers="H41885R1C2" class="table-data">0.12</td>
+		<td headers="H41885R1C3" class="table-data">0.12</td>
+		<td headers="H41885R1C4" class="table-data">0.11</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Finance, insurance, real estate, and rental and leasing</th>
+		<td headers="H41885R1C2" class="table-data">0.06</td>
+		<td headers="H41885R1C3" class="table-data">0.04</td>
+		<td headers="H41885R1C4" class="table-data">0.19</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Other services</th>
+		<td headers="H41885R1C2" class="table-data">0.12</td>
+		<td headers="H41885R1C3" class="table-data">0.10</td>
+		<td headers="H41885R1C4" class="table-data">0.28</td>
+	</tr>
+	<tr>
+		<th scope="row" class="table-stubs-4">Government</th>
+		<td headers="H41885R1C2" class="table-data">0.01</td>
+		<td headers="H41885R1C3" class="table-data">0.01</td>
+		<td headers="H41885R1C4" class="table-data">&minus;0.03</td>
+	</tr>
+</tbody>
+</table>
+							
+							<!-- Acronym list in one column, delete if two-column list used -->
+							
+							
+							<!-- Acronym list in two columns, delete if one-column list used -->
+							
+							
+							<!-- Notes (and source info, if necessary) -->
+							<div class="footnotes">
+								<p>Notes. Average annual percentages. Aggregate value-added growth is the aggregate of share-weighed industry value-added growth. Government includes government enterprise.</p>
+								<p>U.S. Bureau of Economic Analysis</p>
+							</div>
+								
+                        </div><!-- /end table-responsive --> 
+                    </div><!-- /end table col --> 
+                </div><!-- /end table row --> 
+			</section>
+			
+			<section id="section-3">
+				<div class="banner"><h2>The Sources of Growth During the Onset of AI</h2></div>
+				<p>In exploratory research work, BEA has conducted an early analysis of the source of U.S. economic growth during the expansion of AI &#40;Highfill and Samuels <a href="https://www.bea.gov/research/papers/2026/early-estimates-impact-ai-within-beas-industry-economic-accounts">2026a</a>, <a href="https://www.bea.gov/research/papers/2026/early-evidence-relationship-between-ai-costs-and-prices-within-beas-industry">2026b</a>&#41;. This work developed AI-intensity measures by industry and was based on a version of the ILPA that covered 1997&ndash;2023. This research found AI intensity is associated with relatively faster productivity growth, labor input saving, and reductions in prices charged to purchasers. With the release of the ILPA data discussed in this article, the dataset now covers 1997&ndash;2024 and incorporates revisions to the source data throughout the accounting period. In this article, we do not attempt to update the earlier BEA research but use the classification of AI intensity to describe the sources of growth during the onset of AI. The Highfill-Samuels AI intensity measures are based on the 2019, 2022, and 2023 Annual Business Survey and the 2023 Business Trends and Outlook Survey from the U.S. Census Bureau.</p>
+				
+				<div class="row">
+					<div class="col-sm-12 col-md-10 col-md-offset-1 scb-col gallery">
+    					<a href="/scb/issues/2026/04-april/images/0426-ILPA-chart-1.svg" data-lightbox="charts">
+						<img src="/scb/issues/2026/04-april/images/0426-ILPA-chart-1.svg" alt="Chart 1. Industry TFP Growth, 2021&ndash;2024">
+						</a>
+						<p class="figsubcaption">&#91;View larger chart&#93;</p>
+					</div>
+				</div>
+				
+				<p>Chart 1 tabulates average annual TFP growth between 2021 and 2024 for the relatively AI-intensive industries as defined in Highfill and Samuels &#40;2026a&#41;.<abbr tabindex="0" data-toggle="popover" data-trigger="focus" data-placement="auto" data-content="The year chosen in Highfill and Samuels &#40;2026a&#41; as the year AI entered the mainstream was 2022."><sup>13</sup></abbr> These industries all reported AI use in the top quartile in comparison to the other industries that span the U.S. economy. Nine of the 11 AI-intensive industries had TFP growth that was faster than aggregate TFP growth over the period. Importantly, the tabulations related to AI do not imply causality, i.e., there are no claims that AI <em>caused</em> these productivity improvements. But measured TFP increases may be related to process improvements, restructuring productive activities, or other forms of innovation that are related to AI. For example, if the computer systems design industry has been able to make effective use of AI, whether it is to produce innovative products or to produce more efficiently, this would be reflected in its measured TFP increase. Importantly, as discussed in Highfill and Samuels &#40;2026a&#41;, AI use may not be directly measured as input to production &#40;some may be embedded in paid software purchases&#41;, so increases in measured TFP in AI-intensive industries may be an indicator for where direct measures of AI use may be lacking. The TFP increases for other AI-intensive industries are compelling as well, and while there is not sufficient data to tie these results to AI, there are some potential mechanisms where analysis can start to search for these links. For example, publishing is another high-tech industry because it includes prepackaged software. Therefore, AI-led software development may be driving the TFP measures in that sector. Relatedly, data processing and internet publishing includes cloud storage and web portals, which have direct connection to the development and provision of AI. But there are also potential connections between AI and nontraditional tech companies. One example is the motion picture and sound recording industry. This is an industry that both relies on technology to produce content but also makes use of inputs that may be impacted by AI, like marketing. As noted above, the result for the real estate industry may involve data consistency issues because it includes owner-occupied housing. Nevertheless, one could envision many potential uses for AI within the sector, so it is not possible to rule out the TFP increase is related to AI.</p>
+				<p>Industry-level data, within an integrated production account framework, are important for analyzing the drivers of economic growth and the sources of structural change in the economy. The <a href="https://www.bea.gov/data/special-topics/integrated-industry-level-production-account-klems">full set of industry tables</a> that can serve as a starting point for such analysis are available on BEA&#39;s website.</p>
+			</section>
+			
+			
+			
+			<!-- Content that may be at the end of articles, always order as follows: Conclusion, Appendices, Acknowledgments (box), Endnotes/Footnotes -->
+			
+			<div class="break"></div>
+			<section id="references">
+				<div class="banner"><h2>References</h2></div>
+				<p>Fleck, Susan, Steven Rosenthal, Matthew Russell, Erich H. Strassner, and Lisa Usher. 2014. &ldquo;A Prototype BEA/BLS Industry-Level Production Account for the United States.&rdquo; In <em>Measuring Economic Sustainability and Progress,</em> edited by Dale W. Jorgenson, J. Steven Landefeld, and Paul Schreyer, 323&ndash;372. Chicago: University of Chicago Press, for the National Bureau of Economic Research.</p>
+				<p>Garner, Corby, Justin Harper, Tom Howells, Matt Russell, and Jon Samuels. 2018. &ldquo;<a href="https://apps.bea.gov/scb/issues/2018/07-july/0718-integrated-industry-account.htm">Integrated Industry-Level Production Account for the United States: Experimental Statistics for 1987&ndash;1997, Revised Statistics for 1998&ndash;2015, and Initial Statistics for 2016</a>.&rdquo; <em>Survey of Current Business</em> 98 &#40;July&#41;.</p>
+				<p>Garner, Corby, Justin Harper, Matt Russell, and Jon Samuels. 2020. &ldquo;<a href="https://apps.bea.gov/scb/issues/2020/04-april/0420-integrated-industry-level-production.htm">Integrated Industry-Level Production Account for the United States and the Sources of U.S. Economic Growth Between 1987 and 2018</a>.&rdquo; <em>Survey of Current Business</em> 100 &#40;April&#41;.</p>
+				<p>Garner, Corby, Justin Harper, Matt Russell, and Jon Samuels. 2022. &ldquo;<a href="https://apps.bea.gov/scb/issues/2022/06-june/0622-integrated-industry-level-production.htm">Integrated BEA/BLS Industry-Level Production Account: Statistics for 1987&ndash;2020 and a Retrospective Look at How the COVID&ndash;19 Recession Compared to the Great Recession</a>.&rdquo; <em>Survey of Current Business</em> 102 &#40;June&#41;.</p>
+				<p>Highfill, Tina and Jon D. Samuels. &ldquo;Early Estimates of the Impact of AI Within BEA&#39;s Industry Economic Accounts.&rdquo; Working paper no. WP2026&ndash;3. Washington, DC: U.S. Bureau of Economic Analysis, February 2026, <a href="https://doi.org/10.66137/PEVZ1322">https://doi.org/10.66137/PEVZ1322</a></p>
+				<p>Highfll, Tina, and Jon D. Samuels. Early Evidence on the Relationship Between AI, Costs, and Prices Within BEA&#39;s Industry Economic Accounts. Working paper no. WP2026&ndash;8. Washington, DC: U.S. Bureau of Economic Analysis, April 2026, <a href="https://doi.org/10.66137/MTMU7995">https://doi.org/10.66137/MTMU7995</a></p>
+				<p>Jorgenson, Dale W. 1996. &ldquo;Technology in Growth Theory.&rdquo; Paper presented at the Federal Reserve Bank of Boston at the Technology and Growth Conference Series No. 40, Boston, MA, June.</p>
+				<p>Jorgenson, Dale W., Frank Gollop, and Barbara Fraumeni. 1987. <em>Productivity and U.S. Economic Growth.</em> Cambridge, MA: Harvard University Press.</p>
+				<p>Jorgenson, Dale W., Mun S. Ho, and Kevin J. Stiroh. 2005. <em>Productivity Volume 3: Information Technology and the American Growth Resurgence.</em> Cambridge, MA: MIT Press.</p>
+				<p>Jorgenson, Dale W., Mun S. Ho, Jon D. Samuels, and Kevin J. Stiroh. 2007. &ldquo;Industry Origins of the American Productivity Resurgence.&rdquo; <em>Economic Systems Research</em> 19 &#40;October&#41;.</p>
+				<p>Jorgenson, Dale W. and Zvi Griliches. 1967. &ldquo;The Explanation of Productivity Change.&rdquo; <em>The Review of Economic Studies</em> 34 &#40;July&#41;.</p>
+				
+			</section>
+			
+			<section id="endnotes">
+				<div class="footnotes">
+					<hr>
+					<ol>
+						<li>Garner and Russell are with the U.S. Bureau of Labor Statistics Office of Productivity and Technology. Harper and Samuels are with the U.S. Bureau of Economic Analysis National Economic Accounts Directorate.</li>
+						<li>The ILPA and integrated TFP measures presented in this article reflect output consistent with GDP for the total economy but differ in concepts and coverage from the <a href="https://www.bls.gov/productivity/tables">official U.S. TFP measures from BLS</a>, which are available on the BLS website. With the May 2022 update, the terminology &ldquo;multifactor productivity&rdquo; was replaced by &ldquo;total factor productivity.&rdquo; This was a change in terminology only, with no changes in concepts or methods, following a decision in the BLS Productivity Program.</li>
+						<li>See &ldquo;<a href="https://www.bea.gov/information-updates-national-regional-economic-accounts">Information on 2025 Annual Updates to the National, Industry, and State and Local Economic Accounts</a>&rdquo; on the BEA website.</li>
+						<li>See the release &ldquo;<a href="https://www.bls.gov/productivity/notices/2026/revised-total-factor-productivity-for-major-industries-2024.htm">Revised Total Factor Productivity for Major Industries — 2024</a>&rdquo; on the BLS website.</li>
+						<li>Aggregate results are built up from the industry-level measures contained in the account. Aggregation over industries is discussed in Jorgenson et al. &#40;2007&#41;.</li>
+						<li>The underlying detail used to measure capital corresponds to the classification in BEA&#39;s fixed asset accounts &#40;over 90 nonresidential fixed assets&#41;, plus land and inventories.</li>
+						<li>At the industry level, intermediate inputs are accounted for directly, but at the aggregate level, domestically produced intermediate input across the entire production chain is ultimately attributed to either capital or labor. Thus, at the aggregate level, the value of domestic production equals payments to aggregate capital and labor services.</li>
+						<li>The underlying detail used to measure labor cross-classifies workers by level of educational attainment, age group, sex, and industry, but the published detail is aggregated over these groups.</li>
+						<li>A contribution is defined as a nominal share-weighted growth rate. Thus, a fall in hours multiplied by the group&#39;s share results in a negative contribution.</li>
+						<li>For example via outsourcing, capital investment or improved efficiency.</li>
+						<li>An industry contribution to aggregate TFP is its Domar-weight times TFP growth in the sector.</li>
+						<li>The choice of where to split the sample impacts exercises like this. This 2021 break point is chosen because AI entered the zeitgeist in 2022. Therefor, the 1997&ndash;2021 period includes the end of the IT boom, the Great Recession and recovery, and the covid recession and recovery.</li>
+						<li>The year chosen in Highfill and Samuels &#40;2026a&#41; as the year AI entered the mainstream was 2022.</li>
+					</ol>
+					<p>&nbsp;</p>
+				</div>
+			</section>
+			<div class="row">
+<div class="col-xs-12 scb-col">					
+<p style="margin-top: 4rem;"><strong>Suggested citation</strong><br>
+		Corby Garner, Justin Harper, Matt Russell, and Jon Samuels, &ldquo;Integrated BEA-BLS Industry-Level Production Account, 1997–2024: The Sources of U.S. Economic Growth During the Expansion of AI,&rdquo; <em>Survey of Current Business</em> &#40;April 27, 2026&#41;, <a href="https://doi.org/10.66137/RQJM3955">https://doi.org/10.66137/RQJM3955</a>.</p>
+</div>
+			</div>
+		</div>
+	</div><!-- /#scb-body -->
+	
+	<!-- Footer row --> 
+	<div id="scb-footer" class="row">
+	<div id="scb-footer-logo" class="col-xs-3 col-md-2">
+		<img src="/scb/_images/bea-logo.svg" alt="Bureau of Economic Analysis" width="100%;" />
+	</div>
+	<div id="scb-footer-ccol" class="col-xs-5 col-md-7">
+		<p class="footer-title footer-link"><a href="/scb/subscribe.htm">Subscribe to the <em>SCB</em></a></p>
+		<p class="footer-text footer-link">The <em>Survey of Current Business</em> is published by the U.S.&nbsp;Bureau of Economic Analysis.<br>
+		<a href="https://www.bea.gov/help/guidelines-for-citing-bea">Guidelines for citing BEA information.</a></p>
+	</div>
+	<div id="scb-footer-rcol" class="col-xs-4 col-md-3">
+		<p class="footer-title" style="text-align: right;"><em>Survey of Current Business</em></p>
+		<p class="footer-text footer-link" style="text-align: right;"><a href="https://apps.bea.gov/scb/">bea.gov/scb</a><br>
+			<a href="mailto: scb@bea.gov">scb@bea.gov</a><br></p>
+	</div>
+</div>
+
+<div id="scb-to-top">
+	<a href="#scb"> <i class="fa fa-chevron-up" style="margin-right: 0;" aria-hidden="true"></i> </a>
+</div> 
+	
+</article><!-- /#scb -->
+
+
+<div class="full-width">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="last-modified">&nbsp;</div>
+      </div>
+    </div>
+  </div>
+</div>
+<footer class="footer container" role="contentinfo">
+  <div class="region region-footer">
+    <section id="block-beagovfooter"  class="block block-block-content clearfix">
+      <div class="field field--name-body field--type-text-with-summary field--label-hidden field--item">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <h4>Bureau of Economic Analysis <span> 4600 Silver Hill Road &bull; Suitland, MD 20746 </span></h4>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-4">
+              <ul class="footer-links">
+                <li class="text-large"><a href="//www.bea.gov/contact-us">Contact Us</a></li>
+                <li class="text-large"><a href="//www.bea.gov/about/working-at-bea">Working at BEA</a></li>
+                <li class="text-large"><a href="//www.bea.gov/help/faq">Frequently Asked Questions</a></li>
+                <li class="text-large"><a href="//www.bea.gov/about/policies-and-information">Our Policies</a></li>
+                <li class="text-large"><a href="/privacy">Privacy</a></li>
+              </ul>
+            </div>
+            <div class="col-sm-4">
+              <ul class="footer-links">
+                <li><a href="//www.bea.gov/statement-commitment-scientific-integrity-principal-statistical-agencies">Commitment to Scientific Integrity</a></li>
+                <li><a href="//www.bea.gov/about/policies-and-information/data-dissemination">Data Dissemination Practices</a></li>
+                <li><a href="//www.bea.gov/open-data">Open Data</a></li>
+                <li><a href="https://www.usa.gov/">USA.gov</a></li>
+                <li><a href="https://business.usa.gov">Business USA</a></li>
+                <li><a href="http://www.osec.doc.gov/ocr/nofear/nofear.htm">No FEAR Act</a></li>
+                <li><a href="https://www.commerce.gov/opog">FOIA</a></li>
+                <li><a href="https://www.commerce.gov/">U.S. Department of Commerce</a></li>
+                <li><a href="https://apps.bea.gov/status/">Emergency Status </a></li>
+              </ul>
+            </div>
+            <div class="col-sm-4">
+              <ul class="footer-links">
+                <li><a href="//www.bea.gov/news/blog">The BEA Wire | BEA's Official Blog</a></li>
+                <li><a href="https://apps.bea.gov/rss/rss.xml" title="BEA's RSS Feeds">News Release Feed (RSS)</a></li>
+                <li><a href="/_subscribe/" title="Email Subscription Service">Sign up for Email Notifications</a></li>
+              </ul>
+              <div class="footer-links-toolbar"> <a class="footer-icon-social-instagram" href="https://www.instagram.com/usbeagov/"></a> <a class="footer-icon-social-twitter" href="https://x.com/bea_news"></a> <a class="footer-icon-social-facebook" href="https://www.facebook.com/usbeagov"></a> <a class="footer-icon-social-linkedin" href="https://www.linkedin.com/company/bureau-of-economic-analysis"></a> <a class="footer-icon-social-youtube" href="https://www.youtube.com/channel/UCCP9QD1x_z__duUivA6Yb5w"></a> </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</footer>
+<style>
+    footer ul li[class*="footer-icon-social"] a {
+        color: rgba(255,255,255,1) !important;
+        opacity: 0.75;
+        background-repeat: no-repeat;
+        background-position: left;
+        padding: 2px 0px 3px 30px;
+    } 
+    footer ul.contextual-links li a {
+        color: rgba(0,0,0,1) !important;
+    } 
+    footer ul li[class*="footer-icon-social"] a:hover {
+        opacity: 1.00;
+    }     
+    .footer-links  .footer-icon-social{
+        vertical-align: middle;
+    }
+    
+    .footer-links-toolbar a{
+        display: inline-block;
+        height: 21px;
+        width: 21px;
+        background-size: 21px auto;
+        background-repeat: no-repeat;
+        background-position: top left;
+        padding: 3px 21px 3px 0px;
+        margin-right: 7px;
+        opacity: 0.75;
+
+    }
+    .footer-links-toolbar a:hover{
+        opacity: 1.0;
+
+    }
+        .footer-links-toolbar a.footer-icon-social-youtube{
+        display: inline-block;
+        width: 30px;
+        background-size: 30px auto;
+        padding: 3px 30px 3px 0px;
+    }
+    
+    
+    
+    .footer-links-toolbar svg.ext{
+        display: none;
+    }
+    
+    .footer-icon-social-twitter{
+        background-image: url("/sites/default/files/logo-x-600-white.png");
+    }    
+    .footer-icon-social-facebook{
+        background-image: url("/sites/default/files/logo-facebook-600-white.png");
+    }    
+    .footer-icon-social-instagram{
+        background-image: url("/sites/default/files/logo-instagram-600-white.png");
+    }    
+    .footer-icon-social-linkedin{
+        background-image: url("/sites/default/files/logo-linkedin-600-white.png");
+    }    
+    .footer-icon-social-youtube{
+        background-image: url("/sites/default/files/logo-youtube-600-white.png");
+    }    
+</style>
+
+<!-- Global site tag (gtag.js) - Google Analytics --> 
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J4698JNNFT"></script> 
+<script>
+ window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J4698JNNFT');
+</script> 
+<!-- Global site Survey Code --> 
+<script>
+(function () {
+   var a = document.createElement('script');
+   a.type = 'text/javascript';
+   a.async = true;
+   a.src = 'https://cdn.app.cfigroup.com/webmon/s/source/webmon/dfe491ef841123/webmon.js';
+   var b = document.getElementsByTagName('script')[0];
+   b.parentNode.insertBefore(a, b);
+})(); 
+</script> 
+<script type="text/javascript" src="/_scripts/uaevents.js"></script>
+</body></html>

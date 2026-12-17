@@ -53,6 +53,53 @@ endings or whitespace; those bytes are part of the archived source checksum.
 | `real_gdp_per_capita_annual.csv` | Analyst-derived annual BEA real GDP/person: `GDPCA` (billions of chained 2017 USD) x 1,000,000 / `B230RC0A052NBEA` (population in thousands), joined by exact calendar year. Both source histories begin in 1929; the study/figure starts in 1945. Not median income, productivity per hour or an independently published annual per-capita series. |
 | `life_expectancy_annual.csv` | NCHS *United States Life Tables, 2024*, Table 19, PDF pages 50-52. Period life expectancy at birth for all races/origins and both sexes; male/female columns retained for validation. Source history is 1900-2024; before 1929 the geography is death-registration states, not the whole country. The study starts in 1945. |
 | `postwar_energy_annual.csv` | A 1945-framed outer join. EIA total net generation starts in 1949; residential prices in 1960. GWh x 1,000 / same-year BEA population in thousands gives kWh/person. Plot MWh/person = kWh/person / 1,000. Unavailable early energy values stay blank, not zero. |
+| `industry_productivity_annual.csv` | Every industry/year in the current BEA-BLS integrated account: 63 industries, 1997-2024. Integrated TFP, gross output/hour, real output, hours and labor-input indexes use 2017=100. Nominal value added is in millions of current dollars. |
+| `industry_growth_contributions_annual.csv` | All source-published components of contributions to aggregate real value-added growth, 1998-2024, including the account-wide total. Contributions are pp; the total economy's value-added growth is percent. Component parents/levels preserve capital and labor detail without double-counting it. |
+| `sector_growth_contributions_annual.csv` | Twenty non-overlapping groups of the 63 industries. Only additive nominal value added, its same-account shares and published growth contributions are summed. There is deliberately no aggregated sector TFP index. Baseline 1997 has no growth contribution and stays blank. |
+| `sector_industry_map.csv` | Complete publisher production-account concordance, explicit description aliases, broad-sector assignments and selected measurement-caution flags. Codes and original concordance descriptions are retained rather than fuzzy-matched. |
+| `sector_historical_contributions.csv` | Published Table 11.7 period averages for nine broad groups, 1947-2016, in the experimental 2020 research vintage. This is separate from the current 1997-2024 data. |
+| `sector_data_checks.csv` | Source unit/rounding checks, within-industry accounting equations, and industry/group-to-aggregate reconciliations. These validate internal accounting, not economic causality or the model's truth. |
+
+## Sector comparisons
+
+The [sector report](../sectors/README.md) retains all 63 current industries in
+20 non-overlapping major groups. The current source was released April 27,
+2026, covers 1997-2024 and reflects the September 2025 industry-accounts update.
+It is not the same vintage as every macro series in the main report.
+
+**Integrated TFP and labor productivity are not the official BLS measures.**
+The integrated account uses gross output rather than the official sectoral
+output concept, and includes nonmarket activities needed for a whole-economy
+account. Integrated labor productivity is gross output/hour, not value added/hour.
+The pipeline checks that relation for every available industry/year within the
+precision of the published three-decimal indexes. Output quality, prices,
+utilization and nonmarket measurement affect interpretation; negative measured
+TFP is not a direct finding of poorer health, education or technology.
+
+Within-industry rates are compound annual growth rates of the source indexes.
+Broad-sector figures instead sum **source-published additive contributions**
+and average their annual pp values over the named window. A 2011-2019 index
+comparison uses 2011 and 2019 levels; its contribution comparison uses the eight
+annual contributions for 2012-2019. It is not a compound growth rate or an
+arithmetic average of industry indexes. Capital/labor details are children of
+their parent totals and are not added a second time.
+
+Nominal economic shares use the same account's value-added denominator, not
+gross output, latest macro GDP, or real-output shares. Missing members are not
+treated as zero and incomplete shares are not silently reweighted. The report's
+counts of industries with positive/higher measured growth are unweighted counts,
+not significance tests, economic contributions or a societal progress index.
+
+The 2020 research files extend historical context to 1947, but their notes
+explicitly warn that quality is significantly lower because of assumptions
+needed for the long history. Their nine source-defined broad groups and period
+averages are retained as a separate vintage. They are never appended or rebased
+to claim a harmonized 1947-2024 account. This preserves the study's 1945 frame
+without inventing 1945 sector observations or hiding classification changes.
+
+Sources and original methods:
+https://www.bea.gov/data/special-topics/integrated-industry-level-production-account-klems
+https://apps.bea.gov/scb/issues/2026/04-april/0426-integrated-industry-level-production.htm
 
 ## The 1945 frame
 

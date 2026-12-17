@@ -24,6 +24,21 @@ def test_chart_audit_rejects_distinct_ticks_rounded_to_identical_labels():
         plt.close(fig)
 
 
+def test_chart_audit_ignores_out_of_view_ticks_that_are_not_rendered():
+    house_style()
+    fig = canvas("A title", "A subtitle", "A source")
+    ax = fig.add_axes((0.2, 0.2, 0.5, 0.5))
+    ax.set_xlim(0, 1)
+    ax.xaxis.set_major_locator(ticker.FixedLocator([-10, 0, 1, 10]))
+    try:
+        audit_text(fig)
+        fig.text(1.1, 0.5, "Visible clipped annotation")
+        with pytest.raises(ValueError, match="Clipped chart text"):
+            audit_text(fig)
+    finally:
+        plt.close(fig)
+
+
 def test_page_background_changes_only_fully_opaque_exact_paper_pixels():
     original = Image.new("RGBA", (4, 1))
     pixels = [(247, 245, 240, 255), (26, 26, 26, 255), (246, 245, 240, 255), (247, 245, 240, 0)]

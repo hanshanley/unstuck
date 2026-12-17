@@ -1,0 +1,64 @@
+industry_code,industry,source_naics_codes,sector_code,sector,measurement_caution
+111CA,Farms,"111, 112",11,"Agriculture, forestry, fishing and hunting",False
+113FF,"Forestry, fishing, and related activities","113, 114, 115",11,"Agriculture, forestry, fishing and hunting",False
+211,Oil and gas extraction,211,21,Mining,False
+212,"Mining, except oil and gas",212,21,Mining,False
+213,Support activities for mining,213,21,Mining,False
+22,Utilities,22,22,Utilities,False
+23,Construction,23,23,Construction,False
+321,Wood products,321,31-33,Manufacturing,False
+327,Nonmetallic mineral products,327,31-33,Manufacturing,False
+331,Primary metals,331,31-33,Manufacturing,False
+332,Fabricated metal products,332,31-33,Manufacturing,False
+333,Machinery,333,31-33,Manufacturing,False
+334,Computer and electronic products,334,31-33,Manufacturing,False
+335,"Electrical equipment, appliances, and components",335,31-33,Manufacturing,False
+3361MV,"Motor vehicles, bodies and trailers, and parts","3361, 3362, 3363",31-33,Manufacturing,False
+3364OT,Other transportation equipment,"3364, 3365, 3366, 3369",31-33,Manufacturing,False
+337,Furniture and related products,337,31-33,Manufacturing,False
+339,Miscellaneous manufacturing,339,31-33,Manufacturing,False
+311FT,Food and beverage and tobacco products,"311, 312",31-33,Manufacturing,False
+313TT,Textile mills and textile product mills,"313, 314",31-33,Manufacturing,False
+315AL,Apparel and leather and allied products,"315, 316",31-33,Manufacturing,False
+322,Paper products,322,31-33,Manufacturing,False
+323,Printing and related support activities,323,31-33,Manufacturing,False
+324,Petroleum and coal products,324,31-33,Manufacturing,False
+325,Chemical products,325,31-33,Manufacturing,False
+326,Plastics and rubber products,326,31-33,Manufacturing,False
+42,Wholesale trade,42,42,Wholesale trade,False
+44RT,Retail trade,"44, 45",44-45,Retail trade,False
+481,Air transportation,481,48-49,Transportation and warehousing,False
+482,Rail transportation,482,48-49,Transportation and warehousing,False
+483,Water transportation,483,48-49,Transportation and warehousing,False
+484,Truck transportation,484,48-49,Transportation and warehousing,False
+485,Transit and ground passenger transportation,485,48-49,Transportation and warehousing,False
+486,Pipeline transportation,486,48-49,Transportation and warehousing,False
+487OS,Other transportation and support activities,"487, 488, 492",48-49,Transportation and warehousing,False
+493,Warehousing and storage,493,48-49,Transportation and warehousing,False
+511,Publishing industries (includes software),"511, 516",51,Information,False
+512,Motion picture and sound recording industries,512,51,Information,False
+513,Broadcasting and telecommunications,"515, 517",51,Information,False
+514,Information and data processing services,"518, 519",51,Information,False
+521CI,"Federal Reserve banks, credit intermediation, and related activities","521, 522",52,Finance and insurance,True
+523,"Securities, commodity contracts, and investments",523,52,Finance and insurance,True
+524,Insurance carriers and related activities,524,52,Finance and insurance,True
+525,"Funds, trusts, and other financial vehicles",525,52,Finance and insurance,True
+531,Real estate,531,53,"Real estate, rental and leasing",True
+532RL,Rental and leasing services and lessors of intangible assets,"532, 533",53,"Real estate, rental and leasing",True
+5411,Legal services,5411,54,"Professional, scientific and technical services",False
+5415,Computer systems design and related services,5415,54,"Professional, scientific and technical services",False
+5412OP,"Miscellaneous professional, scientific, and technical services","5412-5414, 5416-5419",54,"Professional, scientific and technical services",False
+55,Management of companies and enterprises,55,55,Company management,False
+561,Administrative and support services,561,56,Administrative and waste services,False
+562,Waste management and remediation services,562,56,Administrative and waste services,False
+61,Educational services,61,61,Educational services,True
+621,Ambulatory health care services,621,62,Health care and social assistance,True
+622HO,Hospitals and nursing and residential care facilities,"622, 623",62,Health care and social assistance,True
+624,Social assistance,624,62,Health care and social assistance,True
+711AS,"Performing arts, spectator sports, museums, and related activities","711, 712",71,"Arts, entertainment and recreation",False
+713,"Amusements, gambling, and recreation industries",713,71,"Arts, entertainment and recreation",False
+721,Accommodation,721,72,Accommodation and food services,False
+722,Food services and drinking places,722,72,Accommodation and food services,False
+81,"Other services, except government",81,81,Other services,False
+GF,Federal government,NA,GOV,Government,True
+GSL,State and local government,NA,GOV,Government,True

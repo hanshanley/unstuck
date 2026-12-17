@@ -19,6 +19,7 @@ from .analysis import read_table, verify_analysis
 from .data import number, write_csv
 from .extra_charts import cancer_mortality_chart, solar_cost_chart, tfp_chart
 from .postwar_charts import energy_history_chart, gdp_history_chart, life_history_chart
+from .sector_charts import sector_contribution_chart, sector_history_chart
 from .sources import ROOT, sha256
 from .vizstyle import (
     ACCENT,
@@ -38,6 +39,13 @@ def audit_text(fig: plt.Figure) -> None:
     fig.canvas.draw()
     renderer = fig.canvas.get_renderer()
     boundary = fig.bbox
+    inactive_tick_labels = set()
+    for ax in fig.axes:
+        for axis, interval in ((ax.xaxis, ax.get_xlim()), (ax.yaxis, ax.get_ylim())):
+            low, high = sorted(interval)
+            for tick in [*axis.get_major_ticks(), *axis.get_minor_ticks()]:
+                if not low <= tick.get_loc() <= high:
+                    inactive_tick_labels.update((id(tick.label1), id(tick.label2)))
     for ax in fig.axes:
         bottom, top = sorted(ax.get_ylim())
         labels = [
@@ -48,7 +56,11 @@ def audit_text(fig: plt.Figure) -> None:
         if len(set(labels)) != len(labels):
             raise ValueError(f"Duplicate rendered y-axis labels: {labels}")
     for artist in fig.findobj(match=Text):
-        if not artist.get_visible() or not artist.get_text().strip():
+        if (
+            not artist.get_visible()
+            or not artist.get_text().strip()
+            or id(artist) in inactive_tick_labels
+        ):
             continue
         bounds = artist.get_window_extent(renderer)
         if (
@@ -348,6 +360,8 @@ def chart_specs() -> list[tuple]:
         ("real_gdp_per_capita", gdp_history_chart),
         ("life_expectancy", life_history_chart),
         ("postwar_energy", energy_history_chart),
+        ("sector_contributions", sector_contribution_chart),
+        ("sector_history", sector_history_chart),
     ]
 
 
@@ -374,7 +388,13 @@ def charts(root: Path = ROOT) -> dict:
         "processed_manifest_sha256": sha256(root / "data" / "processed" / "manifest.json"),
         "code_sha256": {
             name: sha256(ROOT / "unstuck" / name)
-            for name in ("charts.py", "extra_charts.py", "postwar_charts.py", "vizstyle.py")
+            for name in (
+                "charts.py",
+                "extra_charts.py",
+                "postwar_charts.py",
+                "sector_charts.py",
+                "vizstyle.py",
+            )
         },
         "export_dpi": EXPORT_DPI,
         "chart_names": [name for name, _ in chart_specs()],

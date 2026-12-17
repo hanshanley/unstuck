@@ -184,6 +184,39 @@ def postwar_context(processed: Path) -> dict:
                 "qualification": note,
             }
         )
+    industry_panel = read_table(processed / "industry_productivity_annual.csv")
+    historical_panel = [
+        row
+        for row in read_table(processed / "sector_historical_contributions.csv")
+        if row["component"] == "MFP" and row["sector_key"] != "ALL"
+    ]
+    coverage.extend(
+        [
+            {
+                "measure": "Integrated industry productivity",
+                "first_source_period": "1997",
+                "analysed_from": "1997",
+                "latest_source_period": "2024",
+                "source_observations": len(industry_panel),
+                "study_window_observations": len(industry_panel),
+                "frequency": "industry-year panel",
+                "qualification": "63 industries; integrated gross-output concept, not official BLS",
+            },
+            {
+                "measure": "Historical sector contributions",
+                "first_source_period": "1947-1963",
+                "analysed_from": "1947",
+                "latest_source_period": "2007-2016",
+                "source_observations": len(historical_panel),
+                "study_window_observations": sum(
+                    (int(row["period_start"]), int(row["period_end"])) != (1947, 2016)
+                    for row in historical_panel
+                ),
+                "frequency": "published sector-period averages",
+                "qualification": "2020 experimental research vintage; no link to current account",
+            },
+        ]
+    )
     energy = read_table(processed / "postwar_energy_annual.csv")
     generated = [row for row in energy if row["generation_kwh_per_person"]]
     priced = [row for row in energy if row["real_residential_price_cents_per_kwh"]]
@@ -230,6 +263,8 @@ def postwar_context(processed: Path) -> dict:
 
 
 def analyze(root: Path = ROOT) -> dict:
+    from .sector_analysis import analyze_sectors
+
     verify_processed(root)
     processed = root / "data" / "processed"
     reports = root / "reports"
@@ -434,11 +469,18 @@ def analyze(root: Path = ROOT) -> dict:
             "latest_lcoe_sample_projects": int(lcoe[solar_end]["sample_projects"]),
         },
     }
+    sector_summary, sector_files = analyze_sectors(root)
+    summary["sectors"] = sector_summary
     evidence = [
         {
             "domain": "Productivity",
             "measured": "1945-onward real GDP/person; labor productivity and private nonfarm TFP",
-            "not_yet_measured": "Sectoral breadth, distributional outcomes, causal AI contribution",
+            "not_yet_measured": "Distributional outcomes and causal technology/AI contribution",
+        },
+        {
+            "domain": "Sector production account",
+            "measured": "63 industries / 20 sectors; within-industry growth and contributions",
+            "not_yet_measured": "Causality, service quality and harmonized postwar sector data",
         },
         {
             "domain": "Energy",
@@ -458,12 +500,12 @@ def analyze(root: Path = ROOT) -> dict:
         },
         {
             "domain": "Computing and AI",
-            "measured": "Not yet integrated",
+            "measured": "Hardware, software/data and systems-design industry measures",
             "not_yet_measured": "Fixed-task cost and quality, actual use, realized productivity",
         },
         {
             "domain": "Transport and construction",
-            "measured": "Not yet integrated",
+            "measured": "Industry-account measures, not direct delivery or journey outcomes",
             "not_yet_measured": "Delivered service costs, productivity, completion times, access",
         },
     ]
@@ -482,7 +524,9 @@ def analyze(root: Path = ROOT) -> dict:
     (reports / "pilot.md").write_text(pilot_text(summary, evidence))
     manifest = {
         "processed_manifest_sha256": sha256(processed / "manifest.json"),
-        "code_sha256": sha256(ROOT / "unstuck" / "analysis.py"),
+        "code_sha256": {
+            name: sha256(ROOT / "unstuck" / name) for name in ("analysis.py", "sector_analysis.py")
+        },
         "files": [
             {"path": f"reports/{name}", "sha256": sha256(reports / name)}
             for name in [
@@ -497,7 +541,8 @@ def analyze(root: Path = ROOT) -> dict:
                 "real_gdp_per_capita_windows.csv",
                 "life_expectancy_windows.csv",
             ]
-        ],
+        ]
+        + sector_files,
     }
     (reports / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     return summary
@@ -529,6 +574,16 @@ def pilot_text(summary: dict, evidence: list[dict]) -> str:
             for row in h["cpi_monthly_gaps"]
         )
         or "No missing monthly indexes in the archived annual CPI history."
+    )
+    sector = summary["sectors"]
+    sector_recent = next(
+        row for row in sector["breadth"] if (row["period_start"], row["period_end"]) == (2019, 2024)
+    )
+    sector_prior = next(
+        row for row in sector["breadth"] if (row["period_start"], row["period_end"]) == (2011, 2019)
+    )
+    sector_sensitivity = next(
+        row for row in sector["breadth"] if (row["period_start"], row["period_end"]) == (2021, 2024)
     )
     text = f"""# Unstuck: technological progress since 1945
 
@@ -591,6 +646,34 @@ residential prices begin in {energy_history["first_price_year"]}, at
 {energy_history["latest_price_year"]}. Utility sample definitions change in
 1980, 1983, 1984 and 1996. The 1945-framed energy figure leaves the genuinely
 unobserved early spans empty instead of implying earlier measurements.
+
+## Sector-wide comparison, not selected breakthroughs alone
+
+The [sector report](../sectors/README.md) covers **{sector["industry_count"]} industries**
+in **{sector["sector_count"]} non-overlapping major groups**, retaining all industries
+in the current BEA-BLS integrated account rather than selecting only frontier
+successes. Comparable current data run from 1997 to 2024. The historical
+1947-2016 research tables are kept separately with their lower-confidence,
+experimental status prominent; no 1945 sector estimates are invented.
+
+In 2019-2024, {sector_recent["positive_measured_tfp_industries"]} of
+{sector_recent["available_industries"]} industries had positive measured TFP
+growth, and {sector["industries_with_higher_tfp_growth_than_2011_2019"]} had a
+higher measured rate than in 2011-2019. These are unweighted counts, not a
+progress score or significance test. The integrated account's mean TFP
+contribution to aggregate real value-added growth is
+{sector_recent["aggregate_mean_tfp_contribution_pp"]:.3f} pp/year in 2019-2024,
+versus {sector_prior["aggregate_mean_tfp_contribution_pp"]:.3f} in 2011-2019;
+the 2021-2024 sensitivity is {sector_sensitivity["aggregate_mean_tfp_contribution_pp"]:.3f}.
+
+Industry growth rates, nominal economic shares and contributions are different
+objects. We do not average industry indexes to fabricate a broad-sector TFP
+index. The group contributions are sums of the publisher's additive accounting
+terms. Industry labor productivity here is **gross output/hour** and integrated
+TFP differs from the official BLS measures used elsewhere. Nonmarket output,
+quality, deflators, utilization and measurement limit interpretation, especially
+for public and personal services. Negative measured TFP does not establish worse
+care, learning or technology, and the data do not identify a causal AI effect.
 
 ## Focused technology and productivity results
 
@@ -795,7 +878,7 @@ causal identification. No composite progress score is calculated.
 Before a society-wide verdict, pre-specify breadth and persistence criteria,
 acquire transport and construction counterexamples, and connect frontier gains
 to adoption and distributional outcomes. Full energy-system costs, treatment
-uptake and other disease outcomes, and industry-level productivity remain
+uptake and other disease outcomes, firm-level diffusion and sector service quality remain
 priorities. The pilot has not established those links; their absence here is
 not evidence that the underlying progress is absent.
 
@@ -827,6 +910,10 @@ See `data/README.md` for definitions and reproduction commands.
 
 ![Observed age-adjusted U.S. all-cancer mortality](../publication/substack/cancer_mortality.png)
 
+![Sector contributions from integrated TFP](../publication/substack/sector_contributions.png)
+
+![Historical sector contributions, experimental vintage](../publication/substack/sector_history.png)
+
 Primary sources: [BLS public API](https://www.bls.gov/developers/),
 [EIA electricity data](https://www.eia.gov/electricity/data.php), and
 [NHGRI sequencing costs](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data).
@@ -850,8 +937,9 @@ def verify_analysis(root: Path = ROOT) -> dict:
         != manifest["processed_manifest_sha256"]
     ):
         raise ValueError("Processed data changed; rerun the analysis")
-    if sha256(ROOT / "unstuck" / "analysis.py") != manifest["code_sha256"]:
-        raise ValueError("Analysis code changed; rerun the analysis")
+    for name, digest in manifest["code_sha256"].items():
+        if sha256(ROOT / "unstuck" / name) != digest:
+            raise ValueError(f"{name} changed; rerun the analysis")
     for item in manifest["files"]:
         if sha256(root / item["path"]) != item["sha256"]:
             raise ValueError(f"{item['path']}: analysis checksum mismatch")

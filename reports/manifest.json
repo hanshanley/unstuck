@@ -1,14 +1,17 @@
 {
-  "processed_manifest_sha256": "3d0aefc6220f1ae1a0e7a3f42d39c8253f3a8f55dc0a7086955cc44ab1183e66",
-  "code_sha256": "67c653c2c36cf19289a025547c88d514b671bc22c1262eb2e9cc6ab93be0bfbb",
+  "processed_manifest_sha256": "08b0c6a6b47ba49d3527748e6d474feae3957f6cc5bf79163ec240ee0de1e0a8",
+  "code_sha256": {
+    "analysis.py": "818d7c8cc7360b78767b0218e1b7f44bf3c64f7244a2d367242be34a038ea47b",
+    "sector_analysis.py": "ccd123ee5729f2909b80b20da3108d6abb0291c324cc3cd35a5dc31f04be6055"
+  },
   "files": [
     {
       "path": "reports/pilot.json",
-      "sha256": "5b6c84825487734cd09202f82d2e986611b737396f2279e3f1572ebbb6885b93"
+      "sha256": "f2f37a33f8f5d2dfc594316d8434fc85e965c554fcea865ea058226a33b30c67"
     },
     {
       "path": "reports/pilot.md",
-      "sha256": "ebf07f30731d7d221d2fd21c3bd374162d0ed55ddb61515a6ba964ef5445ddc4"
+      "sha256": "8ef9de66c9732e446c48aa87fd4a21dcdcf9f03903ef3f81288e628e5e3eb19d"
     },
     {
       "path": "reports/productivity_windows.csv",
@@ -28,11 +31,11 @@
     },
     {
       "path": "reports/evidence_matrix.csv",
-      "sha256": "6ca85d18c55bca0c17620ec95fbb45f0ac5bd81e4baa954687c3bc5263662ac4"
+      "sha256": "72fd13d8434bdf0442fc5c47e408e36e88be510733845273de0240448b63a8f0"
     },
     {
       "path": "reports/historical_coverage.csv",
-      "sha256": "6136377992e3244824ea73cc402471d2628b5087b9d402fdc5bc2207ca8db4fa"
+      "sha256": "65b56c340624ddce4b817761caa7f4aa81c5aa4db0cf1e23cf91d00775a53af9"
     },
     {
       "path": "reports/real_gdp_per_capita_windows.csv",
@@ -41,6 +44,26 @@
     {
       "path": "reports/life_expectancy_windows.csv",
       "sha256": "449df58d001f8c97ee523f5ed606f5ebe4cc4bdc8f11f4c361d0734992d721d4"
+    },
+    {
+      "path": "reports/industry_productivity_windows.csv",
+      "sha256": "6b731738e6e1e646cf43865ca34a418f48421818c99bfd05747083fd3b802358"
+    },
+    {
+      "path": "reports/sector_contribution_windows.csv",
+      "sha256": "27bd045a2e3db48a7e256fefadb2f033f58ebd0395615f7f8420196cbb741807"
+    },
+    {
+      "path": "reports/sector_snapshot.csv",
+      "sha256": "fc2f39890f43897d69d4c9d04ba5a0130216aaaa939947d91736f38b0c0e59a0"
+    },
+    {
+      "path": "reports/sectors.json",
+      "sha256": "c490b485ce02f2c48d05551257572b2999d5ffe5658c6f24f6726cded0249fa9"
+    },
+    {
+      "path": "sectors/README.md",
+      "sha256": "84cbdaf3e6131b3efe016ab24194c1646d769c2b75004f15c268f497ac343024"
     }
   ]
 }

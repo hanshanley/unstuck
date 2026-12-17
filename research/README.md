@@ -79,6 +79,8 @@ for units, coverage rules, and the source and processed-data manifests.
 | [Berkeley Lab solar costs](https://energyanalysis.lbl.gov/publications/us-utility-scale-solar-2026-edition) | PV installation costs and model-based LCOE | Complete queried source sheets; AC/DC samples distinct; 2024-2025 preliminary flags preserved |
 | [BEA real GDP](https://fred.stlouisfed.org/series/GDPCA) and [population](https://fred.stlouisfed.org/series/B230RC0A052NBEA) | Same-year derived real GDP per person, including 1945 | National-accounts quantities in chained 2017 USD; no additional CPI deflation; wartime-base sensitivities included |
 | [NCHS final 2024 life tables](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf) | Period life expectancy back through 1945 | Table 19's single historical compilation; national/state geography and methods changes retained; not a birth-cohort forecast |
+| [Integrated BEA-BLS industry account](https://www.bea.gov/data/special-topics/integrated-industry-level-production-account-klems) | Current sector-wide production/productivity comparisons, 1997-2024 | All 63 industries and 20 non-overlapping groups; integrated gross-output measures differ from official BLS series |
+| Historical BEA-BLS research tables from that catalogue | Postwar sector context, 1947-2016 | Experimental, explicitly lower-quality 2020 vintage; not spliced to the current account |
 
 Additional source candidates to validate before use: BLS industry productivity;
 BEA computing price indexes; IRENA observed renewable
@@ -108,6 +110,9 @@ and isolated technology demonstrations must remain separate from observations.
   stagnation, and an improved outcome is not by itself causal proof.
 - Keep a sector-level evidence matrix rather than hide conflicting results in
   an arbitrarily weighted index.
+- Separate within-industry growth, nominal economic size and additive growth
+  contributions. Never average productivity indexes into a sector aggregate,
+  double-count parent/child components, or label contributions as sector growth.
 
 Before interpreting the pilot, specify the evidence needed for three possible
 conclusions: **frontier-only progress**, **sectoral escape from stagnation**, and

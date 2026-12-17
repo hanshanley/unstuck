@@ -60,6 +60,34 @@ residential prices begin in 1960, at
 1980, 1983, 1984 and 1996. The 1945-framed energy figure leaves the genuinely
 unobserved early spans empty instead of implying earlier measurements.
 
+## Sector-wide comparison, not selected breakthroughs alone
+
+The [sector report](../sectors/README.md) covers **63 industries**
+in **20 non-overlapping major groups**, retaining all industries
+in the current BEA-BLS integrated account rather than selecting only frontier
+successes. Comparable current data run from 1997 to 2024. The historical
+1947-2016 research tables are kept separately with their lower-confidence,
+experimental status prominent; no 1945 sector estimates are invented.
+
+In 2019-2024, 37 of
+63 industries had positive measured TFP
+growth, and 36 had a
+higher measured rate than in 2011-2019. These are unweighted counts, not a
+progress score or significance test. The integrated account's mean TFP
+contribution to aggregate real value-added growth is
+0.860 pp/year in 2019-2024,
+versus 0.464 in 2011-2019;
+the 2021-2024 sensitivity is 0.604.
+
+Industry growth rates, nominal economic shares and contributions are different
+objects. We do not average industry indexes to fabricate a broad-sector TFP
+index. The group contributions are sums of the publisher's additive accounting
+terms. Industry labor productivity here is **gross output/hour** and integrated
+TFP differs from the official BLS measures used elsewhere. Nonmarket output,
+quality, deflators, utilization and measurement limit interpretation, especially
+for public and personal services. Negative measured TFP does not establish worse
+care, learning or technology, and the data do not identify a causal AI effect.
+
 ## Focused technology and productivity results
 
 **Productivity shows improvement, but the result is window-sensitive.** U.S.
@@ -242,6 +270,8 @@ CSV records each series' qualifications as well as its dates.
 | Solar plant capital cost | 2007 | 2007 | 2025 | annual project samples |
 | Cancer mortality | 1975 | 1975 | 2024 | annual |
 | All-items CPI deflator | 1945 | 1945 | 2025 | published annual |
+| Integrated industry productivity | 1997 | 1997 | 2024 | industry-year panel |
+| Historical sector contributions | 1947-1963 | 1947 | 2007-2016 | published sector-period averages |
 
 ## What this says about Thiel
 
@@ -263,16 +293,17 @@ causal identification. No composite progress score is calculated.
 
 | Domain | Measured in this pilot | Evidence still needed |
 | --- | --- | --- |
-| Productivity | 1945-onward real GDP/person; labor productivity and private nonfarm TFP | Sectoral breadth, distributional outcomes, causal AI contribution |
+| Productivity | 1945-onward real GDP/person; labor productivity and private nonfarm TFP | Distributional outcomes and causal technology/AI contribution |
+| Sector production account | 63 industries / 20 sectors; within-industry growth and contributions | Causality, service quality and harmonized postwar sector data |
 | Energy | Postwar generation/person and prices; PV capex, modeled LCOE and deployment | Full system costs, reliability, rooftop solar, income access, causal attribution |
 | Biotechnology | 1945-onward period life expectancy; sequencing costs and cancer mortality | Treatment uptake, other diseases, causal links to sequencing and new therapies |
-| Computing and AI | Not yet integrated | Fixed-task cost and quality, actual use, realized productivity |
-| Transport and construction | Not yet integrated | Delivered service costs, productivity, completion times, access |
+| Computing and AI | Hardware, software/data and systems-design industry measures | Fixed-task cost and quality, actual use, realized productivity |
+| Transport and construction | Industry-account measures, not direct delivery or journey outcomes | Delivered service costs, productivity, completion times, access |
 
 Before a society-wide verdict, pre-specify breadth and persistence criteria,
 acquire transport and construction counterexamples, and connect frontier gains
 to adoption and distributional outcomes. Full energy-system costs, treatment
-uptake and other disease outcomes, and industry-level productivity remain
+uptake and other disease outcomes, firm-level diffusion and sector service quality remain
 priorities. The pilot has not established those links; their absence here is
 not evidence that the underlying progress is absent.
 
@@ -303,6 +334,10 @@ See `data/README.md` for definitions and reproduction commands.
 ![NHGRI genome sequencing production costs](../publication/substack/sequencing.png)
 
 ![Observed age-adjusted U.S. all-cancer mortality](../publication/substack/cancer_mortality.png)
+
+![Sector contributions from integrated TFP](../publication/substack/sector_contributions.png)
+
+![Historical sector contributions, experimental vintage](../publication/substack/sector_history.png)
 
 Primary sources: [BLS public API](https://www.bls.gov/developers/),
 [EIA electricity data](https://www.eia.gov/electricity/data.php), and

@@ -231,6 +231,7 @@ def write_csv(path: Path, rows: list[dict]) -> None:
 def build(root: Path = ROOT) -> dict:
     from .extra_data import cancer_mortality, solar_costs, total_factor_productivity
     from .postwar_data import life_expectancy, postwar_energy, real_gdp_per_person
+    from .sector_data import sector_tables
 
     sources = verify_raw(root)
     raw = root / "data" / "raw"
@@ -297,18 +298,23 @@ def build(root: Path = ROOT) -> dict:
             "1945 frame: generation kWh/person from 1949; real retail prices from 1960",
         ),
     }
+    tables.update(sector_tables(raw))
     files = []
     for name, (rows, units) in tables.items():
         path = root / "data" / "processed" / f"{name}.csv"
         write_csv(path, rows)
-        period = "date" if "date" in rows[0] else "period" if "period" in rows[0] else "year"
+        period = next(
+            (key for key in ("date", "period", "year", "period_start") if key in rows[0]), None
+        )
         files.append(
             {
                 "path": path.relative_to(root).as_posix(),
                 "sha256": sha256(path),
                 "rows": len(rows),
-                "first_period": min(row[period] for row in rows),
-                "last_period": max(row[period] for row in rows),
+                "first_period": min(row[period] for row in rows) if period else None,
+                "last_period": max(row.get("period_end", row[period]) for row in rows)
+                if period
+                else None,
                 "units": units,
                 "missing_values": {
                     key: sum(row[key] is None for row in rows)
@@ -321,7 +327,13 @@ def build(root: Path = ROOT) -> dict:
         "raw_manifest_sha256": sha256(raw / "manifest.json"),
         "code_sha256": {
             name: sha256(ROOT / "unstuck" / name)
-            for name in ("sources.py", "data.py", "extra_data.py", "postwar_data.py")
+            for name in (
+                "sources.py",
+                "data.py",
+                "extra_data.py",
+                "postwar_data.py",
+                "sector_data.py",
+            )
         },
         "files": files,
     }

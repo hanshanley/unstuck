@@ -289,6 +289,55 @@ def source_requests(end_year: int) -> list[dict]:
                 "rights": "Federal government data; cite BLS.",
             }
         )
+    for identifier, filename, url, title in [
+        (
+            "bea_klems_2024",
+            "bea_klems_1997_2024.xlsx",
+            "https://www.bea.gov/sites/default/files/2026-04/BEA-BLS-industry-level-production-account-1997-2024.xlsx",
+            "Integrated BEA-BLS production account, 1997-2024, April 2026 release",
+        ),
+        (
+            "bea_klems_contributions_2024",
+            "bea_klems_contributions_1998_2024.xlsx",
+            "https://www.bea.gov/sites/default/files/2026-04/BEA-BLS-industry-level-production-account-1998-2024-CONTR.xlsx",
+            "Integrated BEA-BLS growth contributions, 1998-2024, April 2026 release",
+        ),
+        (
+            "bea_klems_history",
+            "bea_klems_historical_research_tables.xlsx",
+            "https://www.bea.gov/sites/default/files/2020-11/KLEMS-Research-Tables-BEA-BLS-Integrated-Industry-Level-Production-Account-1947-2016_0.xlsx",
+            "Historical experimental production-account research tables, 1947-2016",
+        ),
+        (
+            "bea_klems_history_inputs",
+            "bea_klems_historical_research_inputs.xlsx",
+            "https://www.bea.gov/sites/default/files/2020-11/KLEMS-Research-Tables-Underlying-Data_0.xlsx",
+            "Historical experimental research inputs and quality disclaimer, October 2020 vintage",
+        ),
+    ]:
+        sources.append(
+            {
+                "id": identifier,
+                "file": filename,
+                "url": url,
+                "title": title,
+                "publisher": "U.S. Bureau of Economic Analysis and U.S. Bureau of Labor Statistics",
+                "format": "xlsx",
+                "rights": "Federal government data; cite BEA, BLS and source authors.",
+            }
+        )
+    sources.append(
+        {
+            "id": "bea_klems_methods_2026",
+            "file": "bea_klems_methods_2026.html",
+            "url": "https://apps.bea.gov/scb/issues/2026/04-april/0426-integrated-industry-level-production.htm",
+            "publisher": "U.S. Bureau of Economic Analysis, Survey of Current Business",
+            "title": "Integrated BEA-BLS account, 1997-2024: methods and interpretation",
+            "format": "html",
+            "expected_markers": ["1997", "2024", "TFP"],
+            "rights": "Federal government article; cite BEA and its authors.",
+        }
+    )
     return sources
 
 

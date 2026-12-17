@@ -1,0 +1,6 @@
+check,checked_equations,max_absolute_residual,tolerance,units
+Integrated labor productivity equals gross output divided by hours,1764,0.0015473916237738194,Propagated 0.0005 index-point rounding intervals,index points
+Industry contributions sum to aggregate,108,4.440892098500626e-16,0.0005 x number of rounded terms,percentage points
+Capital plus labor plus integrated TFP equals value-added contribution,1728,4.440892098500626e-16,0.00200001,percentage points
+Historical sectors reconcile to research-vintage totals,21,2.220446049250313e-16,0.00060001,percentage points
+Historical growth-accounting source equation,7,0.0,0.00060001,percentage points
