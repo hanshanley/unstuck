@@ -1,0 +1,1002 @@
+year,series_id,description,generation_gwh,source_value,source_id
+1949,CLETPUS,"Electricity Net Generation From Coal, All Sectors",135451.32,135451.32,eia_generation
+1949,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",296124.289,296124.289,eia_generation
+1949,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1949,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1949,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",94772.992,94772.992,eia_generation
+1949,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",36966.709,36966.709,eia_generation
+1949,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",0.0,0,eia_generation
+1949,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1949,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",28547.232,28547.232,eia_generation
+1949,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1949,WDETPUS,"Electricity Net Generation From Wood, All Sectors",386.036,386.036,eia_generation
+1949,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1949,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1950,CLETPUS,"Electricity Net Generation From Coal, All Sectors",154519.994,154519.994,eia_generation
+1950,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",334087.601,334087.601,eia_generation
+1950,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1950,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1950,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",100884.575,100884.575,eia_generation
+1950,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",44559.159,44559.159,eia_generation
+1950,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",0.0,0,eia_generation
+1950,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1950,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",33734.288,33734.288,eia_generation
+1950,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1950,WDETPUS,"Electricity Net Generation From Wood, All Sectors",389.585,389.585,eia_generation
+1950,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1950,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1951,CLETPUS,"Electricity Net Generation From Coal, All Sectors",185203.657,185203.657,eia_generation
+1951,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",375298.355,375298.355,eia_generation
+1951,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1951,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1951,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",104376.12,104376.12,eia_generation
+1951,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",56615.678,56615.678,eia_generation
+1951,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",0.0,0,eia_generation
+1951,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1951,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",28712.116,28712.116,eia_generation
+1951,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1951,WDETPUS,"Electricity Net Generation From Wood, All Sectors",390.784,390.784,eia_generation
+1951,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1951,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1952,CLETPUS,"Electricity Net Generation From Coal, All Sectors",195436.666,195436.666,eia_generation
+1952,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",403829.413,403829.413,eia_generation
+1952,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1952,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1952,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",109708.251,109708.251,eia_generation
+1952,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",68453.088,68453.088,eia_generation
+1952,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",0.0,0,eia_generation
+1952,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1952,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",29749.761,29749.761,eia_generation
+1952,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1952,WDETPUS,"Electricity Net Generation From Wood, All Sectors",481.647,481.647,eia_generation
+1952,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1952,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1953,CLETPUS,"Electricity Net Generation From Coal, All Sectors",218846.325,218846.325,eia_generation
+1953,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",447048.563,447048.563,eia_generation
+1953,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1953,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1953,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",109617.396,109617.396,eia_generation
+1953,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",79790.975,79790.975,eia_generation
+1953,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",0.0,0,eia_generation
+1953,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1953,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",38404.449,38404.449,eia_generation
+1953,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1953,WDETPUS,"Electricity Net Generation From Wood, All Sectors",389.418,389.418,eia_generation
+1953,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1953,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1954,CLETPUS,"Electricity Net Generation From Coal, All Sectors",239145.966,239145.966,eia_generation
+1954,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",476257.618,476257.618,eia_generation
+1954,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1954,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1954,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",111639.772,111639.772,eia_generation
+1954,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",93688.271,93688.271,eia_generation
+1954,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",0.0,0,eia_generation
+1954,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1954,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",31520.175,31520.175,eia_generation
+1954,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1954,WDETPUS,"Electricity Net Generation From Wood, All Sectors",263.434,263.434,eia_generation
+1954,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1954,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1955,CLETPUS,"Electricity Net Generation From Coal, All Sectors",301362.698,301362.698,eia_generation
+1955,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",550298.862,550298.862,eia_generation
+1955,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1955,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1955,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",116235.946,116235.946,eia_generation
+1955,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",95285.441,95285.441,eia_generation
+1955,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",0.0,0,eia_generation
+1955,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1955,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",37138.308,37138.308,eia_generation
+1955,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1955,WDETPUS,"Electricity Net Generation From Wood, All Sectors",276.469,276.469,eia_generation
+1955,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1955,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1956,CLETPUS,"Electricity Net Generation From Coal, All Sectors",338503.484,338503.484,eia_generation
+1956,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",603875.763,603875.763,eia_generation
+1956,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1956,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1956,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",125236.621,125236.621,eia_generation
+1956,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",104037.208,104037.208,eia_generation
+1956,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",0.0,0,eia_generation
+1956,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1956,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",35946.772,35946.772,eia_generation
+1956,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1956,WDETPUS,"Electricity Net Generation From Wood, All Sectors",151.678,151.678,eia_generation
+1956,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1956,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1957,CLETPUS,"Electricity Net Generation From Coal, All Sectors",346386.207,346386.207,eia_generation
+1957,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",634642.367,634642.367,eia_generation
+1957,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1957,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1957,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",133357.93,133357.93,eia_generation
+1957,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",114212.525,114212.525,eia_generation
+1957,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",9.67,9.67,eia_generation
+1957,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1957,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",40499.357,40499.357,eia_generation
+1957,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1957,WDETPUS,"Electricity Net Generation From Wood, All Sectors",176.678,176.678,eia_generation
+1957,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1957,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1958,CLETPUS,"Electricity Net Generation From Coal, All Sectors",344365.781,344365.781,eia_generation
+1958,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",648450.862,648450.862,eia_generation
+1958,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1958,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1958,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",143614.545,143614.545,eia_generation
+1958,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",119759.302,119759.302,eia_generation
+1958,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",164.691,164.691,eia_generation
+1958,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1958,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",40371.54,40371.54,eia_generation
+1958,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1958,WDETPUS,"Electricity Net Generation From Wood, All Sectors",175.003,175.003,eia_generation
+1958,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1958,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1959,CLETPUS,"Electricity Net Generation From Coal, All Sectors",378424.21,378424.21,eia_generation
+1959,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",713378.831,713378.831,eia_generation
+1959,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",,Not Available,eia_generation
+1959,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1959,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",141154.533,141154.533,eia_generation
+1959,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",146619.391,146619.391,eia_generation
+1959,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",188.101,188.101,eia_generation
+1959,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1959,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",46839.719,46839.719,eia_generation
+1959,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1959,WDETPUS,"Electricity Net Generation From Wood, All Sectors",152.877,152.877,eia_generation
+1959,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1959,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1960,CLETPUS,"Electricity Net Generation From Coal, All Sectors",403067.357,403067.357,eia_generation
+1960,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",759155.788,759155.788,eia_generation
+1960,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",33.368,33.368,eia_generation
+1960,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1960,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",149440.035,149440.035,eia_generation
+1960,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",157969.787,157969.787,eia_generation
+1960,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",518.182,518.182,eia_generation
+1960,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1960,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",47986.893,47986.893,eia_generation
+1960,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1960,WDETPUS,"Electricity Net Generation From Wood, All Sectors",140.166,140.166,eia_generation
+1960,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1960,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1961,CLETPUS,"Electricity Net Generation From Coal, All Sectors",421870.669,421870.669,eia_generation
+1961,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",797124.391,797124.391,eia_generation
+1961,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",94.021,94.021,eia_generation
+1961,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1961,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",155536.444,155536.444,eia_generation
+1961,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",169285.998,169285.998,eia_generation
+1961,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",1692.149,1692.149,eia_generation
+1961,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1961,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",48519.376,48519.376,eia_generation
+1961,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1961,WDETPUS,"Electricity Net Generation From Wood, All Sectors",125.734,125.734,eia_generation
+1961,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1961,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1962,CLETPUS,"Electricity Net Generation From Coal, All Sectors",450249.238,450249.238,eia_generation
+1962,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",857943.656,857943.656,eia_generation
+1962,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",100.462,100.462,eia_generation
+1962,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1962,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",172015.646,172015.646,eia_generation
+1962,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",184301.293,184301.293,eia_generation
+1962,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",2269.685,2269.685,eia_generation
+1962,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1962,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",48879.536,48879.536,eia_generation
+1962,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1962,WDETPUS,"Electricity Net Generation From Wood, All Sectors",127.796,127.796,eia_generation
+1962,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1962,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1963,CLETPUS,"Electricity Net Generation From Coal, All Sectors",493926.719,493926.719,eia_generation
+1963,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",920028.271,920028.271,eia_generation
+1963,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",167.953,167.953,eia_generation
+1963,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1963,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",168990.14,168990.14,eia_generation
+1963,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",201602.073,201602.073,eia_generation
+1963,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",3211.836,3211.836,eia_generation
+1963,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1963,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",52001.61,52001.61,eia_generation
+1963,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1963,WDETPUS,"Electricity Net Generation From Wood, All Sectors",127.94,127.94,eia_generation
+1963,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1963,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1964,CLETPUS,"Electricity Net Generation From Coal, All Sectors",526230.019,526230.019,eia_generation
+1964,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",987218.326,987218.326,eia_generation
+1964,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",203.791,203.791,eia_generation
+1964,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1964,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",180301.506,180301.506,eia_generation
+1964,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",220038.479,220038.479,eia_generation
+1964,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",3342.743,3342.743,eia_generation
+1964,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1964,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",56953.712,56953.712,eia_generation
+1964,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1964,WDETPUS,"Electricity Net Generation From Wood, All Sectors",148.076,148.076,eia_generation
+1964,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1964,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1965,CLETPUS,"Electricity Net Generation From Coal, All Sectors",570925.951,570925.951,eia_generation
+1965,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1058385.671,1058385.671,eia_generation
+1965,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",189.214,189.214,eia_generation
+1965,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1965,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",196984.345,196984.345,eia_generation
+1965,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",221559.434,221559.434,eia_generation
+1965,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",3656.699,3656.699,eia_generation
+1965,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1965,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",64801.224,64801.224,eia_generation
+1965,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1965,WDETPUS,"Electricity Net Generation From Wood, All Sectors",268.804,268.804,eia_generation
+1965,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1965,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1966,CLETPUS,"Electricity Net Generation From Coal, All Sectors",613474.8,613474.8,eia_generation
+1966,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1147531.895,1147531.895,eia_generation
+1966,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",187.988,187.988,eia_generation
+1966,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1966,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",197937.538,197937.538,eia_generation
+1966,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",251151.562,251151.562,eia_generation
+1966,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",5519.909,5519.909,eia_generation
+1966,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1966,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",78926.172,78926.172,eia_generation
+1966,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1966,WDETPUS,"Electricity Net Generation From Wood, All Sectors",333.926,333.926,eia_generation
+1966,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1966,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1967,CLETPUS,"Electricity Net Generation From Coal, All Sectors",630483.363,630483.363,eia_generation
+1967,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1217795.688,1217795.688,eia_generation
+1967,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",316.309,316.309,eia_generation
+1967,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1967,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",224948.605,224948.605,eia_generation
+1967,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",264805.785,264805.785,eia_generation
+1967,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",7655.214,7655.214,eia_generation
+1967,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1967,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",89270.724,89270.724,eia_generation
+1967,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1967,WDETPUS,"Electricity Net Generation From Wood, All Sectors",315.688,315.688,eia_generation
+1967,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1967,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1968,CLETPUS,"Electricity Net Generation From Coal, All Sectors",684904.58,684904.58,eia_generation
+1968,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1332825.601,1332825.601,eia_generation
+1968,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",435.826,435.826,eia_generation
+1968,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1968,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",225873.158,225873.158,eia_generation
+1968,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",304432.723,304432.723,eia_generation
+1968,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",12528.419,12528.419,eia_generation
+1968,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1968,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",104275.833,104275.833,eia_generation
+1968,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1968,WDETPUS,"Electricity Net Generation From Wood, All Sectors",375.062,375.062,eia_generation
+1968,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1968,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1969,CLETPUS,"Electricity Net Generation From Coal, All Sectors",706001.24,706001.24,eia_generation
+1969,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1445458.056,1445458.056,eia_generation
+1969,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",614.71,614.71,eia_generation
+1969,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1969,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",253468.237,253468.237,eia_generation
+1969,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",333278.945,333278.945,eia_generation
+1969,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",13927.839,13927.839,eia_generation
+1969,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1969,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",137847.152,137847.152,eia_generation
+1969,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1969,WDETPUS,"Electricity Net Generation From Wood, All Sectors",319.933,319.933,eia_generation
+1969,WSETPUS,"Electricity Net Generation From Waste, All Sectors",,Not Available,eia_generation
+1969,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1970,CLETPUS,"Electricity Net Generation From Coal, All Sectors",704394.479,704394.479,eia_generation
+1970,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1535111.467,1535111.467,eia_generation
+1970,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",525.183,525.183,eia_generation
+1970,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1970,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",250957.442,250957.442,eia_generation
+1970,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",372890.063,372890.063,eia_generation
+1970,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",21804.448,21804.448,eia_generation
+1970,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1970,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",184183.402,184183.402,eia_generation
+1970,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1970,WDETPUS,"Electricity Net Generation From Wood, All Sectors",136.0,136,eia_generation
+1970,WSETPUS,"Electricity Net Generation From Waste, All Sectors",220.45,220.45,eia_generation
+1970,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1971,CLETPUS,"Electricity Net Generation From Coal, All Sectors",713102.454,713102.454,eia_generation
+1971,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1615853.616,1615853.616,eia_generation
+1971,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",547.752,547.752,eia_generation
+1971,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1971,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",269531.459,269531.459,eia_generation
+1971,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",374030.784,374030.784,eia_generation
+1971,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",38104.545,38104.545,eia_generation
+1971,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1971,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",220225.423,220225.423,eia_generation
+1971,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1971,WDETPUS,"Electricity Net Generation From Wood, All Sectors",111.33,111.33,eia_generation
+1971,WSETPUS,"Electricity Net Generation From Waste, All Sectors",199.869,199.869,eia_generation
+1971,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1972,CLETPUS,"Electricity Net Generation From Coal, All Sectors",771131.265,771131.265,eia_generation
+1972,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1752978.413,1752978.413,eia_generation
+1972,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",1452.795,1452.795,eia_generation
+1972,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1972,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",275928.828,275928.828,eia_generation
+1972,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",375747.796,375747.796,eia_generation
+1972,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",54091.135,54091.135,eia_generation
+1972,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1972,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",274295.961,274295.961,eia_generation
+1972,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1972,WDETPUS,"Electricity Net Generation From Wood, All Sectors",130.859,130.859,eia_generation
+1972,WSETPUS,"Electricity Net Generation From Waste, All Sectors",199.774,199.774,eia_generation
+1972,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1973,CLETPUS,"Electricity Net Generation From Coal, All Sectors",847651.47,847651.47,eia_generation
+1973,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1864056.632,1864056.632,eia_generation
+1973,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",1965.713,1965.713,eia_generation
+1973,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1973,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",275430.574,275430.574,eia_generation
+1973,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",340858.192,340858.192,eia_generation
+1973,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",83479.463,83479.463,eia_generation
+1973,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1973,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",314342.926,314342.926,eia_generation
+1973,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1973,WDETPUS,"Electricity Net Generation From Wood, All Sectors",130.403,130.403,eia_generation
+1973,WSETPUS,"Electricity Net Generation From Waste, All Sectors",197.89,197.89,eia_generation
+1973,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1974,CLETPUS,"Electricity Net Generation From Coal, All Sectors",828432.921,828432.921,eia_generation
+1974,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1870319.404,1870319.404,eia_generation
+1974,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",2452.636,2452.636,eia_generation
+1974,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1974,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",304211.805,304211.805,eia_generation
+1974,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",320065.088,320065.088,eia_generation
+1974,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",113975.74,113975.74,eia_generation
+1974,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1974,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",300930.537,300930.537,eia_generation
+1974,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1974,WDETPUS,"Electricity Net Generation From Wood, All Sectors",68.523,68.523,eia_generation
+1974,WSETPUS,"Electricity Net Generation From Waste, All Sectors",182.154,182.154,eia_generation
+1974,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1975,CLETPUS,"Electricity Net Generation From Coal, All Sectors",852786.222,852786.222,eia_generation
+1975,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",1920754.569,1920754.569,eia_generation
+1975,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",3246.172,3246.172,eia_generation
+1975,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1975,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",303152.673,303152.673,eia_generation
+1975,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",299778.408,299778.408,eia_generation
+1975,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",172505.075,172505.075,eia_generation
+1975,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1975,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",289094.9,289094.9,eia_generation
+1975,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1975,WDETPUS,"Electricity Net Generation From Wood, All Sectors",17.551,17.551,eia_generation
+1975,WSETPUS,"Electricity Net Generation From Waste, All Sectors",173.568,173.568,eia_generation
+1975,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1976,CLETPUS,"Electricity Net Generation From Coal, All Sectors",944390.993,944390.993,eia_generation
+1976,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2040913.681,2040913.681,eia_generation
+1976,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",3616.407,3616.407,eia_generation
+1976,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1976,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",286924.238,286924.238,eia_generation
+1976,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",294623.911,294623.911,eia_generation
+1976,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",191103.531,191103.531,eia_generation
+1976,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1976,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",319988.136,319988.136,eia_generation
+1976,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1976,WDETPUS,"Electricity Net Generation From Wood, All Sectors",84.386,84.386,eia_generation
+1976,WSETPUS,"Electricity Net Generation From Waste, All Sectors",182.078,182.078,eia_generation
+1976,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1977,CLETPUS,"Electricity Net Generation From Coal, All Sectors",985218.596,985218.596,eia_generation
+1977,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2127447.488,2127447.488,eia_generation
+1977,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",3582.335,3582.335,eia_generation
+1977,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1977,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",223598.687,223598.687,eia_generation
+1977,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",305504.859,305504.859,eia_generation
+1977,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",250883.283,250883.283,eia_generation
+1977,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1977,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",358178.822,358178.822,eia_generation
+1977,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1977,WDETPUS,"Electricity Net Generation From Wood, All Sectors",307.634,307.634,eia_generation
+1977,WSETPUS,"Electricity Net Generation From Waste, All Sectors",173.271,173.271,eia_generation
+1977,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1978,CLETPUS,"Electricity Net Generation From Coal, All Sectors",975742.083,975742.083,eia_generation
+1978,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2209376.911,2209376.911,eia_generation
+1978,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",2977.63,2977.63,eia_generation
+1978,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1978,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",283465.224,283465.224,eia_generation
+1978,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",305390.836,305390.836,eia_generation
+1978,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",276403.07,276403.07,eia_generation
+1978,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1978,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",365060.441,365060.441,eia_generation
+1978,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1978,WDETPUS,"Electricity Net Generation From Wood, All Sectors",197.193,197.193,eia_generation
+1978,WSETPUS,"Electricity Net Generation From Waste, All Sectors",140.434,140.434,eia_generation
+1978,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1979,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1075037.091,1075037.091,eia_generation
+1979,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2250665.025,2250665.025,eia_generation
+1979,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",3888.968,3888.968,eia_generation
+1979,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1979,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",283075.976,283075.976,eia_generation
+1979,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",329485.107,329485.107,eia_generation
+1979,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",255154.623,255154.623,eia_generation
+1979,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1979,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",303525.209,303525.209,eia_generation
+1979,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1979,WDETPUS,"Electricity Net Generation From Wood, All Sectors",299.859,299.859,eia_generation
+1979,WSETPUS,"Electricity Net Generation From Waste, All Sectors",198.192,198.192,eia_generation
+1979,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1980,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1161562.368,1161562.368,eia_generation
+1980,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2289600.364,2289600.364,eia_generation
+1980,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",5073.079,5073.079,eia_generation
+1980,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1980,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",279182.09,279182.09,eia_generation
+1980,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",346239.9,346239.9,eia_generation
+1980,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",251115.575,251115.575,eia_generation
+1980,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1980,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",245994.189,245994.189,eia_generation
+1980,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1980,WDETPUS,"Electricity Net Generation From Wood, All Sectors",275.366,275.366,eia_generation
+1980,WSETPUS,"Electricity Net Generation From Waste, All Sectors",157.797,157.797,eia_generation
+1980,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1981,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1203203.232,1203203.232,eia_generation
+1981,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2297973.338,2297973.338,eia_generation
+1981,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",5686.163,5686.163,eia_generation
+1981,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1981,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",263844.664,263844.664,eia_generation
+1981,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",345777.173,345777.173,eia_generation
+1981,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",272673.503,272673.503,eia_generation
+1981,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1981,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",206420.775,206420.775,eia_generation
+1981,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1981,WDETPUS,"Electricity Net Generation From Wood, All Sectors",245.201,245.201,eia_generation
+1981,WSETPUS,"Electricity Net Generation From Waste, All Sectors",122.628,122.628,eia_generation
+1981,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1982,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1192004.204,1192004.204,eia_generation
+1982,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2244372.487,2244372.487,eia_generation
+1982,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",4842.865,4842.865,eia_generation
+1982,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1982,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",312374.013,312374.013,eia_generation
+1982,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",305259.749,305259.749,eia_generation
+1982,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",282773.248,282773.248,eia_generation
+1982,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1982,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",146797.49,146797.49,eia_generation
+1982,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1982,WDETPUS,"Electricity Net Generation From Wood, All Sectors",195.94,195.94,eia_generation
+1982,WSETPUS,"Electricity Net Generation From Waste, All Sectors",124.979,124.979,eia_generation
+1982,WYETPUS,"Electricity Net Generation From Wind, All Sectors",,Not Available,eia_generation
+1983,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1259424.279,1259424.279,eia_generation
+1983,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2313445.686,2313445.686,eia_generation
+1983,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",6075.101,6075.101,eia_generation
+1983,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1983,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",335290.855,335290.855,eia_generation
+1983,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",274098.458,274098.458,eia_generation
+1983,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",293677.119,293677.119,eia_generation
+1983,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1983,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",144498.593,144498.593,eia_generation
+1983,SOETPUS,"Electricity Net Generation From Solar, All Sectors",,Not Available,eia_generation
+1983,WDETPUS,"Electricity Net Generation From Wood, All Sectors",215.867,215.867,eia_generation
+1983,WSETPUS,"Electricity Net Generation From Waste, All Sectors",162.745,162.745,eia_generation
+1983,WYETPUS,"Electricity Net Generation From Wind, All Sectors",2.668,2.668,eia_generation
+1984,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1341680.752,1341680.752,eia_generation
+1984,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2419465.367,2419465.367,eia_generation
+1984,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",7740.504,7740.504,eia_generation
+1984,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1984,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",324311.365,324311.365,eia_generation
+1984,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",297393.596,297393.596,eia_generation
+1984,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",327633.549,327633.549,eia_generation
+1984,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1984,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",119807.913,119807.913,eia_generation
+1984,SOETPUS,"Electricity Net Generation From Solar, All Sectors",5.248,5.248,eia_generation
+1984,WDETPUS,"Electricity Net Generation From Wood, All Sectors",461.411,461.411,eia_generation
+1984,WSETPUS,"Electricity Net Generation From Waste, All Sectors",424.54,424.54,eia_generation
+1984,WYETPUS,"Electricity Net Generation From Wind, All Sectors",6.49,6.49,eia_generation
+1985,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1402128.125,1402128.125,eia_generation
+1985,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2473002.12,2473002.12,eia_generation
+1985,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",9325.23,9325.23,eia_generation
+1985,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1985,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",284310.538,284310.538,eia_generation
+1985,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",291945.965,291945.965,eia_generation
+1985,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",383690.727,383690.727,eia_generation
+1985,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1985,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",100202.273,100202.273,eia_generation
+1985,SOETPUS,"Electricity Net Generation From Solar, All Sectors",10.63,10.63,eia_generation
+1985,WDETPUS,"Electricity Net Generation From Wood, All Sectors",743.294,743.294,eia_generation
+1985,WSETPUS,"Electricity Net Generation From Waste, All Sectors",639.578,639.578,eia_generation
+1985,WYETPUS,"Electricity Net Generation From Wind, All Sectors",5.762,5.762,eia_generation
+1986,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1385831.452,1385831.452,eia_generation
+1986,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2490470.952,2490470.952,eia_generation
+1986,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",10307.954,10307.954,eia_generation
+1986,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1986,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",294005.219,294005.219,eia_generation
+1986,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",248508.433,248508.433,eia_generation
+1986,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",414038.063,414038.063,eia_generation
+1986,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1986,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",136584.867,136584.867,eia_generation
+1986,SOETPUS,"Electricity Net Generation From Solar, All Sectors",14.032,14.032,eia_generation
+1986,WDETPUS,"Electricity Net Generation From Wood, All Sectors",491.509,491.509,eia_generation
+1986,WSETPUS,"Electricity Net Generation From Waste, All Sectors",685.234,685.234,eia_generation
+1986,WYETPUS,"Electricity Net Generation From Wind, All Sectors",4.189,4.189,eia_generation
+1987,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1463781.289,1463781.289,eia_generation
+1987,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2575287.667,2575287.667,eia_generation
+1987,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",10775.461,10775.461,eia_generation
+1987,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1987,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",252856.093,252856.093,eia_generation
+1987,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",272620.803,272620.803,eia_generation
+1987,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",455270.382,455270.382,eia_generation
+1987,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1987,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",118492.571,118492.571,eia_generation
+1987,SOETPUS,"Electricity Net Generation From Solar, All Sectors",10.497,10.497,eia_generation
+1987,WDETPUS,"Electricity Net Generation From Wood, All Sectors",783.088,783.088,eia_generation
+1987,WSETPUS,"Electricity Net Generation From Waste, All Sectors",693.941,693.941,eia_generation
+1987,WYETPUS,"Electricity Net Generation From Wind, All Sectors",3.541,3.541,eia_generation
+1988,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1540652.774,1540652.774,eia_generation
+1988,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2707411.178,2707411.178,eia_generation
+1988,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",10300.079,10300.079,eia_generation
+1988,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1988,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",226100.803,226100.803,eia_generation
+1988,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",252800.704,252800.704,eia_generation
+1988,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",526973.047,526973.047,eia_generation
+1988,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",,Not Available,eia_generation
+1988,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",148899.561,148899.561,eia_generation
+1988,SOETPUS,"Electricity Net Generation From Solar, All Sectors",9.094,9.094,eia_generation
+1988,WDETPUS,"Electricity Net Generation From Wood, All Sectors",935.986,935.986,eia_generation
+1988,WSETPUS,"Electricity Net Generation From Waste, All Sectors",738.258,738.258,eia_generation
+1988,WYETPUS,"Electricity Net Generation From Wind, All Sectors",0.871,0.871,eia_generation
+1989,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1583779.139,1583779.139,eia_generation
+1989,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",2967146.087,2967146.087,eia_generation
+1989,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14593.443,14593.443,eia_generation
+1989,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",,Not Available,eia_generation
+1989,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",271976.936,271976.936,eia_generation
+1989,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",352628.866,352628.866,eia_generation
+1989,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",529354.717,529354.717,eia_generation
+1989,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",7862.418,7862.418,eia_generation
+1989,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",164358.52,164358.52,eia_generation
+1989,SOETPUS,"Electricity Net Generation From Solar, All Sectors",250.601,250.601,eia_generation
+1989,WDETPUS,"Electricity Net Generation From Wood, All Sectors",27236.668,27236.668,eia_generation
+1989,WSETPUS,"Electricity Net Generation From Waste, All Sectors",9162.887,9162.887,eia_generation
+1989,WYETPUS,"Electricity Net Generation From Wind, All Sectors",2112.043,2112.043,eia_generation
+1990,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1594011.479,1594011.479,eia_generation
+1990,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3037827.337,3037827.337,eia_generation
+1990,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15434.271,15434.271,eia_generation
+1990,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-3507.741,-3507.741,eia_generation
+1990,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",292865.846,292865.846,eia_generation
+1990,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",372765.154,372765.154,eia_generation
+1990,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",576861.678,576861.678,eia_generation
+1990,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",10382.83,10382.83,eia_generation
+1990,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",126460.202,126460.202,eia_generation
+1990,SOETPUS,"Electricity Net Generation From Solar, All Sectors",367.087,367.087,eia_generation
+1990,WDETPUS,"Electricity Net Generation From Wood, All Sectors",32521.889,32521.889,eia_generation
+1990,WSETPUS,"Electricity Net Generation From Waste, All Sectors",13260.379,13260.379,eia_generation
+1990,WYETPUS,"Electricity Net Generation From Wind, All Sectors",2788.6,2788.6,eia_generation
+1991,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1590622.748,1590622.748,eia_generation
+1991,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3073798.885,3073798.885,eia_generation
+1991,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15966.444,15966.444,eia_generation
+1991,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-4541.435,-4541.435,eia_generation
+1991,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",288994.189,288994.189,eia_generation
+1991,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",381553.017,381553.017,eia_generation
+1991,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",612565.087,612565.087,eia_generation
+1991,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",11335.593,11335.593,eia_generation
+1991,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",119751.573,119751.573,eia_generation
+1991,SOETPUS,"Electricity Net Generation From Solar, All Sectors",471.765,471.765,eia_generation
+1991,WDETPUS,"Electricity Net Generation From Wood, All Sectors",33725.358,33725.358,eia_generation
+1991,WSETPUS,"Electricity Net Generation From Waste, All Sectors",15664.746,15664.746,eia_generation
+1991,WYETPUS,"Electricity Net Generation From Wind, All Sectors",2950.951,2950.951,eia_generation
+1992,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1621206.039,1621206.039,eia_generation
+1992,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3083882.204,3083882.204,eia_generation
+1992,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",16137.962,16137.962,eia_generation
+1992,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-4176.582,-4176.582,eia_generation
+1992,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",253088.003,253088.003,eia_generation
+1992,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",404074.372,404074.372,eia_generation
+1992,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",618776.263,618776.263,eia_generation
+1992,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",13270.237,13270.237,eia_generation
+1992,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",100154.163,100154.163,eia_generation
+1992,SOETPUS,"Electricity Net Generation From Solar, All Sectors",399.64,399.64,eia_generation
+1992,WDETPUS,"Electricity Net Generation From Wood, All Sectors",36528.662,36528.662,eia_generation
+1992,WSETPUS,"Electricity Net Generation From Waste, All Sectors",17816.035,17816.035,eia_generation
+1992,WYETPUS,"Electricity Net Generation From Wind, All Sectors",2887.523,2887.523,eia_generation
+1993,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1690070.232,1690070.232,eia_generation
+1993,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3197191.096,3197191.096,eia_generation
+1993,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",16788.565,16788.565,eia_generation
+1993,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-4035.572,-4035.572,eia_generation
+1993,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",280494.008,280494.008,eia_generation
+1993,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",414926.798,414926.798,eia_generation
+1993,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",610291.214,610291.214,eia_generation
+1993,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",12955.798,12955.798,eia_generation
+1993,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",112788.18,112788.18,eia_generation
+1993,SOETPUS,"Electricity Net Generation From Solar, All Sectors",462.452,462.452,eia_generation
+1993,WDETPUS,"Electricity Net Generation From Wood, All Sectors",37623.407,37623.407,eia_generation
+1993,WSETPUS,"Electricity Net Generation From Waste, All Sectors",18333.031,18333.031,eia_generation
+1993,WYETPUS,"Electricity Net Generation From Wind, All Sectors",3005.827,3005.827,eia_generation
+1994,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1690693.864,1690693.864,eia_generation
+1994,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3247522.388,3247522.388,eia_generation
+1994,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15535.453,15535.453,eia_generation
+1994,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-3377.825,-3377.825,eia_generation
+1994,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",260125.733,260125.733,eia_generation
+1994,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",460218.682,460218.682,eia_generation
+1994,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",640439.832,640439.832,eia_generation
+1994,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",13319.051,13319.051,eia_generation
+1994,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",105900.983,105900.983,eia_generation
+1994,SOETPUS,"Electricity Net Generation From Solar, All Sectors",486.622,486.622,eia_generation
+1994,WDETPUS,"Electricity Net Generation From Wood, All Sectors",37937.364,37937.364,eia_generation
+1994,WSETPUS,"Electricity Net Generation From Waste, All Sectors",19128.595,19128.595,eia_generation
+1994,WYETPUS,"Electricity Net Generation From Wind, All Sectors",3447.109,3447.109,eia_generation
+1995,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1709426.468,1709426.468,eia_generation
+1995,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3353487.362,3353487.362,eia_generation
+1995,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",13378.258,13378.258,eia_generation
+1995,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-2725.131,-2725.131,eia_generation
+1995,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",310832.748,310832.748,eia_generation
+1995,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",496057.945,496057.945,eia_generation
+1995,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",673402.123,673402.123,eia_generation
+1995,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",13869.951,13869.951,eia_generation
+1995,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",74554.065,74554.065,eia_generation
+1995,SOETPUS,"Electricity Net Generation From Solar, All Sectors",496.821,496.821,eia_generation
+1995,WDETPUS,"Electricity Net Generation From Wood, All Sectors",36521.082,36521.082,eia_generation
+1995,WSETPUS,"Electricity Net Generation From Waste, All Sectors",20404.971,20404.971,eia_generation
+1995,WYETPUS,"Electricity Net Generation From Wind, All Sectors",3164.253,3164.253,eia_generation
+1996,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1795195.593,1795195.593,eia_generation
+1996,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3444187.621,3444187.621,eia_generation
+1996,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14328.684,14328.684,eia_generation
+1996,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-3088.078,-3088.078,eia_generation
+1996,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",347162.063,347162.063,eia_generation
+1996,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",455055.576,455055.576,eia_generation
+1996,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",674728.546,674728.546,eia_generation
+1996,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",14355.813,14355.813,eia_generation
+1996,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",81411.225,81411.225,eia_generation
+1996,SOETPUS,"Electricity Net Generation From Solar, All Sectors",521.205,521.205,eia_generation
+1996,WDETPUS,"Electricity Net Generation From Wood, All Sectors",36800.31,36800.31,eia_generation
+1996,WSETPUS,"Electricity Net Generation From Waste, All Sectors",20911.336,20911.336,eia_generation
+1996,WYETPUS,"Electricity Net Generation From Wind, All Sectors",3234.069,3234.069,eia_generation
+1997,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1845015.736,1845015.736,eia_generation
+1997,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3492172.283,3492172.283,eia_generation
+1997,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14726.102,14726.102,eia_generation
+1997,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-4039.905,-4039.905,eia_generation
+1997,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",356453.295,356453.295,eia_generation
+1997,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",479398.67,479398.67,eia_generation
+1997,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",628644.171,628644.171,eia_generation
+1997,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",13350.634,13350.634,eia_generation
+1997,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",92554.873,92554.873,eia_generation
+1997,SOETPUS,"Electricity Net Generation From Solar, All Sectors",511.168,511.168,eia_generation
+1997,WDETPUS,"Electricity Net Generation From Wood, All Sectors",36948.441,36948.441,eia_generation
+1997,WSETPUS,"Electricity Net Generation From Waste, All Sectors",21709.073,21709.073,eia_generation
+1997,WYETPUS,"Electricity Net Generation From Wind, All Sectors",3288.035,3288.035,eia_generation
+1998,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1873515.69,1873515.69,eia_generation
+1998,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3620295.498,3620295.498,eia_generation
+1998,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14773.918,14773.918,eia_generation
+1998,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-4467.28,-4467.28,eia_generation
+1998,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",323335.661,323335.661,eia_generation
+1998,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",531257.104,531257.104,eia_generation
+1998,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",673702.104,673702.104,eia_generation
+1998,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",13492.23,13492.23,eia_generation
+1998,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",128800.173,128800.173,eia_generation
+1998,SOETPUS,"Electricity Net Generation From Solar, All Sectors",502.473,502.473,eia_generation
+1998,WDETPUS,"Electricity Net Generation From Wood, All Sectors",36338.384,36338.384,eia_generation
+1998,WSETPUS,"Electricity Net Generation From Waste, All Sectors",22447.935,22447.935,eia_generation
+1998,WYETPUS,"Electricity Net Generation From Wind, All Sectors",3025.696,3025.696,eia_generation
+1999,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1881087.224,1881087.224,eia_generation
+1999,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3694809.81,3694809.81,eia_generation
+1999,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14827.013,14827.013,eia_generation
+1999,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-6096.899,-6096.899,eia_generation
+1999,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",319536.029,319536.029,eia_generation
+1999,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",556396.127,556396.127,eia_generation
+1999,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",728254.124,728254.124,eia_generation
+1999,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",14125.592,14125.592,eia_generation
+1999,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",118060.838,118060.838,eia_generation
+1999,SOETPUS,"Electricity Net Generation From Solar, All Sectors",495.082,495.082,eia_generation
+1999,WDETPUS,"Electricity Net Generation From Wood, All Sectors",37040.734,37040.734,eia_generation
+1999,WSETPUS,"Electricity Net Generation From Waste, All Sectors",22572.175,22572.175,eia_generation
+1999,WYETPUS,"Electricity Net Generation From Wind, All Sectors",4487.998,4487.998,eia_generation
+2000,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1966264.596,1966264.596,eia_generation
+2000,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3802105.043,3802105.043,eia_generation
+2000,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14093.158,14093.158,eia_generation
+2000,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-5538.86,-5538.86,eia_generation
+2000,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",275572.597,275572.597,eia_generation
+2000,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",601038.159,601038.159,eia_generation
+2000,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",753892.94,753892.94,eia_generation
+2000,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",13954.758,13954.758,eia_generation
+2000,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",111220.965,111220.965,eia_generation
+2000,SOETPUS,"Electricity Net Generation From Solar, All Sectors",493.375,493.375,eia_generation
+2000,WDETPUS,"Electricity Net Generation From Wood, All Sectors",37594.866,37594.866,eia_generation
+2000,WSETPUS,"Electricity Net Generation From Waste, All Sectors",23131.314,23131.314,eia_generation
+2000,WYETPUS,"Electricity Net Generation From Wind, All Sectors",5593.261,5593.261,eia_generation
+2001,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1903955.942,1903955.942,eia_generation
+2001,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3736643.649,3736643.649,eia_generation
+2001,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",13740.501,13740.501,eia_generation
+2001,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-8823.445,-8823.445,eia_generation
+2001,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",216961.045,216961.045,eia_generation
+2001,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",639129.119,639129.119,eia_generation
+2001,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",768826.308,768826.308,eia_generation
+2001,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",9039.473,9039.473,eia_generation
+2001,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",124880.221,124880.221,eia_generation
+2001,SOETPUS,"Electricity Net Generation From Solar, All Sectors",542.755,542.755,eia_generation
+2001,WDETPUS,"Electricity Net Generation From Wood, All Sectors",35199.905,35199.905,eia_generation
+2001,WSETPUS,"Electricity Net Generation From Waste, All Sectors",14548.152,14548.152,eia_generation
+2001,WYETPUS,"Electricity Net Generation From Wind, All Sectors",6737.331,6737.331,eia_generation
+2002,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1933130.354,1933130.354,eia_generation
+2002,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3858452.246,3858452.246,eia_generation
+2002,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14491.31,14491.31,eia_generation
+2002,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-8742.928,-8742.928,eia_generation
+2002,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",264328.831,264328.831,eia_generation
+2002,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",691005.744,691005.744,eia_generation
+2002,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",780064.087,780064.087,eia_generation
+2002,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",11462.684,11462.684,eia_generation
+2002,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",94567.395,94567.395,eia_generation
+2002,SOETPUS,"Electricity Net Generation From Solar, All Sectors",554.831,554.831,eia_generation
+2002,WDETPUS,"Electricity Net Generation From Wood, All Sectors",38665.037,38665.037,eia_generation
+2002,WSETPUS,"Electricity Net Generation From Waste, All Sectors",15043.712,15043.712,eia_generation
+2002,WYETPUS,"Electricity Net Generation From Wind, All Sectors",10354.28,10354.28,eia_generation
+2003,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1973736.752,1973736.752,eia_generation
+2003,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3883185.204,3883185.204,eia_generation
+2003,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14424.231,14424.231,eia_generation
+2003,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-8535.065,-8535.065,eia_generation
+2003,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",275806.323,275806.323,eia_generation
+2003,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",649907.539,649907.539,eia_generation
+2003,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",763732.695,763732.695,eia_generation
+2003,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",15600.022,15600.022,eia_generation
+2003,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",119405.643,119405.643,eia_generation
+2003,SOETPUS,"Electricity Net Generation From Solar, All Sectors",534.001,534.001,eia_generation
+2003,WDETPUS,"Electricity Net Generation From Wood, All Sectors",37529.096,37529.096,eia_generation
+2003,WSETPUS,"Electricity Net Generation From Waste, All Sectors",15811.992,15811.992,eia_generation
+2003,WYETPUS,"Electricity Net Generation From Wind, All Sectors",11187.466,11187.466,eia_generation
+2004,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1978300.549,1978300.549,eia_generation
+2004,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3970555.264,3970555.264,eia_generation
+2004,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14810.975,14810.975,eia_generation
+2004,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-8488.21,-8488.21,eia_generation
+2004,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",268417.308,268417.308,eia_generation
+2004,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",710100.017,710100.017,eia_generation
+2004,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",788528.387,788528.387,eia_generation
+2004,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",15252.431,15252.431,eia_generation
+2004,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",121145.057,121145.057,eia_generation
+2004,SOETPUS,"Electricity Net Generation From Solar, All Sectors",575.155,575.155,eia_generation
+2004,WDETPUS,"Electricity Net Generation From Wood, All Sectors",38116.883,38116.883,eia_generation
+2004,WSETPUS,"Electricity Net Generation From Waste, All Sectors",15420.57,15420.57,eia_generation
+2004,WYETPUS,"Electricity Net Generation From Wind, All Sectors",14143.741,14143.741,eia_generation
+2005,CLETPUS,"Electricity Net Generation From Coal, All Sectors",2012873.046,2012873.046,eia_generation
+2005,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4055422.75,4055422.75,eia_generation
+2005,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14691.745,14691.745,eia_generation
+2005,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-6557.788,-6557.788,eia_generation
+2005,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",270321.255,270321.255,eia_generation
+2005,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",760960.254,760960.254,eia_generation
+2005,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",781986.365,781986.365,eia_generation
+2005,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",13464.144,13464.144,eia_generation
+2005,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",122225.017,122225.017,eia_generation
+2005,SOETPUS,"Electricity Net Generation From Solar, All Sectors",550.294,550.294,eia_generation
+2005,WDETPUS,"Electricity Net Generation From Wood, All Sectors",38856.417,38856.417,eia_generation
+2005,WSETPUS,"Electricity Net Generation From Waste, All Sectors",15420.393,15420.393,eia_generation
+2005,WYETPUS,"Electricity Net Generation From Wind, All Sectors",17810.549,17810.549,eia_generation
+2006,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1990511.135,1990511.135,eia_generation
+2006,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4064702.228,4064702.228,eia_generation
+2006,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14568.029,14568.029,eia_generation
+2006,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-6557.842,-6557.842,eia_generation
+2006,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",289246.416,289246.416,eia_generation
+2006,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",816440.77,816440.77,eia_generation
+2006,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",787218.636,787218.636,eia_generation
+2006,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",14176.808,14176.808,eia_generation
+2006,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",64166.414,64166.414,eia_generation
+2006,SOETPUS,"Electricity Net Generation From Solar, All Sectors",507.706,507.706,eia_generation
+2006,WDETPUS,"Electricity Net Generation From Wood, All Sectors",38762.096,38762.096,eia_generation
+2006,WSETPUS,"Electricity Net Generation From Waste, All Sectors",16098.525,16098.525,eia_generation
+2006,WYETPUS,"Electricity Net Generation From Wind, All Sectors",26589.137,26589.137,eia_generation
+2007,CLETPUS,"Electricity Net Generation From Coal, All Sectors",2016455.584,2016455.584,eia_generation
+2007,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4156744.724,4156744.724,eia_generation
+2007,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14637.213,14637.213,eia_generation
+2007,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-6896.352,-6896.352,eia_generation
+2007,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",247509.974,247509.974,eia_generation
+2007,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",896589.791,896589.791,eia_generation
+2007,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",806424.753,806424.753,eia_generation
+2007,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",13453.354,13453.354,eia_generation
+2007,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",65738.978,65738.978,eia_generation
+2007,SOETPUS,"Electricity Net Generation From Solar, All Sectors",611.793,611.793,eia_generation
+2007,WDETPUS,"Electricity Net Generation From Wood, All Sectors",39014.024,39014.024,eia_generation
+2007,WSETPUS,"Electricity Net Generation From Waste, All Sectors",16524.554,16524.554,eia_generation
+2007,WYETPUS,"Electricity Net Generation From Wind, All Sectors",34449.927,34449.927,eia_generation
+2008,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1985801.247,1985801.247,eia_generation
+2008,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4119387.76,4119387.76,eia_generation
+2008,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",14839.977,14839.977,eia_generation
+2008,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-6288.062,-6288.062,eia_generation
+2008,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",254831.385,254831.385,eia_generation
+2008,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",882980.599,882980.599,eia_generation
+2008,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",806208.435,806208.435,eia_generation
+2008,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",11706.876,11706.876,eia_generation
+2008,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",46242.612,46242.612,eia_generation
+2008,SOETPUS,"Electricity Net Generation From Solar, All Sectors",864.315,864.315,eia_generation
+2008,WDETPUS,"Electricity Net Generation From Wood, All Sectors",37299.853,37299.853,eia_generation
+2008,WSETPUS,"Electricity Net Generation From Waste, All Sectors",17733.759,17733.759,eia_generation
+2008,WYETPUS,"Electricity Net Generation From Wind, All Sectors",55363.1,55363.1,eia_generation
+2009,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1755904.253,1755904.253,eia_generation
+2009,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",3950330.927,3950330.927,eia_generation
+2009,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15008.658,15008.658,eia_generation
+2009,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-4627.345,-4627.345,eia_generation
+2009,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",273445.094,273445.094,eia_generation
+2009,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",920978.681,920978.681,eia_generation
+2009,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",798854.585,798854.585,eia_generation
+2009,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",10632.107,10632.107,eia_generation
+2009,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",38936.515,38936.515,eia_generation
+2009,SOETPUS,"Electricity Net Generation From Solar, All Sectors",891.179,891.179,eia_generation
+2009,WDETPUS,"Electricity Net Generation From Wood, All Sectors",36050.138,36050.138,eia_generation
+2009,WSETPUS,"Electricity Net Generation From Waste, All Sectors",18442.596,18442.596,eia_generation
+2009,WYETPUS,"Electricity Net Generation From Wind, All Sectors",73886.132,73886.132,eia_generation
+2010,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1847290.279,1847290.279,eia_generation
+2010,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4125059.9,4125059.9,eia_generation
+2010,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15219.213,15219.213,eia_generation
+2010,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-5501.132,-5501.132,eia_generation
+2010,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",260203.069,260203.069,eia_generation
+2010,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",987697.234,987697.234,eia_generation
+2010,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",806968.301,806968.301,eia_generation
+2010,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",11312.787,11312.787,eia_generation
+2010,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",37061.013,37061.013,eia_generation
+2010,SOETPUS,"Electricity Net Generation From Solar, All Sectors",1212.182,1212.182,eia_generation
+2010,WDETPUS,"Electricity Net Generation From Wood, All Sectors",37172.16,37172.16,eia_generation
+2010,WSETPUS,"Electricity Net Generation From Waste, All Sectors",18917.207,18917.207,eia_generation
+2010,WYETPUS,"Electricity Net Generation From Wind, All Sectors",94652.246,94652.246,eia_generation
+2011,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1733430.005,1733430.005,eia_generation
+2011,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4100140.927,4100140.927,eia_generation
+2011,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15316.068,15316.068,eia_generation
+2011,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-6420.516,-6420.516,eia_generation
+2011,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",319354.904,319354.904,eia_generation
+2011,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1013688.929,1013688.929,eia_generation
+2011,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",790204.367,790204.367,eia_generation
+2011,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",11566.2,11566.2,eia_generation
+2011,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",30182.245,30182.245,eia_generation
+2011,SOETPUS,"Electricity Net Generation From Solar, All Sectors",1817.696,1817.696,eia_generation
+2011,WDETPUS,"Electricity Net Generation From Wood, All Sectors",37449.067,37449.067,eia_generation
+2011,WSETPUS,"Electricity Net Generation From Waste, All Sectors",19221.763,19221.763,eia_generation
+2011,WYETPUS,"Electricity Net Generation From Wind, All Sectors",120176.599,120176.599,eia_generation
+2012,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1514042.945,1514042.945,eia_generation
+2012,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4047765.267,4047765.267,eia_generation
+2012,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15562.426,15562.426,eia_generation
+2012,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-4950.496,-4950.496,eia_generation
+2012,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",276240.219,276240.219,eia_generation
+2012,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1225894.175,1225894.175,eia_generation
+2012,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",769331.249,769331.249,eia_generation
+2012,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",11897.585,11897.585,eia_generation
+2012,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",23189.541,23189.541,eia_generation
+2012,SOETPUS,"Electricity Net Generation From Solar, All Sectors",4326.675,4326.675,eia_generation
+2012,WDETPUS,"Electricity Net Generation From Wood, All Sectors",37799.129,37799.129,eia_generation
+2012,WSETPUS,"Electricity Net Generation From Waste, All Sectors",19823.037,19823.037,eia_generation
+2012,WYETPUS,"Electricity Net Generation From Wind, All Sectors",140821.715,140821.715,eia_generation
+2013,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1581114.716,1581114.716,eia_generation
+2013,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4065964.068,4065964.068,eia_generation
+2013,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15774.674,15774.674,eia_generation
+2013,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-4681.033,-4681.033,eia_generation
+2013,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",268565.383,268565.383,eia_generation
+2013,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1124835.56,1124835.56,eia_generation
+2013,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",789016.473,789016.473,eia_generation
+2013,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",12852.937,12852.937,eia_generation
+2013,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",27164.444,27164.444,eia_generation
+2013,SOETPUS,"Electricity Net Generation From Solar, All Sectors",9035.62,9035.62,eia_generation
+2013,WDETPUS,"Electricity Net Generation From Wood, All Sectors",40027.537,40027.537,eia_generation
+2013,WSETPUS,"Electricity Net Generation From Waste, All Sectors",20830.49,20830.49,eia_generation
+2013,WYETPUS,"Electricity Net Generation From Wind, All Sectors",167839.745,167839.745,eia_generation
+2014,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1581710.35,1581710.35,eia_generation
+2014,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4093564.143,4093564.143,eia_generation
+2014,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15876.941,15876.941,eia_generation
+2014,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-6173.548,-6173.548,eia_generation
+2014,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",259366.622,259366.622,eia_generation
+2014,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1126635.116,1126635.116,eia_generation
+2014,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",797165.982,797165.982,eia_generation
+2014,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",12021.786,12021.786,eia_generation
+2014,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",30231.862,30231.862,eia_generation
+2014,SOETPUS,"Electricity Net Generation From Solar, All Sectors",17691.031,17691.031,eia_generation
+2014,WDETPUS,"Electricity Net Generation From Wood, All Sectors",42339.725,42339.725,eia_generation
+2014,WSETPUS,"Electricity Net Generation From Waste, All Sectors",21649.719,21649.719,eia_generation
+2014,WYETPUS,"Electricity Net Generation From Wind, All Sectors",181655.282,181655.282,eia_generation
+2015,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1352398.197,1352398.197,eia_generation
+2015,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4078713.773,4078713.773,eia_generation
+2015,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15917.575,15917.575,eia_generation
+2015,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-5091.488,-5091.488,eia_generation
+2015,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",249080.085,249080.085,eia_generation
+2015,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1334668.003,1334668.003,eia_generation
+2015,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",797177.877,797177.877,eia_generation
+2015,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",13116.698,13116.698,eia_generation
+2015,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",28248.749,28248.749,eia_generation
+2015,SOETPUS,"Electricity Net Generation From Solar, All Sectors",24892.904,24892.904,eia_generation
+2015,WDETPUS,"Electricity Net Generation From Wood, All Sectors",41928.506,41928.506,eia_generation
+2015,WSETPUS,"Electricity Net Generation From Waste, All Sectors",21703.372,21703.372,eia_generation
+2015,WYETPUS,"Electricity Net Generation From Wind, All Sectors",190718.548,190718.548,eia_generation
+2016,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1239148.654,1239148.654,eia_generation
+2016,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4077573.801,4077573.801,eia_generation
+2016,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15825.807,15825.807,eia_generation
+2016,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-6686.127,-6686.127,eia_generation
+2016,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",267812.153,267812.153,eia_generation
+2016,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1379270.922,1379270.922,eia_generation
+2016,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",805693.948,805693.948,eia_generation
+2016,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",12807.432,12807.432,eia_generation
+2016,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",24204.806,24204.806,eia_generation
+2016,SOETPUS,"Electricity Net Generation From Solar, All Sectors",36054.121,36054.121,eia_generation
+2016,WDETPUS,"Electricity Net Generation From Wood, All Sectors",40947.227,40947.227,eia_generation
+2016,WSETPUS,"Electricity Net Generation From Waste, All Sectors",21813.231,21813.231,eia_generation
+2016,WYETPUS,"Electricity Net Generation From Wind, All Sectors",226992.562,226992.562,eia_generation
+2017,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1205835.276,1205835.276,eia_generation
+2017,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4035442.895,4035442.895,eia_generation
+2017,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15926.774,15926.774,eia_generation
+2017,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-6494.548,-6494.548,eia_generation
+2017,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",300332.93,300332.93,eia_generation
+2017,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1297702.528,1297702.528,eia_generation
+2017,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",804949.635,804949.635,eia_generation
+2017,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",12468.967,12468.967,eia_generation
+2017,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",21389.945,21389.945,eia_generation
+2017,SOETPUS,"Electricity Net Generation From Solar, All Sectors",53286.865,53286.865,eia_generation
+2017,WDETPUS,"Electricity Net Generation From Wood, All Sectors",41123.518,41123.518,eia_generation
+2017,WSETPUS,"Electricity Net Generation From Waste, All Sectors",21609.894,21609.894,eia_generation
+2017,WYETPUS,"Electricity Net Generation From Wind, All Sectors",254302.695,254302.695,eia_generation
+2018,CLETPUS,"Electricity Net Generation From Coal, All Sectors",1149487.339,1149487.339,eia_generation
+2018,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4180987.703,4180987.703,eia_generation
+2018,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15967.134,15967.134,eia_generation
+2018,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-5904.539,-5904.539,eia_generation
+2018,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",292523.989,292523.989,eia_generation
+2018,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1471843.031,1471843.031,eia_generation
+2018,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",807084.477,807084.477,eia_generation
+2018,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",13462.749,13462.749,eia_generation
+2018,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",25225.628,25225.628,eia_generation
+2018,SOETPUS,"Electricity Net Generation From Solar, All Sectors",63825.315,63825.315,eia_generation
+2018,WDETPUS,"Electricity Net Generation From Wood, All Sectors",40936.159,40936.159,eia_generation
+2018,WSETPUS,"Electricity Net Generation From Waste, All Sectors",20895.765,20895.765,eia_generation
+2018,WYETPUS,"Electricity Net Generation From Wind, All Sectors",272667.454,272667.454,eia_generation
+2019,CLETPUS,"Electricity Net Generation From Coal, All Sectors",964956.812,964956.812,eia_generation
+2019,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4130573.88,4130573.88,eia_generation
+2019,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15472.717,15472.717,eia_generation
+2019,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-5260.744,-5260.744,eia_generation
+2019,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",287873.731,287873.731,eia_generation
+2019,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1588532.84,1588532.84,eia_generation
+2019,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",809409.262,809409.262,eia_generation
+2019,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",12591.094,12591.094,eia_generation
+2019,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",18340.743,18340.743,eia_generation
+2019,SOETPUS,"Electricity Net Generation From Solar, All Sectors",71936.822,71936.822,eia_generation
+2019,WDETPUS,"Electricity Net Generation From Wood, All Sectors",38543.382,38543.382,eia_generation
+2019,WSETPUS,"Electricity Net Generation From Waste, All Sectors",18963.571,18963.571,eia_generation
+2019,WYETPUS,"Electricity Net Generation From Wind, All Sectors",295882.484,295882.484,eia_generation
+2020,CLETPUS,"Electricity Net Generation From Coal, All Sectors",773392.897,773392.897,eia_generation
+2020,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4009766.846,4009766.846,eia_generation
+2020,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15889.697,15889.697,eia_generation
+2020,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-5321.205,-5321.205,eia_generation
+2020,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",285273.895,285273.895,eia_generation
+2020,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1626789.64,1626789.64,eia_generation
+2020,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",789878.863,789878.863,eia_generation
+2020,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",11818.478,11818.478,eia_generation
+2020,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",17341.015,17341.015,eia_generation
+2020,SOETPUS,"Electricity Net Generation From Solar, All Sectors",89198.715,89198.715,eia_generation
+2020,WDETPUS,"Electricity Net Generation From Wood, All Sectors",36218.943,36218.943,eia_generation
+2020,WSETPUS,"Electricity Net Generation From Waste, All Sectors",18492.674,18492.674,eia_generation
+2020,WYETPUS,"Electricity Net Generation From Wind, All Sectors",337938.049,337938.049,eia_generation
+2021,CLETPUS,"Electricity Net Generation From Coal, All Sectors",897998.76,897998.76,eia_generation
+2021,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4109699.39,4109699.39,eia_generation
+2021,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15975.127,15975.127,eia_generation
+2021,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-5111.684,-5111.684,eia_generation
+2021,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",251584.842,251584.842,eia_generation
+2021,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1579189.987,1579189.987,eia_generation
+2021,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",779644.595,779644.595,eia_generation
+2021,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",11397.237,11397.237,eia_generation
+2021,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",19173.21,19173.21,eia_generation
+2021,SOETPUS,"Electricity Net Generation From Solar, All Sectors",115258.248,115258.248,eia_generation
+2021,WDETPUS,"Electricity Net Generation From Wood, All Sectors",36462.673,36462.673,eia_generation
+2021,WSETPUS,"Electricity Net Generation From Waste, All Sectors",17789.553,17789.553,eia_generation
+2021,WYETPUS,"Electricity Net Generation From Wind, All Sectors",378196.775,378196.775,eia_generation
+2022,CLETPUS,"Electricity Net Generation From Coal, All Sectors",831511.612,831511.612,eia_generation
+2022,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4230667.564,4230667.564,eia_generation
+2022,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",16086.929,16086.929,eia_generation
+2022,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-6027.858,-6027.858,eia_generation
+2022,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",254788.667,254788.667,eia_generation
+2022,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1687064.739,1687064.739,eia_generation
+2022,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",771537.176,771537.176,eia_generation
+2022,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",11722.273,11722.273,eia_generation
+2022,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",22931.242,22931.242,eia_generation
+2022,SOETPUS,"Electricity Net Generation From Solar, All Sectors",143791.888,143791.888,eia_generation
+2022,WDETPUS,"Electricity Net Generation From Wood, All Sectors",35465.908,35465.908,eia_generation
+2022,WSETPUS,"Electricity Net Generation From Waste, All Sectors",16383.408,16383.408,eia_generation
+2022,WYETPUS,"Electricity Net Generation From Wind, All Sectors",434297.358,434297.358,eia_generation
+2023,CLETPUS,"Electricity Net Generation From Coal, All Sectors",675115.277,675115.277,eia_generation
+2023,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4183270.479,4183270.479,eia_generation
+2023,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",16367.398,16367.398,eia_generation
+2023,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-5990.028,-5990.028,eia_generation
+2023,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",245002.338,245002.338,eia_generation
+2023,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1806062.912,1806062.912,eia_generation
+2023,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",774873.169,774873.169,eia_generation
+2023,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",11777.794,11777.794,eia_generation
+2023,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",16233.021,16233.021,eia_generation
+2023,SOETPUS,"Electricity Net Generation From Solar, All Sectors",165530.349,165530.349,eia_generation
+2023,WDETPUS,"Electricity Net Generation From Wood, All Sectors",31614.587,31614.587,eia_generation
+2023,WSETPUS,"Electricity Net Generation From Waste, All Sectors",15584.906,15584.906,eia_generation
+2023,WYETPUS,"Electricity Net Generation From Wind, All Sectors",421141.335,421141.335,eia_generation
+2024,CLETPUS,"Electricity Net Generation From Coal, All Sectors",652155.921,652155.921,eia_generation
+2024,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4308634.298,4308634.298,eia_generation
+2024,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15407.14,15407.14,eia_generation
+2024,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-5851.862,-5851.862,eia_generation
+2024,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",242896.054,242896.054,eia_generation
+2024,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1869902.146,1869902.146,eia_generation
+2024,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",781865.31,781865.31,eia_generation
+2024,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",10845.056,10845.056,eia_generation
+2024,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",15084.453,15084.453,eia_generation
+2024,SOETPUS,"Electricity Net Generation From Solar, All Sectors",219833.913,219833.913,eia_generation
+2024,WDETPUS,"Electricity Net Generation From Wood, All Sectors",31563.945,31563.945,eia_generation
+2024,WSETPUS,"Electricity Net Generation From Waste, All Sectors",14857.724,14857.724,eia_generation
+2024,WYETPUS,"Electricity Net Generation From Wind, All Sectors",451904.357,451904.357,eia_generation
+2025,CLETPUS,"Electricity Net Generation From Coal, All Sectors",737150.711,737150.711,eia_generation
+2025,ELETPUS,"Electricity Net Generation Total (including from sources not shown), All Sectors",4429501.604,4429501.604,eia_generation
+2025,GEETPUS,"Electricity Net Generation From Geothermal, All Sectors",15668.818,15668.818,eia_generation
+2025,HPETPUS,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors",-5320.386,-5320.386,eia_generation
+2025,HVETPUS,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors",247023.21,247023.21,eia_generation
+2025,NGETPUS,"Electricity Net Generation From Natural Gas, All Sectors",1807338.288,1807338.288,eia_generation
+2025,NUETPUS,"Electricity Net Generation From Nuclear Electric Power, All Sectors",784780.718,784780.718,eia_generation
+2025,OJETPUS,"Electricity Net Generation From Other Fossil Gases, All Sectors",10697.413,10697.413,eia_generation
+2025,PAETPUS,"Electricity Net Generation From Petroleum, All Sectors",19259.558,19259.558,eia_generation
+2025,SOETPUS,"Electricity Net Generation From Solar, All Sectors",295671.383,295671.383,eia_generation
+2025,WDETPUS,"Electricity Net Generation From Wood, All Sectors",31808.705,31808.705,eia_generation
+2025,WSETPUS,"Electricity Net Generation From Waste, All Sectors",14378.135,14378.135,eia_generation
+2025,WYETPUS,"Electricity Net Generation From Wind, All Sectors",464390.61,464390.61,eia_generation

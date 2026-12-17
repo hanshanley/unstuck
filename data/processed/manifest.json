@@ -1,0 +1,89 @@
+{
+  "raw_manifest_sha256": "752d936fd598a93d14d538e4f7bbab8b328ba252465f97fb3d7acf75e67c3eb8",
+  "code_sha256": {
+    "sources.py": "3cf53a82857c4bfb0cdcabb288a8c47e756282aadf84c6559003d3e1217a1b54",
+    "data.py": "e958ca3a62b3a36eb52605f33d92d6cd3b60b787327094fa5385fda4faeeb970"
+  },
+  "files": [
+    {
+      "path": "data/processed/productivity_annual.csv",
+      "sha256": "86f299d2d3554044e652fb245dd98059bc9485c867483ab70c03921349f2f227",
+      "rows": 79,
+      "first_period": 1947,
+      "last_period": 2025,
+      "units": "Index 2017=100; BLS published annual observations",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/productivity_quarterly.csv",
+      "sha256": "9d67ba00c54fab253d80689e0a68f687336422d81e29213aea10be19b5f7c2c1",
+      "rows": 319,
+      "first_period": "1947-Q1",
+      "last_period": "2026-Q3",
+      "units": "Index 2017=100; seasonally adjusted quarters",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/cpi_annual.csv",
+      "sha256": "65cfbce3b0c7de5887c6cb293cbac0aa6d7e0c798073cee1ecb05225227a2ae9",
+      "rows": 79,
+      "first_period": 1947,
+      "last_period": 2025,
+      "units": "CPI-U all items, U.S. city average; index 1982-84=100, NSA",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/electricity_generation_annual.csv",
+      "sha256": "a1a67ee3ace85b7cbf14fba4e17c14b3bb094e2e6af76d42fc29443a35389da4",
+      "rows": 1001,
+      "first_period": 1949,
+      "last_period": 2025,
+      "units": "GWh; excludes small-scale solar",
+      "missing_values": {
+        "generation_gwh": 182
+      }
+    },
+    {
+      "path": "data/processed/electricity_prices_annual.csv",
+      "sha256": "523d57830ee04f23b910b37cba80443be4d0716f1de24b8ef5d12ed307ba44b2",
+      "rows": 396,
+      "first_period": 1960,
+      "last_period": 2025,
+      "units": "Nominal cents/kWh, including taxes",
+      "missing_values": {
+        "nominal_cents_per_kwh": 66
+      }
+    },
+    {
+      "path": "data/processed/electricity_mix_annual.csv",
+      "sha256": "665f4aeb2661da4c6f578f20cc6d48056ccdeb81cb206b791bbb8d0a388585db",
+      "rows": 77,
+      "first_period": 1949,
+      "last_period": 2025,
+      "units": "Generation GWh and wind + utility-scale solar share (%)",
+      "missing_values": {
+        "wind_gwh": 34,
+        "solar_utility_gwh": 35,
+        "wind_solar_share_pct": 35
+      }
+    },
+    {
+      "path": "data/processed/residential_electricity_annual.csv",
+      "sha256": "227bf45f4a1a70fba47708526284dcb3745a5e1f6773983878f1f8f8eb2482f6",
+      "rows": 66,
+      "first_period": 1960,
+      "last_period": 2025,
+      "units": "Cents/kWh; real_base_year identifies CPI-U base",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/sequencing_costs.csv",
+      "sha256": "e61874da214b0c8d9aa0e2a0ace718c107c7f11aefd7c2b81f432934b1617760",
+      "rows": 78,
+      "first_period": "2001-09-30",
+      "last_period": "2022-05-31",
+      "units": "Nominal production USD per Mb / genome",
+      "missing_values": {}
+    }
+  ]
+}

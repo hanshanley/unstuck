@@ -1,0 +1,397 @@
+year,series_id,description,nominal_cents_per_kwh,source_value,source_id
+1960,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1960,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.4,2.4,eia_prices
+1960,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.1,1.1,eia_prices
+1960,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.9,1.9,eia_prices
+1960,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.6,2.6,eia_prices
+1960,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.8,1.8,eia_prices
+1961,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1961,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.4,2.4,eia_prices
+1961,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.1,1.1,eia_prices
+1961,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.8,1.8,eia_prices
+1961,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.6,2.6,eia_prices
+1961,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.8,1.8,eia_prices
+1962,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1962,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.4,2.4,eia_prices
+1962,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.1,1.1,eia_prices
+1962,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.9,1.9,eia_prices
+1962,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.6,2.6,eia_prices
+1962,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.8,1.8,eia_prices
+1963,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1963,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.3,2.3,eia_prices
+1963,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.0,1,eia_prices
+1963,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.8,1.8,eia_prices
+1963,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.5,2.5,eia_prices
+1963,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.8,1.8,eia_prices
+1964,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1964,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.2,2.2,eia_prices
+1964,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.0,1,eia_prices
+1964,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.8,1.8,eia_prices
+1964,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.5,2.5,eia_prices
+1964,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.7,1.7,eia_prices
+1965,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1965,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.2,2.2,eia_prices
+1965,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.0,1,eia_prices
+1965,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.8,1.8,eia_prices
+1965,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.4,2.4,eia_prices
+1965,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.7,1.7,eia_prices
+1966,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1966,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.1,2.1,eia_prices
+1966,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.0,1,eia_prices
+1966,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.8,1.8,eia_prices
+1966,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.3,2.3,eia_prices
+1966,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.7,1.7,eia_prices
+1967,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1967,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.1,2.1,eia_prices
+1967,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.0,1,eia_prices
+1967,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.8,1.8,eia_prices
+1967,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.3,2.3,eia_prices
+1967,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.7,1.7,eia_prices
+1968,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1968,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.1,2.1,eia_prices
+1968,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.0,1,eia_prices
+1968,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.8,1.8,eia_prices
+1968,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.3,2.3,eia_prices
+1968,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.6,1.6,eia_prices
+1969,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1969,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.1,2.1,eia_prices
+1969,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.0,1,eia_prices
+1969,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.7,1.7,eia_prices
+1969,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.2,2.2,eia_prices
+1969,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.6,1.6,eia_prices
+1970,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1970,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.1,2.1,eia_prices
+1970,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.0,1,eia_prices
+1970,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.8,1.8,eia_prices
+1970,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.2,2.2,eia_prices
+1970,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.7,1.7,eia_prices
+1971,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1971,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.2,2.2,eia_prices
+1971,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.1,1.1,eia_prices
+1971,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",1.9,1.9,eia_prices
+1971,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.3,2.3,eia_prices
+1971,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.8,1.8,eia_prices
+1972,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1972,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.3,2.3,eia_prices
+1972,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.2,1.2,eia_prices
+1972,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",2.0,2,eia_prices
+1972,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.4,2.4,eia_prices
+1972,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",1.9,1.9,eia_prices
+1973,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1973,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",2.4,2.4,eia_prices
+1973,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.3,1.3,eia_prices
+1973,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",2.1,2.1,eia_prices
+1973,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",2.5,2.5,eia_prices
+1973,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",2.0,2,eia_prices
+1974,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1974,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",3.0,3,eia_prices
+1974,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",1.7,1.7,eia_prices
+1974,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",2.8,2.8,eia_prices
+1974,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",3.1,3.1,eia_prices
+1974,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",2.5,2.5,eia_prices
+1975,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1975,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",3.5,3.5,eia_prices
+1975,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",2.1,2.1,eia_prices
+1975,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",3.1,3.1,eia_prices
+1975,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",3.5,3.5,eia_prices
+1975,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",2.9,2.9,eia_prices
+1976,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1976,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",3.7,3.7,eia_prices
+1976,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",2.2,2.2,eia_prices
+1976,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",3.3,3.3,eia_prices
+1976,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",3.7,3.7,eia_prices
+1976,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",3.1,3.1,eia_prices
+1977,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1977,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",4.1,4.1,eia_prices
+1977,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",2.5,2.5,eia_prices
+1977,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",3.5,3.5,eia_prices
+1977,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",4.1,4.1,eia_prices
+1977,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",3.4,3.4,eia_prices
+1978,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1978,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",4.4,4.4,eia_prices
+1978,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",2.8,2.8,eia_prices
+1978,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",3.6,3.6,eia_prices
+1978,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",4.3,4.3,eia_prices
+1978,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",3.7,3.7,eia_prices
+1979,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1979,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",4.7,4.7,eia_prices
+1979,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",3.1,3.1,eia_prices
+1979,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",4.0,4,eia_prices
+1979,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",4.6,4.6,eia_prices
+1979,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",4.0,4,eia_prices
+1980,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1980,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",5.5,5.5,eia_prices
+1980,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",3.7,3.7,eia_prices
+1980,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",4.8,4.8,eia_prices
+1980,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",5.4,5.4,eia_prices
+1980,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",4.7,4.7,eia_prices
+1981,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1981,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",6.3,6.3,eia_prices
+1981,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.3,4.3,eia_prices
+1981,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",5.3,5.3,eia_prices
+1981,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",6.2,6.2,eia_prices
+1981,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",5.5,5.5,eia_prices
+1982,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1982,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",6.9,6.9,eia_prices
+1982,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",5.0,5,eia_prices
+1982,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",5.9,5.9,eia_prices
+1982,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",6.9,6.9,eia_prices
+1982,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.1,6.1,eia_prices
+1983,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1983,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.0,7,eia_prices
+1983,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",5.0,5,eia_prices
+1983,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.4,6.4,eia_prices
+1983,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",7.2,7.2,eia_prices
+1983,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.3,6.3,eia_prices
+1984,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1984,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.13,7.13,eia_prices
+1984,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.83,4.83,eia_prices
+1984,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",5.9,5.9,eia_prices
+1984,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",7.15,7.15,eia_prices
+1984,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.25,6.25,eia_prices
+1985,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1985,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.27,7.27,eia_prices
+1985,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.97,4.97,eia_prices
+1985,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.09,6.09,eia_prices
+1985,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",7.39,7.39,eia_prices
+1985,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.44,6.44,eia_prices
+1986,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1986,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.2,7.2,eia_prices
+1986,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.93,4.93,eia_prices
+1986,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.11,6.11,eia_prices
+1986,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",7.42,7.42,eia_prices
+1986,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.44,6.44,eia_prices
+1987,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1987,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.08,7.08,eia_prices
+1987,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.77,4.77,eia_prices
+1987,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.21,6.21,eia_prices
+1987,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",7.45,7.45,eia_prices
+1987,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.37,6.37,eia_prices
+1988,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1988,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.04,7.04,eia_prices
+1988,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.7,4.7,eia_prices
+1988,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.2,6.2,eia_prices
+1988,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",7.48,7.48,eia_prices
+1988,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.35,6.35,eia_prices
+1989,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1989,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.2,7.2,eia_prices
+1989,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.72,4.72,eia_prices
+1989,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.25,6.25,eia_prices
+1989,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",7.65,7.65,eia_prices
+1989,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.45,6.45,eia_prices
+1990,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1990,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.34,7.34,eia_prices
+1990,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.74,4.74,eia_prices
+1990,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.4,6.4,eia_prices
+1990,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",7.83,7.83,eia_prices
+1990,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.57,6.57,eia_prices
+1991,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1991,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.53,7.53,eia_prices
+1991,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.83,4.83,eia_prices
+1991,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.51,6.51,eia_prices
+1991,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.04,8.04,eia_prices
+1991,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.75,6.75,eia_prices
+1992,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1992,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.66,7.66,eia_prices
+1992,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.83,4.83,eia_prices
+1992,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.74,6.74,eia_prices
+1992,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.21,8.21,eia_prices
+1992,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.82,6.82,eia_prices
+1993,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1993,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.74,7.74,eia_prices
+1993,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.85,4.85,eia_prices
+1993,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.88,6.88,eia_prices
+1993,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.32,8.32,eia_prices
+1993,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.93,6.93,eia_prices
+1994,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1994,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.73,7.73,eia_prices
+1994,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.77,4.77,eia_prices
+1994,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.84,6.84,eia_prices
+1994,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.38,8.38,eia_prices
+1994,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.91,6.91,eia_prices
+1995,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1995,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.69,7.69,eia_prices
+1995,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.66,4.66,eia_prices
+1995,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.88,6.88,eia_prices
+1995,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.4,8.4,eia_prices
+1995,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.89,6.89,eia_prices
+1996,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1996,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.64,7.64,eia_prices
+1996,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.6,4.6,eia_prices
+1996,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.91,6.91,eia_prices
+1996,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.36,8.36,eia_prices
+1996,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.86,6.86,eia_prices
+1997,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1997,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.59,7.59,eia_prices
+1997,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.53,4.53,eia_prices
+1997,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.91,6.91,eia_prices
+1997,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.43,8.43,eia_prices
+1997,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.85,6.85,eia_prices
+1998,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1998,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.41,7.41,eia_prices
+1998,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.48,4.48,eia_prices
+1998,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.63,6.63,eia_prices
+1998,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.26,8.26,eia_prices
+1998,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.74,6.74,eia_prices
+1999,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+1999,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.26,7.26,eia_prices
+1999,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.43,4.43,eia_prices
+1999,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.35,6.35,eia_prices
+1999,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.16,8.16,eia_prices
+1999,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.64,6.64,eia_prices
+2000,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+2000,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.43,7.43,eia_prices
+2000,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.64,4.64,eia_prices
+2000,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.56,6.56,eia_prices
+2000,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.24,8.24,eia_prices
+2000,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",6.81,6.81,eia_prices
+2001,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+2001,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.92,7.92,eia_prices
+2001,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",5.05,5.05,eia_prices
+2001,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",7.2,7.2,eia_prices
+2001,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.58,8.58,eia_prices
+2001,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",7.29,7.29,eia_prices
+2002,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",,Not Available,eia_prices
+2002,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",7.89,7.89,eia_prices
+2002,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",4.88,4.88,eia_prices
+2002,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",6.75,6.75,eia_prices
+2002,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.44,8.44,eia_prices
+2002,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",7.2,7.2,eia_prices
+2003,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",7.54,7.54,eia_prices
+2003,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",8.03,8.03,eia_prices
+2003,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",5.11,5.11,eia_prices
+2003,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2003,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.72,8.72,eia_prices
+2003,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",7.44,7.44,eia_prices
+2004,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",7.18,7.18,eia_prices
+2004,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",8.17,8.17,eia_prices
+2004,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",5.25,5.25,eia_prices
+2004,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2004,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",8.95,8.95,eia_prices
+2004,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",7.61,7.61,eia_prices
+2005,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",8.57,8.57,eia_prices
+2005,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",8.67,8.67,eia_prices
+2005,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",5.73,5.73,eia_prices
+2005,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2005,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",9.45,9.45,eia_prices
+2005,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",8.14,8.14,eia_prices
+2006,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",9.54,9.54,eia_prices
+2006,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",9.46,9.46,eia_prices
+2006,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.16,6.16,eia_prices
+2006,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2006,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",10.4,10.4,eia_prices
+2006,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",8.9,8.9,eia_prices
+2007,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",9.7,9.7,eia_prices
+2007,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",9.65,9.65,eia_prices
+2007,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.39,6.39,eia_prices
+2007,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2007,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",10.65,10.65,eia_prices
+2007,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",9.13,9.13,eia_prices
+2008,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",10.71,10.71,eia_prices
+2008,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.26,10.26,eia_prices
+2008,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.96,6.96,eia_prices
+2008,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2008,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",11.26,11.26,eia_prices
+2008,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",9.74,9.74,eia_prices
+2009,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",10.66,10.66,eia_prices
+2009,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.16,10.16,eia_prices
+2009,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.83,6.83,eia_prices
+2009,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2009,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",11.51,11.51,eia_prices
+2009,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",9.82,9.82,eia_prices
+2010,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",10.56,10.56,eia_prices
+2010,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.19,10.19,eia_prices
+2010,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.77,6.77,eia_prices
+2010,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2010,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",11.54,11.54,eia_prices
+2010,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",9.83,9.83,eia_prices
+2011,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",10.46,10.46,eia_prices
+2011,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.24,10.24,eia_prices
+2011,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.82,6.82,eia_prices
+2011,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2011,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",11.72,11.72,eia_prices
+2011,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",9.9,9.9,eia_prices
+2012,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",10.21,10.21,eia_prices
+2012,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.09,10.09,eia_prices
+2012,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.67,6.67,eia_prices
+2012,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2012,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",11.88,11.88,eia_prices
+2012,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",9.84,9.84,eia_prices
+2013,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",10.55,10.55,eia_prices
+2013,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.26,10.26,eia_prices
+2013,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.89,6.89,eia_prices
+2013,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2013,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",12.13,12.13,eia_prices
+2013,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",10.07,10.07,eia_prices
+2014,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",10.45,10.45,eia_prices
+2014,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.74,10.74,eia_prices
+2014,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",7.1,7.1,eia_prices
+2014,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2014,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",12.52,12.52,eia_prices
+2014,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",10.44,10.44,eia_prices
+2015,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",10.09,10.09,eia_prices
+2015,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.64,10.64,eia_prices
+2015,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.91,6.91,eia_prices
+2015,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2015,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",12.65,12.65,eia_prices
+2015,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",10.41,10.41,eia_prices
+2016,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",9.63,9.63,eia_prices
+2016,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.43,10.43,eia_prices
+2016,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.76,6.76,eia_prices
+2016,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2016,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",12.55,12.55,eia_prices
+2016,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",10.27,10.27,eia_prices
+2017,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",9.68,9.68,eia_prices
+2017,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.66,10.66,eia_prices
+2017,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.88,6.88,eia_prices
+2017,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2017,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",12.89,12.89,eia_prices
+2017,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",10.48,10.48,eia_prices
+2018,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",9.7,9.7,eia_prices
+2018,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.67,10.67,eia_prices
+2018,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.92,6.92,eia_prices
+2018,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2018,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",12.87,12.87,eia_prices
+2018,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",10.53,10.53,eia_prices
+2019,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",9.66,9.66,eia_prices
+2019,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.68,10.68,eia_prices
+2019,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.81,6.81,eia_prices
+2019,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2019,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",13.01,13.01,eia_prices
+2019,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",10.54,10.54,eia_prices
+2020,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",9.9,9.9,eia_prices
+2020,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",10.59,10.59,eia_prices
+2020,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",6.67,6.67,eia_prices
+2020,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2020,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",13.15,13.15,eia_prices
+2020,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",10.59,10.59,eia_prices
+2021,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",10.2,10.2,eia_prices
+2021,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",11.22,11.22,eia_prices
+2021,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",7.18,7.18,eia_prices
+2021,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2021,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",13.66,13.66,eia_prices
+2021,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",11.1,11.1,eia_prices
+2022,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",11.59,11.59,eia_prices
+2022,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",12.41,12.41,eia_prices
+2022,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",8.32,8.32,eia_prices
+2022,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2022,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",15.04,15.04,eia_prices
+2022,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",12.36,12.36,eia_prices
+2023,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",12.77,12.77,eia_prices
+2023,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",12.59,12.59,eia_prices
+2023,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",8.04,8.04,eia_prices
+2023,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2023,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",16.0,16,eia_prices
+2023,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",12.68,12.68,eia_prices
+2024,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",12.75,12.75,eia_prices
+2024,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",12.75,12.75,eia_prices
+2024,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",8.13,8.13,eia_prices
+2024,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2024,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",16.48,16.48,eia_prices
+2024,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",12.94,12.94,eia_prices
+2025,ESACUUS,"Average Price of Electricity to Ultimate Customers, Transportation",13.83,13.83,eia_prices
+2025,ESCMUUS,"Average Price of Electricity to Ultimate Customers, Commercial",13.41,13.41,eia_prices
+2025,ESICUUS,"Average Price of Electricity to Ultimate Customers, Industrial",8.62,8.62,eia_prices
+2025,ESOTUUS,"Average Price of Electricity to Ultimate Customers, Other",,Not Applicable,eia_prices
+2025,ESRCUUS,"Average Price of Electricity to Ultimate Customers, Residential",17.3,17.3,eia_prices
+2025,ESTCUUS,"Average Price of Electricity to Ultimate Customers, Total",13.63,13.63,eia_prices

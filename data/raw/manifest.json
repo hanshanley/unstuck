@@ -1,0 +1,302 @@
+{
+  "sources": [
+    {
+      "id": "bls_1947_1956",
+      "file": "bls_1947_1956.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "PRS85006093",
+          "CUUR0000SA0"
+        ],
+        "startyear": "1947",
+        "endyear": "1956",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Nonfarm business productivity index and all-items CPI-U",
+      "format": "json",
+      "rights": "Federal government data; cite BLS and retain source qualifications.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:46:23.672995+00:00",
+      "bytes": 15780,
+      "sha256": "23da946c0ebd6abaa4c744033044ce0308a39a0a79b963a2e366038ecff68e9a"
+    },
+    {
+      "id": "bls_1957_1966",
+      "file": "bls_1957_1966.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "PRS85006093",
+          "CUUR0000SA0"
+        ],
+        "startyear": "1957",
+        "endyear": "1966",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Nonfarm business productivity index and all-items CPI-U",
+      "format": "json",
+      "rights": "Federal government data; cite BLS and retain source qualifications.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:46:23.806647+00:00",
+      "bytes": 15780,
+      "sha256": "8e64614d086b8e36d3bc0918c859c4053f47aeb1cdcfdfe4e533f37acc133f76"
+    },
+    {
+      "id": "bls_1967_1976",
+      "file": "bls_1967_1976.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "PRS85006093",
+          "CUUR0000SA0"
+        ],
+        "startyear": "1967",
+        "endyear": "1976",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Nonfarm business productivity index and all-items CPI-U",
+      "format": "json",
+      "rights": "Federal government data; cite BLS and retain source qualifications.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:46:24.000392+00:00",
+      "bytes": 15780,
+      "sha256": "c5ec915271dac2d6d2828dfff3e1976d5fe5ad2d7a7a2342932f84aba128cd0c"
+    },
+    {
+      "id": "bls_1977_1986",
+      "file": "bls_1977_1986.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "PRS85006093",
+          "CUUR0000SA0"
+        ],
+        "startyear": "1977",
+        "endyear": "1986",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Nonfarm business productivity index and all-items CPI-U",
+      "format": "json",
+      "rights": "Federal government data; cite BLS and retain source qualifications.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:46:24.165880+00:00",
+      "bytes": 15824,
+      "sha256": "b8f2357521e98ea46e9a0f20214e4ed5d74d3592465bd89b21d00870c7f1714b"
+    },
+    {
+      "id": "bls_1987_1996",
+      "file": "bls_1987_1996.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "PRS85006093",
+          "CUUR0000SA0"
+        ],
+        "startyear": "1987",
+        "endyear": "1996",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Nonfarm business productivity index and all-items CPI-U",
+      "format": "json",
+      "rights": "Federal government data; cite BLS and retain source qualifications.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:46:24.377141+00:00",
+      "bytes": 15910,
+      "sha256": "b66832f3469d2667fc91f4eb7d0838f2ace5035468c55d132c74fef60f696545"
+    },
+    {
+      "id": "bls_1997_2006",
+      "file": "bls_1997_2006.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "PRS85006093",
+          "CUUR0000SA0"
+        ],
+        "startyear": "1997",
+        "endyear": "2006",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Nonfarm business productivity index and all-items CPI-U",
+      "format": "json",
+      "rights": "Federal government data; cite BLS and retain source qualifications.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:46:24.526287+00:00",
+      "bytes": 15910,
+      "sha256": "7463a042f46fb1b8d34d9185873a45f1809c622f99ffb515b7a76667baefac4d"
+    },
+    {
+      "id": "bls_2007_2016",
+      "file": "bls_2007_2016.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "PRS85006093",
+          "CUUR0000SA0"
+        ],
+        "startyear": "2007",
+        "endyear": "2016",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Nonfarm business productivity index and all-items CPI-U",
+      "format": "json",
+      "rights": "Federal government data; cite BLS and retain source qualifications.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:46:24.658963+00:00",
+      "bytes": 16170,
+      "sha256": "01442a8ad2adcde47e378d7e828e0e82f127b2987bd69b241f78d872ad879f19"
+    },
+    {
+      "id": "bls_2017_2026",
+      "file": "bls_2017_2026.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "PRS85006093",
+          "CUUR0000SA0"
+        ],
+        "startyear": "2017",
+        "endyear": "2026",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Nonfarm business productivity index and all-items CPI-U",
+      "format": "json",
+      "rights": "Federal government data; cite BLS and retain source qualifications.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:46:24.799109+00:00",
+      "bytes": 15988,
+      "sha256": "6ccce654c49b31cb89c11734e4bd403196f852a063f00ab09289c45c5fd09aa7"
+    },
+    {
+      "id": "eia_generation",
+      "file": "eia_generation.csv",
+      "url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Monthly Energy Review, Table 7.2a: Electricity Net Generation, All Sectors",
+      "format": "csv",
+      "rights": "U.S. federal government data; cite EIA and retain source qualifications.",
+      "resolved_url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A",
+      "content_type": "text/csv; charset=utf-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:46:22.472272+00:00",
+      "bytes": 1147351,
+      "sha256": "f75f3e7c70c8c2b6c35b5d1cb2990e7fccb28de5347036fb2daeabc2964138f9"
+    },
+    {
+      "id": "eia_generation_footnotes",
+      "file": "eia_generation_footnotes.pdf",
+      "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec7_5.pdf",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Monthly Energy Review T07.02A: printed table and methodology footnotes",
+      "format": "pdf",
+      "rights": "Federal government data; cite EIA and retain source qualifications.",
+      "resolved_url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec7_5.pdf",
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 24 Nov 2026 20:42:57 GMT",
+      "retrieved_at_utc": "2026-12-17T13:52:13.826959+00:00",
+      "bytes": 173326,
+      "sha256": "899cb5c9bebd1038f19ed6d89afac8827123c88a73425f86ed43fa7ef6e102a4"
+    },
+    {
+      "id": "eia_generation_notes",
+      "file": "eia_generation_notes.xlsx",
+      "url": "https://www.eia.gov/totalenergy/data/browser/xls.php?tbl=T07.02A&freq=a",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Monthly Energy Review T07.02A: annual table and release metadata",
+      "format": "xlsx",
+      "rights": "Federal government data; cite EIA and retain source qualifications.",
+      "resolved_url": "https://www.eia.gov/totalenergy/data/browser/xls.php?tbl=T07.02A&freq=a",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:49:09.175272+00:00",
+      "bytes": 87689,
+      "sha256": "0f729a3f983ff28e3cc173c4763cc1e7be3e38778f724e3532194982b95db234"
+    },
+    {
+      "id": "eia_prices",
+      "file": "eia_prices.csv",
+      "url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Monthly Energy Review, Table 9.8: Average Retail Prices of Electricity",
+      "format": "csv",
+      "rights": "U.S. federal government data; cite EIA and retain source qualifications.",
+      "resolved_url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08",
+      "content_type": "text/csv; charset=utf-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:46:23.343272+00:00",
+      "bytes": 569493,
+      "sha256": "6117a405dde5b274622f43b5c7e720ccddc021ae9ccbcf862dbd0d5d1e86f9a8"
+    },
+    {
+      "id": "eia_prices_footnotes",
+      "file": "eia_prices_footnotes.pdf",
+      "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec9_11.pdf",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Monthly Energy Review T09.08: printed table and methodology footnotes",
+      "format": "pdf",
+      "rights": "Federal government data; cite EIA and retain source qualifications.",
+      "resolved_url": "https://www.eia.gov/totalenergy/data/monthly/pdf/sec9_11.pdf",
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 24 Nov 2026 20:43:23 GMT",
+      "retrieved_at_utc": "2026-12-17T13:52:14.090643+00:00",
+      "bytes": 126379,
+      "sha256": "6c1755c1a14dd98cd0e7e28c62b39fd348f5be838ed5d92ba72561ef2b38c782"
+    },
+    {
+      "id": "eia_prices_notes",
+      "file": "eia_prices_notes.xlsx",
+      "url": "https://www.eia.gov/totalenergy/data/browser/xls.php?tbl=T09.08&freq=a",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Monthly Energy Review T09.08: annual table and release metadata",
+      "format": "xlsx",
+      "rights": "Federal government data; cite EIA and retain source qualifications.",
+      "resolved_url": "https://www.eia.gov/totalenergy/data/browser/xls.php?tbl=T09.08&freq=a",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T13:49:09.731859+00:00",
+      "bytes": 33028,
+      "sha256": "632c2a34e2d7e3d5a1bc03e2317184502c3cc44f688ddf25217c92b726a0a3d3"
+    },
+    {
+      "id": "nhgri_sequencing",
+      "file": "nhgri_sequencing.xls",
+      "url": "https://www.genome.gov/sites/default/files/media/files/2023-05/Sequencing_Cost_Data_Table_May2022.xls",
+      "publisher": "National Human Genome Research Institute",
+      "title": "DNA Sequencing Costs, May 2022 workbook",
+      "documentation_url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data",
+      "format": "xls",
+      "rights": "NHGRI explicitly permits downloading and reusing these data and graphs.",
+      "resolved_url": "https://www.genome.gov/sites/default/files/media/files/2023-05/Sequencing_Cost_Data_Table_May2022.xls",
+      "content_type": "application/vnd.ms-excel",
+      "last_modified": "Tue, 16 May 2023 16:53:36 GMT",
+      "retrieved_at_utc": "2026-12-17T13:46:23.448796+00:00",
+      "bytes": 86016,
+      "sha256": "b65205dd4df72f9032b1ca3cd94cc329d8d1f5ee5eb9994a2a51d4e9aa6a5fbd"
+    }
+  ]
+}

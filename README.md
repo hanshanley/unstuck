@@ -56,13 +56,14 @@ health, policy, and distribution can change these outcomes independently.
 
 ## Initial source inventory
 
-These sources have been identified; no research datasets have been downloaded
-or analyzed yet.
+The pilot archives complete BLS, EIA, and NHGRI source responses and normalizes
+their historical observations. See [data definitions and reproduction](data/README.md)
+for units, coverage rules, and the source and processed-data manifests.
 
 | Source | Intended use | Coverage or qualification |
 | --- | --- | --- |
 | [Thiel, The End of the Future (2011)](https://www.nationalreview.com/articles/end-future-peter-thiel) | Define the original claims and possible counterevidence | Primary argument, not a dataset |
-| [BLS labor productivity via FRED: OPHNFB](https://fred.stlouisfed.org/series/OPHNFB) | Nonfarm business output per hour | Quarterly, seasonally adjusted index; preserve revisions and distinguish levels from growth |
+| [BLS public API](https://www.bls.gov/developers/) | Nonfarm business output per hour and all-items CPI-U | Direct BLS index `PRS85006093` and CPI `CUUR0000SA0`; preserve annual/quarterly distinctions and revision footnotes |
 | [EIA electricity data](https://www.eia.gov/electricity/data.php) | Prices, generation, capacity, and reliability | Coverage varies by table; distinguish nominal prices, real prices, capacity, and generation |
 | [NHGRI DNA sequencing costs](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data) | Historical sequencing production costs | The linked workbook covers 2001 through May 2022; excludes downstream interpretation and is not a clinical-outcome series |
 
