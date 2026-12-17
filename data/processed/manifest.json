@@ -1,9 +1,10 @@
 {
-  "raw_manifest_sha256": "10ee5a427692b2e99de94a97217984afae49c5745a571d31d7792d3fc8b64b6b",
+  "raw_manifest_sha256": "fe418a942a18b3af152d7701bb572820e7fe835e5ca997665d31f0c52c55be0c",
   "code_sha256": {
-    "sources.py": "25c70f5e18443c5ce1c0801585ae96bebe60f4d13c621b4be14d48891d8b7be1",
-    "data.py": "02778372331ba235586c1d3905fb25e51544992fffcc397a93d36c9ad8ba2579",
-    "extra_data.py": "f10a880afa64587e25ed2b56de15b90c4d94baf65f1d5232a050b2038ef33b59"
+    "sources.py": "015bd420aaeaca23a8764204ba6ea5f4b020810cdbf4dcaabc430e83e71cee11",
+    "data.py": "9c71b3c62eca69486ed37ec96fd9ccd4e9d775070fb5c68fb85f6d31bedb7856",
+    "extra_data.py": "f10a880afa64587e25ed2b56de15b90c4d94baf65f1d5232a050b2038ef33b59",
+    "postwar_data.py": "d3b55400f7a8a35458096a39a0ab5bc62124905dce4ea3d2a67d237bce0da0e8"
   },
   "files": [
     {
@@ -26,9 +27,9 @@
     },
     {
       "path": "data/processed/cpi_annual.csv",
-      "sha256": "65cfbce3b0c7de5887c6cb293cbac0aa6d7e0c798073cee1ecb05225227a2ae9",
-      "rows": 79,
-      "first_period": 1947,
+      "sha256": "bac70b25312a29846baae3484148d387166a1bfc32860d6dfba590227a0f89cb",
+      "rows": 81,
+      "first_period": 1945,
       "last_period": 2025,
       "units": "CPI-U all items, U.S. city average; index 1982-84=100, NSA",
       "missing_values": {}
@@ -70,7 +71,7 @@
     },
     {
       "path": "data/processed/residential_electricity_annual.csv",
-      "sha256": "227bf45f4a1a70fba47708526284dcb3745a5e1f6773983878f1f8f8eb2482f6",
+      "sha256": "a04175a93dee0f797cb6cb2c656cf59d4196d4a274f946946fe5bb49fd196d1c",
       "rows": 66,
       "first_period": 1960,
       "last_period": 2025,
@@ -121,6 +122,39 @@
       "last_period": 2025,
       "units": "LBNL modeled LCOE from project inputs, real USD/MWh; not observed retail prices",
       "missing_values": {}
+    },
+    {
+      "path": "data/processed/real_gdp_per_capita_annual.csv",
+      "sha256": "c0a1d587ac1f9afe90fa86f5e6e4b45fdbe0bfa3fefdd56fc181faa529d5d655",
+      "rows": 97,
+      "first_period": 1929,
+      "last_period": 2025,
+      "units": "Derived BEA GDP/person, 2017 USD: GDP billions x 1e6 / population thousands",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/life_expectancy_annual.csv",
+      "sha256": "85774a431d0b656f33293244639a398fc450f690030c43f1de68c9de9bf8e909",
+      "rows": 125,
+      "first_period": 1900,
+      "last_period": 2024,
+      "units": "NCHS period life expectancy at birth, years; Table 19, all races/origins, both sexes",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/postwar_energy_annual.csv",
+      "sha256": "94b48f27a8435099ace38b529601cf988ac8aa012d9e116f0a43d91c142d43a6",
+      "rows": 81,
+      "first_period": 1945,
+      "last_period": 2025,
+      "units": "1945 frame: generation kWh/person from 1949; real retail prices from 1960",
+      "missing_values": {
+        "generation_gwh": 4,
+        "generation_kwh_per_person": 4,
+        "real_residential_price_cents_per_kwh": 15,
+        "price_dollar_base_year": 15,
+        "price_deflator_available_monthly_observations": 15
+      }
     }
   ]
 }

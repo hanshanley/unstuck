@@ -1,5 +1,5 @@
 {
-  "snapshot_retrieved_at_utc": "2026-12-17T15:24:59.455466+00:00",
+  "snapshot_retrieved_at_utc": "2026-12-17T17:00:55.296809+00:00",
   "productivity": {
     "latest_complete_year": 2025,
     "windows": [
@@ -71,6 +71,246 @@
     "latest_five_year_cagr_pct": 1.6607760126371238,
     "latest_ten_year_cagr_pct": 1.9192136627005714
   },
+  "historical_context": {
+    "frame_start_year": 1945,
+    "real_gdp_per_capita": {
+      "latest_year": 2025,
+      "first_value": 17866.73860842719,
+      "latest_value": 70021.12919074469,
+      "dollar_base_year": 2017,
+      "fold_change": 3.919077271199226,
+      "growth_windows": [
+        {
+          "start_year": 1945,
+          "end_year": 1973,
+          "elapsed_years": 28,
+          "annualized_real_gdp_per_capita_growth_pct": 1.7212478944589202
+        },
+        {
+          "start_year": 1947,
+          "end_year": 1973,
+          "elapsed_years": 26,
+          "annualized_real_gdp_per_capita_growth_pct": 2.501084103647536
+        },
+        {
+          "start_year": 1950,
+          "end_year": 1973,
+          "elapsed_years": 23,
+          "annualized_real_gdp_per_capita_growth_pct": 2.5327118590161275
+        },
+        {
+          "start_year": 1973,
+          "end_year": 2011,
+          "elapsed_years": 38,
+          "annualized_real_gdp_per_capita_growth_pct": 1.6966243796288683
+        },
+        {
+          "start_year": 2011,
+          "end_year": 2019,
+          "elapsed_years": 8,
+          "annualized_real_gdp_per_capita_growth_pct": 1.7387073770805803
+        },
+        {
+          "start_year": 2019,
+          "end_year": 2025,
+          "elapsed_years": 6,
+          "annualized_real_gdp_per_capita_growth_pct": 1.863776973662015
+        },
+        {
+          "start_year": 2011,
+          "end_year": 2025,
+          "elapsed_years": 14,
+          "annualized_real_gdp_per_capita_growth_pct": 1.792289818247637
+        },
+        {
+          "start_year": 2015,
+          "end_year": 2025,
+          "elapsed_years": 10,
+          "annualized_real_gdp_per_capita_growth_pct": 1.8377568245687477
+        },
+        {
+          "start_year": 2020,
+          "end_year": 2025,
+          "elapsed_years": 5,
+          "annualized_real_gdp_per_capita_growth_pct": 2.753993016638995
+        }
+      ]
+    },
+    "life_expectancy": {
+      "latest_year": 2024,
+      "first_value": 65.9,
+      "latest_value": 79.0,
+      "change_since_1945_years": 13.099999999999994,
+      "value_2011": 78.7,
+      "change_since_2011_years": 0.29999999999999716,
+      "growth_windows": [
+        {
+          "start_year": 1945,
+          "end_year": 1973,
+          "elapsed_years": 28,
+          "change_in_period_life_expectancy_years": 5.5,
+          "mean_annual_gain_years": 0.19642857142857142
+        },
+        {
+          "start_year": 1973,
+          "end_year": 2011,
+          "elapsed_years": 38,
+          "change_in_period_life_expectancy_years": 7.299999999999997,
+          "mean_annual_gain_years": 0.19210526315789467
+        },
+        {
+          "start_year": 2011,
+          "end_year": 2019,
+          "elapsed_years": 8,
+          "change_in_period_life_expectancy_years": 0.09999999999999432,
+          "mean_annual_gain_years": 0.01249999999999929
+        },
+        {
+          "start_year": 2011,
+          "end_year": 2024,
+          "elapsed_years": 13,
+          "change_in_period_life_expectancy_years": 0.29999999999999716,
+          "mean_annual_gain_years": 0.02307692307692286
+        },
+        {
+          "start_year": 2019,
+          "end_year": 2024,
+          "elapsed_years": 5,
+          "change_in_period_life_expectancy_years": 0.20000000000000284,
+          "mean_annual_gain_years": 0.04000000000000057
+        }
+      ]
+    },
+    "energy": {
+      "first_generation_year": 1949,
+      "first_generation_kwh_per_person": 1984.9068892940452,
+      "latest_generation_year": 2025,
+      "latest_generation_kwh_per_person": 12953.880179210631,
+      "first_price_year": 1960,
+      "first_real_price_cents": 28.278777027027026,
+      "latest_price_year": 2025,
+      "latest_real_price_cents": 17.3
+    },
+    "coverage": [
+      {
+        "measure": "Real GDP per person",
+        "first_source_period": "1929",
+        "analysed_from": "1945",
+        "latest_source_period": "2025",
+        "source_observations": 97,
+        "study_window_observations": 81,
+        "frequency": "annual",
+        "qualification": "Derived from BEA GDP and population"
+      },
+      {
+        "measure": "Period life expectancy",
+        "first_source_period": "1900",
+        "analysed_from": "1945",
+        "latest_source_period": "2024",
+        "source_observations": 125,
+        "study_window_observations": 80,
+        "frequency": "annual estimates",
+        "qualification": "National from 1929; earlier death-registration states"
+      },
+      {
+        "measure": "Labor productivity",
+        "first_source_period": "1947",
+        "analysed_from": "1947",
+        "latest_source_period": "2025",
+        "source_observations": 79,
+        "study_window_observations": 79,
+        "frequency": "annual",
+        "qualification": "Ten-year growth needs ten earlier years"
+      },
+      {
+        "measure": "Total factor productivity",
+        "first_source_period": "1948",
+        "analysed_from": "1948",
+        "latest_source_period": "2025",
+        "source_observations": 78,
+        "study_window_observations": 78,
+        "frequency": "annual",
+        "qualification": "SIC/NAICS historical link; direct BLS overlap from 1987"
+      },
+      {
+        "measure": "Electricity generation per person",
+        "first_source_period": "1949",
+        "analysed_from": "1949",
+        "latest_source_period": "2025",
+        "source_observations": 77,
+        "study_window_observations": 77,
+        "frequency": "annual",
+        "qualification": "Utility-scale producer coverage expands in 1989"
+      },
+      {
+        "measure": "Real residential electricity price",
+        "first_source_period": "1960",
+        "analysed_from": "1960",
+        "latest_source_period": "2025",
+        "source_observations": 66,
+        "study_window_observations": 66,
+        "frequency": "annual",
+        "qualification": "Historical utility coverage changes; 2025 CPI has 11 available months"
+      },
+      {
+        "measure": "Wind plus utility-scale solar share",
+        "first_source_period": "1984",
+        "analysed_from": "1990",
+        "latest_source_period": "2025",
+        "source_observations": 42,
+        "study_window_observations": 36,
+        "frequency": "annual",
+        "qualification": "Focused comparison uses the post-1989 producer coverage"
+      },
+      {
+        "measure": "Sequencing production cost",
+        "first_source_period": "2001-09-30",
+        "analysed_from": "2001-09-30",
+        "latest_source_period": "2022-05-31",
+        "source_observations": 78,
+        "study_window_observations": 78,
+        "frequency": "irregular snapshots",
+        "qualification": "2008 platform/coverage change; not clinical prices"
+      },
+      {
+        "measure": "Solar plant capital cost",
+        "first_source_period": "2007",
+        "analysed_from": "2007",
+        "latest_source_period": "2025",
+        "source_observations": 19,
+        "study_window_observations": 19,
+        "frequency": "annual project samples",
+        "qualification": "Sparse early years; 2024-2025 preliminary"
+      },
+      {
+        "measure": "Cancer mortality",
+        "first_source_period": "1975",
+        "analysed_from": "1975",
+        "latest_source_period": "2024",
+        "source_observations": 50,
+        "study_window_observations": 50,
+        "frequency": "annual",
+        "qualification": "2000 age standard; observed rates only"
+      },
+      {
+        "measure": "All-items CPI deflator",
+        "first_source_period": "1945",
+        "analysed_from": "1945",
+        "latest_source_period": "2025",
+        "source_observations": 81,
+        "study_window_observations": 81,
+        "frequency": "published annual",
+        "qualification": "2025 October unavailable; published annual value is retained"
+      }
+    ],
+    "cpi_monthly_gaps": [
+      {
+        "year": 2025,
+        "available_months": 11,
+        "note": "Data unavailable due to the 2025 lapse in appropriations"
+      }
+    ]
+  },
   "energy": {
     "baseline_year": 2011,
     "latest_common_year": 2025,
@@ -79,7 +319,11 @@
     "real_residential_price_start_cents": 16.77420082777998,
     "real_residential_price_end_cents": 17.3,
     "real_price_base_year": 2025,
-    "real_price_change_pct": 3.134570627944555
+    "real_price_change_pct": 3.134570627944555,
+    "latest_deflator_available_months": 11,
+    "latest_deflator_coverage_note": "Data unavailable due to the 2025 lapse in appropriations",
+    "latest_full_monthly_cpi_year": 2024,
+    "real_price_change_full_cpi_pct": 0.8312302362210922
   },
   "sequencing": {
     "first_date": "2001-09-30",

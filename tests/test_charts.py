@@ -6,6 +6,7 @@ from PIL import Image
 from unstuck.charts import audit_text, canvas, house_style
 from unstuck.data import write_csv
 from unstuck.extra_charts import cancer_mortality_chart, solar_cost_chart
+from unstuck.postwar_charts import energy_history_chart, gdp_history_chart
 from unstuck.vizstyle import paper_copy
 
 
@@ -96,5 +97,67 @@ def test_solar_figure_distinguishes_provisional_source_points(tmp_path):
         assert max(solid.get_xdata()) == 2023
         assert list(provisional.get_xdata()) == [2023, 2024, 2025]
         assert provisional.get_linestyle() == "--"
+    finally:
+        plt.close(fig)
+
+
+def test_gdp_history_uses_actual_1945_data_and_does_not_plot_an_unavailable_endpoint(tmp_path):
+    write_csv(
+        tmp_path / "data/processed/real_gdp_per_capita_annual.csv",
+        [
+            {"year": year, "derived_real_gdp_per_capita_chained_2017_usd": value}
+            for year, value in [(1945, 10000), (1947, 12000), (2025, 80000), (2026, None)]
+        ],
+    )
+    summary = {
+        "historical_context": {
+            "frame_start_year": 1945,
+            "real_gdp_per_capita": {
+                "first_value": 10000,
+                "latest_value": 80000,
+                "latest_year": 2025,
+            },
+        }
+    }
+    house_style()
+    fig, rows, _, _ = gdp_history_chart(tmp_path, summary)
+    try:
+        assert [int(row["year"]) for row in rows] == [1945, 1947, 2025]
+        assert None in fig.axes[0].lines[0].get_ydata()
+    finally:
+        plt.close(fig)
+
+
+def test_energy_history_figure_does_not_turn_missing_pre_series_data_into_zero(tmp_path):
+    write_csv(
+        tmp_path / "data/processed/postwar_energy_annual.csv",
+        [
+            {
+                "year": year,
+                "generation_kwh_per_person": generation,
+                "real_residential_price_cents_per_kwh": price,
+            }
+            for year, generation, price in [
+                (1945, None, None),
+                (1949, 500, None),
+                (1960, 1000, 20),
+                (2025, 2000, 10),
+            ]
+        ],
+    )
+    summary = {
+        "historical_context": {
+            "energy": {
+                "first_generation_year": 1949,
+                "first_price_year": 1960,
+            }
+        }
+    }
+    house_style()
+    fig, rows, _, _ = energy_history_chart(tmp_path, summary)
+    try:
+        assert rows[0]["generation_mwh_per_person"] is None
+        assert rows[1]["generation_mwh_per_person"] == 0.5
+        assert fig.axes[0].lines[0].get_ydata()[0] is None
     finally:
         plt.close(fig)

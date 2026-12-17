@@ -18,6 +18,7 @@ from PIL import Image, PngImagePlugin
 from .analysis import read_table, verify_analysis
 from .data import number, write_csv
 from .extra_charts import cancer_mortality_chart, solar_cost_chart, tfp_chart
+from .postwar_charts import energy_history_chart, gdp_history_chart, life_history_chart
 from .sources import ROOT, sha256
 from .vizstyle import (
     ACCENT,
@@ -186,6 +187,12 @@ def energy_chart(root: Path, summary: dict) -> tuple[plt.Figure, list[dict], str
                 prices.get(year, {}).get("real_cents_per_kwh", "")
             ),
             "real_price_base_year": e["real_price_base_year"],
+            "cpi_available_monthly_observations": prices.get(year, {}).get(
+                "cpi_available_monthly_observations", ""
+            ),
+            "cpi_monthly_coverage_notes": prices.get(year, {}).get(
+                "cpi_monthly_coverage_notes", ""
+            ),
             "retail_coverage_regime": (
                 "electric_utilities" if year < 1996 else "utilities_and_retail_service_providers"
             ),
@@ -198,7 +205,9 @@ def energy_chart(root: Path, summary: dict) -> tuple[plt.Figure, list[dict], str
         f"Annual observations, 1990-{end} | 2011: Thiel's stagnation essay",
         "Sources: EIA 7.2a/9.8; BLS CPI-U. Solar excludes small-scale generation.\n"
         "Dotted price link: 1996 retail-provider coverage expansion. "
-        f"Prices: {base} dollars, incl. taxes; not bills. No causal effect estimated.",
+        f"Prices: {base} dollars, incl. taxes; not bills.\n"
+        "The 2025 CPI has 11 available monthly indexes; "
+        "the published annual value is used, not our own imputation.",
     )
     for left, field, title, ylabel, color in [
         (0.08, "wind_solar_share_pct", "Wind + utility-scale solar", "Share of generation", ACCENT),
@@ -266,6 +275,8 @@ def energy_chart(root: Path, summary: dict) -> tuple[plt.Figure, list[dict], str
         "small-scale solar; retail prices include non-generation costs. "
         "A dotted price link marks expanded retail-provider coverage in 1996. "
         "The two panels show different units and do not estimate renewables' effect on prices."
+        " The 2025 CPI has 11 available monthly indexes because October is unavailable; "
+        "the published annual deflator is retained."
     )
     return (
         fig,
@@ -334,6 +345,9 @@ def chart_specs() -> list[tuple]:
         ("total_factor_productivity", tfp_chart),
         ("solar_costs", solar_cost_chart),
         ("cancer_mortality", cancer_mortality_chart),
+        ("real_gdp_per_capita", gdp_history_chart),
+        ("life_expectancy", life_history_chart),
+        ("postwar_energy", energy_history_chart),
     ]
 
 
@@ -360,7 +374,7 @@ def charts(root: Path = ROOT) -> dict:
         "processed_manifest_sha256": sha256(root / "data" / "processed" / "manifest.json"),
         "code_sha256": {
             name: sha256(ROOT / "unstuck" / name)
-            for name in ("charts.py", "extra_charts.py", "vizstyle.py")
+            for name in ("charts.py", "extra_charts.py", "postwar_charts.py", "vizstyle.py")
         },
         "export_dpi": EXPORT_DPI,
         "chart_names": [name for name, _ in chart_specs()],

@@ -1,14 +1,14 @@
 {
-  "processed_manifest_sha256": "0ca26651e60e6d6495ba134deb4963e2b9dbe935d2871ada68ce744be1a396d9",
-  "code_sha256": "2c07f37499e801b11b83230522ec030bea668536bd3a66ad3b1020553ac0446e",
+  "processed_manifest_sha256": "3d0aefc6220f1ae1a0e7a3f42d39c8253f3a8f55dc0a7086955cc44ab1183e66",
+  "code_sha256": "67c653c2c36cf19289a025547c88d514b671bc22c1262eb2e9cc6ab93be0bfbb",
   "files": [
     {
       "path": "reports/pilot.json",
-      "sha256": "4e07324bc8926e6e5d7bd900e3aa7f73d352dc454d7da2f3165936b605a80542"
+      "sha256": "5b6c84825487734cd09202f82d2e986611b737396f2279e3f1572ebbb6885b93"
     },
     {
       "path": "reports/pilot.md",
-      "sha256": "4dc2f95d2ef70e64d84653221f9c2ca8903bccea39dafd9c84e3d0d2a8eef021"
+      "sha256": "ebf07f30731d7d221d2fd21c3bd374162d0ed55ddb61515a6ba964ef5445ddc4"
     },
     {
       "path": "reports/productivity_windows.csv",
@@ -28,7 +28,19 @@
     },
     {
       "path": "reports/evidence_matrix.csv",
-      "sha256": "018a937b220e6c432fa3c8c4b57add1090537ead54c7b3333de761a2b9360b5f"
+      "sha256": "6ca85d18c55bca0c17620ec95fbb45f0ac5bd81e4baa954687c3bc5263662ac4"
+    },
+    {
+      "path": "reports/historical_coverage.csv",
+      "sha256": "6136377992e3244824ea73cc402471d2628b5087b9d402fdc5bc2207ca8db4fa"
+    },
+    {
+      "path": "reports/real_gdp_per_capita_windows.csv",
+      "sha256": "3163887c76a6162ab99c4e1f8240c8b03b7a002ae35e011d2784704d6ebdccc3"
+    },
+    {
+      "path": "reports/life_expectancy_windows.csv",
+      "sha256": "449df58d001f8c97ee523f5ed606f5ebe4cc4bdc8f11f4c361d0734992d721d4"
     }
   ]
 }

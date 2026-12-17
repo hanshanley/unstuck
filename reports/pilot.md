@@ -1,11 +1,66 @@
-# Unstuck: first evidence, not a verdict
+# Unstuck: technological progress since 1945
 
 Source snapshot retrieved through 2026-12-17.
-Annual economic observations end in 2025, observed cancer mortality in
+Annual economic observations end in 2025, national health series in
 2024, and the sequencing workbook on 2022-05-31.
 All comparisons below are descriptive, not causal estimates or formal break tests.
 
-## The first three results
+## A 1945 historical frame, not invented 1945 data for every measure
+
+The study now starts in **1945**. Actual published GDP, population and life-table
+values support that date. Later-starting measures keep their real source dates;
+no values are backcast, copied from nearby years or filled with zero to force
+them onto the same historical span. Complete earlier source history remains in
+the data where available, while the postwar context figures start at 1945.
+
+**Output per person rose substantially, but rising levels are not acceleration.**
+BEA-based real GDP per person increased from $17,867 in 1945 to
+$70,021 in 2025, in chained 2017 dollars:
+3.92 times the initial level. The calculation joins annual
+BEA real GDP in billions with the same year's BEA population in thousands:
+`GDPCA * 1,000,000 / B230RC0A052NBEA`. GDP is already a volume measure; there is
+no additional CPI or exchange-rate conversion. This is derived output per
+person, not median income, output per hour, a welfare index or a technology
+contribution estimate.
+
+**1945 is a wartime baseline.** It is a useful historical anchor but not a neutral
+peacetime comparison: GDP includes military production and subsequent
+demobilization changes output composition. Growth to 1973 is
+1.72% a year from 1945, versus
+2.50% from 1947 and
+2.53% from 1950. These are exploratory endpoint
+sensitivities, not estimated break dates or preregistered confirmation tests.
+From 1973 to 2011 the rate is 1.70%, and from 2011 to
+2025 it is 1.79%.
+
+**The longer health history changes the emphasis.** NCHS period life expectancy
+at birth rose from 65.9 years in 1945 to
+79.0 in 2024, a
+13.1-year gain. But the gain since 2011 is only
+0.3 years, despite falling cancer mortality.
+This guards against treating one improving disease outcome as a verdict on
+all population health. Period life expectancy applies a year's mortality rates
+to a hypothetical life table cohort; it is **not a forecast of the actual
+lifespan of babies born that year**. All values come from the historical Table
+19 in the 2024 final NCHS report, rather than a splice of the retired dashboard
+and newer releases. The source documents geographic and methodological changes,
+including nonresident-death exclusion in 1970 and complete life tables from 1997.
+
+**The energy history reaches its actual earlier observations.** Utility-scale
+generation per person begins in 1949, at
+1,985 kWh per person, and reaches
+12,954 in
+2025. It is production, not household
+consumption or a welfare score: efficiency, industrial structure and trade can
+change the interpretation. The producer universe broadens in 1989. Real
+residential prices begin in 1960, at
+28.28 cents/kWh in 2025 dollars, versus
+17.30 in
+2025. Utility sample definitions change in
+1980, 1983, 1984 and 1996. The 1945-framed energy figure leaves the genuinely
+unobserved early spans empty instead of implying earlier measurements.
+
+## Focused technology and productivity results
 
 **Productivity shows improvement, but the result is window-sensitive.** U.S.
 nonfarm business output per hour grew 2.25% a year from 2019
@@ -30,6 +85,12 @@ The generation numerator and denominator exclude small-scale solar. Retail
 prices include delivery and other costs; this comparison does not estimate
 the effect of renewables, measure household bills, or test affordability
 relative to income.
+
+Monthly CPI coverage qualification: 2025: 11 available monthly indexes (Data unavailable due to the 2025 lapse in appropriations). We retain the official published
+annual CPI rather than impute the absent month. As a sensitivity, the latest
+year with 12 available monthly CPI indexes is
+2024; its real electricity-price change since 2011
+is +0.8%, versus the latest-year comparison above.
 
 **Sequencing is a major production-cost advance, not yet a clinical-outcome
 finding.** NHGRI's estimated production cost per human-sized genome fell from
@@ -131,15 +192,68 @@ estimated structural break dates.
 | 2015 | 2025 | 10 | 0.91% |
 | 2020 | 2025 | 5 | 1.44% |
 
+
+### Real GDP per person: 1945 and peacetime-baseline sensitivities
+
+| Start | End | Elapsed years | Annualized real output/person growth |
+| --- | --- | --- | --- |
+| 1945 | 1973 | 28 | 1.72% |
+| 1947 | 1973 | 26 | 2.50% |
+| 1950 | 1973 | 23 | 2.53% |
+| 1973 | 2011 | 38 | 1.70% |
+| 2011 | 2019 | 8 | 1.74% |
+| 2019 | 2025 | 6 | 1.86% |
+| 2011 | 2025 | 14 | 1.79% |
+| 2015 | 2025 | 10 | 1.84% |
+| 2020 | 2025 | 5 | 2.75% |
+
+
+### Period life expectancy: gains in years, not compound percentage growth
+
+| Start | End | Gain in life expectancy (years) | Mean gain per calendar year |
+| --- | --- | --- | --- |
+| 1945 | 1973 | 5.5 | 0.196 |
+| 1973 | 2011 | 7.3 | 0.192 |
+| 2011 | 2019 | 0.1 | 0.012 |
+| 2011 | 2024 | 0.3 | 0.023 |
+| 2019 | 2024 | 0.2 | 0.040 |
+
+
+## Observed coverage, not a progress scorecard
+
+The historical frame starts in 1945, not every dataset. Source history is kept
+even when it predates the study frame. Growth windows require earlier source
+years, so the ten-year productivity curves start later than the annual levels.
+Partial 2026 productivity quarters remain separate from annual comparisons.
+The life-table source's pre-1929 rows cover death-registration states, not the
+whole United States; none enter the 1945-onward study window. The full coverage
+CSV records each series' qualifications as well as its dates.
+
+| Measure | First source period | Analysed from | Latest source period | Frequency |
+| --- | --- | --- | --- | --- |
+| Real GDP per person | 1929 | 1945 | 2025 | annual |
+| Period life expectancy | 1900 | 1945 | 2024 | annual estimates |
+| Labor productivity | 1947 | 1947 | 2025 | annual |
+| Total factor productivity | 1948 | 1948 | 2025 | annual |
+| Electricity generation per person | 1949 | 1949 | 2025 | annual |
+| Real residential electricity price | 1960 | 1960 | 2025 | annual |
+| Wind plus utility-scale solar share | 1984 | 1990 | 2025 | annual |
+| Sequencing production cost | 2001-09-30 | 2001-09-30 | 2022-05-31 | irregular snapshots |
+| Solar plant capital cost | 2007 | 2007 | 2025 | annual project samples |
+| Cancer mortality | 1975 | 1975 | 2024 | annual |
+| All-items CPI deflator | 1945 | 1945 | 2025 | published annual |
+
 ## What this says about Thiel
 
-The expanded pilot documents cheaper sequencing and solar installation, deployed
-renewables, and lower age-adjusted cancer mortality. Those are different kinds
-of progress, not interchangeable evidence or a demonstrated causal chain.
-They challenge an absolute claim that nothing useful happened outside computing.
-They do **not** yet establish broad-based escape
-from stagnation, nor resolve Thiel's more nuanced argument about uneven progress
-and economic prosperity. His 2011 argument already allows rapid computing gains.
+Large gains since 1945 are compatible with slower growth later. The relevant
+question is the pace, breadth and public benefit of progress, not whether
+anything improved at all. Cheaper sequencing and solar installation, deployed
+renewables and falling cancer mortality are important sectoral gains. Nearly
+flat life expectancy since 2011, real electricity prices and window-sensitive
+productivity provide counterweights. These are not interchangeable measures or
+a demonstrated causal chain. They do **not** yet establish broad-based escape
+from stagnation or resolve Thiel's argument about uneven progress and prosperity.
+His 2011 argument already allows rapid computing gains.
 
 Do not classify the full thesis as supported or refuted from these selected
 series. The initial portfolio is deliberately incomplete and contains no formal
@@ -149,11 +263,11 @@ causal identification. No composite progress score is calculated.
 
 | Domain | Measured in this pilot | Evidence still needed |
 | --- | --- | --- |
-| Productivity | Labor productivity and private nonfarm TFP; historical-window sensitivity | Sectoral breadth, distributional outcomes, causal AI contribution |
-| Energy | PV capex, modeled LCOE, generation shares and real residential prices | Full system costs, reliability, rooftop solar, income access, causal attribution |
-| Biotechnology | Sequencing production costs; observed age-adjusted cancer mortality | Treatment uptake, other diseases, causal links to sequencing and new therapies |
-| Computing and AI | Not yet acquired | Fixed-task cost and quality, actual use, realized productivity |
-| Transport and construction | Not yet acquired | Delivered service costs, productivity, completion times, access |
+| Productivity | 1945-onward real GDP/person; labor productivity and private nonfarm TFP | Sectoral breadth, distributional outcomes, causal AI contribution |
+| Energy | Postwar generation/person and prices; PV capex, modeled LCOE and deployment | Full system costs, reliability, rooftop solar, income access, causal attribution |
+| Biotechnology | 1945-onward period life expectancy; sequencing costs and cancer mortality | Treatment uptake, other diseases, causal links to sequencing and new therapies |
+| Computing and AI | Not yet integrated | Fixed-task cost and quality, actual use, realized productivity |
+| Transport and construction | Not yet integrated | Delivered service costs, productivity, completion times, access |
 
 Before a society-wide verdict, pre-specify breadth and persistence criteria,
 acquire transport and construction counterexamples, and connect frontier gains
@@ -171,6 +285,12 @@ normalized observations, chart data, reports and code, not just metadata. The
 full 62.9 MB upstream workbook remains directly downloadable from Berkeley Lab;
 its hash, sheet selection and attribution are preserved in the source manifest.
 See `data/README.md` for definitions and reproduction commands.
+
+![Real output per person since 1945](../publication/substack/real_gdp_per_capita.png)
+
+![Period life expectancy since 1945](../publication/substack/life_expectancy.png)
+
+![Postwar electricity generation and prices](../publication/substack/postwar_energy.png)
 
 ![Five- and ten-year U.S. productivity growth](../publication/substack/productivity.png)
 
@@ -190,5 +310,8 @@ Primary sources: [BLS public API](https://www.bls.gov/developers/),
 Additional sources: [BLS TFP via FRED](https://fred.stlouisfed.org/series/MFPNFBS),
 [NCI SEER mortality](https://seer.cancer.gov/statfacts/html/all.html), and
 [Berkeley Lab's 2026 solar data](https://energyanalysis.lbl.gov/publications/us-utility-scale-solar-2026-edition).
+Postwar context: [BEA real GDP](https://fred.stlouisfed.org/series/GDPCA),
+[BEA population](https://fred.stlouisfed.org/series/B230RC0A052NBEA), and
+[NCHS life tables, 2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf), Table 19.
 The thesis being tested is Peter Thiel's
 [The End of the Future (2011)](https://www.nationalreview.com/articles/end-future-peter-thiel).

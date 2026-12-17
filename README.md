@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Has Technological Progress Become Unstuck?</h1>
   <p>
-    <a href="#progress-beyond-the-frontier">Overview</a> ·
+    <a href="#us-since-1945">Overview</a> ·
     <a href="#explore-the-evidence">Analyses</a> ·
     <a href="#setup">Setup</a> ·
     <a href="downloads/unstuck-pilot.zip">Complete download</a>
@@ -10,28 +10,31 @@
 
 ---
 
-## Progress beyond the frontier
+## U.S. since 1945
 
 Peter Thiel's stagnation argument already allows rapid progress in computing.
 The harder question is whether advances beyond computing have produced sustained,
 widespread improvements in what society can do, what gets deployed, and how people
 live. This project tests that question rather than assuming stagnation has ended.
 
-The evidence covers labor and total factor productivity, solar installation costs,
-electricity deployment and retail prices, sequencing costs, and cancer mortality.
+The historical frame begins in **1945**, anchored by published GDP, population
+and national life-table estimates. It covers real output per person, labor and
+total factor productivity, electricity, solar costs, sequencing costs and health.
 These measure different parts
 of progress; they are **not a composite index or a society-wide verdict**. Annual
-economic and electricity observations run through 2025, cancer mortality through
+economic and electricity observations run through 2025, health outcomes through
 2024, while the NHGRI sequencing
 workbook ends in May 2022. Partial 2026 productivity quarters remain separate.
 
 <p align="center">
-  <img src="publication/substack/productivity.png" width="1200" alt="Five- and ten-year U.S. nonfarm business labor productivity growth, showing sensitivity to the comparison window">
+  <img src="publication/substack/real_gdp_per_capita.png" width="1200" alt="U.S. real output per person from actual 1945 observations through 2025, in chained 2017 dollars on a logarithmic scale">
 </p>
 
-The productivity overview compares **compound growth over five and ten years**,
-not quarterly annualized rates. Pandemic employment-composition changes affect
-the result; labor productivity does not isolate technology's contribution.
+Higher output levels do not establish accelerating technology or household
+welfare. **1945 is a wartime baseline**; the report also compares 1947 and 1950
+starts. The [coverage table](reports/historical_coverage.csv) records actual
+source starts. Later series are not backcast or filled with zero to manufacture
+a common 1945 history.
 
 ## Explore the evidence
 
@@ -45,6 +48,8 @@ tests growth after accounting for combined capital and labor inputs. Its full
 [The TFP figure](publication/substack/total_factor_productivity.png) retains the
 same five- and ten-year sensitivity comparison, with its own sector coverage.
 Sectoral breadth and causal attribution remain open questions.
+The [1945-onward macro context](publication/substack/real_gdp_per_capita.png)
+uses same-year BEA GDP and population, not median income or output per hour.
 
 **Energy and household costs:** [generation and retail-price evidence](reports/pilot.md)
 distinguishes wind and utility-scale solar deployment from the price paid per kWh.
@@ -57,6 +62,10 @@ are explicitly modeled, not observed retail prices. Both retain the source's
 2024-2025 preliminary-data qualification.
 The [installation-cost figure](publication/substack/solar_costs.png) marks the
 preliminary points with open circles and dashes rather than treating them as final.
+The [postwar energy history](publication/substack/postwar_energy.png) starts
+generation at its first observation in 1949 and retail prices in 1960, leaving
+the earlier spans blank. Historical coverage changes are marked. The official
+2025 CPI annual index is retained, with October's unavailability disclosed.
 
 **Biotechnology and health:** [sequencing production costs](publication/substack/sequencing.png)
 document a large technical advance, including the 2008 platform/coverage change.
@@ -67,6 +76,9 @@ The [mortality figure](publication/substack/cancer_mortality.png) plots observed
 death rates, not publisher-modeled trends or projected death counts.
 Treatment uptake, other diseases and causal links to new technologies still
 require evidence.
+The [life-expectancy history](publication/substack/life_expectancy.png) supplies
+a broader health outcome from 1945. These are **period life-table estimates**,
+not forecasts of how long a birth cohort will actually live.
 
 The [research design](research/README.md) defines capability, deployment and public
 benefit as separate tests. The [evidence matrix](reports/evidence_matrix.csv)

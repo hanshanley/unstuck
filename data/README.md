@@ -50,6 +50,50 @@ endings or whitespace; those bytes are part of the archived source checksum.
 | `cancer_mortality_annual.csv` | Observed U.S. all-cancer mortality, all races and both sexes, deaths per 100,000, standardized to the 2000 U.S. population; 1975-2024. The publisher's modeled trend is retained in a separately named column and never substituted for observations. Neither incidence/survival columns nor 2026 headline projections are used. |
 | `solar_capex_annual.csv` | LBNL PV-only sampled plants larger than 5 MWac, by commercial operation year. Published capacity-weighted mean costs in 2025 USD/Wac and USD/Wdc, with separate AC/DC sample counts and capacities. The DC median and 20th/80th percentiles are source summaries, not confidence intervals. |
 | `solar_lcoe_estimates_annual.csv` | LBNL generation-weighted modeled LCOE, 2025 USD/MWh, with and without tax credits. These use observed project inputs plus financial/performance assumptions; they are not observed lifetime energy prices. |
+| `real_gdp_per_capita_annual.csv` | Analyst-derived annual BEA real GDP/person: `GDPCA` (billions of chained 2017 USD) x 1,000,000 / `B230RC0A052NBEA` (population in thousands), joined by exact calendar year. Both source histories begin in 1929; the study/figure starts in 1945. Not median income, productivity per hour or an independently published annual per-capita series. |
+| `life_expectancy_annual.csv` | NCHS *United States Life Tables, 2024*, Table 19, PDF pages 50-52. Period life expectancy at birth for all races/origins and both sexes; male/female columns retained for validation. Source history is 1900-2024; before 1929 the geography is death-registration states, not the whole country. The study starts in 1945. |
+| `postwar_energy_annual.csv` | A 1945-framed outer join. EIA total net generation starts in 1949; residential prices in 1960. GWh x 1,000 / same-year BEA population in thousands gives kWh/person. Plot MWh/person = kWh/person / 1,000. Unavailable early energy values stay blank, not zero. |
+
+## The 1945 frame
+
+The study starts in 1945, while each measure retains its actual source coverage.
+GDP and life-table estimates support a genuine 1945 observation; labor
+productivity begins in 1947 and TFP in 1948. Later technologies and series are
+not backcast, copied from their first measured year or spliced to unlike
+proxies. `reports/historical_coverage.csv` records first source period,
+analysed-from date, endpoint, density and qualifications. Growth curves require
+lookback years and can start later than their underlying annual levels.
+
+The GDP-based context is already inflation-adjusted national-accounts output;
+no extra CPI deflation or currency conversion is applied. Its 1945 wartime base
+is not a neutral peacetime benchmark. The report therefore gives 1947 and 1950
+endpoint sensitivities, explicitly as exploratory comparisons rather than
+estimated structural breaks or preregistered tests.
+
+Life expectancy comes from a single current NCHS historical compilation, not a
+splice between the retired 2018 dashboard and later reports. The PDF parser
+anchors the national both-sexes columns, retains page and year flags, and does
+not skip suppressed national cells to take a later racial subgroup's values.
+Every postwar year from 1945 through 2024 must be present. The source documents
+changes including Alaska/Hawaii coverage, exclusion of nonresident deaths from
+1970 and complete life-table construction from 1997. Marked connectors identify
+the latter two changes; the full publisher notes remain in the archived PDF.
+
+Period life expectancy applies one year's mortality rates throughout a
+hypothetical cohort. It is not observed individual lifespans or a forecast of
+how long babies born that year will live. Source:
+https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf.
+
+## CPI monthly availability
+
+Published `M13` annual indexes remain the deflators: they are never replaced by
+an analyst average of whatever monthly data happen to be present. The annual
+CPI table records available monthly observations, missing month codes and
+their source footnotes. In **2025 October is unavailable because of the lapse
+in appropriations**, leaving 11 available monthly indexes. That qualification
+is propagated into real-price data, captions and the report, with the 2024
+12-month-coverage endpoint shown as a sensitivity. It does not imply missing
+EIA retail prices, and no October CPI is imputed.
 
 ## Interpretation limits
 

@@ -1,10 +1,11 @@
 {
-  "analysis_manifest_sha256": "7d6716a6aa19b9947b2d262182120c3973a97f141270d16df1d5dd572b5ca0d3",
-  "processed_manifest_sha256": "0ca26651e60e6d6495ba134deb4963e2b9dbe935d2871ada68ce744be1a396d9",
+  "analysis_manifest_sha256": "29d56df4d1fe2b5f76116a1c7be8cb58760c0f0e03b64acb8c6ae3ba16923bab",
+  "processed_manifest_sha256": "3d0aefc6220f1ae1a0e7a3f42d39c8253f3a8f55dc0a7086955cc44ab1183e66",
   "code_sha256": {
-    "charts.py": "4f53a7657a2529a197384aca0400315f6d6d2426b4d1b9ecf85264ac50b18fda",
+    "charts.py": "fa73a681b36d4e6caa3bcfbfcff6f54c7337dfb0faee3ad8149576b443a5b120",
     "extra_charts.py": "008b9d72356bfc2078cdf3d38e4b5f983722fd9cec7b2badac48f958883fe626",
-    "vizstyle.py": "3be831d664ac8ecb89bd59c65d4169556c066902dc69229996f1e7638d25533e"
+    "postwar_charts.py": "cdc04e72248b8922aa1254e11024ce6830981b9ac83b6ebd113d9329a1ae7ea1",
+    "vizstyle.py": "a5617dfd1fd33774fd593dcd9e3a9e55b09e3ef6a507cb08a8b6ca9da823db46"
   },
   "export_dpi": 200,
   "chart_names": [
@@ -13,7 +14,10 @@
     "sequencing",
     "total_factor_productivity",
     "solar_costs",
-    "cancer_mortality"
+    "cancer_mortality",
+    "real_gdp_per_capita",
+    "life_expectancy",
+    "postwar_energy"
   ],
   "style_reference": "UK Decline README and vizstyle; self-contained local implementation",
   "paper_variant_svg_content_matches": true,
@@ -90,73 +94,73 @@
     },
     {
       "path": "substack/electricity.png",
-      "sha256": "fbb3a1ff39ed5372a3c7f36072915a0a09b1791beb22d6616ddc6cd0d2d51893"
+      "sha256": "7d1c98cff6322e8c9038f90cfcbad7f91b360ab6753599a13a3c922924938b3c"
     },
     {
       "path": "substack/electricity.svg",
-      "sha256": "0cd8651b4e5a8fdd26714c447123878140e64e98a75f9cd26d06101820850d20"
+      "sha256": "1982fa3b73b9f0fddc361fe07c0545af8265bea60e76148e6cb98c02201243b2"
     },
     {
       "path": "previews/substack/electricity-1200.png",
-      "sha256": "e4140d73561702e976d1f95d8694102573b30c22f2edac1cfbe58648e350f83a",
+      "sha256": "0141bf240b9a57e90053ecada4604b9b5f5468ca733001d593c9d78552200f58",
       "source_png": "substack/electricity.png",
-      "source_png_sha256": "fbb3a1ff39ed5372a3c7f36072915a0a09b1791beb22d6616ddc6cd0d2d51893",
+      "source_png_sha256": "7d1c98cff6322e8c9038f90cfcbad7f91b360ab6753599a13a3c922924938b3c",
       "preview_width": 1200
     },
     {
       "path": "previews/substack/electricity-640.png",
-      "sha256": "1d5e7089d8ce5cee6c77f733ce871653b16ccc2fb175f8ae3cfd91b935aab71d",
+      "sha256": "4d7643982661fdc4e22ceac01768489c7228e25eb75ebcc272104c46900247ee",
       "source_png": "substack/electricity.png",
-      "source_png_sha256": "fbb3a1ff39ed5372a3c7f36072915a0a09b1791beb22d6616ddc6cd0d2d51893",
+      "source_png_sha256": "7d1c98cff6322e8c9038f90cfcbad7f91b360ab6753599a13a3c922924938b3c",
       "preview_width": 640
     },
     {
       "path": "marginoferror/electricity.png",
-      "sha256": "303d8c74bf7bc3e00ce73a8775c4aaf2051e288f0313970d4b7d4badea12c9b2"
+      "sha256": "5bcb013052d1b611540cac6d06d434b674453a34720e86626305815a064dc257"
     },
     {
       "path": "marginoferror/electricity.svg",
-      "sha256": "62bfb7ef08cb6fb4b7def63ba3711069f18659f8100c2c1cc76a02587a7bddd1"
+      "sha256": "02ff285d816a9d43f88ad87a0bdc00595ace01635e4eae4344fe415d7ef868a4"
     },
     {
       "path": "previews/marginoferror/electricity-1200.png",
-      "sha256": "903b7c5996311cb0a393ea4a1e692bacbd2c0d18794f08a8bbbb7554cda3157c",
+      "sha256": "0251ebd42fa3c13f921581c5fcb34aacb0c049618087abcd9693da8a76a62134",
       "source_png": "marginoferror/electricity.png",
-      "source_png_sha256": "303d8c74bf7bc3e00ce73a8775c4aaf2051e288f0313970d4b7d4badea12c9b2",
+      "source_png_sha256": "5bcb013052d1b611540cac6d06d434b674453a34720e86626305815a064dc257",
       "preview_width": 1200
     },
     {
       "path": "previews/marginoferror/electricity-640.png",
-      "sha256": "6fa89c5a20c2b04f8c29f76bdda5080b74fd96f098d7fd372402dcd626a178c7",
+      "sha256": "fe939283a3b041ba09c762bb91911edfc527acb487ea22906dc93ea67982fc65",
       "source_png": "marginoferror/electricity.png",
-      "source_png_sha256": "303d8c74bf7bc3e00ce73a8775c4aaf2051e288f0313970d4b7d4badea12c9b2",
+      "source_png_sha256": "5bcb013052d1b611540cac6d06d434b674453a34720e86626305815a064dc257",
       "preview_width": 640
     },
     {
       "path": "page_background/electricity.png",
-      "sha256": "fa17e1fe7d9863909d75d6bd7080614f475f4dfedb7a34d2fba3e62ecd3bbded"
+      "sha256": "91901a31010b45e47d24dc0cb8f03b5dfb6a3b3760df4a2bc06f8e00a526b101"
     },
     {
       "path": "page_background/electricity.svg",
-      "sha256": "7340de6fb6150e52c46c342fc22730644cbaf800b70ae6dc107f5ff6e3d912e6"
+      "sha256": "8141764136c0e67cb31001466e16e9a9380258516161b7ab4dfe5ea966b9c178"
     },
     {
       "path": "previews/page_background/electricity-1200.png",
-      "sha256": "0d527d3275d0e672dc979399b1985b86f021489fdfac29c7d32472abd1d6de79",
+      "sha256": "1b070543ce7807936c5bcc02111b30a40ad99179a762187309aa308fc4e2d252",
       "source_png": "page_background/electricity.png",
-      "source_png_sha256": "fa17e1fe7d9863909d75d6bd7080614f475f4dfedb7a34d2fba3e62ecd3bbded",
+      "source_png_sha256": "91901a31010b45e47d24dc0cb8f03b5dfb6a3b3760df4a2bc06f8e00a526b101",
       "preview_width": 1200
     },
     {
       "path": "previews/page_background/electricity-640.png",
-      "sha256": "be78d74485e8f41702df49a57b1fb313915295f1e9384fa7f25565473924721a",
+      "sha256": "e1c0a7a5022929fc0b953f6cd35128c5209957fd6ea81748f55439af22edfae7",
       "source_png": "page_background/electricity.png",
-      "source_png_sha256": "fa17e1fe7d9863909d75d6bd7080614f475f4dfedb7a34d2fba3e62ecd3bbded",
+      "source_png_sha256": "91901a31010b45e47d24dc0cb8f03b5dfb6a3b3760df4a2bc06f8e00a526b101",
       "preview_width": 640
     },
     {
       "path": "data/electricity.csv",
-      "sha256": "f81d33d4b0c2f100134dc60ac418c36ffb722a54cac6864edfa5202f088479ed"
+      "sha256": "6ea8903f1e230cb7c7ae88da40a71d695e96268faeea1b309ffca96a9239a1f7"
     },
     {
       "path": "substack/sequencing.png",
@@ -439,8 +443,218 @@
       "sha256": "d2fafe6e3684cacfa845ef7263df41fc4b7163b0d359b9fb84579c681d9d1ace"
     },
     {
+      "path": "substack/real_gdp_per_capita.png",
+      "sha256": "88126d1d2ceb874e0c95282fd1f3cf6d6ee1693c1e728405b95f1f24448f3e5a"
+    },
+    {
+      "path": "substack/real_gdp_per_capita.svg",
+      "sha256": "ce3da48dfd53f0c496408d5fc4324cae5c1b9103b4894716363f36abffe93038"
+    },
+    {
+      "path": "previews/substack/real_gdp_per_capita-1200.png",
+      "sha256": "bd77f1d1bea8d7eac5d8f1296dd00d60a770426ae8be9b2e6575d47bab4ee091",
+      "source_png": "substack/real_gdp_per_capita.png",
+      "source_png_sha256": "88126d1d2ceb874e0c95282fd1f3cf6d6ee1693c1e728405b95f1f24448f3e5a",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/real_gdp_per_capita-640.png",
+      "sha256": "b35a678ad041f5b15a06e4cc24b0fca9b104ef10f92453e677a07753f28f7aa4",
+      "source_png": "substack/real_gdp_per_capita.png",
+      "source_png_sha256": "88126d1d2ceb874e0c95282fd1f3cf6d6ee1693c1e728405b95f1f24448f3e5a",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/real_gdp_per_capita.png",
+      "sha256": "2ce001d5857872a1b391cc39f5ff602157569471331980b81072ac32642d77e7"
+    },
+    {
+      "path": "marginoferror/real_gdp_per_capita.svg",
+      "sha256": "e335b3771a7deecae03e21a6dbb3860b6b60d07f501f6902888d24d869d40ebf"
+    },
+    {
+      "path": "previews/marginoferror/real_gdp_per_capita-1200.png",
+      "sha256": "038f087c10cce4307a6948bf2b131fb710b4d95916e42056caa2626bdbc3065d",
+      "source_png": "marginoferror/real_gdp_per_capita.png",
+      "source_png_sha256": "2ce001d5857872a1b391cc39f5ff602157569471331980b81072ac32642d77e7",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/real_gdp_per_capita-640.png",
+      "sha256": "fd104a11032cf4a3d954122f52193349b0ec7d47b3999ba6aed0e58218790dd5",
+      "source_png": "marginoferror/real_gdp_per_capita.png",
+      "source_png_sha256": "2ce001d5857872a1b391cc39f5ff602157569471331980b81072ac32642d77e7",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/real_gdp_per_capita.png",
+      "sha256": "a7506da1fe61c098613f9ff0355c12ef8fcc9c6a841072ac372a0509adf1ec00"
+    },
+    {
+      "path": "page_background/real_gdp_per_capita.svg",
+      "sha256": "a6ecd1380e8604909510ab7be88321f2d01dbc41a26e574bdf0500677855a4c0"
+    },
+    {
+      "path": "previews/page_background/real_gdp_per_capita-1200.png",
+      "sha256": "78b5457a90206b13aa6bd2cac97520a5077eca82d33876ca23f5086a6ac0d11a",
+      "source_png": "page_background/real_gdp_per_capita.png",
+      "source_png_sha256": "a7506da1fe61c098613f9ff0355c12ef8fcc9c6a841072ac372a0509adf1ec00",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/real_gdp_per_capita-640.png",
+      "sha256": "aa25ffbc3f853299e52fd9016c146a846ac998ed6f9e6e5438b727c74c3934ff",
+      "source_png": "page_background/real_gdp_per_capita.png",
+      "source_png_sha256": "a7506da1fe61c098613f9ff0355c12ef8fcc9c6a841072ac372a0509adf1ec00",
+      "preview_width": 640
+    },
+    {
+      "path": "data/real_gdp_per_capita.csv",
+      "sha256": "9f1ef097e716fcd6685fdb0f167863003a2d80a3951cc6007e294f594ae202bb"
+    },
+    {
+      "path": "substack/life_expectancy.png",
+      "sha256": "d75c7bb7ce97966f2c49fc24e34939e255c40ce3c0fb36a87e399d107ddd2f65"
+    },
+    {
+      "path": "substack/life_expectancy.svg",
+      "sha256": "842391e5b25a68f0edc923fcfca812c454b7545a0db6b9cee45dfd3bb8463b09"
+    },
+    {
+      "path": "previews/substack/life_expectancy-1200.png",
+      "sha256": "67cc408a41dbed6ac49aeee6dc083ffdd47f42a8666b16fb6356a8b0b32bb744",
+      "source_png": "substack/life_expectancy.png",
+      "source_png_sha256": "d75c7bb7ce97966f2c49fc24e34939e255c40ce3c0fb36a87e399d107ddd2f65",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/life_expectancy-640.png",
+      "sha256": "ea0fd4813c918be99468bcb1583eada3ab69a7f74c65660a21b6fdd796f9a14c",
+      "source_png": "substack/life_expectancy.png",
+      "source_png_sha256": "d75c7bb7ce97966f2c49fc24e34939e255c40ce3c0fb36a87e399d107ddd2f65",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/life_expectancy.png",
+      "sha256": "60cd744b5b989e688a363a68bdc3c4fc35487a99c48f4137fd8cd9202797e79f"
+    },
+    {
+      "path": "marginoferror/life_expectancy.svg",
+      "sha256": "99321bc585d12edf72794459a0b3a31468fb8251cc5b902815c7abb74df94d5b"
+    },
+    {
+      "path": "previews/marginoferror/life_expectancy-1200.png",
+      "sha256": "74599b3af49d1216f93abe9c9d91e9a9f9964e769f32f6c9ed775a84ca4a8774",
+      "source_png": "marginoferror/life_expectancy.png",
+      "source_png_sha256": "60cd744b5b989e688a363a68bdc3c4fc35487a99c48f4137fd8cd9202797e79f",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/life_expectancy-640.png",
+      "sha256": "e9e7387974b8deeb55d1f6ac30657176afee042d9d4b36dc0b3fd9df824b1406",
+      "source_png": "marginoferror/life_expectancy.png",
+      "source_png_sha256": "60cd744b5b989e688a363a68bdc3c4fc35487a99c48f4137fd8cd9202797e79f",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/life_expectancy.png",
+      "sha256": "d67edc6392461cc31409b09bdb72af6a79f85ff1b081b21e0577138bee57a49e"
+    },
+    {
+      "path": "page_background/life_expectancy.svg",
+      "sha256": "d4fee1239c09ce8536007a1e389ab7d230fd052fc68e9a6de95a0abddeb12d0a"
+    },
+    {
+      "path": "previews/page_background/life_expectancy-1200.png",
+      "sha256": "18ecf35d81f8e16c1212c6789ab759bcbe5c6433f265143fe59fd4dcadafb9c2",
+      "source_png": "page_background/life_expectancy.png",
+      "source_png_sha256": "d67edc6392461cc31409b09bdb72af6a79f85ff1b081b21e0577138bee57a49e",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/life_expectancy-640.png",
+      "sha256": "9fdde7fc241ffc93fa0fa0c35040ee2c43860d844b6673e429f7b42c74f0ea85",
+      "source_png": "page_background/life_expectancy.png",
+      "source_png_sha256": "d67edc6392461cc31409b09bdb72af6a79f85ff1b081b21e0577138bee57a49e",
+      "preview_width": 640
+    },
+    {
+      "path": "data/life_expectancy.csv",
+      "sha256": "b68ad8b753d4a6f2bf1bdcf709b8a0a0b1e4048f4f22eae0421a65bbbf15653b"
+    },
+    {
+      "path": "substack/postwar_energy.png",
+      "sha256": "545307ed0b777e67b7f78d68136ae859a58ced04059d2ef8d10c454486d4d0cd"
+    },
+    {
+      "path": "substack/postwar_energy.svg",
+      "sha256": "22b22ae333cbacf17e10f7acb95bd7b4d9d112b94cb91da2c8d21d117e29a208"
+    },
+    {
+      "path": "previews/substack/postwar_energy-1200.png",
+      "sha256": "06b752449a1e6590da43bc4b71d78b47f3aac97bc76ad17ead6147b25ad3d56d",
+      "source_png": "substack/postwar_energy.png",
+      "source_png_sha256": "545307ed0b777e67b7f78d68136ae859a58ced04059d2ef8d10c454486d4d0cd",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/postwar_energy-640.png",
+      "sha256": "e6a26a690b44f7fa2b19f802fe3a37eaac6f8d83fdc361d708db9261897ebcfb",
+      "source_png": "substack/postwar_energy.png",
+      "source_png_sha256": "545307ed0b777e67b7f78d68136ae859a58ced04059d2ef8d10c454486d4d0cd",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/postwar_energy.png",
+      "sha256": "35b9127b42527829e702ba415669068997a9185e352ff305a5395e73becea0ed"
+    },
+    {
+      "path": "marginoferror/postwar_energy.svg",
+      "sha256": "c7a0db78231fae74829648c2e5c404e9c4410f131bd29fada52f2b7a1f2aa9ce"
+    },
+    {
+      "path": "previews/marginoferror/postwar_energy-1200.png",
+      "sha256": "1f18eea9de0dc6f1873319bfc92b6d1b7c4ae15e3cda20aaa399b2908876d497",
+      "source_png": "marginoferror/postwar_energy.png",
+      "source_png_sha256": "35b9127b42527829e702ba415669068997a9185e352ff305a5395e73becea0ed",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/postwar_energy-640.png",
+      "sha256": "e47b90f4a49e6f560f9bb6645fa7cbcdf075f8424de0c5aef972b52cba6749bd",
+      "source_png": "marginoferror/postwar_energy.png",
+      "source_png_sha256": "35b9127b42527829e702ba415669068997a9185e352ff305a5395e73becea0ed",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/postwar_energy.png",
+      "sha256": "9287f828856dddfd6b557eb49b330c4b430f2d2ab235c8eb4703ce25e1f70efe"
+    },
+    {
+      "path": "page_background/postwar_energy.svg",
+      "sha256": "36cb908eec1cbdb0cf8efca75decaf7a1af1b23eb5f5965438cff50370bc2576"
+    },
+    {
+      "path": "previews/page_background/postwar_energy-1200.png",
+      "sha256": "efea462655e7aebe1bb6c773423c4eaa35a31aefc259a69c5f9076f9f5a51405",
+      "source_png": "page_background/postwar_energy.png",
+      "source_png_sha256": "9287f828856dddfd6b557eb49b330c4b430f2d2ab235c8eb4703ce25e1f70efe",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/postwar_energy-640.png",
+      "sha256": "1a898bdc7948a92066d25aa3515db48c3206bfa1da1378d32dc31401586d2db8",
+      "source_png": "page_background/postwar_energy.png",
+      "source_png_sha256": "9287f828856dddfd6b557eb49b330c4b430f2d2ab235c8eb4703ce25e1f70efe",
+      "preview_width": 640
+    },
+    {
+      "path": "data/postwar_energy.csv",
+      "sha256": "584e62d4463d5e8dc8cc28f7cb3a942e26a752bcf3d84036b132d68f5d557fc3"
+    },
+    {
       "path": "captions.json",
-      "sha256": "a4770299cf20ddfabc284d1cc2610f2f7fa1117a1abadddbe4b6b33151602254"
+      "sha256": "d9a66c55533042a85aae90785db77d981aeb419afcf6f1f46c20f628a8a45f46"
     }
   ]
 }

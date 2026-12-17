@@ -27,6 +27,208 @@ def annualized_growth(values: dict[int, float | None], start: int, end: int) -> 
     return 100 * math.expm1(math.log(values[end] / values[start]) / (end - start))
 
 
+def postwar_context(processed: Path) -> dict:
+    output = {
+        int(row["year"]): number(row["derived_real_gdp_per_capita_chained_2017_usd"])
+        for row in read_table(processed / "real_gdp_per_capita_annual.csv")
+    }
+    life = {
+        int(row["year"]): number(row["period_life_expectancy_at_birth_years"])
+        for row in read_table(processed / "life_expectancy_annual.csv")
+    }
+    end = max(year for year, value in output.items() if value is not None)
+    life_end = max(year for year, value in life.items() if value is not None)
+    output_windows = [
+        {
+            "start_year": start,
+            "end_year": stop,
+            "elapsed_years": stop - start,
+            "annualized_real_gdp_per_capita_growth_pct": annualized_growth(output, start, stop),
+        }
+        for start, stop in [
+            (1945, 1973),
+            (1947, 1973),
+            (1950, 1973),
+            (1973, 2011),
+            (2011, 2019),
+            (2019, end),
+            (2011, end),
+            (end - 10, end),
+            (end - 5, end),
+        ]
+    ]
+    life_windows = [
+        {
+            "start_year": start,
+            "end_year": stop,
+            "elapsed_years": stop - start,
+            "change_in_period_life_expectancy_years": life[stop] - life[start],
+            "mean_annual_gain_years": (life[stop] - life[start]) / (stop - start),
+        }
+        for start, stop in [
+            (1945, 1973),
+            (1973, 2011),
+            (2011, 2019),
+            (2011, life_end),
+            (2019, life_end),
+        ]
+    ]
+    coverage = []
+    for label, name, field, start, frequency, note in [
+        (
+            "Real GDP per person",
+            "real_gdp_per_capita_annual",
+            "derived_real_gdp_per_capita_chained_2017_usd",
+            1945,
+            "annual",
+            "Derived from BEA GDP and population",
+        ),
+        (
+            "Period life expectancy",
+            "life_expectancy_annual",
+            "period_life_expectancy_at_birth_years",
+            1945,
+            "annual estimates",
+            "National from 1929; earlier death-registration states",
+        ),
+        (
+            "Labor productivity",
+            "productivity_annual",
+            "index_2017_100",
+            None,
+            "annual",
+            "Ten-year growth needs ten earlier years",
+        ),
+        (
+            "Total factor productivity",
+            "total_factor_productivity_annual",
+            "index_2017_100",
+            None,
+            "annual",
+            "SIC/NAICS historical link; direct BLS overlap from 1987",
+        ),
+        (
+            "Electricity generation per person",
+            "postwar_energy_annual",
+            "generation_kwh_per_person",
+            None,
+            "annual",
+            "Utility-scale producer coverage expands in 1989",
+        ),
+        (
+            "Real residential electricity price",
+            "postwar_energy_annual",
+            "real_residential_price_cents_per_kwh",
+            None,
+            "annual",
+            "Historical utility coverage changes; 2025 CPI has 11 available months",
+        ),
+        (
+            "Wind plus utility-scale solar share",
+            "electricity_mix_annual",
+            "wind_solar_share_pct",
+            1990,
+            "annual",
+            "Focused comparison uses the post-1989 producer coverage",
+        ),
+        (
+            "Sequencing production cost",
+            "sequencing_costs",
+            "cost_per_genome_usd",
+            None,
+            "irregular snapshots",
+            "2008 platform/coverage change; not clinical prices",
+        ),
+        (
+            "Solar plant capital cost",
+            "solar_capex_annual",
+            "weighted_mean_usd_per_w_dc",
+            None,
+            "annual project samples",
+            "Sparse early years; 2024-2025 preliminary",
+        ),
+        (
+            "Cancer mortality",
+            "cancer_mortality_annual",
+            "observed_deaths_per_100k",
+            None,
+            "annual",
+            "2000 age standard; observed rates only",
+        ),
+        (
+            "All-items CPI deflator",
+            "cpi_annual",
+            "index_1982_84_100",
+            1945,
+            "published annual",
+            "2025 October unavailable; published annual value is retained",
+        ),
+    ]:
+        rows = [
+            row for row in read_table(processed / f"{name}.csv") if number(row[field]) is not None
+        ]
+        period = "date" if "date" in rows[0] else "year"
+        periods = sorted(row[period] for row in rows)
+        analysed = str(start) if start is not None else periods[0]
+        coverage.append(
+            {
+                "measure": label,
+                "first_source_period": periods[0],
+                "analysed_from": analysed,
+                "latest_source_period": periods[-1],
+                "source_observations": len(rows),
+                "study_window_observations": sum(
+                    int(row[period][:4]) >= int(analysed[:4]) for row in rows
+                ),
+                "frequency": frequency,
+                "qualification": note,
+            }
+        )
+    energy = read_table(processed / "postwar_energy_annual.csv")
+    generated = [row for row in energy if row["generation_kwh_per_person"]]
+    priced = [row for row in energy if row["real_residential_price_cents_per_kwh"]]
+    return {
+        "frame_start_year": 1945,
+        "real_gdp_per_capita": {
+            "latest_year": end,
+            "first_value": output[1945],
+            "latest_value": output[end],
+            "dollar_base_year": 2017,
+            "fold_change": output[end] / output[1945],
+            "growth_windows": output_windows,
+        },
+        "life_expectancy": {
+            "latest_year": life_end,
+            "first_value": life[1945],
+            "latest_value": life[life_end],
+            "change_since_1945_years": life[life_end] - life[1945],
+            "value_2011": life[2011],
+            "change_since_2011_years": life[life_end] - life[2011],
+            "growth_windows": life_windows,
+        },
+        "energy": {
+            "first_generation_year": int(generated[0]["year"]),
+            "first_generation_kwh_per_person": float(generated[0]["generation_kwh_per_person"]),
+            "latest_generation_year": int(generated[-1]["year"]),
+            "latest_generation_kwh_per_person": float(generated[-1]["generation_kwh_per_person"]),
+            "first_price_year": int(priced[0]["year"]),
+            "first_real_price_cents": float(priced[0]["real_residential_price_cents_per_kwh"]),
+            "latest_price_year": int(priced[-1]["year"]),
+            "latest_real_price_cents": float(priced[-1]["real_residential_price_cents_per_kwh"]),
+        },
+        "coverage": coverage,
+        "cpi_monthly_gaps": [
+            {
+                "year": int(row["year"]),
+                "available_months": int(row["available_monthly_observations"]),
+                "note": row["monthly_coverage_notes"],
+            }
+            for row in read_table(processed / "cpi_annual.csv")
+            if int(row["available_monthly_observations"]) < 12
+        ],
+    }
+
+
 def analyze(root: Path = ROOT) -> dict:
     verify_processed(root)
     processed = root / "data" / "processed"
@@ -72,6 +274,7 @@ def analyze(root: Path = ROOT) -> dict:
         int(row["year"]): row
         for row in read_table(processed / "residential_electricity_annual.csv")
     }
+    history = postwar_context(processed)
     common = [
         year
         for year in mix.keys() & prices.keys()
@@ -82,6 +285,11 @@ def analyze(root: Path = ROOT) -> dict:
     baseline = 2011
     if baseline not in common:
         raise ValueError("The pre-specified 2011 energy baseline is unavailable")
+    full_price_year = max(
+        year
+        for year, row in prices.items()
+        if row["cpi_available_monthly_observations"] == "12" and row["real_cents_per_kwh"]
+    )
     costs = read_table(processed / "sequencing_costs.csv")
     start_cost, end_cost = (float(row["cost_per_genome_usd"]) for row in (costs[0], costs[-1]))
     tfp_rows = read_table(processed / "total_factor_productivity_annual.csv")
@@ -141,6 +349,7 @@ def analyze(root: Path = ROOT) -> dict:
             "latest_five_year_cagr_pct": rolling[-1]["five_year_cagr_pct"],
             "latest_ten_year_cagr_pct": rolling[-1]["ten_year_cagr_pct"],
         },
+        "historical_context": history,
         "energy": {
             "baseline_year": baseline,
             "latest_common_year": end,
@@ -152,6 +361,17 @@ def analyze(root: Path = ROOT) -> dict:
             "real_price_change_pct": 100
             * (
                 float(prices[end]["real_cents_per_kwh"])
+                / float(prices[baseline]["real_cents_per_kwh"])
+                - 1
+            ),
+            "latest_deflator_available_months": int(
+                prices[end]["cpi_available_monthly_observations"]
+            ),
+            "latest_deflator_coverage_note": prices[end]["cpi_monthly_coverage_notes"],
+            "latest_full_monthly_cpi_year": full_price_year,
+            "real_price_change_full_cpi_pct": 100
+            * (
+                float(prices[full_price_year]["real_cents_per_kwh"])
                 / float(prices[baseline]["real_cents_per_kwh"])
                 - 1
             ),
@@ -217,31 +437,33 @@ def analyze(root: Path = ROOT) -> dict:
     evidence = [
         {
             "domain": "Productivity",
-            "measured": "Labor productivity and private nonfarm TFP; historical-window sensitivity",
+            "measured": "1945-onward real GDP/person; labor productivity and private nonfarm TFP",
             "not_yet_measured": "Sectoral breadth, distributional outcomes, causal AI contribution",
         },
         {
             "domain": "Energy",
-            "measured": "PV capex, modeled LCOE, generation shares and real residential prices",
+            "measured": (
+                "Postwar generation/person and prices; PV capex, modeled LCOE and deployment"
+            ),
             "not_yet_measured": (
                 "Full system costs, reliability, rooftop solar, income access, causal attribution"
             ),
         },
         {
             "domain": "Biotechnology",
-            "measured": "Sequencing production costs; observed age-adjusted cancer mortality",
+            "measured": "1945-onward period life expectancy; sequencing costs and cancer mortality",
             "not_yet_measured": (
                 "Treatment uptake, other diseases, causal links to sequencing and new therapies"
             ),
         },
         {
             "domain": "Computing and AI",
-            "measured": "Not yet acquired",
+            "measured": "Not yet integrated",
             "not_yet_measured": "Fixed-task cost and quality, actual use, realized productivity",
         },
         {
             "domain": "Transport and construction",
-            "measured": "Not yet acquired",
+            "measured": "Not yet integrated",
             "not_yet_measured": "Delivered service costs, productivity, completion times, access",
         },
     ]
@@ -250,6 +472,12 @@ def analyze(root: Path = ROOT) -> dict:
     write_csv(reports / "total_factor_productivity_windows.csv", tfp_windows)
     write_csv(reports / "rolling_total_factor_productivity.csv", tfp_rolling)
     write_csv(reports / "evidence_matrix.csv", evidence)
+    write_csv(reports / "historical_coverage.csv", history["coverage"])
+    write_csv(
+        reports / "real_gdp_per_capita_windows.csv",
+        history["real_gdp_per_capita"]["growth_windows"],
+    )
+    write_csv(reports / "life_expectancy_windows.csv", history["life_expectancy"]["growth_windows"])
     (reports / "pilot.json").write_text(json.dumps(summary, indent=2) + "\n")
     (reports / "pilot.md").write_text(pilot_text(summary, evidence))
     manifest = {
@@ -265,6 +493,9 @@ def analyze(root: Path = ROOT) -> dict:
                 "total_factor_productivity_windows.csv",
                 "rolling_total_factor_productivity.csv",
                 "evidence_matrix.csv",
+                "historical_coverage.csv",
+                "real_gdp_per_capita_windows.csv",
+                "life_expectancy_windows.csv",
             ]
         ],
     }
@@ -284,14 +515,84 @@ def pilot_text(summary: dict, evidence: list[dict]) -> str:
     tfp_rates = {
         (row["start_year"], row["end_year"]): row["annualized_growth_pct"] for row in t["windows"]
     }
-    text = f"""# Unstuck: first evidence, not a verdict
+    h = summary["historical_context"]
+    g, life, energy_history = (
+        h[key] for key in ("real_gdp_per_capita", "life_expectancy", "energy")
+    )
+    gdp_rates = {
+        (row["start_year"], row["end_year"]): row["annualized_real_gdp_per_capita_growth_pct"]
+        for row in g["growth_windows"]
+    }
+    cpi_gap_text = (
+        "; ".join(
+            f"{row['year']}: {row['available_months']} available monthly indexes ({row['note']})"
+            for row in h["cpi_monthly_gaps"]
+        )
+        or "No missing monthly indexes in the archived annual CPI history."
+    )
+    text = f"""# Unstuck: technological progress since 1945
 
 Source snapshot retrieved through {summary["snapshot_retrieved_at_utc"][:10]}.
-Annual economic observations end in {end}, observed cancer mortality in
+Annual economic observations end in {end}, national health series in
 {c["latest_year"]}, and the sequencing workbook on {s["last_date"]}.
 All comparisons below are descriptive, not causal estimates or formal break tests.
 
-## The first three results
+## A 1945 historical frame, not invented 1945 data for every measure
+
+The study now starts in **1945**. Actual published GDP, population and life-table
+values support that date. Later-starting measures keep their real source dates;
+no values are backcast, copied from nearby years or filled with zero to force
+them onto the same historical span. Complete earlier source history remains in
+the data where available, while the postwar context figures start at 1945.
+
+**Output per person rose substantially, but rising levels are not acceleration.**
+BEA-based real GDP per person increased from ${g["first_value"]:,.0f} in 1945 to
+${g["latest_value"]:,.0f} in {g["latest_year"]}, in chained 2017 dollars:
+{g["fold_change"]:.2f} times the initial level. The calculation joins annual
+BEA real GDP in billions with the same year's BEA population in thousands:
+`GDPCA * 1,000,000 / B230RC0A052NBEA`. GDP is already a volume measure; there is
+no additional CPI or exchange-rate conversion. This is derived output per
+person, not median income, output per hour, a welfare index or a technology
+contribution estimate.
+
+**1945 is a wartime baseline.** It is a useful historical anchor but not a neutral
+peacetime comparison: GDP includes military production and subsequent
+demobilization changes output composition. Growth to 1973 is
+{gdp_rates[(1945, 1973)]:.2f}% a year from 1945, versus
+{gdp_rates[(1947, 1973)]:.2f}% from 1947 and
+{gdp_rates[(1950, 1973)]:.2f}% from 1950. These are exploratory endpoint
+sensitivities, not estimated break dates or preregistered confirmation tests.
+From 1973 to 2011 the rate is {gdp_rates[(1973, 2011)]:.2f}%, and from 2011 to
+{g["latest_year"]} it is {gdp_rates[(2011, g["latest_year"])]:.2f}%.
+
+**The longer health history changes the emphasis.** NCHS period life expectancy
+at birth rose from {life["first_value"]:.1f} years in 1945 to
+{life["latest_value"]:.1f} in {life["latest_year"]}, a
+{life["change_since_1945_years"]:.1f}-year gain. But the gain since 2011 is only
+{life["change_since_2011_years"]:.1f} years, despite falling cancer mortality.
+This guards against treating one improving disease outcome as a verdict on
+all population health. Period life expectancy applies a year's mortality rates
+to a hypothetical life table cohort; it is **not a forecast of the actual
+lifespan of babies born that year**. All values come from the historical Table
+19 in the 2024 final NCHS report, rather than a splice of the retired dashboard
+and newer releases. The source documents geographic and methodological changes,
+including nonresident-death exclusion in 1970 and complete life tables from 1997.
+
+**The energy history reaches its actual earlier observations.** Utility-scale
+generation per person begins in {energy_history["first_generation_year"]}, at
+{energy_history["first_generation_kwh_per_person"]:,.0f} kWh per person, and reaches
+{energy_history["latest_generation_kwh_per_person"]:,.0f} in
+{energy_history["latest_generation_year"]}. It is production, not household
+consumption or a welfare score: efficiency, industrial structure and trade can
+change the interpretation. The producer universe broadens in 1989. Real
+residential prices begin in {energy_history["first_price_year"]}, at
+{energy_history["first_real_price_cents"]:.2f} cents/kWh in 2025 dollars, versus
+{energy_history["latest_real_price_cents"]:.2f} in
+{energy_history["latest_price_year"]}. Utility sample definitions change in
+1980, 1983, 1984 and 1996. The 1945-framed energy figure leaves the genuinely
+unobserved early spans empty instead of implying earlier measurements.
+
+## Focused technology and productivity results
 
 **Productivity shows improvement, but the result is window-sensitive.** U.S.
 nonfarm business output per hour grew {rates[(2019, end)]:.2f}% a year from 2019
@@ -316,6 +617,12 @@ The generation numerator and denominator exclude small-scale solar. Retail
 prices include delivery and other costs; this comparison does not estimate
 the effect of renewables, measure household bills, or test affordability
 relative to income.
+
+Monthly CPI coverage qualification: {cpi_gap_text}. We retain the official published
+annual CPI rather than impute the absent month. As a sensitivity, the latest
+year with 12 available monthly CPI indexes is
+{e["latest_full_monthly_cpi_year"]}; its real electricity-price change since 2011
+is {e["real_price_change_full_cpi_pct"]:+.1f}%, versus the latest-year comparison above.
 
 **Sequencing is a major production-cost advance, not yet a clinical-outcome
 finding.** NHGRI's estimated production cost per human-sized genome fell from
@@ -415,15 +722,63 @@ estimated structural break dates.
             f"| {row['start_year']} | {row['end_year']} | {row['elapsed_years']} | {display} |\n"
         )
     text += """
+
+### Real GDP per person: 1945 and peacetime-baseline sensitivities
+
+| Start | End | Elapsed years | Annualized real output/person growth |
+| --- | --- | --- | --- |
+"""
+    for row in g["growth_windows"]:
+        value = row["annualized_real_gdp_per_capita_growth_pct"]
+        display = f"{value:.2f}%" if value is not None else "Unavailable"
+        text += (
+            f"| {row['start_year']} | {row['end_year']} | {row['elapsed_years']} | {display} |\n"
+        )
+    text += """
+
+### Period life expectancy: gains in years, not compound percentage growth
+
+| Start | End | Gain in life expectancy (years) | Mean gain per calendar year |
+| --- | --- | --- | --- |
+"""
+    for row in life["growth_windows"]:
+        text += (
+            f"| {row['start_year']} | {row['end_year']} | "
+            f"{row['change_in_period_life_expectancy_years']:.1f} | "
+            f"{row['mean_annual_gain_years']:.3f} |\n"
+        )
+    text += """
+
+## Observed coverage, not a progress scorecard
+
+The historical frame starts in 1945, not every dataset. Source history is kept
+even when it predates the study frame. Growth windows require earlier source
+years, so the ten-year productivity curves start later than the annual levels.
+Partial 2026 productivity quarters remain separate from annual comparisons.
+The life-table source's pre-1929 rows cover death-registration states, not the
+whole United States; none enter the 1945-onward study window. The full coverage
+CSV records each series' qualifications as well as its dates.
+
+| Measure | First source period | Analysed from | Latest source period | Frequency |
+| --- | --- | --- | --- | --- |
+"""
+    for row in h["coverage"]:
+        text += (
+            f"| {row['measure']} | {row['first_source_period']} | {row['analysed_from']} | "
+            f"{row['latest_source_period']} | {row['frequency']} |\n"
+        )
+    text += """
 ## What this says about Thiel
 
-The expanded pilot documents cheaper sequencing and solar installation, deployed
-renewables, and lower age-adjusted cancer mortality. Those are different kinds
-of progress, not interchangeable evidence or a demonstrated causal chain.
-They challenge an absolute claim that nothing useful happened outside computing.
-They do **not** yet establish broad-based escape
-from stagnation, nor resolve Thiel's more nuanced argument about uneven progress
-and economic prosperity. His 2011 argument already allows rapid computing gains.
+Large gains since 1945 are compatible with slower growth later. The relevant
+question is the pace, breadth and public benefit of progress, not whether
+anything improved at all. Cheaper sequencing and solar installation, deployed
+renewables and falling cancer mortality are important sectoral gains. Nearly
+flat life expectancy since 2011, real electricity prices and window-sensitive
+productivity provide counterweights. These are not interchangeable measures or
+a demonstrated causal chain. They do **not** yet establish broad-based escape
+from stagnation or resolve Thiel's argument about uneven progress and prosperity.
+His 2011 argument already allows rapid computing gains.
 
 Do not classify the full thesis as supported or refuted from these selected
 series. The initial portfolio is deliberately incomplete and contains no formal
@@ -454,6 +809,12 @@ full 62.9 MB upstream workbook remains directly downloadable from Berkeley Lab;
 its hash, sheet selection and attribution are preserved in the source manifest.
 See `data/README.md` for definitions and reproduction commands.
 
+![Real output per person since 1945](../publication/substack/real_gdp_per_capita.png)
+
+![Period life expectancy since 1945](../publication/substack/life_expectancy.png)
+
+![Postwar electricity generation and prices](../publication/substack/postwar_energy.png)
+
 ![Five- and ten-year U.S. productivity growth](../publication/substack/productivity.png)
 
 ![Total factor productivity growth](../publication/substack/total_factor_productivity.png)
@@ -472,6 +833,9 @@ Primary sources: [BLS public API](https://www.bls.gov/developers/),
 Additional sources: [BLS TFP via FRED](https://fred.stlouisfed.org/series/MFPNFBS),
 [NCI SEER mortality](https://seer.cancer.gov/statfacts/html/all.html), and
 [Berkeley Lab's 2026 solar data](https://energyanalysis.lbl.gov/publications/us-utility-scale-solar-2026-edition).
+Postwar context: [BEA real GDP](https://fred.stlouisfed.org/series/GDPCA),
+[BEA population](https://fred.stlouisfed.org/series/B230RC0A052NBEA), and
+[NCHS life tables, 2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf), Table 19.
 The thesis being tested is Peter Thiel's
 [The End of the Future (2011)](https://www.nationalreview.com/articles/end-future-peter-thiel).
 """

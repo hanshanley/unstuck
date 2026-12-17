@@ -78,6 +78,27 @@ def end_label(ax, x, y, text: str, color: str, *, fontsize: float = 10.5) -> Tex
     )
 
 
+def annual_line(ax, years, values, *, breaks=(), color=TEXT, linewidth=2.8) -> None:
+    x, y = [], []
+    for index, (year, value) in enumerate(zip(years, values, strict=True)):
+        if index and (year in breaks or year != years[index - 1] + 1):
+            x.append(year - 0.5)
+            y.append(None)
+        x.append(year)
+        y.append(value)
+    ax.plot(x, y, color=color, linewidth=linewidth)
+    observed = dict(zip(years, values, strict=True))
+    for year in breaks:
+        if observed.get(year) is not None and observed.get(year - 1) is not None:
+            ax.plot(
+                [year - 1, year],
+                [observed[year - 1], observed[year]],
+                color=color,
+                linewidth=linewidth * 0.8,
+                linestyle=":",
+            )
+
+
 def paper_copy(image: Image.Image, background: str) -> Image.Image:
     rgba = image.convert("RGBA")
     source_color = Image.new("RGBA", (1, 1), BG).getpixel((0, 0))

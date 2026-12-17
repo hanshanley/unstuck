@@ -34,6 +34,26 @@ def unique(rows: list[dict], keys: tuple[str, ...]) -> None:
         seen.add(key)
 
 
+def monthly_coverage(observations: list[dict], series_id: str, year: int) -> dict:
+    months = [
+        row
+        for row in observations
+        if row["series_id"] == series_id
+        and row["year"] == year
+        and row["period"] in {f"M{month:02}" for month in range(1, 13)}
+    ]
+    available = {row["period"] for row in months if row["value"] is not None}
+    missing = [f"{month:02}" for month in range(1, 13) if f"M{month:02}" not in available]
+    notes = sorted(
+        {row["footnotes"] for row in months if row["value"] is None and row["footnotes"]}
+    )
+    return {
+        "available_monthly_observations": len(available),
+        "unavailable_months": ";".join(missing),
+        "monthly_coverage_notes": "; ".join(notes),
+    }
+
+
 def parse_bls(raw: Path, sources: list[dict]) -> tuple[list[dict], list[dict], list[dict]]:
     annual, quarterly, cpi = [], [], []
     observations = []
@@ -72,7 +92,13 @@ def parse_bls(raw: Path, sources: list[dict]) -> tuple[list[dict], list[dict], l
             else:
                 raise ValueError(f"Unexpected productivity period: {row['period']}")
         elif row["series_id"] == "CUUR0000SA0" and row["period"] == "M13":
-            cpi.append({**metadata, "index_1982_84_100": row["value"]})
+            cpi.append(
+                {
+                    **metadata,
+                    "index_1982_84_100": row["value"],
+                    **monthly_coverage(observations, "CUUR0000SA0", row["year"]),
+                }
+            )
     return annual, quarterly, cpi
 
 
@@ -157,6 +183,12 @@ def real_residential_prices(prices: list[dict], cpi: list[dict]) -> list[dict]:
                 "real_base_year": base_year,
                 "price_source_id": row["source_id"],
                 "cpi_source_id": deflator["source_id"] if deflator else "",
+                "cpi_available_monthly_observations": (
+                    deflator.get("available_monthly_observations") if deflator else None
+                ),
+                "cpi_monthly_coverage_notes": deflator.get("monthly_coverage_notes", "")
+                if deflator
+                else "",
             }
         )
     return sorted(records, key=lambda row: row["year"])
@@ -198,6 +230,7 @@ def write_csv(path: Path, rows: list[dict]) -> None:
 
 def build(root: Path = ROOT) -> dict:
     from .extra_data import cancer_mortality, solar_costs, total_factor_productivity
+    from .postwar_data import life_expectancy, postwar_energy, real_gdp_per_person
 
     sources = verify_raw(root)
     raw = root / "data" / "raw"
@@ -215,6 +248,8 @@ def build(root: Path = ROOT) -> dict:
         source_id="eia_prices",
     )
     capex, lcoe = solar_costs(raw / "lbnl_solar_2026_sheets.json")
+    macro = real_gdp_per_person(raw)
+    residential = real_residential_prices(prices, cpi)
     tables = {
         "productivity_annual": (annual, "Index 2017=100; BLS published annual observations"),
         "productivity_quarterly": (quarterly, "Index 2017=100; seasonally adjusted quarters"),
@@ -226,7 +261,7 @@ def build(root: Path = ROOT) -> dict:
             "Generation GWh and wind + utility-scale solar share (%)",
         ),
         "residential_electricity_annual": (
-            real_residential_prices(prices, cpi),
+            residential,
             "Cents/kWh; real_base_year identifies CPI-U base",
         ),
         "sequencing_costs": (
@@ -248,6 +283,18 @@ def build(root: Path = ROOT) -> dict:
         "solar_lcoe_estimates_annual": (
             lcoe,
             "LBNL modeled LCOE from project inputs, real USD/MWh; not observed retail prices",
+        ),
+        "real_gdp_per_capita_annual": (
+            macro,
+            "Derived BEA GDP/person, 2017 USD: GDP billions x 1e6 / population thousands",
+        ),
+        "life_expectancy_annual": (
+            life_expectancy(raw / "nchs_life_tables_2024.pdf"),
+            "NCHS period life expectancy at birth, years; Table 19, all races/origins, both sexes",
+        ),
+        "postwar_energy_annual": (
+            postwar_energy(generation, residential, macro),
+            "1945 frame: generation kWh/person from 1949; real retail prices from 1960",
         ),
     }
     files = []
@@ -274,7 +321,7 @@ def build(root: Path = ROOT) -> dict:
         "raw_manifest_sha256": sha256(raw / "manifest.json"),
         "code_sha256": {
             name: sha256(ROOT / "unstuck" / name)
-            for name in ("sources.py", "data.py", "extra_data.py")
+            for name in ("sources.py", "data.py", "extra_data.py", "postwar_data.py")
         },
         "files": files,
     }

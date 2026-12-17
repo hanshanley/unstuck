@@ -35,8 +35,10 @@ improvement is not automatically an economy-wide acceleration.
 - U.S. economic and societal outcomes, with global technology-frontier
   comparisons where appropriate. This is a starting scope, not a claim about
   the whole world.
-- Historical context from approximately 1970 onward, using longer series where
-  available. Compare the pre-2011 record, the 2010s, and the most recent observed
+- Historical framing from **1945 onward**, retaining the actual comparable
+  start of every measure rather than inventing earlier values. GDP and period
+  life expectancy have genuine 1945 observations; other series begin later.
+  Compare the postwar and pre-2011 record, the 2010s, and the most recent observed
   period without treating short post-pandemic rebounds as a new regime.
 - Use each dataset's actual latest observation. Do not extrapolate missing
   years or describe older data as current.
@@ -75,6 +77,8 @@ for units, coverage rules, and the source and processed-data manifests.
 | [BLS TFP via FRED](https://fred.stlouisfed.org/series/MFPNFBS) | Input-adjusted productivity, 1948 onward | Linked historical index; 1987-onward overlap validated against direct BLS `MPU4910012` |
 | [NCI SEER cancer mortality](https://seer.cancer.gov/statfacts/html/all.html) | Observed age-adjusted national outcome | All races and both sexes, per 100,000, 2000 U.S. standard; modeled trends and 2026 projections kept out of observations |
 | [Berkeley Lab solar costs](https://energyanalysis.lbl.gov/publications/us-utility-scale-solar-2026-edition) | PV installation costs and model-based LCOE | Complete queried source sheets; AC/DC samples distinct; 2024-2025 preliminary flags preserved |
+| [BEA real GDP](https://fred.stlouisfed.org/series/GDPCA) and [population](https://fred.stlouisfed.org/series/B230RC0A052NBEA) | Same-year derived real GDP per person, including 1945 | National-accounts quantities in chained 2017 USD; no additional CPI deflation; wartime-base sensitivities included |
+| [NCHS final 2024 life tables](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf) | Period life expectancy back through 1945 | Table 19's single historical compilation; national/state geography and methods changes retained; not a birth-cohort forecast |
 
 Additional source candidates to validate before use: BLS industry productivity;
 BEA computing price indexes; IRENA observed renewable
@@ -90,6 +94,9 @@ and isolated technology demonstrations must remain separate from observations.
   multiplicative cost changes, with clearly labeled axes.
 - Compare full historical trajectories and rolling five- and ten-year growth
   where coverage permits. Distinguish continued improvement from acceleration.
+- Treat 1945 as a historical frame, not an estimated break or universally
+  neutral baseline. Compare 1947/1950 peacetime starts where appropriate, and
+  never relabel later observations as 1945 data.
 - Check alternative windows, revisions, pandemic effects, changing technology
   definitions, and quality adjustments. Treat short histories as provisional.
 - Do not mix global frontier costs with U.S. household prices as if they were

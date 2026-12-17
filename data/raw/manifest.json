@@ -193,6 +193,32 @@
       "sha256": "6ccce654c49b31cb89c11734e4bd403196f852a063f00ab09289c45c5fd09aa7"
     },
     {
+      "id": "bls_cpi_1945_1946",
+      "file": "bls_cpi_1945_1946.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "CUUR0000SA0"
+        ],
+        "startyear": "1945",
+        "endyear": "1946",
+        "annualaverage": true
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "All-items CPI-U: 1945-1946 historical extension",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T16:45:22.676510+00:00",
+      "upstream_sha256": "3b3a00f3cb5c54246866ea4b08fd903fd0cb0b48b0485aa0548f56e7980ec589",
+      "upstream_bytes": 2337,
+      "request_sha256": "aadf89eaf8ccb5de760c10dc8450bf12feaf83536f48aed28f201d3aa19eb99c",
+      "bytes": 2337,
+      "sha256": "3b3a00f3cb5c54246866ea4b08fd903fd0cb0b48b0485aa0548f56e7980ec589"
+    },
+    {
       "id": "bls_tfp_1987_1996",
       "file": "bls_tfp_1987_1996.json",
       "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
@@ -383,6 +409,54 @@
       "sha256": "632c2a34e2d7e3d5a1bc03e2317184502c3cc44f688ddf25217c92b726a0a3d3"
     },
     {
+      "id": "fred_bea_population",
+      "file": "fred_bea_population.html",
+      "url": "https://fred.stlouisfed.org/data/B230RC0A052NBEA.txt",
+      "publisher": "Federal Reserve Bank of St. Louis; underlying data: U.S. BEA",
+      "title": "BEA national accounts population, B230RC0A052NBEA",
+      "format": "html",
+      "expected_markers": [
+        "B230RC0A052NBEA",
+        "data-table-observations",
+        "Thousands"
+      ],
+      "rights": "Underlying BEA observations are federal data; cite BEA and FRED.",
+      "timeout_seconds": 25,
+      "resolved_url": "https://fred.stlouisfed.org/data/B230RC0A052NBEA",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T16:37:01.472543+00:00",
+      "upstream_sha256": "b8be6c0c62a7ffd3cfb4d8e677b7eb736c38a8e7ac1e6666350e06439e474a17",
+      "upstream_bytes": 46290,
+      "request_sha256": "5f160cb806fdd398907dc070b65528c624a0aad616a4f978b8c8528f3757b7ba",
+      "bytes": 46290,
+      "sha256": "b8be6c0c62a7ffd3cfb4d8e677b7eb736c38a8e7ac1e6666350e06439e474a17"
+    },
+    {
+      "id": "fred_real_gdp",
+      "file": "fred_real_gdp.html",
+      "url": "https://fred.stlouisfed.org/data/GDPCA.txt",
+      "publisher": "Federal Reserve Bank of St. Louis; underlying data: U.S. BEA",
+      "title": "Annual real gross domestic product, GDPCA",
+      "format": "html",
+      "expected_markers": [
+        "GDPCA",
+        "data-table-observations",
+        "Billions of Chained 2017 Dollars"
+      ],
+      "rights": "Underlying BEA observations are federal data; cite BEA and FRED.",
+      "timeout_seconds": 25,
+      "resolved_url": "https://fred.stlouisfed.org/data/GDPCA",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T16:37:01.399319+00:00",
+      "upstream_sha256": "e9b96fafc13c2b34944ac628dcb158f7ba36ac5246b91187566895ac8c635935",
+      "upstream_bytes": 46752,
+      "request_sha256": "8fc881a4b1971904bf754205482cadf0f60fedabd8c131dc5629d56b066457b1",
+      "bytes": 46752,
+      "sha256": "e9b96fafc13c2b34944ac628dcb158f7ba36ac5246b91187566895ac8c635935"
+    },
+    {
       "id": "fred_tfp_history",
       "file": "fred_tfp_history.html",
       "url": "https://fred.stlouisfed.org/data/MFPNFBS.txt",
@@ -430,6 +504,46 @@
       "request_sha256": "540c3fba858ce2c44c20669e54f24cf71dd7744fd85ed56ddd6f05c7733006e2",
       "bytes": 85451,
       "sha256": "2f065da677460178904662d933f30583a2e0b50c9e1f954008e142cc25000bc6"
+    },
+    {
+      "id": "nchs_life_definition",
+      "file": "nchs_life_definition.html",
+      "url": "https://www.cdc.gov/nchs/nvss/life-expectancy.htm",
+      "publisher": "National Center for Health Statistics",
+      "title": "NVSS life expectancy definitions and final report catalogue",
+      "format": "html",
+      "expected_markers": [
+        "Period life tables",
+        "2024"
+      ],
+      "rights": "Federal government methodology; cite NCHS.",
+      "resolved_url": "https://www.cdc.gov/nchs/nvss/life-expectancy.htm",
+      "content_type": "text/html",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T17:00:55.296809+00:00",
+      "upstream_sha256": "2fb889001537a04f4527359057653d4f52dd45b529e394a57a35b1f02fc9d95f",
+      "upstream_bytes": 111070,
+      "request_sha256": "f2af46e4920394c5964790fd2b69d34ce64caf625563dd407451d495f96260a1",
+      "bytes": 111070,
+      "sha256": "2fb889001537a04f4527359057653d4f52dd45b529e394a57a35b1f02fc9d95f"
+    },
+    {
+      "id": "nchs_life_report_2024",
+      "file": "nchs_life_tables_2024.pdf",
+      "url": "https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf",
+      "publisher": "National Center for Health Statistics",
+      "title": "United States Life Tables, 2024; Table 19 historical compilation",
+      "format": "pdf",
+      "rights": "Public domain federal government report; cite NCHS and its authors.",
+      "resolved_url": "https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf",
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 27 Aug 2026 13:53:44 GMT",
+      "retrieved_at_utc": "2026-12-17T16:50:53.136441+00:00",
+      "upstream_sha256": "43e24a1f249f017fcc505a601eb5738f0797506e35b67c4722c91791777d8842",
+      "upstream_bytes": 1496265,
+      "request_sha256": "d45aacef3a4c39183e5984085c87c65079d6f2a94f5fe06e924055170862d840",
+      "bytes": 1496265,
+      "sha256": "43e24a1f249f017fcc505a601eb5738f0797506e35b67c4722c91791777d8842"
     },
     {
       "id": "nci_age_standard",

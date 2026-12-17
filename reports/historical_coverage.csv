@@ -1,0 +1,12 @@
+measure,first_source_period,analysed_from,latest_source_period,source_observations,study_window_observations,frequency,qualification
+Real GDP per person,1929,1945,2025,97,81,annual,Derived from BEA GDP and population
+Period life expectancy,1900,1945,2024,125,80,annual estimates,National from 1929; earlier death-registration states
+Labor productivity,1947,1947,2025,79,79,annual,Ten-year growth needs ten earlier years
+Total factor productivity,1948,1948,2025,78,78,annual,SIC/NAICS historical link; direct BLS overlap from 1987
+Electricity generation per person,1949,1949,2025,77,77,annual,Utility-scale producer coverage expands in 1989
+Real residential electricity price,1960,1960,2025,66,66,annual,Historical utility coverage changes; 2025 CPI has 11 available months
+Wind plus utility-scale solar share,1984,1990,2025,42,36,annual,Focused comparison uses the post-1989 producer coverage
+Sequencing production cost,2001-09-30,2001-09-30,2022-05-31,78,78,irregular snapshots,2008 platform/coverage change; not clinical prices
+Solar plant capital cost,2007,2007,2025,19,19,annual project samples,Sparse early years; 2024-2025 preliminary
+Cancer mortality,1975,1975,2024,50,50,annual,2000 age standard; observed rates only
+All-items CPI deflator,1945,1945,2025,81,81,published annual,2025 October unavailable; published annual value is retained
