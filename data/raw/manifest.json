@@ -193,6 +193,106 @@
       "sha256": "6ccce654c49b31cb89c11734e4bd403196f852a063f00ab09289c45c5fd09aa7"
     },
     {
+      "id": "bls_tfp_1987_1996",
+      "file": "bls_tfp_1987_1996.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "MPU4910012"
+        ],
+        "startyear": "1987",
+        "endyear": "1996"
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Private nonfarm business TFP index: direct-source validation",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T15:17:26.137475+00:00",
+      "upstream_sha256": "d323552967d9ff95bef4a74f940b73c9173b8abfcf9bae466a3df04ad0e5187e",
+      "upstream_bytes": 992,
+      "request_sha256": "c30e7768bccf799ab85e6d567398fd6218a974087b9e98b25d5bcc1f575912c4",
+      "bytes": 992,
+      "sha256": "d323552967d9ff95bef4a74f940b73c9173b8abfcf9bae466a3df04ad0e5187e"
+    },
+    {
+      "id": "bls_tfp_1997_2006",
+      "file": "bls_tfp_1997_2006.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "MPU4910012"
+        ],
+        "startyear": "1997",
+        "endyear": "2006"
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Private nonfarm business TFP index: direct-source validation",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T15:24:59.136092+00:00",
+      "upstream_sha256": "b5e1f193163eb012686fd8275c2704ebf77fa67f7b8c507cc0056fdb56f0de0d",
+      "upstream_bytes": 992,
+      "request_sha256": "080ae85d59b22414350a24d9c37cc8f0bfbe7efab9cebbf7c0077aafc190a4d2",
+      "bytes": 992,
+      "sha256": "b5e1f193163eb012686fd8275c2704ebf77fa67f7b8c507cc0056fdb56f0de0d"
+    },
+    {
+      "id": "bls_tfp_2007_2016",
+      "file": "bls_tfp_2007_2016.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "MPU4910012"
+        ],
+        "startyear": "2007",
+        "endyear": "2016"
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Private nonfarm business TFP index: direct-source validation",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T15:24:59.286112+00:00",
+      "upstream_sha256": "29ca49269c4205229c6568a6e18edfc2e7d3607df26ddd64bffd5c756b719b6f",
+      "upstream_bytes": 992,
+      "request_sha256": "2f852d57eba9e0950157f0299e0e30f1a3a1c82aaaf1ac53f9a351f81368c0fd",
+      "bytes": 992,
+      "sha256": "29ca49269c4205229c6568a6e18edfc2e7d3607df26ddd64bffd5c756b719b6f"
+    },
+    {
+      "id": "bls_tfp_2017_2025",
+      "file": "bls_tfp_2017_2025.json",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "request_json": {
+        "seriesid": [
+          "MPU4910012"
+        ],
+        "startyear": "2017",
+        "endyear": "2025"
+      },
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Private nonfarm business TFP index: direct-source validation",
+      "format": "json",
+      "rights": "Federal government data; cite BLS.",
+      "resolved_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T15:24:59.455466+00:00",
+      "upstream_sha256": "af8252beb9db80da27858544bd0f9b1bc3357ecd19d61859a8193554c2911595",
+      "upstream_bytes": 930,
+      "request_sha256": "99fe066a3b48e77cc49e47e93692254c17686924fc9ca974796a920ff77c3e35",
+      "bytes": 930,
+      "sha256": "af8252beb9db80da27858544bd0f9b1bc3357ecd19d61859a8193554c2911595"
+    },
+    {
       "id": "eia_generation",
       "file": "eia_generation.csv",
       "url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A",
@@ -283,6 +383,77 @@
       "sha256": "632c2a34e2d7e3d5a1bc03e2317184502c3cc44f688ddf25217c92b726a0a3d3"
     },
     {
+      "id": "fred_tfp_history",
+      "file": "fred_tfp_history.html",
+      "url": "https://fred.stlouisfed.org/data/MFPNFBS.txt",
+      "publisher": "Federal Reserve Bank of St. Louis; underlying data: U.S. BLS",
+      "title": "Private nonfarm business total factor productivity, MFPNFBS",
+      "format": "html",
+      "expected_markers": [
+        "data-table-observations",
+        "MFPNFBS",
+        "Index 2017=100"
+      ],
+      "rights": "Underlying BLS observations are federal data; cite BLS and FRED.",
+      "timeout_seconds": 25,
+      "resolved_url": "https://fred.stlouisfed.org/data/MFPNFBS",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-17T15:21:04.686899+00:00",
+      "upstream_sha256": "bfd6ca15e7a23075df223bce02d4f9683a37beba8490a8ed4ce5556f1d44e2ae",
+      "upstream_bytes": 44715,
+      "request_sha256": "463d6b23cee59beaa0c16eb14d44c93795f7edc035c6d00e1064d8c09fc9d68c",
+      "bytes": 44715,
+      "sha256": "bfd6ca15e7a23075df223bce02d4f9683a37beba8490a8ed4ce5556f1d44e2ae"
+    },
+    {
+      "id": "lbnl_solar_2026",
+      "file": "lbnl_solar_2026_sheets.json",
+      "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_datafile.xlsx",
+      "documentation_url": "https://energyanalysis.lbl.gov/publications/us-utility-scale-solar-2026-edition",
+      "publisher": "Lawrence Berkeley National Laboratory",
+      "title": "Utility-Scale Solar, 2026 Data Update: complete selected source sheets",
+      "format": "workbook_sheet_extract",
+      "capture_sheets": [
+        "Introduction",
+        "CapEx Trend (PV-only)",
+        "LCOE Trend (PV only)"
+      ],
+      "capture_description": "Complete cached cell values of the three named sheets, including notes, headers and regional LCOE tables. The full workbook remains at the upstream URL and in the ignored local cache; its byte hash and size are recorded.",
+      "rights": "CC BY 4.0, The Regents of the University of California / LBNL. Retain attribution and the Introduction sheet's copyright notice.",
+      "resolved_url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_datafile.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": "Wed, 21 Oct 2026 20:19:47 GMT",
+      "retrieved_at_utc": "2026-12-17T15:16:00.055582+00:00",
+      "upstream_sha256": "d3eccb46ec10c9b71cb77314908ad6ac11ebf83d5eac976492801029903ab341",
+      "upstream_bytes": 62885230,
+      "request_sha256": "540c3fba858ce2c44c20669e54f24cf71dd7744fd85ed56ddd6f05c7733006e2",
+      "bytes": 85451,
+      "sha256": "2f065da677460178904662d933f30583a2e0b50c9e1f954008e142cc25000bc6"
+    },
+    {
+      "id": "nci_age_standard",
+      "file": "nci_age_standard.html",
+      "url": "https://seer.cancer.gov/stdpopulations/2000stdpop-use.html",
+      "publisher": "National Cancer Institute",
+      "title": "Use of the 2000 U.S. standard population for age adjustment",
+      "format": "html",
+      "expected_markers": [
+        "2000 U.S. standard population",
+        "mortality"
+      ],
+      "rights": "Federal government methodology; cite NCI.",
+      "resolved_url": "https://seer.cancer.gov/stdpopulations/2000stdpop-use.html",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 16 Mar 2021 15:58:26 GMT",
+      "retrieved_at_utc": "2026-12-17T15:24:58.604163+00:00",
+      "upstream_sha256": "75c413d1c5270bc5a29374feddfd18ff4e65ee8c58bdabeee1f074898fd7acff",
+      "upstream_bytes": 37709,
+      "request_sha256": "cd16754484f3de4abb11cbef95bfe74961122f711dde3b831b42424b27c1d50b",
+      "bytes": 37709,
+      "sha256": "75c413d1c5270bc5a29374feddfd18ff4e65ee8c58bdabeee1f074898fd7acff"
+    },
+    {
       "id": "nhgri_sequencing",
       "file": "nhgri_sequencing.xls",
       "url": "https://www.genome.gov/sites/default/files/media/files/2023-05/Sequencing_Cost_Data_Table_May2022.xls",
@@ -297,6 +468,29 @@
       "retrieved_at_utc": "2026-12-17T13:46:23.448796+00:00",
       "bytes": 86016,
       "sha256": "b65205dd4df72f9032b1ca3cd94cc329d8d1f5ee5eb9994a2a51d4e9aa6a5fbd"
+    },
+    {
+      "id": "seer_all",
+      "file": "seer_all.html",
+      "url": "https://seer.cancer.gov/statfacts/html/all.html",
+      "publisher": "National Cancer Institute, SEER; mortality data: NCHS",
+      "title": "Cancer Stat Facts: Cancer of Any Site",
+      "format": "html",
+      "expected_markers": [
+        "scrapeTable_01",
+        "Death Rate",
+        "Modeled Trend"
+      ],
+      "rights": "Federal government data; cite NCI SEER and NCHS.",
+      "resolved_url": "https://seer.cancer.gov/statfacts/html/all.html",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Wed, 22 Apr 2026 08:36:28 GMT",
+      "retrieved_at_utc": "2026-12-17T15:15:59.357953+00:00",
+      "upstream_sha256": "ad96a2d77a1addd813ca5e4cc8b8c40e8e455390430ff5944ed8ccb894522d52",
+      "upstream_bytes": 86535,
+      "request_sha256": "43b077c92b7d56700ebebccf4aab21b744f86b9e40959537bada19f62549ca28",
+      "bytes": 86535,
+      "sha256": "ad96a2d77a1addd813ca5e4cc8b8c40e8e455390430ff5944ed8ccb894522d52"
     }
   ]
 }

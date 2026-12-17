@@ -1,8 +1,9 @@
 {
-  "raw_manifest_sha256": "752d936fd598a93d14d538e4f7bbab8b328ba252465f97fb3d7acf75e67c3eb8",
+  "raw_manifest_sha256": "10ee5a427692b2e99de94a97217984afae49c5745a571d31d7792d3fc8b64b6b",
   "code_sha256": {
-    "sources.py": "3cf53a82857c4bfb0cdcabb288a8c47e756282aadf84c6559003d3e1217a1b54",
-    "data.py": "e958ca3a62b3a36eb52605f33d92d6cd3b60b787327094fa5385fda4faeeb970"
+    "sources.py": "25c70f5e18443c5ce1c0801585ae96bebe60f4d13c621b4be14d48891d8b7be1",
+    "data.py": "02778372331ba235586c1d3905fb25e51544992fffcc397a93d36c9ad8ba2579",
+    "extra_data.py": "f10a880afa64587e25ed2b56de15b90c4d94baf65f1d5232a050b2038ef33b59"
   },
   "files": [
     {
@@ -83,6 +84,42 @@
       "first_period": "2001-09-30",
       "last_period": "2022-05-31",
       "units": "Nominal production USD per Mb / genome",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/total_factor_productivity_annual.csv",
+      "sha256": "551c64e6aa7fffd74d16719e129ffc022a03c22d6337d8000058f06230ad3595",
+      "rows": 78,
+      "first_period": 1948,
+      "last_period": 2025,
+      "units": "Private nonfarm business TFP index 2017=100, NSA; direct BLS overlap checked",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/cancer_mortality_annual.csv",
+      "sha256": "192d007cb4f247202ab265c0924d98c42422b51355c0508107be2dda5697e170",
+      "rows": 50,
+      "first_period": 1975,
+      "last_period": 2024,
+      "units": "Observed U.S. cancer deaths/100,000, all races, both sexes, age-adjusted to 2000",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/solar_capex_annual.csv",
+      "sha256": "40ffedfa274b955ef78aebdc9b04f601e3f9f3c8a374aaa650f3203265bc04fb",
+      "rows": 19,
+      "first_period": 2007,
+      "last_period": 2025,
+      "units": "LBNL PV-only sampled plants >5 MWac; published real USD/W, AC and DC separate",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/solar_lcoe_estimates_annual.csv",
+      "sha256": "35ade70f090200203aa4d3f3822811411487bbc75df5bb66171b15a59b3be95e",
+      "rows": 16,
+      "first_period": 2010,
+      "last_period": 2025,
+      "units": "LBNL modeled LCOE from project inputs, real USD/MWh; not observed retail prices",
       "missing_values": {}
     }
   ]

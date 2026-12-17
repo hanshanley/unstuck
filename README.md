@@ -17,10 +17,12 @@ The harder question is whether advances beyond computing have produced sustained
 widespread improvements in what society can do, what gets deployed, and how people
 live. This project tests that question rather than assuming stagnation has ended.
 
-The first pilot examines U.S. productivity, renewable electricity deployment and
-retail prices, and DNA sequencing production costs. These measure different parts
+The evidence covers labor and total factor productivity, solar installation costs,
+electricity deployment and retail prices, sequencing costs, and cancer mortality.
+These measure different parts
 of progress; they are **not a composite index or a society-wide verdict**. Annual
-economic and electricity observations run through 2025, while the NHGRI sequencing
+economic and electricity observations run through 2025, cancer mortality through
+2024, while the NHGRI sequencing
 workbook ends in May 2022. Partial 2026 productivity quarters remain separate.
 
 <p align="center">
@@ -37,19 +39,28 @@ the result; labor productivity does not isolate technology's contribution.
 output-per-hour growth with earlier periods and tests sensitivity to the chosen
 window. [Historical comparisons](reports/productivity_windows.csv) and the
 [complete annual index](data/processed/productivity_annual.csv) retain the numbers
-behind the discussion. Total factor productivity and sectoral breadth remain
-priorities for the next data expansion.
+behind the discussion. Separate [total factor productivity evidence](reports/pilot.md#beyond-the-first-pilot)
+tests growth after accounting for combined capital and labor inputs. Its full
+1948-2025 history is checked against direct BLS observations from 1987 onward.
+Sectoral breadth and causal attribution remain open questions.
 
 **Energy and household costs:** [generation and retail-price evidence](reports/pilot.md)
 distinguishes wind and utility-scale solar deployment from the price paid per kWh.
 The [electricity figure](publication/substack/electricity.png) keeps the measures
 in separate panels, uses inflation-adjusted prices, and marks the 1996 retail
 coverage change. It does not estimate renewables' causal effect on prices or bills.
+The [Berkeley Lab cost data](data/processed/solar_capex_annual.csv) add installed
+PV plant costs; [LCOE estimates](data/processed/solar_lcoe_estimates_annual.csv)
+are explicitly modeled, not observed retail prices. Both retain the source's
+2024-2025 preliminary-data qualification.
 
 **Biotechnology and health:** [sequencing production costs](publication/substack/sequencing.png)
 document a large technical advance, including the 2008 platform/coverage change.
-They are not clinical prices, treatment-access measures, or evidence that
-sequencing caused better health. Disease-specific outcomes are still needed.
+They are not clinical prices or evidence that sequencing caused better health.
+[Observed cancer mortality](data/processed/cancer_mortality_annual.csv) supplies
+a separate national outcome measure, age-adjusted to the 2000 U.S. population.
+Treatment uptake, other diseases and causal links to new technologies still
+require evidence.
 
 The [research design](research/README.md) defines capability, deployment and public
 benefit as separate tests. The [evidence matrix](reports/evidence_matrix.csv)
@@ -96,8 +107,10 @@ publishing; there is no scheduled automatic refresh yet.
 
 ## Data integrity
 
-No API keys are required. Complete public-source responses, retrieval times,
-request parameters, source rights and hashes are retained under [`data/raw/`](data/raw/).
+No API keys are required. Public-source responses, complete selected Berkeley Lab
+source sheets, retrieval times, request parameters, rights and hashes are retained
+under [`data/raw/`](data/raw/). The full Berkeley Lab workbook remains at its
+official download URL; the offline bundle contains all three queried sheets.
 The [data documentation](data/README.md) defines populations, units, deflation,
 coverage breaks, missingness and reproduction commands. Missing observations
 are never replaced with zero or invented extensions.

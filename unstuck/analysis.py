@@ -84,6 +84,50 @@ def analyze(root: Path = ROOT) -> dict:
         raise ValueError("The pre-specified 2011 energy baseline is unavailable")
     costs = read_table(processed / "sequencing_costs.csv")
     start_cost, end_cost = (float(row["cost_per_genome_usd"]) for row in (costs[0], costs[-1]))
+    tfp_rows = read_table(processed / "total_factor_productivity_annual.csv")
+    tfp = {int(row["year"]): number(row["index_2017_100"]) for row in tfp_rows}
+    tfp_end = max(tfp)
+    tfp_windows = [
+        {
+            "start_year": start,
+            "end_year": stop,
+            "elapsed_years": stop - start,
+            "annualized_growth_pct": annualized_growth(tfp, start, stop),
+            "start_index": tfp.get(start),
+            "end_index": tfp.get(stop),
+        }
+        for start, stop in [
+            (1948, 1973),
+            (1973, 1995),
+            (1995, 2004),
+            (2004, 2011),
+            (2011, 2019),
+            (2019, tfp_end),
+            (tfp_end - 10, tfp_end),
+            (tfp_end - 5, tfp_end),
+        ]
+    ]
+    tfp_rolling = [
+        {
+            "year": year,
+            "five_year_cagr_pct": annualized_growth(tfp, year - 5, year),
+            "ten_year_cagr_pct": annualized_growth(tfp, year - 10, year),
+        }
+        for year in range(min(tfp) + 10, tfp_end + 1)
+    ]
+    cancer = {
+        int(row["year"]): number(row["observed_deaths_per_100k"])
+        for row in read_table(processed / "cancer_mortality_annual.csv")
+    }
+    cancer_end = max(year for year, value in cancer.items() if value is not None)
+    solar = {int(row["year"]): row for row in read_table(processed / "solar_capex_annual.csv")}
+    solar_end = max(solar)
+    final_solar_year = max(
+        year for year, row in solar.items() if row["source_preliminary"] == "False"
+    )
+    lcoe = {
+        int(row["year"]): row for row in read_table(processed / "solar_lcoe_estimates_annual.csv")
+    }
     summary = {
         "snapshot_retrieved_at_utc": max(
             source["retrieved_at_utc"]
@@ -120,27 +164,74 @@ def analyze(root: Path = ROOT) -> dict:
             "last_cost_usd": end_cost,
             "fold_reduction": start_cost / end_cost,
         },
+        "total_factor_productivity": {
+            "first_year": min(tfp),
+            "latest_year": tfp_end,
+            "direct_bls_checked_years": sum(
+                bool(row["bls_validation_source_id"]) for row in tfp_rows
+            ),
+            "windows": tfp_windows,
+            "latest_five_year_cagr_pct": tfp_rolling[-1]["five_year_cagr_pct"],
+            "latest_ten_year_cagr_pct": tfp_rolling[-1]["ten_year_cagr_pct"],
+        },
+        "cancer_mortality": {
+            "first_year": min(cancer),
+            "latest_year": cancer_end,
+            "baseline_year": baseline,
+            "baseline_deaths_per_100k": cancer[baseline],
+            "latest_deaths_per_100k": cancer[cancer_end],
+            "change_since_2011_pct": 100 * (cancer[cancer_end] / cancer[baseline] - 1),
+        },
+        "solar_costs": {
+            "first_year": min(solar),
+            "latest_year": solar_end,
+            "baseline_year": baseline,
+            "dollar_base_year": int(solar[solar_end]["dollar_base_year"]),
+            "baseline_weighted_mean_dc": float(solar[baseline]["weighted_mean_usd_per_w_dc"]),
+            "latest_weighted_mean_dc": float(solar[solar_end]["weighted_mean_usd_per_w_dc"]),
+            "capex_change_since_2011_pct": 100
+            * (
+                float(solar[solar_end]["weighted_mean_usd_per_w_dc"])
+                / float(solar[baseline]["weighted_mean_usd_per_w_dc"])
+                - 1
+            ),
+            "baseline_dc_sample_projects": int(solar[baseline]["sample_projects_dc"]),
+            "latest_dc_sample_projects": int(solar[solar_end]["sample_projects_dc"]),
+            "latest_source_preliminary": solar[solar_end]["source_preliminary"] == "True",
+            "last_nonpreliminary_year": final_solar_year,
+            "last_nonpreliminary_weighted_mean_dc": float(
+                solar[final_solar_year]["weighted_mean_usd_per_w_dc"]
+            ),
+            "latest_vs_nonpreliminary_change_pct": 100
+            * (
+                float(solar[solar_end]["weighted_mean_usd_per_w_dc"])
+                / float(solar[final_solar_year]["weighted_mean_usd_per_w_dc"])
+                - 1
+            ),
+            "latest_estimated_lcoe_without_itc_ptc": float(
+                lcoe[solar_end]["estimated_lcoe_without_itc_ptc_usd_per_mwh"]
+            ),
+            "latest_lcoe_sample_projects": int(lcoe[solar_end]["sample_projects"]),
+        },
     }
     evidence = [
         {
             "domain": "Productivity",
-            "measured": "Nonfarm business output per hour; rolling growth and historical windows",
-            "not_yet_measured": (
-                "Total factor productivity, sectoral breadth, causal AI contribution"
-            ),
+            "measured": "Labor productivity and private nonfarm TFP; historical-window sensitivity",
+            "not_yet_measured": "Sectoral breadth, distributional outcomes, causal AI contribution",
         },
         {
             "domain": "Energy",
-            "measured": "Wind + utility-scale solar deployment; real residential unit prices",
+            "measured": "PV capex, modeled LCOE, generation shares and real residential prices",
             "not_yet_measured": (
-                "Generation and system costs, reliability, rooftop solar, income access"
+                "Full system costs, reliability, rooftop solar, income access, causal attribution"
             ),
         },
         {
             "domain": "Biotechnology",
-            "measured": "Sequencing production costs through May 2022",
+            "measured": "Sequencing production costs; observed age-adjusted cancer mortality",
             "not_yet_measured": (
-                "Treatment access, clinical effectiveness, disease-specific outcomes"
+                "Treatment uptake, other diseases, causal links to sequencing and new therapies"
             ),
         },
         {
@@ -156,6 +247,8 @@ def analyze(root: Path = ROOT) -> dict:
     ]
     write_csv(reports / "productivity_windows.csv", windows)
     write_csv(reports / "rolling_productivity.csv", rolling)
+    write_csv(reports / "total_factor_productivity_windows.csv", tfp_windows)
+    write_csv(reports / "rolling_total_factor_productivity.csv", tfp_rolling)
     write_csv(reports / "evidence_matrix.csv", evidence)
     (reports / "pilot.json").write_text(json.dumps(summary, indent=2) + "\n")
     (reports / "pilot.md").write_text(pilot_text(summary, evidence))
@@ -169,6 +262,8 @@ def analyze(root: Path = ROOT) -> dict:
                 "pilot.md",
                 "productivity_windows.csv",
                 "rolling_productivity.csv",
+                "total_factor_productivity_windows.csv",
+                "rolling_total_factor_productivity.csv",
                 "evidence_matrix.csv",
             ]
         ],
@@ -183,10 +278,17 @@ def pilot_text(summary: dict, evidence: list[dict]) -> str:
     rates = {(row["start_year"], row["end_year"]): row["annualized_growth_pct"] for row in windows}
     direction = "higher" if e["real_price_change_pct"] >= 0 else "lower"
     end = p["latest_complete_year"]
+    t, c, solar = (
+        summary[key] for key in ("total_factor_productivity", "cancer_mortality", "solar_costs")
+    )
+    tfp_rates = {
+        (row["start_year"], row["end_year"]): row["annualized_growth_pct"] for row in t["windows"]
+    }
     text = f"""# Unstuck: first evidence, not a verdict
 
 Source snapshot retrieved through {summary["snapshot_retrieved_at_utc"][:10]}.
-Annual observations end in {end}; the sequencing workbook ends on {s["last_date"]}.
+Annual economic observations end in {end}, observed cancer mortality in
+{c["latest_year"]}, and the sequencing workbook on {s["last_date"]}.
 All comparisons below are descriptive, not causal estimates or formal break tests.
 
 ## The first three results
@@ -225,6 +327,63 @@ sequencing platforms and coverage assumptions. It excludes downstream
 interpretation and does not show treatment access or improved health. It must
 not be represented as a current clinical price.
 
+## Beyond the first pilot
+
+**Total factor productivity improves the test, not the certainty of the verdict.**
+Private nonfarm business TFP adjusts output for combined capital and labor inputs.
+It grew {tfp_rates[(2019, t["latest_year"])]:.2f}% a year from 2019 to
+{t["latest_year"]}, versus {tfp_rates[(2011, 2019)]:.2f}% from 2011 to 2019,
+{tfp_rates[(1995, 2004)]:.2f}% during 1995-2004, and
+{tfp_rates[(1948, 1973)]:.2f}% from 1948 to 1973. The latest five- and ten-year
+rates are {t["latest_five_year_cagr_pct"]:.2f}% and
+{t["latest_ten_year_cagr_pct"]:.2f}%, respectively. Neither TFP nor labor
+productivity is a pure technology measure; cycles, utilization, management and
+measurement matter. Their business-sector coverage also differs, so the gap
+between these rates is not an exact capital-deepening or AI decomposition.
+
+The direct BLS TFP API series starts in 1987. FRED supplies the linked
+1948-onward history, and all {t["direct_bls_checked_years"]} overlapping annual
+observations through {t["latest_year"]} were checked against direct BLS data to
+the published three-decimal precision. The long history links older SIC data to
+NAICS data around 1987; it is not an independently reconstructed backcast.
+
+**Observed cancer mortality supplies an outcome measure.** The age-adjusted U.S.
+all-cancer death rate fell from {c["baseline_deaths_per_100k"]:.2f} per 100,000 in
+2011 to {c["latest_deaths_per_100k"]:.2f} in {c["latest_year"]}, a
+{abs(c["change_since_2011_pct"]):.1f}% reduction. These are observed NCHS mortality
+rates reported by NCI SEER for all races and both sexes, standardized to the
+2000 U.S. population. They are not crude death rates, patient survival
+percentages, publisher-modeled trend points, or the page's 2026 death projections.
+Prevention, smoking, screening, treatment and other factors all matter. This
+aggregate trend does not identify a sequencing effect or show that every cancer
+or population group improved. Historical cause-of-death coding can also affect
+long comparisons; the 2011-onward comparison uses the later coding era.
+
+**Solar became cheaper to build, but capital cost is not the price of firm power.**
+In Berkeley Lab's sampled PV-only plants larger than 5 MWac, capacity-weighted
+installed cost declined from ${solar["baseline_weighted_mean_dc"]:.2f}/Wdc in
+2011 to ${solar["latest_weighted_mean_dc"]:.2f}/Wdc in {solar["latest_year"]}, in
+{solar["dollar_base_year"]} dollars: {abs(solar["capex_change_since_2011_pct"]):.1f}%
+lower. The DC cost samples contain {solar["baseline_dc_sample_projects"]} and
+{solar["latest_dc_sample_projects"]} projects, respectively. AC and DC watt
+bases and sample counts are retained separately, not silently interchanged.
+Project sizes, locations and technology composition change over time, so this
+is not a fixed-project panel or a pure estimate of technological learning.
+The decline is not continuous: the last non-preliminary cost point is
+${solar["last_nonpreliminary_weighted_mean_dc"]:.2f}/Wdc in
+{solar["last_nonpreliminary_year"]}, versus the preliminary
+${solar["latest_weighted_mean_dc"]:.2f}/Wdc in {solar["latest_year"]}.
+
+**The 2024-2025 cost points are preliminary.** Berkeley Lab warns that the EIA
+inputs may not be representative of final numbers and excludes some preliminary
+points after review. Its latest estimated LCOE without ITC/PTC is
+${solar["latest_estimated_lcoe_without_itc_ptc"]:.2f}/MWh for
+{solar["latest_lcoe_sample_projects"]} projects. That is a model using project
+inputs and financing assumptions, not an observed realized lifetime or retail
+price. It includes MACRS depreciation benefits, so "without ITC/PTC" must not be
+relabeled "unsubsidized." Storage, transmission, balancing and reliability costs
+remain outside a comparison of PV plant cost with household electricity prices.
+
 ## Historical-window sensitivity
 
 These are elapsed-year compound growth rates of published annual productivity
@@ -243,11 +402,26 @@ estimated structural break dates.
             f"| {row['start_year']} | {row['end_year']} | {row['elapsed_years']} | {display} |\n"
         )
     text += """
+
+### Total factor productivity: separate coverage and historical windows
+
+| Start | End | Elapsed years | Annualized TFP growth |
+| --- | --- | --- | --- |
+"""
+    for row in t["windows"]:
+        value = row["annualized_growth_pct"]
+        display = f"{value:.2f}%" if value is not None else "Unavailable"
+        text += (
+            f"| {row['start_year']} | {row['end_year']} | {row['elapsed_years']} | {display} |\n"
+        )
+    text += """
 ## What this says about Thiel
 
-The pilot documents substantial non-computing advances in sequencing production
-and renewable deployment. That challenges an absolute claim that nothing useful
-happened outside computing. It does **not** yet establish broad-based escape
+The expanded pilot documents cheaper sequencing and solar installation, deployed
+renewables, and lower age-adjusted cancer mortality. Those are different kinds
+of progress, not interchangeable evidence or a demonstrated causal chain.
+They challenge an absolute claim that nothing useful happened outside computing.
+They do **not** yet establish broad-based escape
 from stagnation, nor resolve Thiel's more nuanced argument about uneven progress
 and economic prosperity. His 2011 argument already allows rapid computing gains.
 
@@ -265,19 +439,20 @@ causal identification. No composite progress score is calculated.
     text += """
 Before a society-wide verdict, pre-specify breadth and persistence criteria,
 acquire transport and construction counterexamples, and connect frontier gains
-to adoption and distributional outcomes. Prioritize observed energy/system
-costs, treatment uptake and age-standardized health outcomes, and total factor
-productivity next. The pilot has not measured these links; their absence here
-is not evidence that the underlying progress is absent.
+to adoption and distributional outcomes. Full energy-system costs, treatment
+uptake and other disease outcomes, and industry-level productivity remain
+priorities. The pilot has not established those links; their absence here is
+not evidence that the underlying progress is absent.
 
 ## Figures, data, and reproduction
 
-The publication directory contains three chart bundles, each with a PNG, SVG,
-exact plotted CSV, caption, alt text, and provenance. Warm-paper and neutral
-article-page copies preserve the same content. The download includes complete
-source responses,
-normalized observations, chart data, reports, and reproduction code, not just
-metadata. See `data/README.md` for definitions and commands.
+Each publication chart has a PNG, SVG, exact plotted CSV, caption, alt text and
+provenance. Warm-paper and neutral article-page copies preserve the same content.
+The download includes source responses, complete selected Berkeley Lab sheets,
+normalized observations, chart data, reports and code, not just metadata. The
+full 62.9 MB upstream workbook remains directly downloadable from Berkeley Lab;
+its hash, sheet selection and attribution are preserved in the source manifest.
+See `data/README.md` for definitions and reproduction commands.
 
 ![Five- and ten-year U.S. productivity growth](../publication/substack/productivity.png)
 
@@ -288,6 +463,9 @@ metadata. See `data/README.md` for definitions and commands.
 Primary sources: [BLS public API](https://www.bls.gov/developers/),
 [EIA electricity data](https://www.eia.gov/electricity/data.php), and
 [NHGRI sequencing costs](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data).
+Additional sources: [BLS TFP via FRED](https://fred.stlouisfed.org/series/MFPNFBS),
+[NCI SEER mortality](https://seer.cancer.gov/statfacts/html/all.html), and
+[Berkeley Lab's 2026 solar data](https://energyanalysis.lbl.gov/publications/us-utility-scale-solar-2026-edition).
 The thesis being tested is Peter Thiel's
 [The End of the Future (2011)](https://www.nationalreview.com/articles/end-future-peter-thiel).
 """

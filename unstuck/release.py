@@ -14,6 +14,8 @@ def bundle_paths(root: Path) -> list[Path]:
     paths = {
         root / name
         for name in [
+            ".gitattributes",
+            ".gitignore",
             "README.md",
             "research/README.md",
             "pyproject.toml",

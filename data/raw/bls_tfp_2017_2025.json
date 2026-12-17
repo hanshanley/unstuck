@@ -1,0 +1,4 @@
+{"status":"REQUEST_SUCCEEDED","responseTime":24,"message":[],"Results":{
+"series":
+[{"seriesID":"MPU4910012","data":[{"year":"2025","period":"A01","periodName":"Annual","latest":"true","value":"108.854","footnotes":[{}]},{"year":"2024","period":"A01","periodName":"Annual","value":"107.875","footnotes":[{}]},{"year":"2023","period":"A01","periodName":"Annual","value":"106.055","footnotes":[{}]},{"year":"2022","period":"A01","periodName":"Annual","value":"104.412","footnotes":[{}]},{"year":"2021","period":"A01","periodName":"Annual","value":"105.570","footnotes":[{}]},{"year":"2020","period":"A01","periodName":"Annual","value":"101.365","footnotes":[{}]},{"year":"2019","period":"A01","periodName":"Annual","value":"101.940","footnotes":[{}]},{"year":"2018","period":"A01","periodName":"Annual","value":"100.639","footnotes":[{}]},{"year":"2017","period":"A01","periodName":"Annual","value":"100.000","footnotes":[{}]}]}]
+}}

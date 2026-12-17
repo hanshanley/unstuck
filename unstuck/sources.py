@@ -6,6 +6,7 @@ import hashlib
 import json
 import urllib.request
 from datetime import UTC, datetime
+from io import BytesIO
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,6 +15,56 @@ USER_AGENT = "UnstuckResearch/0.1 (https://github.com/hanshanley/unstuck)"
 
 def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def retrieve(source: dict, root: Path = ROOT, *, refresh: bool = False) -> tuple[bytes, dict]:
+    cache = root / "data" / "cache"
+    cache.mkdir(parents=True, exist_ok=True)
+    target = cache / f"{source['id']}.bin"
+    receipt = cache / f"{source['id']}.json"
+    request_hash = hashlib.sha256(
+        json.dumps(
+            {"url": source["url"], "body": source.get("request_json")}, sort_keys=True
+        ).encode()
+    ).hexdigest()
+    if target.exists() and receipt.exists() and not refresh:
+        metadata = json.loads(receipt.read_text())
+        if (
+            metadata["request_sha256"] != request_hash
+            or sha256(target) != metadata["upstream_sha256"]
+        ):
+            raise ValueError(f"{source['id']}: changed cache; inspect before refreshing")
+        return target.read_bytes(), metadata
+    body = json.dumps(source["request_json"]).encode() if "request_json" in source else None
+    headers = {"User-Agent": USER_AGENT}
+    if body:
+        headers["Content-Type"] = "application/json"
+    request = urllib.request.Request(source["url"], data=body, headers=headers)
+    limit = 80 * 1024 * 1024
+    with urllib.request.urlopen(request, timeout=source.get("timeout_seconds", 90)) as response:
+        parts = []
+        size = 0
+        while chunk := response.read(1024 * 1024):
+            size += len(chunk)
+            if size > limit:
+                raise ValueError(f"{source['id']}: download exceeds the 80 MiB limit")
+            parts.append(chunk)
+        data = b"".join(parts)
+        length = response.headers.get("Content-Length")
+        if length and len(data) != int(length):
+            raise ValueError(f"{source['id']}: incomplete source download")
+        metadata = {
+            "resolved_url": response.url,
+            "content_type": response.headers.get("Content-Type"),
+            "last_modified": response.headers.get("Last-Modified"),
+            "retrieved_at_utc": datetime.now(UTC).isoformat(),
+            "upstream_sha256": hashlib.sha256(data).hexdigest(),
+            "upstream_bytes": len(data),
+            "request_sha256": request_hash,
+        }
+    target.write_bytes(data)
+    receipt.write_text(json.dumps(metadata, indent=2) + "\n")
+    return data, metadata
 
 
 def source_requests(end_year: int) -> list[dict]:
@@ -97,11 +148,135 @@ def source_requests(end_year: int) -> list[dict]:
                 "rights": "Federal government data; cite BLS and retain source qualifications.",
             }
         )
+    sources.extend(
+        [
+            {
+                "id": "fred_tfp_history",
+                "file": "fred_tfp_history.html",
+                "url": "https://fred.stlouisfed.org/data/MFPNFBS.txt",
+                "publisher": "Federal Reserve Bank of St. Louis; underlying data: U.S. BLS",
+                "title": "Private nonfarm business total factor productivity, MFPNFBS",
+                "format": "html",
+                "expected_markers": ["data-table-observations", "MFPNFBS", "Index 2017=100"],
+                "rights": "Underlying BLS observations are federal data; cite BLS and FRED.",
+                "timeout_seconds": 25,
+            },
+            {
+                "id": "seer_all",
+                "file": "seer_all.html",
+                "url": "https://seer.cancer.gov/statfacts/html/all.html",
+                "publisher": "National Cancer Institute, SEER; mortality data: NCHS",
+                "title": "Cancer Stat Facts: Cancer of Any Site",
+                "format": "html",
+                "expected_markers": ["scrapeTable_01", "Death Rate", "Modeled Trend"],
+                "rights": "Federal government data; cite NCI SEER and NCHS.",
+            },
+            {
+                "id": "nci_age_standard",
+                "file": "nci_age_standard.html",
+                "url": "https://seer.cancer.gov/stdpopulations/2000stdpop-use.html",
+                "publisher": "National Cancer Institute",
+                "title": "Use of the 2000 U.S. standard population for age adjustment",
+                "format": "html",
+                "expected_markers": ["2000 U.S. standard population", "mortality"],
+                "rights": "Federal government methodology; cite NCI.",
+            },
+            {
+                "id": "lbnl_solar_2026",
+                "file": "lbnl_solar_2026_sheets.json",
+                "url": (
+                    "https://eta-publications.lbl.gov/sites/default/files/2026-10/"
+                    "utility_scale_solar_2026_edition_datafile.xlsx"
+                ),
+                "documentation_url": (
+                    "https://energyanalysis.lbl.gov/publications/us-utility-scale-solar-2026-edition"
+                ),
+                "publisher": "Lawrence Berkeley National Laboratory",
+                "title": "Utility-Scale Solar, 2026 Data Update: complete selected source sheets",
+                "format": "workbook_sheet_extract",
+                "capture_sheets": [
+                    "Introduction",
+                    "CapEx Trend (PV-only)",
+                    "LCOE Trend (PV only)",
+                ],
+                "capture_description": (
+                    "Complete cached cell values of the three named sheets, including notes, "
+                    "headers and regional LCOE tables. The full workbook remains at the upstream "
+                    "URL and in the ignored local cache; its byte hash and size are recorded."
+                ),
+                "rights": (
+                    "CC BY 4.0, The Regents of the University of California / LBNL. "
+                    "Retain attribution and the Introduction sheet's copyright notice."
+                ),
+            },
+        ]
+    )
+    for start in range(1987, end_year, 10):
+        end = min(start + 9, end_year - 1)
+        sources.append(
+            {
+                "id": f"bls_tfp_{start}_{end}",
+                "file": f"bls_tfp_{start}_{end}.json",
+                "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+                "request_json": {
+                    "seriesid": ["MPU4910012"],
+                    "startyear": str(start),
+                    "endyear": str(end),
+                },
+                "publisher": "U.S. Bureau of Labor Statistics",
+                "title": "Private nonfarm business TFP index: direct-source validation",
+                "format": "json",
+                "rights": "Federal government data; cite BLS.",
+            }
+        )
     return sources
 
 
+def extract_workbook(data: bytes, source: dict) -> bytes:
+    from openpyxl import load_workbook
+
+    book = load_workbook(BytesIO(data), read_only=True, data_only=True)
+    try:
+        sheets = {}
+        for name in source["capture_sheets"]:
+            sheet = book[name]
+            sheets[name] = {
+                "rows": [list(row) for row in sheet.iter_rows(values_only=True)],
+                "max_row": sheet.max_row,
+                "max_column": sheet.max_column,
+            }
+        payload = {
+            "capture_format": "complete-sheet-values-v1",
+            "upstream_sha256": hashlib.sha256(data).hexdigest(),
+            "upstream_bytes": len(data),
+            "available_sheet_names": book.sheetnames,
+            "sheets": sheets,
+        }
+    finally:
+        book.close()
+    return (
+        json.dumps(payload, indent=2, allow_nan=False, default=lambda value: value.isoformat())
+        + "\n"
+    ).encode()
+
+
 def validate_download(source: dict, data: bytes) -> None:
-    if source["format"] == "json":
+    if source["format"] == "workbook_sheet_extract":
+        payload = json.loads(data)
+        if payload["capture_format"] != "complete-sheet-values-v1":
+            raise ValueError("Unsupported source-sheet capture")
+        if set(payload["sheets"]) != set(source["capture_sheets"]):
+            raise ValueError("Incomplete Berkeley Lab source-sheet capture")
+        for name, sheet in payload["sheets"].items():
+            if len(sheet["rows"]) != sheet["max_row"] or any(
+                len(row) != sheet["max_column"] for row in sheet["rows"]
+            ):
+                raise ValueError(f"{name}: incomplete source rows or columns")
+    elif source["format"] == "html":
+        html = data.decode("utf-8-sig")
+        if any(marker not in html for marker in source["expected_markers"]):
+            raise ValueError(f"{source['id']}: missing required source-page markers")
+    elif source["format"] == "json":
         payload = json.loads(data)
         if payload.get("status") != "REQUEST_SUCCEEDED" or payload.get("message"):
             raise ValueError(f"{source['id']}: BLS rejected or modified request: {payload}")
@@ -151,24 +326,14 @@ def fetch(root: Path = ROOT, *, refresh: bool = False, end_year: int | None = No
             entries[source["id"]] = {**entry, **source}
             print(f"Verified cached {source['file']}", flush=True)
             continue
-        body = json.dumps(source["request_json"]).encode() if "request_json" in source else None
-        headers = {"User-Agent": USER_AGENT}
-        if body:
-            headers["Content-Type"] = "application/json"
-        request = urllib.request.Request(source["url"], data=body, headers=headers)
-        with urllib.request.urlopen(request, timeout=90) as response:
-            data = response.read()
-            response_metadata = {
-                "resolved_url": response.url,
-                "content_type": response.headers.get("Content-Type"),
-                "last_modified": response.headers.get("Last-Modified"),
-            }
+        data, response_metadata = retrieve(source, root, refresh=refresh)
+        if source["format"] == "workbook_sheet_extract":
+            data = extract_workbook(data, source)
         validate_download(source, data)
         target.write_bytes(data)
         entries[source["id"]] = {
             **source,
             **response_metadata,
-            "retrieved_at_utc": datetime.now(UTC).isoformat(),
             "bytes": len(data),
             "sha256": sha256(target),
         }
@@ -191,4 +356,11 @@ def verify_raw(root: Path = ROOT) -> list[dict]:
         if sha256(path) != source["sha256"] or path.stat().st_size != source["bytes"]:
             raise ValueError(f"{path}: source checksum or size mismatch")
         validate_download(source, path.read_bytes())
+        if source["format"] == "workbook_sheet_extract":
+            payload = json.loads(path.read_text())
+            if (
+                payload["upstream_sha256"] != source["upstream_sha256"]
+                or payload["upstream_bytes"] != source["upstream_bytes"]
+            ):
+                raise ValueError(f"{path}: upstream workbook provenance mismatch")
     return sources

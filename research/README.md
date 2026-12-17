@@ -72,10 +72,13 @@ for units, coverage rules, and the source and processed-data manifests.
 | [BLS public API](https://www.bls.gov/developers/) | Nonfarm business output per hour and all-items CPI-U | Direct BLS index `PRS85006093` and CPI `CUUR0000SA0`; preserve annual/quarterly distinctions and revision footnotes |
 | [EIA electricity data](https://www.eia.gov/electricity/data.php) | Prices, generation, capacity, and reliability | Coverage varies by table; distinguish nominal prices, real prices, capacity, and generation |
 | [NHGRI DNA sequencing costs](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data) | Historical sequencing production costs | The linked workbook covers 2001 through May 2022; excludes downstream interpretation and is not a clinical-outcome series |
+| [BLS TFP via FRED](https://fred.stlouisfed.org/series/MFPNFBS) | Input-adjusted productivity, 1948 onward | Linked historical index; 1987-onward overlap validated against direct BLS `MPU4910012` |
+| [NCI SEER cancer mortality](https://seer.cancer.gov/statfacts/html/all.html) | Observed age-adjusted national outcome | All races and both sexes, per 100,000, 2000 U.S. standard; modeled trends and 2026 projections kept out of observations |
+| [Berkeley Lab solar costs](https://energyanalysis.lbl.gov/publications/us-utility-scale-solar-2026-edition) | PV installation costs and model-based LCOE | Complete queried source sheets; AC/DC samples distinct; 2024-2025 preliminary flags preserved |
 
-Additional source candidates to validate before use: BLS total factor and
-industry productivity; BEA computing price indexes; IRENA observed renewable
-costs; NREL cost benchmarks; CDC/NCHS and SEER health outcomes; Census housing
+Additional source candidates to validate before use: BLS industry productivity;
+BEA computing price indexes; IRENA observed renewable
+costs; NREL cost benchmarks; other CDC/NCHS and SEER health outcomes; Census housing
 data; and U.S. DOT transport statistics. Published projections, vendor claims,
 and isolated technology demonstrations must remain separate from observations.
 

@@ -1,0 +1,1780 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cancer of Any Site &mdash; Cancer Stat Facts</title>
+
+<script src="/j/jquery-3.6.0.min.js"></script>
+
+<link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css" />
+<link rel="stylesheet" href="/s/base.css" />
+<link rel="stylesheet" href="/s/styles.css" />
+
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://static.cancer.gov">
+<link rel="preconnect" href="https://www.platform.twitter.com">
+
+
+<!-------------------------Meta Tags for Social Sharing---------------------------------->
+<!----TWITTER---->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://seer.cancer.gov/i/tile-fact.jpg" />
+
+<!----Open Graph---->
+<meta property="og:type" content="article" />
+<meta property="og:image" content="https://seer.cancer.gov/i/tile-fact.jpg" />
+<meta property="og:site_name" content="SEER" />
+<!--custom_head--><link rel="stylesheet" href="/s/nv.d3.css"  type="text/css">
+<link rel="stylesheet" href="/statfacts/html/s/nv.d3.factsheets.css" type="text/css">
+<link rel="stylesheet" href="s/nv.d3.factsheets.css"  type="text/css">
+<!--
+To avoid the flash of the default data when waiting for the JS to kick in and create the SVGs, we hide the data accessibly in styles.css and then only show it to visual users if there is no JS as a fallback. Screen readers get access to it all times. These styles bring the data back into view and supress the SVG containers.
+-->
+<noscript>
+	<style>
+		.defaultData { position: relative; width: auto; height: auto; padding: 0; margin: 0; overflow: auto; clip: none; border: 0; }
+		.svgEnhance { display: none; }		
+	</style>
+</noscript>
+
+<style>
+
+    /* we'll need thinner lines on these pages ' */
+   .nvd3 g.nv-groups path.nv-line {
+      stroke-width: 2px !important;
+   }
+
+</style>
+
+<!-- Start Meta Tag Insertion -->
+   <meta name='description' content='Cancer of Any Site statistics'>
+   <meta property='twitter:title' content='Cancer of Any Site - Cancer Stat Facts'> 
+   <meta property='twitter:description' content='Cancer of Any Site statistics'> 
+   <meta property='twitter:url' content='https://seer.cancer.gov/statfacts/html/all.html'>
+   <meta property='og:title' content='Cancer of Any Site - Cancer Stat Facts'> 
+   <meta property='og:description' content='Cancer of Any Site statistics'> 
+   <meta property='og:url' content='https://seer.cancer.gov/statfacts/html/all.html'> 
+<!-- End Meta Tag Insertion --><!--/custom_head--></head>
+
+<body  class="reports " onload='IMS_Onload.run();'>
+
+	<a class="visually-hidden-focusable" href="#skipnav">Skip to Main Content</a>
+
+<!-- Blue Header -->
+<!-- NCI, SEER, Search, Navigation -->
+<!-- HEADER --> 
+<header class="push" role="banner">
+	<!---gov banner--->
+<section id="usa-banner" aria-label="Official government website">
+	<div class="container-lg">
+	  <div class="row">
+		<div class="usa-banner__header-text py-3">
+		  <img class="me-2" src="/i/usa-banner-flag-icon.png" alt="" /> An official website of the United States government
+		</div>
+	  </div>
+	</div>
+  </section>
+<!---end gov banner--> 
+	<section aria-label="Site alert" class="usa-site-alert usa-site-alert--slim usa-site-alert--info shutdown"> 
+   <div class="container">
+       <div class="usa-alert"> 
+           <div class="usa-alert__body">
+               <p class="usa-alert__text"><strong>NIH Websites Are Changing</strong><br/> Per <a class="usa-link" href="https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/">Executive Order 14434</a>, federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.</p> 
+           </div> 
+       </div>
+   </div> 
+</section>
+<style>@font-face{font-family:Open Sans;font-style:normal;font-weight:400;font-stretch:100%;font-display:swap;src:url(https://fonts.gstatic.com/s/opensans/v36/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}.usa-site-alert .usa-alert{color:#1b1b1b}.usa-site-alert .usa-alert .usa-alert__body{font-family:Open Sans,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;font-size:1.01rem;line-height:1.6;margin-left:0;margin-right:0;max-width:87.5rem;padding:1rem;position:relative}@media all and (min-width: 64em){.usa-site-alert .usa-alert .usa-alert__body{padding-left:1.8333333333rem}}.usa-site-alert .usa-alert .usa-alert__text{margin-bottom:0;margin-top:0}.usa-site-alert .usa-alert .usa-alert__text strong{font-weight:700;}.usa-site-alert .usa-alert .usa-alert__text:only-child{padding-bottom:0;padding-top:0}.usa-site-alert .usa-alert>.usa-list,.usa-site-alert .usa-alert .usa-alert__body>.usa-list{padding-left:2ch}.usa-site-alert .usa-alert>.usa-list:last-child,.usa-site-alert .usa-alert .usa-alert__body>.usa-list:last-child{margin-bottom:0}.usa-site-alert--info{background-color:#d4e7f2;}.usa-site-alert--info .usa-alert .usa-alert__body{color:#1b1b1b;background-color:#d4e7f2;padding-left:2.9166666667rem}.usa-site-alert--info .usa-alert .usa-alert__body:before{background:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-6h2v6zm0-8h-2V7h2v2z'/%3e%3c/svg%3e") no-repeat center/contain;display:inline-block;height:2rem;width:2rem;content:"";display:block;height:4;left:.5rem;position:absolute;top:.75rem}@supports ((-webkit-mask: url()) or (mask: url())){.usa-site-alert--info .usa-alert .usa-alert__body:before{background:none;background-color:#1b1b1b;-webkit-mask:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-6h2v6zm0-8h-2V7h2v2z'/%3e%3c/svg%3e") no-repeat center/contain;mask:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-6h2v6zm0-8h-2V7h2v2z'/%3e%3c/svg%3e") no-repeat center/contain}}@media all and (min-width: 64em){.usa-site-alert--info .usa-alert .usa-alert__body:before{left:1.5rem}}@media all and (min-width: 64em){.usa-site-alert--info .usa-alert .usa-alert__body{padding-left:4rem;padding-right:4rem}}.usa-site-alert--info .usa-alert .usa-alert__body .usa-link{color:#01679d}.usa-site-alert--info .usa-alert .usa-alert__body .usa-link:visited{color:#54278f}.usa-site-alert--info .usa-alert .usa-alert__body .usa-link:hover,.usa-site-alert--info .usa-alert .usa-alert__body .usa-link:active{color:#004e7a}.usa-site-alert--emergency .usa-alert{background-color:#b60d43;border-left-color:#b60d43}.usa-site-alert--emergency .usa-alert .usa-alert__body{color:#fff;background-color:#b60d43;padding-left:2.9166666667rem}.usa-site-alert--emergency .usa-alert .usa-alert__body:before{background:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20height='24'%20viewBox='0%200%2024%2024'%20width='24'%3e%3cpath%20d='M0%200h24v24H0z'%20fill='none'/%3e%3cpath%20fill='%23fff'%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-2h2v2zm0-4h-2V7h2v6z'/%3e%3c/svgÃ¢â‚¬Â¦") no-repeat center/contain;display:inline-block;height:2rem;width:2rem;content:"";display:block;height:4;left:.5rem;position:absolute;top:.75rem}@supports ((-webkit-mask: url()) or (mask: url())){.usa-site-alert--emergency .usa-alert .usa-alert__body:before{background:none;background-color:#fff;-webkit-mask:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-2h2v2zm0-4h-2V7h2v6z'/%3e%3c/svg%3e") no-repeat center/contain;mask:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-2h2v2zm0-4h-2V7h2v6z'/%3e%3c/svg%3e") no-repeat center/contain}}@media all and (min-width: 64em){.usa-site-alert--emergency .usa-alert .usa-alert__body:before{left:1.5rem}}@media all and (min-width: 64em){.usa-site-alert--emergency .usa-alert .usa-alert__body{padding-left:4rem;padding-right:4rem}}.usa-site-alert--emergency .usa-alert .usa-alert__body .usa-link,.usa-site-alert--emergency .usa-alert .usa-alert__body .usa-link:visited{color:#dfe1e2}.usa-site-alert--emergency .usa-alert .usa-alert__body .usa-link:hover,.usa-site-alert--emergency .usa-alert .usa-alert__body .usa-link:active{color:#f0f0f0}.usa-site-alert--slim .usa-alert .usa-alert__body{padding-bottom:1.5rem;padding-top:1.5rem;padding-left:2.4166666667rem}.usa-site-alert--slim .usa-alert .usa-alert__body:before{background-size:1.5rem;height:1.5rem;top:1.55rem;width:1.5rem}@supports ((-webkit-mask: url()) or (mask: url())){.usa-site-alert--slim .usa-alert .usa-alert__body:before{-webkit-mask-size:1.5rem;mask-size:1.5rem}}@media all and (min-width: 64em){.usa-site-alert--slim .usa-alert .usa-alert__body{padding-left:3.5rem}}.usa-site-alert--no-icon .usa-alert .usa-alert__body{padding-left:.5rem}.usa-site-alert--no-icon .usa-alert .usa-alert__body:before{display:none}@media all and (min-width: 64em){.usa-site-alert--no-icon .usa-alert .usa-alert__body{padding-left:1.8333333333rem}}@media all and (min-width: 64em){.usa-site-alert.shutdown .usa-alert .usa-alert__body{padding-right:2rem;padding-left:2.75rem}}@media all and (min-width: 64em){.usa-site-alert.shutdown .usa-alert .usa-alert__body:before{left:0}}.usa-site-alert.shutdown .container{background:#d4e7f2!important}</style>
+
+	<div class="container-lg">
+    	<div class="row">
+        	<div class="col-md-8">
+		        <a class="seerLogo" href="/" title="Return Home">
+		        	<img src="/i/seer.svg" alt="Surveillance, Epidemiology, and End Results Program" width="1022.1" height="85.8" />
+		        </a>
+            </div>
+            <div class="col-md-4 search">
+				<div class="share">
+					<a class="facebook-share-button" href="" onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600');return false;" target="_blank">
+						<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor" viewBox="0 0 16 16">
+							<path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+						</svg>
+						Share <span class="visually-hidden"> on Facebook</span>
+					</a>
+						
+						<a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-size="small" data-dnt="true" data-show-count="false">Tweet</a>
+						<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+						<a class="print text-nowrap" href="javascript:window.print();">
+							<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#fff" viewBox="0 0 32 32">
+								<g><path d="M24.67 10.62h-2.86V7.49H10.82v3.12H7.95c-.5 0-.9.4-.9.9v7.66h3.77v1.31L15 24.66h6.81v-5.44h3.77v-7.7c-.01-.5-.41-.9-.91-.9zM11.88 8.56h8.86v2.06h-8.86V8.56zm10.98 9.18h-1.05v-2.1h-1.06v7.96H16.4c-1.58 0-.82-3.74-.82-3.74s-3.65.89-3.69-.78v-3.43h-1.06v2.06H9.77v-3.58h13.09v3.61zm.75-4.91c-.4 0-.72-.32-.72-.72s.32-.72.72-.72c.4 0 .72.32.72.72s-.32.72-.72.72zm-4.12 2.96h-6.1v1.06h6.1v-1.06zm-6.11 3.15h6.1v-1.06h-6.1v1.06z"></path></g>
+							</svg>
+							<span>Print</span>
+						</a>
+					</div>
+	
+		        <form action="/search" method="get" name="search" onSubmit="return searchCheck(this.q) && NCIAnalytics.SiteSearch(this);">
+                        <label for="searchsite">Search SEER:</label>
+                        <input id="searchsite" type="text" size="15" name="q" placeholder="Search SEER" />
+                        <input type="image" src="/i/search_btn.png" class="greenBtn" alt="Search"/>
+                </form>
+            </div>
+        </div>
+ </div>
+</header>
+<div id="topnav">
+
+    <!-- Global nav/utilit bar/language  -->
+        <!-- BEGIN NAVIGATION -->
+        <!-- Begin nav-search bar -->
+			<nav class="navbar navbar-expand-lg navbar-dark" aria-labelledby="offcanvasLabel">
+				<div class="container-lg">
+					<button class="navbar-toggler my-2 py-1" id="mainNavToggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+						<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Pro 6.3.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg>
+						<strong class="align-middle">Main Menu</strong>
+					</button>
+					<div class="offcanvas offcanvas-start container-fluid px-0" id="mainNav" aria-controls="offcanvasLabel" aria-labelledby="offcanvasLabel" data-bs-scroll="true">
+						<div class="offcanvas-header">
+							<div class="menu-label-wrapper"><div class="navbar-brand d-lg-none seer-logo"></div>
+							<h3 class="offcanvas-title text-white" id="offcanvasLabel">Main Menu</h3></div>
+							
+							<button type="button" class="btn-close text-reset me-1" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+						</div>
+						<div class="offcanvas-body">
+							<ul class="navbar-nav mb-2 mb-lg-0 w-100">
+								<li class="nav-item short-text">
+									<a class="nav-link active" href="/" id="home-nav">Home</a>
+								</li>
+								<li class="nav-item dropdown">
+									<button class="nav-link dropdown-toggle text-nowrap" href="#" id="cancerStatisticsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+										Cancer Statistics
+									</button>
+									<ul class="dropdown-menu three-column" aria-labelledby="cancerStatisticsDropdown">
+										<div class="container-lg">
+											<div class="row dropdown-header-wrapper">
+												<div class="col-12 ps-lg-0">
+													<li class="pe-0 ps-lg-0">
+														<a class="dropdown-item dropdown-header landing-link" href="/statistics/">Cancer Statistics</a>
+													</li>
+												</div>
+											</div>
+											<div class="row">
+												<div class="col-lg-4">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/statistics/reports.html">Reports on Cancer</a></li>
+														<li><a class="dropdown-item" href="/report_to_nation/">Annual Report to the Nation on the Status of Cancer</a></li>
+														<li><a class="dropdown-item" href="/statfacts/">Cancer Stat Facts</a></li>
+														<li><a class="dropdown-item" href="/statistics/preliminary-estimates/">Preliminary Cancer Incidence Rates and Trends</a></li>
+														<li class="d-lg-none"><a class="dropdown-item" href="/publications/">SEER Publications</a></li>
+													</ul>
+												</div>
+												<div class="col-lg-4">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/statistics/interactive.html">Interactive Tools, Maps, &amp; Graphs</a></li>
+														<li><a class="dropdown-item" href="/statistics-network/">Cancer Statistics Explorer Network</a></li>
+													</ul>
+												</div>
+												<div class="col-lg-4">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/statistics/resources.html">Understanding Statistics</a></li>
+														<li><a class="dropdown-item" href="/statistics/videos/">Did You Know? Video Series</a></li>
+														<li><a class="dropdown-item" href="/statistics/types.html">Defining Cancer Statistics</a></li>
+														<li><a class="dropdown-item" href="/cgi-bin/glossary/glossary.pl">Glossary of Statistical Terms</a></li>
+													</ul>
+												</div>
+											</div>
+										</div>
+									</ul>
+								</li>
+								<li class="nav-item dropdown">
+									<button class="nav-link dropdown-toggle text-nowrap" href="#" id="dataSoftwareDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+										SEER Data &amp; Software
+									</button>
+									<ul class="dropdown-menu four-column" aria-labelledby="dataSoftwareDropdown">
+										<div class="container-lg">
+											<div class="row dropdown-header-wrapper">
+												<div class="col-12 ps-lg-0">
+													<li class="pe-0 ps-lg-0">
+														<a class="dropdown-item dropdown-header landing-link" href="/data-software/">SEER Data &amp; Software</a>
+													</li>
+												</div>
+											</div>
+											<div class="row">
+												<div class="col-lg-3">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/data/">SEER Incidence Database</a></li>
+														<li><a class="dropdown-item" href="/data/product-comparison.html">Comparison of Data Products</a></li>
+														<li><a class="dropdown-item" href="/data/access.html">How to Request the Data</a></li>
+														<li><a class="dropdown-item" href="/data/specialized/">Specialized Databases</a></li>
+													</ul>
+												</div>
+												<div class="col-lg-3">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/data-software/documentation/">Documentation for Data</a></li>
+														<li><a class="dropdown-item" href="/data-software/documentation/seerstat/">SEER*Stat Database Details</a></li>
+														<li><a class="dropdown-item" href="/data-software/documentation/seerstat/nccr/">NCCR Databases in SEER*Stat</a></li>
+														<li><a class="dropdown-item" href="/analysis/">Variable and Recode Definitions</a></li>
+													</ul>
+													<ul class="multi-column-dropdown">
+													<li><a class="dropdown-item dropdown-header" href="/oncologytoolbox/">Oncology Toolbox</a></li>
+													</ul>
+												</div>
+												<div class="col-lg-3">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/data-software/datasets.html">U.S. Datasets</a></li>
+														<li><a class="dropdown-item" href="/mortality/">U.S. Mortality</a></li>
+														<li><a class="dropdown-item" href="/data-software/uspopulations.html">U.S. Populations</a></li>
+														<li><a class="dropdown-item" href="/stdpopulations/">Standard Populations</a></li>
+														<li><a class="dropdown-item" href="/data-software/linked_databases.html">SEER Linked Databases</a></li>
+													</ul>
+												</div>
+												<div class="col-lg-3">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/data-software/software.html">Statistical Software</a></li>
+														<li><a class="dropdown-item" href="/seerstat/">SEER*Stat</a></li>
+														<li><a class="dropdown-item" href="/seerprep/">SEER*Prep</a></li>
+														<li><a class="dropdown-item" href="/hdcalc/">Health Drivers Calculator (HD*Calc)</a></li>
+														<li><a class="dropdown-item exit pe-5 pe-lg-2" href="https://surveillance.cancer.gov/tools/">Methods &amp; Tools for Population-based Cancer Statistics</a></li>
+													</ul>
+												</div>
+											</div>
+										</div>
+									</ul>
+								</li>
+								<li class="nav-item dropdown">
+									<button class="nav-link dropdown-toggle text-nowrap" href="#" id="registryOperationsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+										Registry Operations
+									</button>
+									<ul class="dropdown-menu four-column" aria-labelledby="registryOperationsDropdown">
+										<div class="container-lg">
+											<div class="row dropdown-header-wrapper">
+												<div class="col-12 ps-lg-0">
+													<li class="pe-0 ps-lg-0">
+														<a class="dropdown-item dropdown-header landing-link" href="/registrars/">Registry Operations</a>
+													</li>
+												</div>
+											</div>
+											<div class="row">
+												<div class="col-lg-3">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/registrars/guidelines.html">Reporting Guidelines</a></li>
+														<li><a class="dropdown-item" href="/tools/codingmanuals/">SEER Program Coding Manual</a></li>
+														<li><a class="dropdown-item" href="/tools/heme/">Hematopoietic Project</a></li>
+														<li><a class="dropdown-item" href="/tools/solidtumor/">Solid Tumor Rules</a></li>
+													</ul>
+												</div>
+												<div class="col-lg-3">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/registrars/tools-software.html">Tools &amp; Software</a></li>
+														<li><a class="dropdown-item" href="/seertools/glossary/">Glossary for Registrars</a></li>
+														<li><a class="dropdown-item" href="/tools/seerrx/">SEER*Rx - Drug Database</a></li>
+														<li><a class="dropdown-item" href="/seerabs/">SEER Abstracting Tool</a></li>
+														<li><a class="dropdown-item" href="/seerdms/">SEER Data Management System (SEER*DMS)</a></li>
+													</ul>
+												</div>
+												<div class="col-lg-3">
+													<ul class="multi-column-dropdown mb-lg-2">
+														<li><a class="dropdown-item dropdown-header" href="/registrars/staging.html">Staging</a></li>
+														<li><a class="dropdown-item" href="/tools/staging/rsa.html">Registrar Staging Assistant (SEER*RSA)</a></li>
+														<li><a class="dropdown-item" href="/tools/ssm/">Summary Stage 2018</a></li>
+														<li><a class="dropdown-item" href="/tools/staging/index.html">Staging Resources</a></li>
+														<li><a class="dropdown-item" href="/tools/staging/eod/" id="eod-menu-link">Extent of Disease 2018</a></li>
+													</ul>
+												</div>
+												<div class="col-lg-3">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/registrars/qa.html">Questions &amp; Answers</a></li>
+														<li><a class="dropdown-item" href="/seer-inquiry/">SEER Inquiry System</a></li>
+														<li><a class="dropdown-item" href="/registrars/contact.html">Ask a SEER Registrar</a></li>
+														<li><a class="dropdown-item" href="/registrars/data-collection.html">Data Collection Answers</a></li>
+													</ul>
+													<li class="mb-0 mb-lg-3"><a class="dropdown-item dropdown-header unlisted-children" href="/cancerpathchart/">Cancer PathCHART</a></li>
+													
+													<li class="mb-0 mb-lg-3"><a class="dropdown-item dropdown-header" href="/training/">Training</a></li>
+												</div>
+											</div>
+										</div>
+									</ul>
+								</li>
+								<li class="nav-item">
+									<a class="nav-link text-nowrap text-nowrap" href="/news/" id="news-nav">News &amp; Events</a>
+								</li>
+								<li class="nav-item dropdown short-text">
+									<button class="nav-link dropdown-toggle text-nowrap" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+										About SEER
+									</button>
+									<ul class="dropdown-menu three-column" aria-labelledby="aboutDropdown">
+										<div class="container-lg">
+											<div class="row dropdown-header-wrapper">
+												<div class="col-12 ps-lg-0">
+													<li class="pe-0 ps-lg-0">
+														<a class="dropdown-item dropdown-header landing-link" href="/about/">About SEER</a>
+													</li>
+												</div>
+											</div>
+											<div class="row">
+												<div class="col-lg-4">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/about/overview.html">Program Overview</a></li>
+														<li><a class="dropdown-item" href="/about/goals.html">Goals of the SEER Program</a></li>
+														<li><a class="dropdown-item" href="/about/factsheets/">Fact Sheets &amp; Brochures</a></li>
+														<li><a class="dropdown-item" href="/about/organizations.html">Collaborating Organizations</a></li>
+													</ul>
+												</div>
+												<div class="col-lg-4">
+													<ul class="multi-column-dropdown">
+														<li><a class="dropdown-item dropdown-header" href="/registries/">SEER Registries</a></li>
+														<li><a class="dropdown-item" href="/registries/cancer_registry/">What is a Cancer Registry?</a></li>
+														<li><a class="dropdown-item" href="/registries/list.html">List of Registries</a></li>
+														<li><a class="dropdown-item" href="/registries/terms.html">Registry Groupings</a></li>
+														<li><a class="dropdown-item" href="/registries/characteristics.html">Population Characteristics</a></li>
+													</ul>
+												</div>
+												<div class="col-lg-4">
+													<ul class="multi-column-dropdown mb-lg-2">
+														<li><a class="dropdown-item dropdown-header" href="/about/activities.html">Research Activities</a></li>
+														<li><a class="dropdown-item" href="/biospecimen/">Residual Tissue Repository Program</a></li>
+														<li><a class="dropdown-item" href="/vtr/">SEER-Linked Virtual Tissue Repository Program</a></li>
+													</ul>
+													<li class="mb-0 mb-lg-3"><a class="dropdown-item dropdown-header unlisted-children" href="/qi/">SEER Data Quality Initiatives</a></li>
+												</div>
+											</div>
+										</div>
+									</ul>
+								</li>
+							</ul>
+						</div>
+					</div> <!-- End offcanvas -->
+				</div>
+			</nav>
+        <!-- End nav-search bar -->
+        <!-- END NAVIGATION -->
+    <!-- END Global nav/utility bar/language -->
+
+</div>
+
+ <!-- BEGIN NAVIGATION -->
+    <!-- Begin nav-search bar -->
+
+
+<!-- End topnav -->
+
+ 
+
+<!-- White Section -->
+<div class="section">
+	<div class="highlighted">
+    	<!-- Crumbs -->
+        <div class="container-lg">  
+			<button class="togLeftNav button" data-bs-toggle="modal" data-bs-target="#leftNav"><span>Section Menu</span></button>
+            <ol class="breadcrumb"><li class="breadcrumb-item"><a href="/">Home</a> </li><li class="breadcrumb-item"><a href="/statistics/">Cancer Statistics</a> </li><li class="breadcrumb-item"><a href="/statistics/reports.html">Reports on Cancer</a> </li><li class="breadcrumb-item mobile-crumb"><a href="/statfacts/">Cancer Stat Facts</a> </li><li class="breadcrumb-item" aria-current="page">Cancer of Any Site &mdash; Cancer Stat Facts</li></ol>            						<h1><!--body_title-->Cancer Stat Facts:  Cancer of Any Site<!--/body_title--></h1>
+					        </div>    	
+		    </div>
+    <div class="container-lg body ps-lg-0 pb-4"><img src="/i/left-body.png" alt="" class="bg-front">
+    	<div class="row">
+    	<!-- Smaller, Aside Column -->
+        <div class="col-lg-3">
+ 	 	 	<div class="leftNav-wrap">
+            	<nav class="subNav leftNav" aria-label="Reports on Cancer">
+	<strong><a href="/statistics/reports.html">Reports on Cancer</a></strong>
+	<ul>
+		<li><a href="/report_to_nation/">Annual Report to the Nation</a></li>
+		<li><a class="active" href="/statfacts/">Cancer Stat Facts</a></li>	
+		
+		<li><a href="/csr/">Cancer Statistics Review</a>
+			<ul>
+				<li><a href="/csr/previous.html">Archive</a></li>
+			</ul>
+		</li>
+		<li><a href="/statistics/preliminary-estimates/">Preliminary Cancer Incidence Rates and Trends</a>
+			<ul>
+				<li><a href="/statistics/preliminary-estimates/preliminary.html">Preliminary Estimates</a></li>
+				<li><a href="/statistics/preliminary-estimates/methods.html">Methodology</a></li>
+				<li><a href="/statistics/preliminary-estimates/validation.html">Validation</a></li>
+				<li><a href="/statistics/preliminary-estimates/references.html">Historical Background and References</a></li>
+			</ul>
+		</li>
+		<li><a href="/publications/">SEER Publications</a>
+	<ul>	
+		<li><a href="/publications/monographs.html">Monographs</a></li>
+		<li><a href="/publications/apicancer/">Cancer Patterns among Asian and Pacific Islanders in the U.S.</a></li>
+	</ul></li>
+	</ul>
+</nav>			</div>
+        </div>
+        <!-- Main Content Column -->	
+        <main class="col-lg-9" id="content" role="main">          
+            <a name="skipnav" id="skipnav" tabindex="-1"></a>
+            <!--body_content--><div class="factSheet">
+	<div class="superTog">
+		<a class="expandAll" href="#" title="Expand All Stat Fact Sections">Expand All</a>
+		<a class="collapseAll" href="#" title="Collapse All Fact Sheet Sections">Collapse All</a>
+	</div>
+
+	<h2 class="tog-control default-open">Statistics at a Glance</h2>
+	<div class="tog-content">
+        <h3>At a Glance</h3>
+        <div class="glance-factSheet">        
+			<div class="row">
+				<div class="col-sm-7">
+					<div class="glanceBox new">
+						<p><span>Estimated New Cases in 2026</span> <span>2,114,850</span></p>
+						<p><span>% of All New Cancer Cases</span> <span>100.0%</span></p>
+					</div>
+
+					<div class="glanceBox death">
+						<p><span>Estimated Deaths in 2026</span> <span>626,140</span></p>
+						<p><span>% of All Cancer Deaths</span> <span>100.0%</span></p>
+					</div>
+				</div>
+				<div class="col-lg-4 offset-lg-1 col-sm-5">
+					<div class="statBox text-center">
+						<p>5-Year<br/>Relative Survival</p>
+						<strong>70.5%</strong>
+						<span>2016&ndash;2022</span>
+					</div>
+				</div>
+			</div>
+
+			<!-- Default Display of Data -->
+			<div class="defaultData showData-table-1">
+				<div class="scrapeTable">
+					<table id="scrapeTable_01">
+						<thead>
+							<tr>
+								<th rowspan="2" scope="col">Year</th>
+								<th colspan="2" scope="col">Rate of New Cases &mdash; SEER 8 </th>
+								<th colspan="2" scope="col">Rate of New Cases &mdash; SEER 12</th>
+								<th colspan="2" scope="col">Death Rate &mdash; U.S.</th>
+								<th colspan="2" scope="col">5-Year Relative Survival &mdash; SEER 8</th>
+							</tr>
+							<tr>
+								<th>Observed</th>
+								<th>Modeled Trend</th>
+								<th>Observed</th>
+								<th>Modeled Trend</th>
+								<th>Observed</th>
+								<th>Modeled Trend</th>
+								<th>Observed</th>
+								<th>Modeled Trend</th>
+							</tr>
+						</thead>
+						<tbody>       
+							<tr>
+								<td>1975</td>                
+								<td>400.01</td>
+								<td>400.40</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>199.02</td>
+								<td>201.09</td>
+								<td>49.85%</td>
+								<td>50.00%</td>
+							</tr>       
+							<tr>
+								<td>1976</td>                
+								<td>405.12</td>
+								<td>402.67</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>202.25</td>
+								<td>202.03</td>
+								<td>50.35%</td>
+								<td>50.30%</td>
+							</tr>       
+							<tr>
+								<td>1977</td>                
+								<td>404.69</td>
+								<td>404.94</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>202.95</td>
+								<td>202.97</td>
+								<td>50.32%</td>
+								<td>50.59%</td>
+							</tr>       
+							<tr>
+								<td>1978</td>                
+								<td>403.81</td>
+								<td>407.23</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>204.37</td>
+								<td>203.92</td>
+								<td>50.47%</td>
+								<td>50.89%</td>
+							</tr>       
+							<tr>
+								<td>1979</td>                
+								<td>409.50</td>
+								<td>409.54</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>204.50</td>
+								<td>204.88</td>
+								<td>49.85%</td>
+								<td>51.19%</td>
+							</tr>       
+							<tr>
+								<td>1980</td>                
+								<td>412.07</td>
+								<td>411.85</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>206.94</td>
+								<td>205.83</td>
+								<td>50.42%</td>
+								<td>51.49%</td>
+							</tr>       
+							<tr>
+								<td>1981</td>                
+								<td>416.92</td>
+								<td>414.18</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>206.44</td>
+								<td>206.80</td>
+								<td>51.08%</td>
+								<td>51.78%</td>
+							</tr>       
+							<tr>
+								<td>1982</td>                
+								<td>414.61</td>
+								<td>416.53</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>208.34</td>
+								<td>207.76</td>
+								<td>51.08%</td>
+								<td>52.08%</td>
+							</tr>       
+							<tr>
+								<td>1983</td>                
+								<td>421.94</td>
+								<td>423.68</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>209.26</td>
+								<td>208.74</td>
+								<td>52.07%</td>
+								<td>52.37%</td>
+							</tr>       
+							<tr>
+								<td>1984</td>                
+								<td>432.00</td>
+								<td>430.96</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>210.93</td>
+								<td>209.71</td>
+								<td>52.21%</td>
+								<td>52.66%</td>
+							</tr>       
+							<tr>
+								<td>1985</td>                
+								<td>441.86</td>
+								<td>438.36</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>211.39</td>
+								<td>210.69</td>
+								<td>53.72%</td>
+								<td>53.81%</td>
+							</tr>       
+							<tr>
+								<td>1986</td>                
+								<td>444.57</td>
+								<td>445.89</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>211.85</td>
+								<td>211.68</td>
+								<td>54.55%</td>
+								<td>54.95%</td>
+							</tr>       
+							<tr>
+								<td>1987</td>                
+								<td>461.02</td>
+								<td>453.55</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>212.02</td>
+								<td>212.67</td>
+								<td>55.67%</td>
+								<td>56.07%</td>
+							</tr>       
+							<tr>
+								<td>1988</td>                
+								<td>457.82</td>
+								<td>461.34</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>212.74</td>
+								<td>213.66</td>
+								<td>56.46%</td>
+								<td>57.17%</td>
+							</tr>       
+							<tr>
+								<td>1989</td>                
+								<td>460.22</td>
+								<td>469.26</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>214.42</td>
+								<td>214.66</td>
+								<td>56.66%</td>
+								<td>58.26%</td>
+							</tr>       
+							<tr>
+								<td>1990</td>                
+								<td>474.01</td>
+								<td>477.33</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>215.09</td>
+								<td>215.66</td>
+								<td>58.67%</td>
+								<td>59.33%</td>
+							</tr>       
+							<tr>
+								<td>1991</td>                
+								<td>492.44</td>
+								<td>485.52</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>215.16</td>
+								<td>216.67</td>
+								<td>60.80%</td>
+								<td>60.39%</td>
+							</tr>       
+							<tr>
+								<td>1992</td>                
+								<td>499.94</td>
+								<td>493.86</td>                
+								<td>494.97</td>								
+								<td>493.27</td>                
+								<td>213.61</td>
+								<td>214.58</td>
+								<td>62.34%</td>
+								<td>61.42%</td>
+							</tr>       
+							<tr>
+								<td>1993</td>                
+								<td>481.46</td>
+								<td>486.68</td>                
+								<td>477.95</td>								
+								<td>481.30</td>                
+								<td>213.63</td>
+								<td>212.52</td>
+								<td>61.86%</td>
+								<td>61.75%</td>
+							</tr>       
+							<tr>
+								<td>1994</td>                
+								<td>473.09</td>
+								<td>479.60</td>                
+								<td>467.00</td>								
+								<td>469.62</td>                
+								<td>211.88</td>
+								<td>210.47</td>
+								<td>61.72%</td>
+								<td>62.07%</td>
+							</tr>       
+							<tr>
+								<td>1995</td>                
+								<td>467.68</td>
+								<td>472.62</td>                
+								<td>464.17</td>								
+								<td>469.40</td>                
+								<td>210.00</td>
+								<td>208.45</td>
+								<td>62.17%</td>
+								<td>62.39%</td>
+							</tr>       
+							<tr>
+								<td>1996</td>                
+								<td>471.14</td>
+								<td>473.43</td>                
+								<td>466.62</td>								
+								<td>469.18</td>                
+								<td>207.10</td>
+								<td>206.44</td>
+								<td>63.39%</td>
+								<td>63.07%</td>
+							</tr>       
+							<tr>
+								<td>1997</td>                
+								<td>476.94</td>
+								<td>474.24</td>                
+								<td>470.98</td>								
+								<td>468.96</td>                
+								<td>203.63</td>
+								<td>204.45</td>
+								<td>64.16%</td>
+								<td>63.74%</td>
+							</tr>       
+							<tr>
+								<td>1998</td>                
+								<td>477.14</td>
+								<td>475.05</td>                
+								<td>471.44</td>								
+								<td>468.74</td>                
+								<td>200.89</td>
+								<td>202.48</td>
+								<td>64.75%</td>
+								<td>64.40%</td>
+							</tr>       
+							<tr>
+								<td>1999</td>                
+								<td>480.97</td>
+								<td>475.87</td>                
+								<td>473.57</td>								
+								<td>468.53</td>                
+								<td>200.78</td>
+								<td>200.53</td>
+								<td>65.89%</td>
+								<td>65.06%</td>
+							</tr>       
+							<tr>
+								<td>2000</td>                
+								<td>476.41</td>
+								<td>476.68</td>                
+								<td>466.93</td>								
+								<td>468.31</td>                
+								<td>198.86</td>
+								<td>198.60</td>
+								<td>66.65%</td>
+								<td>65.70%</td>
+							</tr>       
+							<tr>
+								<td>2001</td>                
+								<td>487.03</td>
+								<td>477.50</td>                
+								<td>477.17</td>								
+								<td>468.09</td>                
+								<td>196.36</td>
+								<td>196.69</td>
+								<td>67.58%</td>
+								<td>66.34%</td>
+							</tr>       
+							<tr>
+								<td>2002</td>                
+								<td>484.89</td>
+								<td>478.31</td>                
+								<td>472.50</td>								
+								<td>467.87</td>                
+								<td>194.44</td>
+								<td>193.76</td>
+								<td>67.95%</td>
+								<td>66.97%</td>
+							</tr>       
+							<tr>
+								<td>2003</td>                
+								<td>474.98</td>
+								<td>479.13</td>                
+								<td>463.62</td>								
+								<td>467.66</td>                
+								<td>190.97</td>
+								<td>190.88</td>
+								<td>67.41%</td>
+								<td>67.59%</td>
+							</tr>       
+							<tr>
+								<td>2004</td>                
+								<td>478.06</td>
+								<td>479.95</td>                
+								<td>466.74</td>								
+								<td>467.44</td>                
+								<td>186.93</td>
+								<td>188.04</td>
+								<td>68.26%</td>
+								<td>68.20%</td>
+							</tr>       
+							<tr>
+								<td>2005</td>                
+								<td>475.64</td>
+								<td>480.77</td>                
+								<td>463.67</td>								
+								<td>467.22</td>                
+								<td>185.32</td>
+								<td>185.25</td>
+								<td>68.77%</td>
+								<td>68.80%</td>
+							</tr>       
+							<tr>
+								<td>2006</td>                
+								<td>480.15</td>
+								<td>481.59</td>                
+								<td>464.87</td>								
+								<td>467.00</td>                
+								<td>182.12</td>
+								<td>182.49</td>
+								<td>69.61%</td>
+								<td>69.40%</td>
+							</tr>       
+							<tr>
+								<td>2007</td>                
+								<td>484.54</td>
+								<td>482.42</td>                
+								<td>471.21</td>								
+								<td>466.79</td>                
+								<td>179.34</td>
+								<td>179.78</td>
+								<td>70.07%</td>
+								<td>69.98%</td>
+							</tr>       
+							<tr>
+								<td>2008</td>                
+								<td>479.18</td>
+								<td>483.24</td>                
+								<td>465.66</td>								
+								<td>466.57</td>                
+								<td>176.40</td>
+								<td>177.11</td>
+								<td>70.08%</td>
+								<td>70.01%</td>
+							</tr>       
+							<tr>
+								<td>2009</td>                
+								<td>478.57</td>
+								<td>476.32</td>                
+								<td>464.74</td>								
+								<td>466.35</td>                
+								<td>173.46</td>
+								<td>174.47</td>
+								<td>70.47%</td>
+								<td>70.03%</td>
+							</tr>       
+							<tr>
+								<td>2010</td>                
+								<td>469.16</td>
+								<td>469.50</td>                
+								<td>455.63</td>								
+								<td>457.41</td>                
+								<td>171.93</td>
+								<td>171.88</td>
+								<td>70.35%</td>
+								<td>70.06%</td>
+							</tr>       
+							<tr>
+								<td>2011</td>                
+								<td>463.66</td>
+								<td>462.77</td>                
+								<td>448.53</td>								
+								<td>448.65</td>                
+								<td>169.34</td>
+								<td>169.33</td>
+								<td>70.47%</td>
+								<td>70.09%</td>
+							</tr>       
+							<tr>
+								<td>2012</td>                
+								<td>453.83</td>
+								<td>456.14</td>                
+								<td>438.24</td>								
+								<td>440.05</td>                
+								<td>167.35</td>
+								<td>166.81</td>
+								<td>69.85%</td>
+								<td>70.11%</td>
+							</tr>       
+							<tr>
+								<td>2013</td>                
+								<td>449.21</td>
+								<td>449.61</td>                
+								<td>433.15</td>								
+								<td>431.61</td>                
+								<td>164.62</td>
+								<td>164.33</td>
+								<td>70.46%</td>
+								<td>70.60%</td>
+							</tr>       
+							<tr>
+								<td>2014</td>                
+								<td>449.02</td>
+								<td>450.31</td>                
+								<td>431.26</td>								
+								<td>432.46</td>                
+								<td>163.12</td>
+								<td>161.88</td>
+								<td>70.70%</td>
+								<td>71.09%</td>
+							</tr>       
+							<tr>
+								<td>2015</td>                
+								<td>451.52</td>
+								<td>451.01</td>                
+								<td>433.08</td>								
+								<td>433.31</td>                
+								<td>160.93</td>
+								<td>159.48</td>
+								<td>71.65%</td>
+								<td>71.57%</td>
+							</tr>       
+							<tr>
+								<td>2016</td>                
+								<td>452.61</td>
+								<td>451.71</td>                
+								<td>434.07</td>								
+								<td>434.16</td>                
+								<td>158.41</td>
+								<td>157.11</td>
+								<td>71.96%</td>
+								<td>72.04%</td>
+							</tr>       
+							<tr>
+								<td>2017</td>                
+								<td>452.91</td>
+								<td>452.41</td>                
+								<td>434.86</td>								
+								<td>435.01</td>                
+								<td>155.40</td>
+								<td>154.77</td>
+								<td>72.66%</td>
+								<td>72.51%</td>
+							</tr>       
+							<tr>
+								<td>2018</td>                
+								<td>449.55</td>
+								<td>453.11</td>                
+								<td>433.52</td>								
+								<td>435.86</td>                
+								<td>152.26</td>
+								<td>152.47</td>
+								<td>73.58%</td>
+								<td>72.97%</td>
+							</tr>       
+							<tr>
+								<td>2019</td>                
+								<td>458.01</td>
+								<td>453.82</td>                
+								<td>441.49</td>								
+								<td>436.71</td>                
+								<td>149.36</td>
+								<td>150.20</td>
+									<td>-</td>
+								<td>73.42%</td>
+							</tr>       
+							<tr>
+								<td>2020</td>                
+								<td>413.50</td>
+								<td>454.52</td>                
+								<td>399.03</td>								
+								<td>437.57</td>                
+								<td>147.29</td>
+								<td>147.97</td>
+									<td>-</td>
+								<td>73.87%</td>
+							</tr>       
+							<tr>
+								<td>2021</td>                
+								<td>462.04</td>
+								<td>455.23</td>                
+								<td>444.00</td>								
+								<td>438.43</td>                
+								<td>145.74</td>
+								<td>145.77</td>
+									<td>-</td>
+								<td>74.31%</td>
+							</tr>       
+							<tr>
+								<td>2022</td>                
+								<td>452.77</td>
+								<td>455.94</td>                
+								<td>435.47</td>								
+								<td>439.29</td>                
+								<td>143.39</td>
+								<td>143.60</td>
+									<td>-</td>
+								<td>74.74%</td>
+							</tr>       
+							<tr>
+								<td>2023</td>                
+								<td>453.01</td>
+								<td>456.65</td>                
+								<td>437.76</td>								
+								<td>440.15</td>                
+								<td>141.01</td>
+								<td>141.47</td>
+									<td>-</td>
+								<td>75.17%</td>
+							</tr>       
+							<tr>
+								<td>2024</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>-</td>
+								<td>-</td>                
+								<td>139.10</td>
+								<td>139.36</td>
+									<td>-</td>
+								<td>-</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+			<!----------------------------->
+
+			<!-- Use Default Display Data to Generate... -->	
+			<div class="svgEnhance cf" aria-hidden="true">
+				<div class="svg-wrap default-glance">   
+					<div id="svg-graph-01-wrapper">
+					   <svg id="svg-graph-01" class="thick-lines" viewBox="0 0 805 300" preserveAspectRatio="xMinYMin meet" focusable="false"></svg>
+					</div>
+				</div>
+				<div id="legend_svg-graph-01" class="legend-inline"></div>
+			</div>
+			<!--------------------------------------------->
+
+						<p class="footnote">New cases come from SEER 12. Deaths come from U.S. Mortality. <br/>All Races, Both Sexes. Rates are Age-Adjusted.<br/> Modeled trend lines were calculated from the underlying rates using the <a href="https://surveillance.cancer.gov/joinpoint/">Joinpoint Trend Analysis Software.</a>
+						<br/>The 2020 incidence rate is displayed but not used in the fit of the trend line(s). <a href="/data/covid-impact.html">Impact of COVID on SEER Cancer Incidence 2020 data</a></p>
+			<p>New cases are also referred to as incident cases in other publications. Rates of new cases are also referred to as incidence rates.</p>
+
+			<!-- Hide this one from AT, they access the table above -->
+			<button type="button" class="showData-btn-1" data-bs-toggle="modal" data-bs-target="#showData1" aria-hidden="true">View Data Table</button>
+        </div>
+        <hr/>
+        
+<div class="row">
+                <div class="col-sm-6">
+       	<p><strong>Rate of New Cases and Deaths per 100,000:</strong> The rate of new cases of cancer of any site was 450.7 per 100,000 men and women per year. The death rate was 143.2 per 100,000 men and women per year. These rates are age-adjusted and based on 2019&ndash;2023 cases and 2020&ndash;2024 deaths.</p>
+        <p><strong>Lifetime Risk of Developing Cancer</strong>: Approximately 39.2 percent of men and women will be diagnosed with cancer of any site at some point during their lifetime, based on 2021&ndash;2023 data.</p>      
+        <p><strong>Prevalence of This Cancer</strong>: In 2023, there were an estimated 18,640,213 people living with cancer of any site in the United States.</p>
+                </div>
+                <div class="col-sm-5 offset-sm-1">
+	<!-- Markup for Video -->
+	<div class="modalItem">
+	<figure>
+		<div class="modalItem-trigger">
+			<button type="button" class="fact-figure" data-bs-toggle="modal" data-bs-target="">
+				<div class="dyk-tile figWrap">
+					<img class="play" src="/i/dyk-play.png" alt="Play Did You Know Video" width="55" height="38" loading="lazy">
+					<img src="/i/dyk-tile.jpg" alt="" width="321" height="218" loading="lazy"/>
+				</div>
+				<figcaption><strong>Did you know?</strong> <br/><span class="smaller">The rate of cancer deaths in the United States is going down.</span></figcaption>
+			</button>
+		</div>
+	</figure>
+	<div class="modalItem-content">
+		<div class="modalItem-title">Did You Know? Video Series</div>
+		<div class="modalItem-body">
+			<div class="ratio ratio-16x9">
+				<iframe id="ytplayer" type="text/html" src="//www.youtube-nocookie.com/embed/b8KrPDnzIpg?rel=0&fs=1&modestbranding=1&color=white&theme=light&enablejsapi=1" frameborder="0" allowfullscreen title="YouTube embedded video: all cancers" alt="YouTube embedded video: all cancers">YouTube embedded video: //www.youtube-nocookie.com/embed/b8KrPDnzIpg?rel=0</iframe>
+			</div>
+		</div>
+	</div>
+</div>
+
+                </div>
+</div>   
+    </div>
+    
+    <h2 class="tog-control">Survival Statistics</h2>                 
+    <div class="tog-content">
+        <h3>How Many People Survive 5 Years Or More after Being Diagnosed with Cancer of Any Site?</h3>
+        <p>Relative survival is an estimate of the percentage of patients who would be expected to survive the effects of their cancer. It excludes the risk of dying from other causes. Because survival statistics are based on large groups of people, they cannot be used to predict exactly what will happen to an individual patient. No two patients are entirely alike, and treatment and responses to treatment can vary greatly.</p>
+        
+        <div class="statWrap people-factSheet">
+            <div class="top-statWrap">
+            	<div class="row">
+					<div class="col-xl-7 offset-xl-1 col-md-8 text-center">
+						<img src="images/survival_people_charts/Surv_Chart_70_5_Percent_Survive.png" alt="70.5%" width="445" height="160" loading="lazy" />
+					</div>
+					<div class="col-xl-3 col-md-4">
+						<div class="statBox text-center">
+							<p>5-Year<br/>Relative Survival</p>
+							<strong>70.5%</strong>
+						</div>
+					</div>
+				</div>
+            </div>
+            <p class="footnote">Based on data from SEER 21 (Excluding IL) 2016&ndash;2022. Gray figures represent those who have died from cancer of any site. Green figures represent those who have survived 5 years or more.</p>
+        </div>
+
+		<div class="additional">
+			<strong>
+				<svg aria-hidden="true" width="1em" height="1em" viewBox="0 0 16 16" fill="#006db5" xmlns="http://www.w3.org/2000/svg">
+					<path fill-rule="evenodd" d="M8 16A8 8 0 108 0a8 8 0 000 16zm.93-9.412l-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533L8.93 6.588zM8 5.5a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd" />
+				</svg>
+				Additional Information
+			</strong>
+			<ul>
+				<li><a href="https://surveillance.cancer.gov/survival/measures.html">More about survival statistics</a></li>
+				<li><a href="https://seer.cancer.gov/statistics-network/explorer/application.html?site=001&data_type=4&graph_type=6&compareBy=sex&chk_sex_1=1&chk_sex_3=3&chk_sex_2=2&race=1&age_range=1&stage=101&advopt_precision=1">Additional cancer of any site survival statistics in SEER*Explorer</a></li>
+			</ul>
+		</div>
+    </div>  
+
+    <h2 class="tog-control">New Cases and Deaths</h2>
+    <div class="tog-content">    
+        <h3>How Common Is This Cancer?</h3>        
+        <div class="statWrap common-factSheet">
+            <div class="top-statWrap">
+            	<div class="row">
+					<div class="col-lg-8">
+						<div class="table-responsive">
+							<table class="common">
+								<thead>
+									<tr>
+										<th scope="col" class="rank"><span class="visually-hidden">Rank</span></th>
+										<th scope="col">Common Types of Cancer</th>
+										<th scope="col" class="bordered">Estimated New<br/>Cases 2026</th>
+										<th scope="col">Estimated<br/>Deaths 2026</th>
+									</tr>
+								</thead>
+								<tbody>                        
+									<tr>                            
+										<td class="rank">1.</td>                              	
+										<td>Prostate Cancer</td>                              	
+										<td>333,830</td>
+										<td>36,320</td>
+									</tr>                        
+									<tr>                            
+										<td class="rank">2.</td>                                
+										<td>Breast Cancer (Female)</td>                              	
+										<td>321,910</td>
+										<td>42,140</td>
+									</tr>                        
+									<tr>                            
+										<td class="rank">3.</td>                              	
+										<td>Lung and Bronchus Cancer</td>                              	
+										<td>229,410</td>
+										<td>124,990</td>
+									</tr>                        
+									<tr>                            
+										<td class="rank">4.</td>                              	
+										<td>Colorectal Cancer</td>                              	
+										<td>158,850</td>
+										<td>55,230</td>
+									</tr>                        
+									<tr>                            
+										<td class="rank">5.</td>                              	
+										<td>Melanoma of the Skin</td>                              	
+										<td>112,000</td>
+										<td>8,510</td>
+									</tr>                        
+									<tr>                            
+										<td class="rank">6.</td>                              	
+										<td>Bladder Cancer</td>                              	
+										<td>84,530</td>
+										<td>17,870</td>
+									</tr>                        
+									<tr>                            
+										<td class="rank">7.</td>                              	
+										<td>Kidney and Renal Pelvis Cancer</td>                              	
+										<td>80,450</td>
+										<td>15,160</td>
+									</tr>                        
+									<tr>                            
+										<td class="rank">8.</td>                              	
+										<td>Non-Hodgkin Lymphoma</td>                              	
+										<td>79,320</td>
+										<td>19,970</td>
+									</tr>                        
+									<tr>                            
+										<td class="rank">9.</td>                              	
+										<td>Uterine Cancer</td>                              	
+										<td>68,270</td>
+										<td>14,450</td>
+									</tr>                        
+									<tr>                            
+										<td class="rank">10.</td>                              	
+										<td>Leukemia</td>                              	
+										<td>67,790</td>
+										<td>23,910</td>
+									</tr>
+									<tr>
+                	                <td class="rank"></td>
+                  	              <td>-</td>
+                    	            <td>-</td>
+                      	          <td>-</td>
+									</tr>
+									<tr class="selected">
+										<td class="rank"></td>
+										<td> Cancer of Any Site</td>
+										<td>2,114,850</td>
+										<td>626,140</td>
+									</tr>                     
+								</tbody>
+							</table>
+						</div>	
+					</div>
+				</div>
+            </div>
+        </div>
+        <p>In 2026, it is estimated that there will be 2,114,850 new cases of cancer of any site and an estimated 626,140 people will die of this disease. </p>  
+   
+        <h3>Who Gets This Cancer?</h3>
+        <p>Among racial/ethnic groups, there are more new cases among non-Hispanic Black men and non-Hispanic White women and fewer new cases among non-Hispanic Asian/Pacific Islanders of both sexes. The rate of new cases of cancer of any site was 450.7 per 100,000 men and women per year based on 2019&ndash;2023 cases, age-adjusted.</p>
+
+        <div class="statWrap bar-factSheet">
+            <strong class="title">Rate of New Cases per 100,000 Persons by Race/Ethnicity &amp; Sex: Cancer of Any Site </strong>
+            <div class="top-statWrap cf">
+               
+                <!-- Default Display of Data -->
+				<div class="defaultData cf tabletShow">
+					<div class="scrapeTable halfSize">
+						<h5>Males</h5>
+						<table id="scrapeTable_04">
+							<tr>
+								<th scope="row" width="60%"><strong>All Races</strong></th>
+								<td>488.3</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Hispanic</strong></th>
+								<td>379.4</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic American Indian/Alaska Native</strong></th>
+								<td>454.9</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic Asian/Pacific Islander</strong></th>
+								<td>309.8</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic Black</strong></th>
+								<td>539.7</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic White</strong></th>
+								<td>522.3</td>
+							</tr>
+						</table>
+					</div>
+					<div class="scrapeTable halfSize">
+						<h5>Females</h5>
+						<table id="scrapeTable_05">
+							<tr>
+								<th scope="row" width="60%"><strong>All Races</strong></th>
+								<td>426.2</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Hispanic</strong></th>
+								<td>368.3</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic American Indian/Alaska Native</strong></th>
+								<td>440.1</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic Asian/Pacific Islander</strong></th>
+								<td>327.0</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic Black</strong></th>
+								<td>411.5</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic White</strong></th>
+								<td>454.9</td>
+							</tr>
+						</table>
+					</div>
+				</div>
+				<!--------------------------->
+               
+                <!-- Use Default Display Data to Generate... -->	
+				<div class="svgEnhance cf tabletHide" aria-hidden="true">
+					<!-- NEW SVG HERE INSTEAD OF OLD METHOD -->
+					<div class="topcap"><img class="male" src="/i/factsheets/bargraph_male.jpg" alt="Males" width="78" height="56" loading="lazy" /><img class="female" src="/i/factsheets/bargraph_female.jpg" alt="Females" width="78" height="56" loading="lazy" /></div>
+					<ul id="eagleChart-01">
+						<li><span id="ec01m01"><div class="svg-wrap default-bar"><svg id="ec01m01-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">All Races</span><span id="ec01f01"><div class="svg-wrap default-bar"><svg id="ec01f01-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+						<li><span id="ec01m02"><div class="svg-wrap default-bar"><svg id="ec01m02-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">Hispanic</span><span id="ec01f02"><div class="svg-wrap default-bar"><svg id="ec01f02-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+						<li><span id="ec01m03"><div class="svg-wrap default-bar"><svg id="ec01m03-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">Non-Hispanic American Indian/<br/>Alaska Native</span><span id="ec01f03"><div class="svg-wrap default-bar"><svg id="ec01f03-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+						<li><span id="ec01m04"><div class="svg-wrap default-bar"><svg id="ec01m04-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">Non-Hispanic Asian /<br/>Pacific Islander</span><span id="ec01f04"><div class="svg-wrap default-bar"><svg id="ec01f04-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+						<li><span id="ec01m05"><div class="svg-wrap default-bar"><svg id="ec01m05-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">Non-Hispanic Black</span><span id="ec01f05"><div class="svg-wrap default-bar"><svg id="ec01f05-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+						<li class="last"><span id="ec01m06"><div class="svg-wrap default-bar"><svg id="ec01m06-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">Non-Hispanic White</span><span id="ec01f06"><div class="svg-wrap default-bar"><svg id="ec01f06-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+					</ul>
+					<div class="bottomcap"></div>
+				</div>
+                <!--------------------------------------------->
+                
+            </div>
+            <p class="footnote">SEER 21 2019&ndash;2023, Age-Adjusted</p>
+		</div>
+
+        <div class="statWrap whogets-factSheet">
+            <strong class="title">Percent of New Cases by Age Group: Cancer of Any Site</strong>
+            <div class="top-statWrap">
+            	<div class="row">   
+					<div class="col-lg-8 offset-lg-0 col-md-10 offset-md-1">
+
+						<!-- Default Display of Data -->
+						<div class="defaultData tinyShow">
+							<div class="scrapeTable">
+								<table id="scrapeTable_03" class="bg-white">
+									<thead>
+										<tr>
+											<th scope="col">Age Range</th>
+											<th scope="col">Percent of New Cases</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>&lt;20</td>
+											<td>0.9%</td>
+										</tr>
+										<tr>
+											<td>20&ndash;34</td>
+											<td>2.7%</td>
+										</tr>
+										<tr>
+											<td>35&ndash;44</td>
+											<td>4.9%</td>
+										</tr>
+										<tr>
+											<td>45&ndash;54</td>
+											<td>10.7%</td>
+										</tr>
+										<tr>
+											<td>55&ndash;64</td>
+											<td>22.9%</td>
+										</tr>
+										<tr>
+											<td>65&ndash;74</td>
+											<td>30.8%</td>
+										</tr>
+										<tr>
+											<td>75&ndash;84</td>
+											<td>19.9%</td>
+										</tr>
+										<tr>
+											<td>&gt;84</td>
+											<td>7.3%</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+						<!-------------------------->
+						
+						<!-- Use Default Display Data to Generate... -->	
+ 	    				<div class="svgEnhance cf tinyHide" aria-hidden="true">
+							<div class="whiteBox">
+								<div class="svg-wrap default-new">
+									<div id="svg-graph-04-wrapper">
+									   <svg id="svg-graph-04" viewBox="0 0 400 275" preserveAspectRatio="xMinYMin meet" focusable="false"></svg>
+									</div>
+								</div>
+							</div>
+						</div>
+						<!--------------------------------------------->
+											
+					</div>
+					<div class="col-lg-4 offset-lg-0 col-md-8 offset-md-2 col-sm-10 offset-sm-1 text-center">
+						<p class="asideText">Cancer of any site is most frequently diagnosed among people aged 65&ndash;74.</p>
+						<div class="statBox statSurv">
+							<p>Median Age<br/>At Diagnosis</p>
+							<strong>67</strong>
+						</div>
+					</div>
+				</div>    
+            </div>
+            <p class="footnote">SEER 21 2019&ndash;2023, All Races, Both Sexes</p>
+  		  </div>
+
+        <h3>Who Dies From This Cancer?</h3>
+        <p>Death rates for cancer are higher among the middle-aged and elderly populations. The death rate was 143.2 per 100,000 men and women per year based on 2020&ndash;2024 deaths, age-adjusted.</p>
+
+		<div class="statWrap bar-factSheet">
+			<strong class="title">Death Rate per 100,000 Persons by Race/Ethnicity &amp; Sex: Cancer of Any Site </strong>
+            <div class="top-statWrap cf">
+               
+                <!-- Default Display of Data -->
+				<div class="defaultData cf tabletShow">
+					<div class="scrapeTable halfSize">
+						<h5>Males</h5>
+						<table id="scrapeTable_07">
+							<tr>
+								<th scope="row" width="60%"><strong>All Races</strong></th>
+								<td>168.3</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Hispanic</strong></th>
+								<td>121.9</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic American Indian/Alaska Native</strong></th>
+								<td>175.8</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic Asian/Pacific Islander</strong></th>
+								<td>104.2</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic Black</strong></th>
+								<td>198.6</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic White</strong></th>
+								<td>175.2</td>
+							</tr>
+						</table>
+					</div>
+               		<div class="scrapeTable halfSize">
+						<h5>Females</h5>
+						<table id="scrapeTable_08">
+							<tr>
+								<th scope="row" width="60%"><strong>All Races</strong></th>
+								<td>124.7</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Hispanic</strong></th>
+								<td>92.3</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic American Indian/Alaska Native</strong></th>
+								<td>139.5</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic Asian/Pacific Islander</strong></th>
+								<td>81.6</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic Black</strong></th>
+								<td>141.1</td>
+							</tr>
+							<tr>
+								<th scope="row"><strong>Non-Hispanic White</strong></th>
+								<td>129.8</td>
+							</tr>
+						</table>
+					</div>
+				</div>
+				<!--------------------------->
+               
+                <!-- Use Default Display Data to Generate... -->	
+				<div class="svgEnhance cf tabletHide" aria-hidden="true">
+					<!-- NEW SVG HERE INSTEAD OF OLD METHOD -->
+					<div class="topcap"><img class="male" src="/i/factsheets/bargraph_male.jpg" alt="Males" width="78" height="56" loading="lazy" /><img class="female" src="/i/factsheets/bargraph_female.jpg" alt="Females" width="78" height="56" loading="lazy" /></div>
+					<ul id="eagleChart-02">
+						<li><span id="ec02m01"><div class="svg-wrap default-bar"><svg id="ec02m01-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">All Races</span><span id="ec02f01"><div class="svg-wrap default-bar"><svg id="ec02f01-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+						<li><span id="ec02m02"><div class="svg-wrap default-bar"><svg id="ec02m02-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">Hispanic</span><span id="ec02f02"><div class="svg-wrap default-bar"><svg id="ec02f02-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+						<li><span id="ec02m03"><div class="svg-wrap default-bar"><svg id="ec02m03-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">Non-Hispanic American Indian/<br/>Alaska Native</span><span id="ec02f03"><div class="svg-wrap default-bar"><svg id="ec02f03-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+						<li><span id="ec02m04"><div class="svg-wrap default-bar"><svg id="ec02m04-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">Non-Hispanic Asian /<br/>Pacific Islander</span><span id="ec02f04"><div class="svg-wrap default-bar"><svg id="ec02f04-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+						<li><span id="ec02m05"><div class="svg-wrap default-bar"><svg id="ec02m05-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">Non-Hispanic Black</span><span id="ec02f05"><div class="svg-wrap default-bar"><svg id="ec02f05-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+						<li class="last"><span id="ec02m06"><div class="svg-wrap default-bar"><svg id="ec02m06-graph" viewBox="-5 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span><span class="label">Non-Hispanic White</span><span id="ec02f06"><div class="svg-wrap default-bar"><svg id="ec02f06-graph" viewBox="0 0 250 30" preserveAspectRatio="xMinYMin meet" focusable="false"></svg></div></span></li>
+					</ul>
+					<div class="bottomcap"></div>
+				</div>
+                <!--------------------------------------------->
+                
+            </div>
+ 			<p class="footnote">U.S. 2020&ndash;2024, Age-Adjusted</p>
+		</div>
+
+  	    <div class="statWrap whogets-factSheet">
+  	    	<strong class="title">Percent of Deaths by Age Group: Cancer of Any Site</strong>
+            <div class="top-statWrap">
+            	<div class="row">   
+					<div class="col-lg-8 offset-lg-0 col-md-10 offset-md-1">
+
+						<!-- Default Display of Data -->
+						<div class="defaultData tinyShow">
+							<div class="scrapeTable">
+								<table id="scrapeTable_06" class="bg-white">
+									<thead>
+										<tr>
+											<th scope="col">Age Range</th>
+											<th scope="col">Percent of Deaths</th>
+										</tr>
+									</thead>
+									<tbody>
+		   							<tr>
+		   								<td>&lt;20</td>
+		   								<td>0.3%</td>
+		   							</tr>
+		   							<tr>
+		   								<td>20&ndash;34</td>
+		   								<td>0.7%</td>
+		   							</tr>
+		   							<tr>
+		   								<td>35&ndash;44</td>
+		   								<td>1.8%</td>
+		   							</tr>
+		   							<tr>
+		   								<td>45&ndash;54</td>
+		   								<td>5.5%</td>
+		   							</tr>
+		   							<tr>
+		   								<td>55&ndash;64</td>
+		   								<td>17.2%</td>
+		   							</tr>
+		   							<tr>
+		   								<td>65&ndash;74</td>
+		   								<td>29.4%</td>
+		   							</tr>
+		   							<tr>
+		   								<td>75&ndash;84</td>
+		   								<td>28.2%</td>
+		   							</tr>
+		   							<tr>
+		   								<td>&gt;84</td>
+		   								<td>16.9%</td>
+		   							</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+						<!-------------------------->
+						
+						<!-- Use Default Display Data to Generate... -->	
+ 	    				<div class="svgEnhance cf tinyHide" aria-hidden="true">
+							<div class="whiteBox">
+								<div class="svg-wrap default-new">
+									<div id="svg-graph-06-wrapper">
+									   <svg id="svg-graph-06" viewBox="0 0 400 275" preserveAspectRatio="xMinYMin meet" focusable="false"></svg>
+									</div>
+								</div>
+							</div>
+						</div>
+						<!--------------------------------------------->
+											
+					</div>
+					<div class="col-lg-4 offset-lg-0 col-md-8 offset-md-2 col-sm-10 offset-sm-1 text-center">
+						<p class="asideText">The percent of cancer of any site deaths is highest among people aged 65&ndash;74.</p>
+						<div class="statBox statDie">
+							<p>Median Age<br/>At Death</p>
+							<strong>73</strong>
+						</div>
+					</div>
+				</div>    
+            </div>
+  	        <p class="footnote">U.S. 2020&ndash;2024, All Races, Both Sexes</p>
+  		</div>
+
+  	</div>
+  	
+    <h2 class="tog-control">Trends in Rates</h2>
+    <div class="tog-content">
+        <h3>Changes Over Time</h3>
+        <p>Keeping track of new cases, deaths, and survival over time (trends) can help scientists understand whether progress is being made and where additional research is needed to address challenges, such as improving screening or finding better treatments.</p>
+  	    <p>Using statistical models for analysis, age-adjusted rates for new cancer of any site cases have been stable over 2014&ndash;2023. Age-adjusted death rates have been falling on average 1.5% each year over 2015&ndash;2024. 5-year relative survival trends are shown below.</p>
+
+        <div class="statWrap trends-factSheet">
+            <strong class="title">New Cases, Deaths and 5-Year Relative Survival</strong>
+            <div class="top-statWrap cf">
+				<!-- Use Default Display Data to Generate... -->
+				<div class="svgEnhance cf tinyHide" aria-hidden="true">
+					<div class="whiteBox">
+						<div class="svg-wrap default-glance">
+							<div id="svg-graph-09-wrapper">
+							   <svg id="svg-graph-09" class="thick-lines" viewBox="0 0 805 300" preserveAspectRatio="xMinYMin meet" focusable="false"></svg>
+							</div>
+						</div>
+						<div id="legend_svg-graph-09" class="legend-inline"></div>
+						<p class="footnote">New cases come from SEER 8. Deaths come from U.S. Mortality. <br/>All Races, Both Sexes. Rates are Age-Adjusted.<br/> Modeled trend lines were calculated from the underlying rates using the <a href="https://surveillance.cancer.gov/joinpoint/">Joinpoint Trend Analysis Software.</a>
+						<br/>The 2020 incidence rate is displayed but not used in the fit of the trend line(s). <a href="/data/covid-impact.html">Impact of COVID on SEER Cancer Incidence 2020 data</a></p>
+					</div>
+				</div>
+				
+				<!-- Use Default Display Data to Generate... -->
+				<div class="svgEnhance cf tinyHide" aria-hidden="true">
+					<div class="whiteBox">
+						<div class="svg-wrap default-glance">
+							<div id="svg-graph-10-wrapper">
+							   <svg id="svg-graph-10" class="thick-lines" viewBox="0 0 805 300" preserveAspectRatio="xMinYMin meet" focusable="false"></svg>
+							</div>
+						</div>
+						<div id="legend_svg-graph-10" class="legend-inline"></div>	
+						<p class="footnote">SEER 8 5-Year Relative Survival Percent from 1975&ndash;2018, All Races, Both Sexes.<br/> Modeled trend lines were calculated from the underlying rates using the <a href="https://analysistools.cancer.gov/jpsurv">Joinpoint Survival Model Software.</a></p>
+					</div>
+				</div>	
+
+               <!--------------------------------------------->
+               <button type="button" class="showData-btn-1" data-bs-toggle="modal" data-bs-target="#showData1">View Data Table</button>
+	
+  		  </div>
+    </div>
+  </div> 
+
+	<h2 class="tog-control">Interactive Statistics with SEER*Explorer</h2>
+	<div class="tog-content">
+		<div class="row">
+			<div class="col-md-5 offset-md-1 order-1">
+				<div class="listCard">
+					<strong class="listCard-title">With SEER*Explorer, you can...</strong>
+					<ul class="listCard-explorer">
+						<li>
+							<svg aria-hidden="true" width="1.25em" height="1em" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+								<path d="M0 0h1v16H0V0zm1 15h15v1H1v-1z"></path>
+								<path fill-rule="evenodd" d="M14.39 9.041l-4.349-5.436L7 6.646 3.354 3l-.708.707L7 8.061l2.959-2.959 3.65 4.564.781-.625z" clip-rule="evenodd"></path>
+								<path fill-rule="evenodd" d="M10 9.854a.5.5 0 00.5.5h4a.5.5 0 00.5-.5v-4a.5.5 0 00-1 0v3.5h-3.5a.5.5 0 00-.5.5z" clip-rule="evenodd"></path>
+							</svg>
+							Create custom graphs and tables
+						</li>
+						<li>
+							<svg aria-hidden="true" width="1.25em" height="1em" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+								<path fill-rule="evenodd" d="M12.002 4h-10a1 1 0 00-1 1v8a1 1 0 001 1h10a1 1 0 001-1V5a1 1 0 00-1-1zm-10-1a2 2 0 00-2 2v8a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2h-10z" clip-rule="evenodd"></path>
+								<path d="M10.648 8.646a.5.5 0 01.577-.093l1.777 1.947V14h-12v-1l2.646-2.354a.5.5 0 01.63-.062l2.66 1.773 3.71-3.71z"></path>
+								<path fill-rule="evenodd" d="M4.502 9a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM4 2h10a1 1 0 011 1v8a1 1 0 01-1 1v1a2 2 0 002-2V3a2 2 0 00-2-2H4a2 2 0 00-2 2h1a1 1 0 011-1z" clip-rule="evenodd"></path>
+							</svg>
+							Download data and images
+						</li>
+						<li>
+							<svg aria-hidden="true" width="1.25em" height="1.25em" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+								<path d="M4.715 6.542L3.343 7.914a3 3 0 104.243 4.243l1.828-1.829A3 3 0 008.586 5.5L8 6.086a1.001 1.001 0 00-.154.199 2 2 0 01.861 3.337L6.88 11.45a2 2 0 11-2.83-2.83l.793-.792a4.018 4.018 0 01-.128-1.287z"></path>
+								<path d="M5.712 6.96l.167-.167a1.99 1.99 0 01.896-.518 1.99 1.99 0 01.518-.896l.167-.167A3.004 3.004 0 006 5.499c-.22.46-.316.963-.288 1.46z"></path>
+								<path d="M6.586 4.672A3 3 0 007.414 9.5l.775-.776a2 2 0 01-.896-3.346L9.12 3.55a2 2 0 012.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 00-4.243-4.243L6.586 4.672z"></path>
+								<path d="M10 9.5a2.99 2.99 0 00.288-1.46l-.167.167a1.99 1.99 0 01-.896.518 1.99 1.99 0 01-.518.896l-.167.167A3.004 3.004 0 0010 9.501z"></path>
+							</svg>
+							Share links to results
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="col-md-6">
+				<p>SEER*Explorer is an interactive website that provides easy access to a wide range of SEER cancer statistics. It provides detailed statistics for a cancer site by sex, race, calendar year, age, and for a selected number of cancer sites, by stage and histology.</p>
+				<a class="button greenBtn" href="https://seer.cancer.gov/statistics-network/explorer/application.html?site=001">Explore Additional Cancer of Any Site Statistics</a>
+			</div>
+		</div>
+	</div>
+	
+	<h2 class="tog-control">More About This Cancer</h2>
+	<div class="tog-content">
+		<h3>More Information</h3>
+
+<p>Here are some resources for learning more about cancer.</p>
+<ul>
+ <li><a href="https://www.cancer.gov/about-cancer">Learn more about cancer</a>
+ <li><a href="https://www.cancer.gov/about-cancer/causes-prevention/risk">More about risk factors for cancer</a></li>
+ <li><a href="https://www.cancer.gov/publications/fact-sheets">More about symptoms and diagnosis of cancer</a></li>
+ <li><a href="https://www.cancer.gov/about-cancer/treatment">More about treatment options for cancer</a></li>
+ <li><a href="https://www.cancer.gov/research/participate/clinical-trials">More about clinical trials</a></li>
+ <li><a href="https://www.cancer.gov/about-cancer/causes-prevention/patient-prevention-overview-pdq">More about cancer prevention</a></li>
+</ul>
+
+     
+		<h3>References</h3>
+		<p>All statistics in this report are based on statistics from SEER and the Centers for Disease Control and Prevention's National Center for Health Statistics. Most can be found within <a href="https://seer.cancer.gov/statistics-network/explorer/application.html">SEER*Explorer</a>.</p>
+
+		<h3>Suggested Citation</h3>
+		<p>All material in this report is in the public domain and may be reproduced or copied without permission; citation as to source, however, is appreciated.</p>
+		<p>SEER Cancer Stat Facts: Cancer of Any Site. National Cancer Institute. Bethesda, MD, <a href="https://seer.cancer.gov/statfacts/html/all.html">https://seer.cancer.gov/statfacts/html/all.html</a></p>
+    </div>
+
+	<div class="note">
+		<p>These stat facts focus on population statistics that are based on the U.S. population. Because these statistics are based on large groups of people, they cannot be used to predict exactly what will happen to an individual patient. To see tailored statistics, browse <a href="https://seer.cancer.gov/statistics-network/explorer/application.html">SEER*Explorer</a>. To see statistics for a specific state, go to the <a href="https://statecancerprofiles.cancer.gov/">State Cancer Profiles</a>.</p>
+		<p>The statistics presented in these stat facts are based on the most recent data available, most of which can be found in <a href="https://seer.cancer.gov/statistics-network/explorer/application.html">SEER*Explorer</a>. In some cases, different year spans may be used.</p>
+		<p>Estimates of new cases and deaths for 2026 are projections made by the American Cancer Society (ACS), based on earlier reported data.</p>
+		<p>Cancer is a complex topic. There is a wide range of information available. These stat facts do not address causes, symptoms, diagnosis, treatment, follow-up care, or decision making, although links are provided to information in many of these areas.</p>
+	</div>
+</div><!--/body_content-->        </main>
+        </div><!--close row-->
+    <img src="/i/right-body.png" alt="" class="bg-back"></div>
+
+    <div class="wrapper">
+        <meta http-equiv="last_modified" content="Wed, 22 Apr 2026 08:36:28 -0400" />
+    </div>
+</div>
+
+
+<!-- Blue Footer -->
+<footer class="footer" role="contentinfo">
+	<a class="returntop" href="#content" style="display: inline;"><span>Return to Top</span></a>
+	<div class="container-lg">
+    	<div class="row justify-content-around">
+    		<div class="col-lg-9">
+				<p class="seer-logo">SEER is supported by the <a href="https://surveillance.cancer.gov/">Surveillance Research Program (SRP)</a> in NCI's <a href="https://cancercontrol.cancer.gov/">Division of Cancer Control and Population Sciences (DCCPS)</a>. SRP provides national leadership in the science of cancer surveillance as well as analytical tools and methodological expertise in collecting, analyzing, interpreting, and disseminating reliable population-based statistics.</p>
+			</div>
+        </div>
+	</div>
+	
+	<div class="footer-links">
+    	<div class="container-lg"> 
+			<div class="row links-col">
+				<div class="col-md-3">
+					<h2>Follow SEER</h2>
+					<ul class="social">
+						<li><a href="https://surveillance.cancer.gov/blog"><img loading="lazy" src="/i/blog-icon.png" alt="SRP Blog" width="40" height="32"></a></li>
+						<li><a href="https://www.linkedin.com/showcase/nci-cancer-control-and-population-sciences/"><img loading="lazy" src="/i/linkedin-icon.png" alt="DCCPS LinkedIn" width="32" height="32"></a></li>
+					</ul>
+					<h2>Sign up for email updates</h2>
+					<a class="button-gray fw-bold" href="https://public.govdelivery.com/accounts/USNIHNCI/subscriber/new?topic_id=USNIHNCI_396">Sign Up</a>
+				</div>
+				
+				<div class="col-md-3">
+					<h2>Contact Information</h2>
+					<ul>        	
+						<li><a href="/about/contact.html">Contact SEER</a></li>
+						<li><a href="https://livehelp.cancer.gov/">NCI LiveHelp Online Chat</a></li>
+					</ul>
+				</div>
+				
+				<div class="col-md-3">
+					<h2>More Information</h2>
+					<ul>    
+						<li><a href="https://surveillance.cancer.gov/jobs/">Careers</a></li>	
+						<li><a href="/sitemap.html">Sitemap</a></li>
+						<li><a href="/about/using-website.html">Using This Website</a></li>
+					</ul>
+				</div>	
+				
+				<div class="col-md-3">
+					<h2>Policies</h2>
+					<ul>        						
+						<li><a href="https://www.cancer.gov/policies/accessibility">Accessibility</a></li>
+						<li><a href="https://www.cancer.gov/policies/disclaimer">Disclaimer</a></li>
+						<li><a href="https://www.cancer.gov/policies/foia">FOIA</a></li>
+						<li><a href="https://www.hhs.gov/vulnerability-disclosure-policy">HHS Vulnerability Disclosure</a></li>
+						<li><a href="https://www.cancer.gov/policies/privacy-security">Privacy &amp; Security</a></li>
+						<li><a href="https://www.cancer.gov/policies/copyright-reuse">Reuse of Graphics and Text</a></li>
+						<li><a href="https://www.cancer.gov/policies/linking">Website Linking</a></li>
+					</ul>
+				</div>	
+			</div>
+
+			<ul class="linkList ps-0 p-md-2">
+				<li><a href="https://www.hhs.gov/">U.S. Department of Health and Human Services</a></li>
+				<li><a href="https://www.nih.gov/">National Institutes of Health</a></li>
+				<li><a href="https://www.cancer.gov/">National Cancer Institute</a></li>
+				<li class="last"><a href="https://www.usa.gov/">USA.gov</a></li>
+			</ul>
+			<p class="text-center">NIH... Turning Discovery Into Health<sup>&reg;</sup></p>
+    	</div>
+	</div>
+</footer>
+
+
+<script type="text/javascript" src="/j/general.js"></script>
+
+<script src="/bootstrap/js/bootstrap.min.js"></script>
+
+<!-- Do not defer jquery-ui, it needs to be available for mnav -->
+<script src="/j/jquery-ui.min.js" type="text/javascript"></script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-125238734-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-125238734-1');
+</script>
+
+<!-- NCI WEB ANALYTICS CODE -->
+<script src="//static.cancer.gov/webanalytics/WA_DCCPS_PageLoad.js"></script>
+
+<!-- create Facebook share URL for current page-->
+<script>
+    var fb_page = window.location.href; //current page url
+    var page_title = $("title").text(); //current page title
+    fb_page = "https://www.facebook.com/sharer/sharer.php?u=" + fb_page + "&t=" + page_title; //insert url and title into the FB sharer
+    $(".facebook-share-button").attr('href', fb_page); //add sharer url to link
+</script>
+<!-- Additional Scripts -->
+<script src="/j/d3.js" type="text/javascript"></script>
+<script src="/j/nv.d3.min.js" type="text/javascript"></script>
+<script src="j/sharedFunctions.js" charset="utf-8"></script>
+<script src="j/graphColors.js" charset="utf-8"></script>
+<script src="j/simpleLineChart.js" charset="utf-8"></script>
+<script src="j/pieChartWithTable.js" charset="utf-8"></script>
+<script src="j/factSheetsData.js" charset="utf-8"></script>
+<script src="j/statGraphs.js" charset="utf-8"></script>
+<script src="j/renderStatGraphs.js" charset="utf-8"></script>
+</body>
+</html>

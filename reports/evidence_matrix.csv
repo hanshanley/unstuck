@@ -1,6 +1,6 @@
 domain,measured,not_yet_measured
-Productivity,Nonfarm business output per hour; rolling growth and historical windows,"Total factor productivity, sectoral breadth, causal AI contribution"
-Energy,Wind + utility-scale solar deployment; real residential unit prices,"Generation and system costs, reliability, rooftop solar, income access"
-Biotechnology,Sequencing production costs through May 2022,"Treatment access, clinical effectiveness, disease-specific outcomes"
+Productivity,Labor productivity and private nonfarm TFP; historical-window sensitivity,"Sectoral breadth, distributional outcomes, causal AI contribution"
+Energy,"PV capex, modeled LCOE, generation shares and real residential prices","Full system costs, reliability, rooftop solar, income access, causal attribution"
+Biotechnology,Sequencing production costs; observed age-adjusted cancer mortality,"Treatment uptake, other diseases, causal links to sequencing and new therapies"
 Computing and AI,Not yet acquired,"Fixed-task cost and quality, actual use, realized productivity"
 Transport and construction,Not yet acquired,"Delivered service costs, productivity, completion times, access"

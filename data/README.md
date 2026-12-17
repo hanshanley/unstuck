@@ -1,15 +1,30 @@
 # Pilot data and measurement
 
 `raw/` retains complete source responses, including monthly observations that
-are not used in the annual pilot. `raw/manifest.json` records request parameters,
+are not used in the annual pilot, and complete cached cell values of the three
+queried Berkeley Lab workbook sheets. `raw/manifest.json` records request parameters,
 retrieval times, source rights, file sizes, and SHA-256 hashes. The EIA Excel
 exports preserve release metadata; the PDF tables preserve methodology footnotes.
 No API key or private data is needed.
+
+Berkeley Lab's full 62,885,230-byte workbook remains available from its official
+URL below and in the ignored `data/cache/` after acquisition. To avoid duplicating
+unrelated worksheets in Git, the replayable bundle retains every row and column
+of `Introduction`, `CapEx Trend (PV-only)`, and `LCOE Trend (PV only)`, including
+headers, sample counts, regional LCOE tables, notes and CC BY 4.0 attribution.
+The manifest and sheet capture retain the original workbook's SHA-256 and size;
+the smaller capture has its own separate hash. These are complete queried
+source sheets, not a metadata-only substitute. An offline rebuild needs no
+external workbook. `fetch --refresh` reacquires and recaptures it from:
+
+https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_datafile.xlsx
 
 `processed/` contains complete normalized histories for the selected measures.
 Its manifest records source-manifest and transformation-code hashes, row counts,
 coverage, units, and missing values. Blank numeric cells mean unavailable, never
 zero. The source vintages may contain preliminary or revised observations.
+Git attributes preserve raw provider bytes rather than normalize their line
+endings or whitespace; those bytes are part of the archived source checksum.
 
 | File | Population, units, and transformation |
 | --- | --- |
@@ -21,6 +36,10 @@ zero. The source vintages may contain preliminary or revised observations.
 | `electricity_prices_annual.csv` | All customer-sector series in EIA MER Table 9.8, annual `YYYY13` prices, nominal cents/kWh including taxes. These are published annual revenue/sales measures, not arithmetic means of monthly prices. |
 | `residential_electricity_annual.csv` | Residential series `ESRCUUS`, joined to CPI-U by year. Real price = nominal price x CPI in base year / CPI in observation year. The base is the latest common observed annual year and is recorded in every row. Missing deflators preserve the price row but leave real price blank. |
 | `sequencing_costs.csv` | Every observation in the NHGRI May 2022 workbook, with original dates and unrounded production costs in nominal USD. Excel dates are decoded using the workbook's own date system. |
+| `total_factor_productivity_annual.csv` | BLS private nonfarm business TFP, index 2017=100, not seasonally adjusted, via FRED `MFPNFBS`. Full 1948-2025 history; every 1987-2025 observation is checked against BLS `MPU4910012` to its three-decimal publication precision. Direct-validation source IDs identify the overlapping rows. |
+| `cancer_mortality_annual.csv` | Observed U.S. all-cancer mortality, all races and both sexes, deaths per 100,000, standardized to the 2000 U.S. population; 1975-2024. The publisher's modeled trend is retained in a separately named column and never substituted for observations. Neither incidence/survival columns nor 2026 headline projections are used. |
+| `solar_capex_annual.csv` | LBNL PV-only sampled plants larger than 5 MWac, by commercial operation year. Published capacity-weighted mean costs in 2025 USD/Wac and USD/Wdc, with separate AC/DC sample counts and capacities. The DC median and 20th/80th percentiles are source summaries, not confidence intervals. |
+| `solar_lcoe_estimates_annual.csv` | LBNL generation-weighted modeled LCOE, 2025 USD/MWh, with and without tax credits. These use observed project inputs plus financial/performance assumptions; they are not observed lifetime energy prices. |
 
 ## Interpretation limits
 
@@ -51,6 +70,29 @@ zero. The source vintages may contain preliminary or revised observations.
 - Labor productivity includes capital deepening and many non-technological
   influences. It is not total factor productivity, a living-standards measure,
   or a causal estimate of AI's contribution.
+- TFP adjusts for combined capital and labor inputs, but is not pure technology.
+  The private nonfarm TFP sector and nonfarm business labor-productivity sector
+  have different coverage. Do not treat their difference as an exact accounting
+  decomposition. BLS's API starts in 1987; the FRED-distributed BLS history links
+  earlier SIC data to NAICS data around 1987. Source agreement is checked over
+  all 39 overlapping years, not assumed from the series name.
+- Cancer mortality is a population outcome, not a patient survival percentage
+  or a causal estimate of genomics. Prevention, tobacco use, screening,
+  treatment, coding and other factors affect it. Historical cause-of-death
+  coding changes can affect long comparisons. The main 2011-onward window
+  uses the later coding era. Age-adjustment methodology:
+  https://seer.cancer.gov/stdpopulations/2000stdpop-use.html.
+- Solar capital costs refer to changing project samples and compositions, not
+  a fixed panel. DC and AC watt bases are not interchangeable; 2025 DC costs
+  cover 178 projects versus 181 on the AC basis. Early 2007-2009 samples have
+  only one or two projects. LBNL flags 2024-2025 costs as preliminary and
+  potentially unrepresentative of final EIA data; both years are retained with
+  explicit flags. Real cost bases are the publisher's, not a new CPI conversion.
+- LCOE without ITC/PTC still includes MACRS depreciation benefits; it must not
+  be called subsidy-free. Model-based LCOE is separate from observed plant
+  installation costs and retail prices. It does not include all grid, storage,
+  balancing and firm-power delivery costs. Source and methods:
+  https://energyanalysis.lbl.gov/publications/us-utility-scale-solar-2026-edition.
 - Source releases can revise history. Rebuilding is offline and deterministic;
   `fetch --refresh` deliberately replaces the current vintage. Commit the
   existing milestone before refreshing so Git preserves the prior vintage.

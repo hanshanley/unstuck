@@ -197,6 +197,8 @@ def write_csv(path: Path, rows: list[dict]) -> None:
 
 
 def build(root: Path = ROOT) -> dict:
+    from .extra_data import cancer_mortality, solar_costs, total_factor_productivity
+
     sources = verify_raw(root)
     raw = root / "data" / "raw"
     annual, quarterly, cpi = parse_bls(raw, sources)
@@ -212,6 +214,7 @@ def build(root: Path = ROOT) -> dict:
         expected_unit="Cents per Kilowatthour,  Including Taxes",
         source_id="eia_prices",
     )
+    capex, lcoe = solar_costs(raw / "lbnl_solar_2026_sheets.json")
     tables = {
         "productivity_annual": (annual, "Index 2017=100; BLS published annual observations"),
         "productivity_quarterly": (quarterly, "Index 2017=100; seasonally adjusted quarters"),
@@ -229,6 +232,22 @@ def build(root: Path = ROOT) -> dict:
         "sequencing_costs": (
             sequencing_costs(raw / "nhgri_sequencing.xls"),
             "Nominal production USD per Mb / genome",
+        ),
+        "total_factor_productivity_annual": (
+            total_factor_productivity(raw, sources),
+            "Private nonfarm business TFP index 2017=100, NSA; direct BLS overlap checked",
+        ),
+        "cancer_mortality_annual": (
+            cancer_mortality((raw / "seer_all.html").read_text()),
+            "Observed U.S. cancer deaths/100,000, all races, both sexes, age-adjusted to 2000",
+        ),
+        "solar_capex_annual": (
+            capex,
+            "LBNL PV-only sampled plants >5 MWac; published real USD/W, AC and DC separate",
+        ),
+        "solar_lcoe_estimates_annual": (
+            lcoe,
+            "LBNL modeled LCOE from project inputs, real USD/MWh; not observed retail prices",
         ),
     }
     files = []
@@ -254,7 +273,8 @@ def build(root: Path = ROOT) -> dict:
     manifest = {
         "raw_manifest_sha256": sha256(raw / "manifest.json"),
         "code_sha256": {
-            name: sha256(ROOT / "unstuck" / name) for name in ("sources.py", "data.py")
+            name: sha256(ROOT / "unstuck" / name)
+            for name in ("sources.py", "data.py", "extra_data.py")
         },
         "files": files,
     }

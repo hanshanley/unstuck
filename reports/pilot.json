@@ -1,5 +1,5 @@
 {
-  "snapshot_retrieved_at_utc": "2026-12-17T13:52:14.090643+00:00",
+  "snapshot_retrieved_at_utc": "2026-12-17T15:24:59.455466+00:00",
   "productivity": {
     "latest_complete_year": 2025,
     "windows": [
@@ -88,5 +88,103 @@
     "first_cost_usd": 95263071.9227537,
     "last_cost_usd": 524.6246837058089,
     "fold_reduction": 181583.282070986
+  },
+  "total_factor_productivity": {
+    "first_year": 1948,
+    "latest_year": 2025,
+    "direct_bls_checked_years": 39,
+    "windows": [
+      {
+        "start_year": 1948,
+        "end_year": 1973,
+        "elapsed_years": 25,
+        "annualized_growth_pct": 1.8806659557612335,
+        "start_index": 47.9045760490916,
+        "end_index": 76.3258024752027
+      },
+      {
+        "start_year": 1973,
+        "end_year": 1995,
+        "elapsed_years": 22,
+        "annualized_growth_pct": 0.29892582523237343,
+        "start_index": 76.3258024752027,
+        "end_index": 81.506
+      },
+      {
+        "start_year": 1995,
+        "end_year": 2004,
+        "elapsed_years": 9,
+        "annualized_growth_pct": 1.5159466227278195,
+        "start_index": 81.506,
+        "end_index": 93.325
+      },
+      {
+        "start_year": 2004,
+        "end_year": 2011,
+        "elapsed_years": 7,
+        "annualized_growth_pct": 0.5125070729600057,
+        "start_index": 93.325,
+        "end_index": 96.725
+      },
+      {
+        "start_year": 2011,
+        "end_year": 2019,
+        "elapsed_years": 8,
+        "annualized_growth_pct": 0.6585653717468044,
+        "start_index": 96.725,
+        "end_index": 101.94
+      },
+      {
+        "start_year": 2019,
+        "end_year": 2025,
+        "elapsed_years": 6,
+        "annualized_growth_pct": 1.0997218015171888,
+        "start_index": 101.94,
+        "end_index": 108.854
+      },
+      {
+        "start_year": 2015,
+        "end_year": 2025,
+        "elapsed_years": 10,
+        "annualized_growth_pct": 0.9133032447526332,
+        "start_index": 99.394,
+        "end_index": 108.854
+      },
+      {
+        "start_year": 2020,
+        "end_year": 2025,
+        "elapsed_years": 5,
+        "annualized_growth_pct": 1.4358034612418795,
+        "start_index": 101.365,
+        "end_index": 108.854
+      }
+    ],
+    "latest_five_year_cagr_pct": 1.4358034612418795,
+    "latest_ten_year_cagr_pct": 0.9133032447526332
+  },
+  "cancer_mortality": {
+    "first_year": 1975,
+    "latest_year": 2024,
+    "baseline_year": 2011,
+    "baseline_deaths_per_100k": 169.34,
+    "latest_deaths_per_100k": 139.1,
+    "change_since_2011_pct": -17.857564662808556
+  },
+  "solar_costs": {
+    "first_year": 2007,
+    "latest_year": 2025,
+    "baseline_year": 2011,
+    "dollar_base_year": 2025,
+    "baseline_weighted_mean_dc": 4.73,
+    "latest_weighted_mean_dc": 1.31,
+    "capex_change_since_2011_pct": -72.3044397463002,
+    "baseline_dc_sample_projects": 28,
+    "latest_dc_sample_projects": 178,
+    "latest_source_preliminary": true,
+    "last_nonpreliminary_year": 2023,
+    "last_nonpreliminary_weighted_mean_dc": 1.25,
+    "latest_vs_nonpreliminary_change_pct": 4.800000000000004,
+    "latest_estimated_lcoe_without_itc_ptc": 60.98710262630282,
+    "latest_lcoe_sample_projects": 181
   }
 }
