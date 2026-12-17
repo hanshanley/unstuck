@@ -2,9 +2,10 @@
 name = "unstuck-research"
 version = "0.1.0"
 description = "Reproducible evidence on technological progress and societal outcomes"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "matplotlib>=3.9,<4",
+    "pillow>=11,<14",
     "xlrd>=2.0.2,<3",
 ]
 

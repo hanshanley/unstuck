@@ -27,11 +27,22 @@ zero. The source vintages may contain preliminary or revised observations.
 - EIA's solar column is utility-scale solar, not all rooftop and utility solar.
   See the archived Table 7.2a PDF footnote and
   https://www.eia.gov/totalenergy/data/monthly/pdf/sec7_5.pdf.
+- Generation coverage expands in 1989 from electric utilities to independent
+  producers and commercial/industrial plants (hydroelectric coverage already
+  included industrial plants). The pilot generation chart starts in 1990;
+  earlier raw and normalized observations remain available, not spliced away.
 - Generation is delivered energy, not installed capacity. This measure tests
   deployment, not the cost or causal effect of a particular generating source.
 - A retail unit price is not a household bill, a fixed-usage tariff, or an
   affordability measure relative to income. CPI deflation supplies a general
   purchasing-power comparison, not a generation-cost estimate.
+- EIA's retail-price coverage changes from selected private utilities before
+  1984 to a utility census, and adds retail energy service providers in 1996.
+  The chart marks the 1996 coverage change with a dotted link; its headline
+  2011-to-2025 comparison uses the later coverage throughout. Commercial and
+  industrial sector definitions also change in 2003. The complete historical
+  table is retained with these qualifications, not treated as an unchanged
+  sample. See the archived Table 9.8 PDF.
 - Sequencing production costs omit downstream interpretation and many clinical
   costs. NHGRI changes from Sanger to next-generation sequencing in January
   2008, with different coverage assumptions. The series ends in May 2022 and
@@ -46,13 +57,17 @@ zero. The source vintages may contain preliminary or revised observations.
 
 ## Reproduction
 
-From the repository root, using Python 3.11 or newer:
+From the repository root, using Python 3.12 or newer:
 
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.lock
 .venv/bin/python -m unstuck verify
 .venv/bin/python -m unstuck build
+.venv/bin/python -m unstuck analyze
+.venv/bin/python -m unstuck charts
+.venv/bin/python -m unstuck bundle
+.venv/bin/python -m unstuck verify
 .venv/bin/python -m pytest
 .venv/bin/ruff check .
 .venv/bin/ruff format --check .
@@ -61,3 +76,14 @@ python3.12 -m venv .venv
 All raw inputs are included for an offline rebuild. To retrieve newer public
 observations, run `.venv/bin/python -m unstuck fetch --refresh`, rebuild, and review
 the resulting source and coverage changes before publishing conclusions.
+
+`reports/` contains the descriptive pilot, its exact comparisons, and the
+evidence-gap matrix. `publication/` contains Substack and Margin of Error paper
+variants, exact plotted CSVs, captions/alt text, and 1200/640-pixel previews whose
+source-image hashes are verified. Non-background SVG content is checked for
+equality across paper variants. Inspect the exported images as well as running
+the automated text-bound and hash checks before publishing a new vintage.
+
+`downloads/unstuck-pilot.zip` contains complete source responses and all analysis
+inputs, outputs, and code. Its separate manifest checks every archived member
+against the working files; it is not a metadata-only download.

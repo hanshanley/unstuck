@@ -1,0 +1,156 @@
+{
+  "analysis_manifest_sha256": "755f285096c6ae28c79ecbc55c856af3eaa8612158b6b6ed35f4b8dc39da7c86",
+  "processed_manifest_sha256": "b9ca9a4b977223f117a09749714dce6fb0604d6cf609e794130f3aac87141c2f",
+  "code_sha256": "5bb09de4baaea6450328bb756a0352fc692313137264af82757ca65af8787b75",
+  "paper_variant_svg_content_matches": true,
+  "files": [
+    {
+      "path": "substack/productivity.png",
+      "sha256": "ea39b392bb1a0ff717a1923a6f56714ba95674452d16a8774ff4af42e721e3ba"
+    },
+    {
+      "path": "substack/productivity.svg",
+      "sha256": "d5f9ccae9e853fead5824fe5cb243b02c96b374e7a80aa534b2a157a0569a6a1"
+    },
+    {
+      "path": "previews/substack/productivity-1200.png",
+      "sha256": "a70d77efd62e03f3be4d051183b588432b0604231a1763eecd23cf93c0afd24a",
+      "source_png": "substack/productivity.png",
+      "source_png_sha256": "ea39b392bb1a0ff717a1923a6f56714ba95674452d16a8774ff4af42e721e3ba",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/productivity-640.png",
+      "sha256": "632cc1c301dd9625abcf57283f27e774c04cd12a08803b70d94abde4309d33f0",
+      "source_png": "substack/productivity.png",
+      "source_png_sha256": "ea39b392bb1a0ff717a1923a6f56714ba95674452d16a8774ff4af42e721e3ba",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/productivity.png",
+      "sha256": "e84f18191c6e3d73f4a2a8048d85db323d87ba0363476933dcc7fa726f299472"
+    },
+    {
+      "path": "marginoferror/productivity.svg",
+      "sha256": "f97d7231b99250457541232146c39fa9a57c7a19a805984533dea2a6da318697"
+    },
+    {
+      "path": "previews/marginoferror/productivity-1200.png",
+      "sha256": "5c2982402bff53c2c8b91e90b2733bbebd510b582e229b628c755c58093fbe64",
+      "source_png": "marginoferror/productivity.png",
+      "source_png_sha256": "e84f18191c6e3d73f4a2a8048d85db323d87ba0363476933dcc7fa726f299472",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/productivity-640.png",
+      "sha256": "0a0627ad6549f9a9e0a303777cb01b558ecf6540bcfdd36e7ccb29a1ed133c46",
+      "source_png": "marginoferror/productivity.png",
+      "source_png_sha256": "e84f18191c6e3d73f4a2a8048d85db323d87ba0363476933dcc7fa726f299472",
+      "preview_width": 640
+    },
+    {
+      "path": "data/productivity.csv",
+      "sha256": "247df50dd8ce0d2c46a32533ecaea62ca3d0f0657a846ed46f2ea1aa79003ef4"
+    },
+    {
+      "path": "substack/electricity.png",
+      "sha256": "f6672caad5c7d7d19b587bc68d54748d1aaf12c88f2d62742084b6ce72ddb0ff"
+    },
+    {
+      "path": "substack/electricity.svg",
+      "sha256": "ea597da5d3bf87fa5a6d1070cae546957d1a8656344e5ef8f36b2c65d924a557"
+    },
+    {
+      "path": "previews/substack/electricity-1200.png",
+      "sha256": "dc80a2e2c3c7caeea6846a33fcc1f136c875db97acd34fae6288236b0accd212",
+      "source_png": "substack/electricity.png",
+      "source_png_sha256": "f6672caad5c7d7d19b587bc68d54748d1aaf12c88f2d62742084b6ce72ddb0ff",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/electricity-640.png",
+      "sha256": "5d89850a118b2b75813e5d3a5e583de6dd0f3b4e850f9c232a16e0279221cfed",
+      "source_png": "substack/electricity.png",
+      "source_png_sha256": "f6672caad5c7d7d19b587bc68d54748d1aaf12c88f2d62742084b6ce72ddb0ff",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/electricity.png",
+      "sha256": "561b0d293907a512148ed8abf23a9ec6d6d82cfb1034fefafe31a867904a1bde"
+    },
+    {
+      "path": "marginoferror/electricity.svg",
+      "sha256": "1bd3c0fef6296720d70a02480e43989e1524efc1dc94b23e5eaa9d8014c19fe5"
+    },
+    {
+      "path": "previews/marginoferror/electricity-1200.png",
+      "sha256": "23d0e917487c9bc97b997a1bad6fb5707485c907ff33af5240ae67070df28b66",
+      "source_png": "marginoferror/electricity.png",
+      "source_png_sha256": "561b0d293907a512148ed8abf23a9ec6d6d82cfb1034fefafe31a867904a1bde",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/electricity-640.png",
+      "sha256": "40c5274900a14a9ca9d1f1dfb3e6ba0c4fe2177f1e02405248ffaba398405d4a",
+      "source_png": "marginoferror/electricity.png",
+      "source_png_sha256": "561b0d293907a512148ed8abf23a9ec6d6d82cfb1034fefafe31a867904a1bde",
+      "preview_width": 640
+    },
+    {
+      "path": "data/electricity.csv",
+      "sha256": "f81d33d4b0c2f100134dc60ac418c36ffb722a54cac6864edfa5202f088479ed"
+    },
+    {
+      "path": "substack/sequencing.png",
+      "sha256": "e9f561b4ecc7026b94924fe9dc8a202a420278151ea8262eeec2deef7e992371"
+    },
+    {
+      "path": "substack/sequencing.svg",
+      "sha256": "aa5965f820677b72e176413c8939618c370e1e4c9fa3d5afcfea6f105a4ca587"
+    },
+    {
+      "path": "previews/substack/sequencing-1200.png",
+      "sha256": "20db3787f22cae211dfa699200ed942aa9cddabf4266efc22639869be75c6380",
+      "source_png": "substack/sequencing.png",
+      "source_png_sha256": "e9f561b4ecc7026b94924fe9dc8a202a420278151ea8262eeec2deef7e992371",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/sequencing-640.png",
+      "sha256": "857c6b0718b3cdcc5094d8c5b1bbb682cc4e89c5adf66851b53cef086d71bbab",
+      "source_png": "substack/sequencing.png",
+      "source_png_sha256": "e9f561b4ecc7026b94924fe9dc8a202a420278151ea8262eeec2deef7e992371",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/sequencing.png",
+      "sha256": "b23d3c9070d07f9ac6a162cfe7b1a7ca6ad3b57ebdd72ffa6916ab525f987aea"
+    },
+    {
+      "path": "marginoferror/sequencing.svg",
+      "sha256": "e197b678f839d17f2dcba40465a806fc5c1297b49fedb718906358beadc063f0"
+    },
+    {
+      "path": "previews/marginoferror/sequencing-1200.png",
+      "sha256": "e834a49592db822171bb279e03e71e89d646ba4b7c450655cd58814d3749a441",
+      "source_png": "marginoferror/sequencing.png",
+      "source_png_sha256": "b23d3c9070d07f9ac6a162cfe7b1a7ca6ad3b57ebdd72ffa6916ab525f987aea",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/sequencing-640.png",
+      "sha256": "a878ed01346fc1edb60d0e4c6ea84340925500740839c32c71670b681f596b51",
+      "source_png": "marginoferror/sequencing.png",
+      "source_png_sha256": "b23d3c9070d07f9ac6a162cfe7b1a7ca6ad3b57ebdd72ffa6916ab525f987aea",
+      "preview_width": 640
+    },
+    {
+      "path": "data/sequencing.csv",
+      "sha256": "e61874da214b0c8d9aa0e2a0ace718c107c7f11aefd7c2b81f432934b1617760"
+    },
+    {
+      "path": "captions.json",
+      "sha256": "fe3090fdf35435acb092f88597d02b9bb05909e88e52b37ffbf18a26352633b3"
+    }
+  ]
+}

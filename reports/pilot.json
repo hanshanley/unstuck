@@ -1,0 +1,92 @@
+{
+  "snapshot_retrieved_at_utc": "2026-12-17T13:52:14.090643+00:00",
+  "productivity": {
+    "latest_complete_year": 2025,
+    "windows": [
+      {
+        "start_year": 1947,
+        "end_year": 1973,
+        "elapsed_years": 26,
+        "annualized_growth_pct": 2.781587184642803,
+        "start_index": 22.481,
+        "end_index": 45.879
+      },
+      {
+        "start_year": 1973,
+        "end_year": 1995,
+        "elapsed_years": 22,
+        "annualized_growth_pct": 1.4352089853992254,
+        "start_index": 45.879,
+        "end_index": 62.772
+      },
+      {
+        "start_year": 1995,
+        "end_year": 2004,
+        "elapsed_years": 9,
+        "annualized_growth_pct": 3.0870064409109856,
+        "start_index": 62.772,
+        "end_index": 82.528
+      },
+      {
+        "start_year": 2004,
+        "end_year": 2011,
+        "elapsed_years": 7,
+        "annualized_growth_pct": 1.9236303377835564,
+        "start_index": 82.528,
+        "end_index": 94.303
+      },
+      {
+        "start_year": 2011,
+        "end_year": 2019,
+        "elapsed_years": 8,
+        "annualized_growth_pct": 1.1860220000409287,
+        "start_index": 94.303,
+        "end_index": 103.631
+      },
+      {
+        "start_year": 2019,
+        "end_year": 2025,
+        "elapsed_years": 6,
+        "annualized_growth_pct": 2.250267161110273,
+        "start_index": 103.631,
+        "end_index": 118.434
+      },
+      {
+        "start_year": 2015,
+        "end_year": 2025,
+        "elapsed_years": 10,
+        "annualized_growth_pct": 1.9192136627005714,
+        "start_index": 97.93,
+        "end_index": 118.434
+      },
+      {
+        "start_year": 2020,
+        "end_year": 2025,
+        "elapsed_years": 5,
+        "annualized_growth_pct": 1.6607760126371238,
+        "start_index": 109.071,
+        "end_index": 118.434
+      }
+    ],
+    "latest_five_year_cagr_pct": 1.6607760126371238,
+    "latest_ten_year_cagr_pct": 1.9192136627005714
+  },
+  "energy": {
+    "baseline_year": 2011,
+    "latest_common_year": 2025,
+    "wind_solar_share_start_pct": 2.975368339089287,
+    "wind_solar_share_end_pct": 17.1590860767188,
+    "real_residential_price_start_cents": 16.77420082777998,
+    "real_residential_price_end_cents": 17.3,
+    "real_price_base_year": 2025,
+    "real_price_change_pct": 3.134570627944555
+  },
+  "sequencing": {
+    "first_date": "2001-09-30",
+    "last_date": "2022-05-31",
+    "observations": 78,
+    "first_cost_usd": 95263071.9227537,
+    "last_cost_usd": 524.6246837058089,
+    "fold_reduction": 181583.282070986
+  }
+}

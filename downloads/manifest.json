@@ -1,0 +1,378 @@
+{
+  "file": "unstuck-pilot.zip",
+  "sha256": "91791c7adf385a50c5d865afb9888a493cc611c1602debb88f4c2a0e356a0942",
+  "bytes": 2711506,
+  "code_sha256": "3fb0ca30fb37766a816a5ef4812cf975e87b6b29f409998c9a6f497e45db624f",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "ba5a7fc06b23a1d58d82779f360d01a9cac58e6493fc11491f9f5aa8936ff6a9",
+      "bytes": 9289
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "9db7306b78dad3eed7f83105011e0b249a017154b6571a621396c93faeac54ea",
+      "bytes": 6083
+    },
+    {
+      "path": "data/processed/cpi_annual.csv",
+      "sha256": "65cfbce3b0c7de5887c6cb293cbac0aa6d7e0c798073cee1ecb05225227a2ae9",
+      "bytes": 2096
+    },
+    {
+      "path": "data/processed/electricity_generation_annual.csv",
+      "sha256": "a1a67ee3ace85b7cbf14fba4e17c14b3bb094e2e6af76d42fc29443a35389da4",
+      "bytes": 109862
+    },
+    {
+      "path": "data/processed/electricity_mix_annual.csv",
+      "sha256": "665f4aeb2661da4c6f578f20cc6d48056ccdeb81cb206b791bbb8d0a388585db",
+      "bytes": 4191
+    },
+    {
+      "path": "data/processed/electricity_prices_annual.csv",
+      "sha256": "523d57830ee04f23b910b37cba80443be4d0716f1de24b8ef5d12ed307ba44b2",
+      "bytes": 39111
+    },
+    {
+      "path": "data/processed/manifest.json",
+      "sha256": "b9ca9a4b977223f117a09749714dce6fb0604d6cf609e794130f3aac87141c2f",
+      "bytes": 3067
+    },
+    {
+      "path": "data/processed/productivity_annual.csv",
+      "sha256": "86f299d2d3554044e652fb245dd98059bc9485c867483ab70c03921349f2f227",
+      "bytes": 2173
+    },
+    {
+      "path": "data/processed/productivity_quarterly.csv",
+      "sha256": "9d67ba00c54fab253d80689e0a68f687336422d81e29213aea10be19b5f7c2c1",
+      "bytes": 11878
+    },
+    {
+      "path": "data/processed/residential_electricity_annual.csv",
+      "sha256": "227bf45f4a1a70fba47708526284dcb3745a5e1f6773983878f1f8f8eb2482f6",
+      "bytes": 4368
+    },
+    {
+      "path": "data/processed/sequencing_costs.csv",
+      "sha256": "e61874da214b0c8d9aa0e2a0ace718c107c7f11aefd7c2b81f432934b1617760",
+      "bytes": 6283
+    },
+    {
+      "path": "data/raw/bls_1947_1956.json",
+      "sha256": "23da946c0ebd6abaa4c744033044ce0308a39a0a79b963a2e366038ecff68e9a",
+      "bytes": 15780
+    },
+    {
+      "path": "data/raw/bls_1957_1966.json",
+      "sha256": "8e64614d086b8e36d3bc0918c859c4053f47aeb1cdcfdfe4e533f37acc133f76",
+      "bytes": 15780
+    },
+    {
+      "path": "data/raw/bls_1967_1976.json",
+      "sha256": "c5ec915271dac2d6d2828dfff3e1976d5fe5ad2d7a7a2342932f84aba128cd0c",
+      "bytes": 15780
+    },
+    {
+      "path": "data/raw/bls_1977_1986.json",
+      "sha256": "b8f2357521e98ea46e9a0f20214e4ed5d74d3592465bd89b21d00870c7f1714b",
+      "bytes": 15824
+    },
+    {
+      "path": "data/raw/bls_1987_1996.json",
+      "sha256": "b66832f3469d2667fc91f4eb7d0838f2ace5035468c55d132c74fef60f696545",
+      "bytes": 15910
+    },
+    {
+      "path": "data/raw/bls_1997_2006.json",
+      "sha256": "7463a042f46fb1b8d34d9185873a45f1809c622f99ffb515b7a76667baefac4d",
+      "bytes": 15910
+    },
+    {
+      "path": "data/raw/bls_2007_2016.json",
+      "sha256": "01442a8ad2adcde47e378d7e828e0e82f127b2987bd69b241f78d872ad879f19",
+      "bytes": 16170
+    },
+    {
+      "path": "data/raw/bls_2017_2026.json",
+      "sha256": "6ccce654c49b31cb89c11734e4bd403196f852a063f00ab09289c45c5fd09aa7",
+      "bytes": 15988
+    },
+    {
+      "path": "data/raw/eia_generation.csv",
+      "sha256": "f75f3e7c70c8c2b6c35b5d1cb2990e7fccb28de5347036fb2daeabc2964138f9",
+      "bytes": 1147351
+    },
+    {
+      "path": "data/raw/eia_generation_footnotes.pdf",
+      "sha256": "899cb5c9bebd1038f19ed6d89afac8827123c88a73425f86ed43fa7ef6e102a4",
+      "bytes": 173326
+    },
+    {
+      "path": "data/raw/eia_generation_notes.xlsx",
+      "sha256": "0f729a3f983ff28e3cc173c4763cc1e7be3e38778f724e3532194982b95db234",
+      "bytes": 87689
+    },
+    {
+      "path": "data/raw/eia_prices.csv",
+      "sha256": "6117a405dde5b274622f43b5c7e720ccddc021ae9ccbcf862dbd0d5d1e86f9a8",
+      "bytes": 569493
+    },
+    {
+      "path": "data/raw/eia_prices_footnotes.pdf",
+      "sha256": "6c1755c1a14dd98cd0e7e28c62b39fd348f5be838ed5d92ba72561ef2b38c782",
+      "bytes": 126379
+    },
+    {
+      "path": "data/raw/eia_prices_notes.xlsx",
+      "sha256": "632c2a34e2d7e3d5a1bc03e2317184502c3cc44f688ddf25217c92b726a0a3d3",
+      "bytes": 33028
+    },
+    {
+      "path": "data/raw/manifest.json",
+      "sha256": "752d936fd598a93d14d538e4f7bbab8b328ba252465f97fb3d7acf75e67c3eb8",
+      "bytes": 12847
+    },
+    {
+      "path": "data/raw/nhgri_sequencing.xls",
+      "sha256": "b65205dd4df72f9032b1ca3cd94cc329d8d1f5ee5eb9994a2a51d4e9aa6a5fbd",
+      "bytes": 86016
+    },
+    {
+      "path": "publication/captions.json",
+      "sha256": "fe3090fdf35435acb092f88597d02b9bb05909e88e52b37ffbf18a26352633b3",
+      "bytes": 2224
+    },
+    {
+      "path": "publication/data/electricity.csv",
+      "sha256": "f81d33d4b0c2f100134dc60ac418c36ffb722a54cac6864edfa5202f088479ed",
+      "bytes": 3083
+    },
+    {
+      "path": "publication/data/productivity.csv",
+      "sha256": "247df50dd8ce0d2c46a32533ecaea62ca3d0f0657a846ed46f2ea1aa79003ef4",
+      "bytes": 2959
+    },
+    {
+      "path": "publication/data/sequencing.csv",
+      "sha256": "e61874da214b0c8d9aa0e2a0ace718c107c7f11aefd7c2b81f432934b1617760",
+      "bytes": 6283
+    },
+    {
+      "path": "publication/manifest.json",
+      "sha256": "22c34fac47d1473980e42d8d46a71b4fa6d9b051da3c49d98e7ae60f5b0891b7",
+      "bytes": 6498
+    },
+    {
+      "path": "publication/marginoferror/electricity.png",
+      "sha256": "561b0d293907a512148ed8abf23a9ec6d6d82cfb1034fefafe31a867904a1bde",
+      "bytes": 118877
+    },
+    {
+      "path": "publication/marginoferror/electricity.svg",
+      "sha256": "1bd3c0fef6296720d70a02480e43989e1524efc1dc94b23e5eaa9d8014c19fe5",
+      "bytes": 16257
+    },
+    {
+      "path": "publication/marginoferror/productivity.png",
+      "sha256": "e84f18191c6e3d73f4a2a8048d85db323d87ba0363476933dcc7fa726f299472",
+      "bytes": 161080
+    },
+    {
+      "path": "publication/marginoferror/productivity.svg",
+      "sha256": "f97d7231b99250457541232146c39fa9a57c7a19a805984533dea2a6da318697",
+      "bytes": 10724
+    },
+    {
+      "path": "publication/marginoferror/sequencing.png",
+      "sha256": "b23d3c9070d07f9ac6a162cfe7b1a7ca6ad3b57ebdd72ffa6916ab525f987aea",
+      "bytes": 114286
+    },
+    {
+      "path": "publication/marginoferror/sequencing.svg",
+      "sha256": "e197b678f839d17f2dcba40465a806fc5c1297b49fedb718906358beadc063f0",
+      "bytes": 18917
+    },
+    {
+      "path": "publication/previews/marginoferror/electricity-1200.png",
+      "sha256": "23d0e917487c9bc97b997a1bad6fb5707485c907ff33af5240ae67070df28b66",
+      "bytes": 149195
+    },
+    {
+      "path": "publication/previews/marginoferror/electricity-640.png",
+      "sha256": "40c5274900a14a9ca9d1f1dfb3e6ba0c4fe2177f1e02405248ffaba398405d4a",
+      "bytes": 71977
+    },
+    {
+      "path": "publication/previews/marginoferror/productivity-1200.png",
+      "sha256": "5c2982402bff53c2c8b91e90b2733bbebd510b582e229b628c755c58093fbe64",
+      "bytes": 189061
+    },
+    {
+      "path": "publication/previews/marginoferror/productivity-640.png",
+      "sha256": "0a0627ad6549f9a9e0a303777cb01b558ecf6540bcfdd36e7ccb29a1ed133c46",
+      "bytes": 82856
+    },
+    {
+      "path": "publication/previews/marginoferror/sequencing-1200.png",
+      "sha256": "e834a49592db822171bb279e03e71e89d646ba4b7c450655cd58814d3749a441",
+      "bytes": 145150
+    },
+    {
+      "path": "publication/previews/marginoferror/sequencing-640.png",
+      "sha256": "a878ed01346fc1edb60d0e4c6ea84340925500740839c32c71670b681f596b51",
+      "bytes": 67846
+    },
+    {
+      "path": "publication/previews/substack/electricity-1200.png",
+      "sha256": "dc80a2e2c3c7caeea6846a33fcc1f136c875db97acd34fae6288236b0accd212",
+      "bytes": 151430
+    },
+    {
+      "path": "publication/previews/substack/electricity-640.png",
+      "sha256": "5d89850a118b2b75813e5d3a5e583de6dd0f3b4e850f9c232a16e0279221cfed",
+      "bytes": 73021
+    },
+    {
+      "path": "publication/previews/substack/productivity-1200.png",
+      "sha256": "a70d77efd62e03f3be4d051183b588432b0604231a1763eecd23cf93c0afd24a",
+      "bytes": 191359
+    },
+    {
+      "path": "publication/previews/substack/productivity-640.png",
+      "sha256": "632cc1c301dd9625abcf57283f27e774c04cd12a08803b70d94abde4309d33f0",
+      "bytes": 84382
+    },
+    {
+      "path": "publication/previews/substack/sequencing-1200.png",
+      "sha256": "20db3787f22cae211dfa699200ed942aa9cddabf4266efc22639869be75c6380",
+      "bytes": 146438
+    },
+    {
+      "path": "publication/previews/substack/sequencing-640.png",
+      "sha256": "857c6b0718b3cdcc5094d8c5b1bbb682cc4e89c5adf66851b53cef086d71bbab",
+      "bytes": 68940
+    },
+    {
+      "path": "publication/substack/electricity.png",
+      "sha256": "f6672caad5c7d7d19b587bc68d54748d1aaf12c88f2d62742084b6ce72ddb0ff",
+      "bytes": 119163
+    },
+    {
+      "path": "publication/substack/electricity.svg",
+      "sha256": "ea597da5d3bf87fa5a6d1070cae546957d1a8656344e5ef8f36b2c65d924a557",
+      "bytes": 16257
+    },
+    {
+      "path": "publication/substack/productivity.png",
+      "sha256": "ea39b392bb1a0ff717a1923a6f56714ba95674452d16a8774ff4af42e721e3ba",
+      "bytes": 161737
+    },
+    {
+      "path": "publication/substack/productivity.svg",
+      "sha256": "d5f9ccae9e853fead5824fe5cb243b02c96b374e7a80aa534b2a157a0569a6a1",
+      "bytes": 10724
+    },
+    {
+      "path": "publication/substack/sequencing.png",
+      "sha256": "e9f561b4ecc7026b94924fe9dc8a202a420278151ea8262eeec2deef7e992371",
+      "bytes": 113951
+    },
+    {
+      "path": "publication/substack/sequencing.svg",
+      "sha256": "aa5965f820677b72e176413c8939618c370e1e4c9fa3d5afcfea6f105a4ca587",
+      "bytes": 18917
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "02ece3995fb813fe6c3c8f2daf123cd9493452a3f953652b79fcedba90473d61",
+      "bytes": 462
+    },
+    {
+      "path": "reports/evidence_matrix.csv",
+      "sha256": "c0027d1cfa1c92d5d64d42a74f08de7440e2346bc273f0a6eeb5933abeca2727",
+      "bytes": 674
+    },
+    {
+      "path": "reports/manifest.json",
+      "sha256": "755f285096c6ae28c79ecbc55c856af3eaa8612158b6b6ed35f4b8dc39da7c86",
+      "bytes": 899
+    },
+    {
+      "path": "reports/pilot.json",
+      "sha256": "40e1e3d528a27f40e4fc368745ba6768bac5565e6e0b9015d915f00053320fe1",
+      "bytes": 2548
+    },
+    {
+      "path": "reports/pilot.md",
+      "sha256": "f200f4af66ef166e5a26031b2a82b00dab1941671669d22a90ef5bd0d6ff41c1",
+      "bytes": 5564
+    },
+    {
+      "path": "reports/productivity_windows.csv",
+      "sha256": "fcf8a62d77ca5f9d81d73fd945c95ad85413f7d69b9ee47de8f1f3646c9dad28",
+      "bytes": 444
+    },
+    {
+      "path": "reports/rolling_productivity.csv",
+      "sha256": "247df50dd8ce0d2c46a32533ecaea62ca3d0f0657a846ed46f2ea1aa79003ef4",
+      "bytes": 2959
+    },
+    {
+      "path": "requirements.lock",
+      "sha256": "6ac44d692341f131c4bbd61c4da89da57746913786d82ea725bc4b6d95d2babb",
+      "bytes": 273
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "sha256": "4ebb22499c280ea37d16c4e83de1ab8c9c62c942b5b337b37d5477e2878e93d4",
+      "bytes": 619
+    },
+    {
+      "path": "tests/test_charts.py",
+      "sha256": "27213ee38c0456352f86b0cfc6a9fb9c8d1ba1887bf6193673996aed0ed6deec",
+      "bytes": 622
+    },
+    {
+      "path": "tests/test_data.py",
+      "sha256": "726707cf7e40eeda4ac966aecc35291d0141beb5f405c1165b49aec87c07c39a",
+      "bytes": 3323
+    },
+    {
+      "path": "unstuck/__init__.py",
+      "sha256": "e541c794e6c705020457c8e48bfe19083583bfec1734444e9bf3582e9b6d8b3b",
+      "bytes": 46
+    },
+    {
+      "path": "unstuck/__main__.py",
+      "sha256": "33e45334a3df01fd6d5c8dace60aa1b06a702a77a02a0abeb459398743c51fc7",
+      "bytes": 2809
+    },
+    {
+      "path": "unstuck/analysis.py",
+      "sha256": "ffaadcc845cf66dafd05e8b29960daaced129f3ef95ec34e290b4ef65f085056",
+      "bytes": 13412
+    },
+    {
+      "path": "unstuck/charts.py",
+      "sha256": "5bb09de4baaea6450328bb756a0352fc692313137264af82757ca65af8787b75",
+      "bytes": 16374
+    },
+    {
+      "path": "unstuck/data.py",
+      "sha256": "e958ca3a62b3a36eb52605f33d92d6cd3b60b787327094fa5385fda4faeeb970",
+      "bytes": 11076
+    },
+    {
+      "path": "unstuck/release.py",
+      "sha256": "3fb0ca30fb37766a816a5ef4812cf975e87b6b29f409998c9a6f497e45db624f",
+      "bytes": 3417
+    },
+    {
+      "path": "unstuck/sources.py",
+      "sha256": "3cf53a82857c4bfb0cdcabb288a8c47e756282aadf84c6559003d3e1217a1b54",
+      "bytes": 8891
+    }
+  ]
+}

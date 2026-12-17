@@ -3,6 +3,12 @@
 An evidence-led research project asking whether technological progress has
 escaped stagnation, and whether its benefits are reaching society.
 
+The [first pilot report](reports/pilot.md) separates productivity-window
+sensitivity, renewable deployment and household electricity prices, and
+sequencing production costs. [Publication figures](publication/substack/) and
+the [complete replayable data download](downloads/unstuck-pilot.zip) accompany
+the report. This is initial evidence, not a society-wide verdict.
+
 ## Research question
 
 Have advances since Peter Thiel's 2011 stagnation argument produced sustained,
@@ -119,8 +125,9 @@ sensitivity rather than chosen to obtain a preferred verdict.
 The initial chart set should cover the productivity timeline; energy costs
 versus deployment and household outcomes; sequencing costs versus clinical
 outcomes; computing progress versus realized use; and a sector evidence matrix
-that includes transport and construction. These are planned outputs, not
-completed charts.
+that includes transport and construction. The three pilot figures cover only
+the available portions of this agenda; system costs, clinical outcomes,
+computing, transport, and construction still require data and analysis.
 
 Keep raw sources, cleaned data, transformations, and figures separate. Large or
 redistribution-restricted data should use an appropriate external archive and

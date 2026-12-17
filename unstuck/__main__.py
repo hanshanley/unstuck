@@ -13,6 +13,9 @@ def main() -> None:
         "--refresh", action="store_true", help="Replace sources with a new vintage"
     )
     commands.add_parser("build", help="Normalize the archived data without network access")
+    commands.add_parser("analyze", help="Create descriptive comparisons and the pilot report")
+    commands.add_parser("charts", help="Render publication charts and exact plotted data")
+    commands.add_parser("bundle", help="Package complete data, charts, and reproduction code")
     commands.add_parser("verify", help="Verify complete source files against provenance hashes")
     args = parser.parse_args()
     if args.command == "fetch":
@@ -26,12 +29,42 @@ def main() -> None:
                 f"{item['path']}: {item['rows']} rows, "
                 f"{item['first_period']} to {item['last_period']}"
             )
+    elif args.command == "analyze":
+        from .analysis import analyze
+
+        analyze()
+        print("Wrote reports/pilot.md and complete analysis tables")
+    elif args.command == "charts":
+        from .charts import charts
+
+        print(
+            f"Wrote {len(charts()['files'])} chart artifacts, including plotted data and previews"
+        )
+    elif args.command == "bundle":
+        from .release import bundle
+
+        manifest = bundle()
+        print(
+            f"Wrote downloads/{manifest['file']}: {len(manifest['files'])} complete artifact files"
+        )
     else:
         print(f"Verified {len(verify_raw())} source files")
         if (ROOT / "data" / "processed" / "manifest.json").exists():
             from .data import verify_processed
 
             print(f"Verified {len(verify_processed()['files'])} processed tables")
+        if (ROOT / "reports" / "manifest.json").exists():
+            from .analysis import verify_analysis
+
+            print(f"Verified {len(verify_analysis()['files'])} analysis outputs")
+        if (ROOT / "publication" / "manifest.json").exists():
+            from .charts import verify_charts
+
+            print(f"Verified {len(verify_charts()['files'])} chart artifacts")
+        if (ROOT / "downloads" / "manifest.json").exists():
+            from .release import verify_bundle
+
+            print(f"Verified {len(verify_bundle()['files'])} files in the download bundle")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,14 @@
+{
+  "productivity": {
+    "caption": "U.S. nonfarm business labor productivity, 1957-2025. Trailing five-year growth ends at 1.66%, compared with 1.92% over ten years. The windows show sensitivity, not separate forecasts or causal estimates.",
+    "alt_text": "Two lines compare five- and ten-year growth. U.S. nonfarm business labor productivity, 1957-2025. Trailing five-year growth ends at 1.66%, compared with 1.92% over ten years. The windows show sensitivity, not separate forecasts or causal estimates."
+  },
+  "electricity": {
+    "caption": "Wind plus utility-scale solar supplied 2.98% of U.S. generation in 2011 and 17.16% in 2025. Real residential electricity prices were 3.1% higher over that interval. Both generation numerator and denominator exclude small-scale solar; retail prices include non-generation costs. A dotted price link marks expanded retail-provider coverage in 1996. The two panels show different units and do not estimate renewables' effect on prices.",
+    "alt_text": "Two panels contrast generation share and the retail unit price. Wind plus utility-scale solar supplied 2.98% of U.S. generation in 2011 and 17.16% in 2025. Real residential electricity prices were 3.1% higher over that interval. Both generation numerator and denominator exclude small-scale solar; retail prices include non-generation costs. A dotted price link marks expanded retail-provider coverage in 1996. The two panels show different units and do not estimate renewables' effect on prices."
+  },
+  "sequencing": {
+    "caption": "NHGRI's sequencing production cost fell approximately 181,583-fold between 2001-09-30 and 2022-05-31, in nominal USD. The logarithmic scale shows multiplicative changes. Technology and coverage assumptions change in 2008. Downstream analysis, clinical access and health benefits are not measured.",
+    "alt_text": "A line on a log-cost axis falls sharply, especially after 2008. NHGRI's sequencing production cost fell approximately 181,583-fold between 2001-09-30 and 2022-05-31, in nominal USD. The logarithmic scale shows multiplicative changes. Technology and coverage assumptions change in 2008. Downstream analysis, clinical access and health benefits are not measured."
+  }
+}
