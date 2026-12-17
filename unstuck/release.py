@@ -13,7 +13,13 @@ from .sources import ROOT, sha256
 def bundle_paths(root: Path) -> list[Path]:
     paths = {
         root / name
-        for name in ["README.md", "pyproject.toml", "requirements.lock", "data/README.md"]
+        for name in [
+            "README.md",
+            "research/README.md",
+            "pyproject.toml",
+            "requirements.lock",
+            "data/README.md",
+        ]
     }
     for directory in ["unstuck", "tests"]:
         paths.update((root / directory).glob("*.py"))

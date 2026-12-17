@@ -78,10 +78,14 @@ observations, run `.venv/bin/python -m unstuck fetch --refresh`, rebuild, and re
 the resulting source and coverage changes before publishing conclusions.
 
 `reports/` contains the descriptive pilot, its exact comparisons, and the
-evidence-gap matrix. `publication/` contains Substack and Margin of Error paper
-variants, exact plotted CSVs, captions/alt text, and 1200/640-pixel previews whose
-source-image hashes are verified. Non-background SVG content is checked for
-equality across paper variants. Inspect the exported images as well as running
+evidence-gap matrix. `publication/` contains warm-paper charts and article-page
+copies, exact plotted CSVs, captions/alt text, and 1200/640-pixel previews whose
+source-image hashes are verified. The local `unstuck/vizstyle.py` follows the
+UK Decline house style: centered headings, serif type, direct labels, italic
+source notes and 200-DPI tight exports. `page_background/` uses `#F5F5F5`;
+the existing `marginoferror/` paper variant is retained. Non-background SVG
+content and all non-background PNG pixels are checked for equality across
+variants, including transparency and dimensions. Inspect the exported images as well as running
 the automated text-bound and hash checks before publishing a new vintage.
 
 `downloads/unstuck-pilot.zip` contains complete source responses and all analysis

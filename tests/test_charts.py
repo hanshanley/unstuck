@@ -1,8 +1,10 @@
 import matplotlib.pyplot as plt
 import matplotlib.ticker as ticker
 import pytest
+from PIL import Image
 
 from unstuck.charts import audit_text, canvas, house_style
+from unstuck.vizstyle import paper_copy
 
 
 def test_chart_audit_rejects_distinct_ticks_rounded_to_identical_labels():
@@ -17,3 +19,12 @@ def test_chart_audit_rejects_distinct_ticks_rounded_to_identical_labels():
             audit_text(fig)
     finally:
         plt.close(fig)
+
+
+def test_page_background_changes_only_fully_opaque_exact_paper_pixels():
+    original = Image.new("RGBA", (4, 1))
+    pixels = [(247, 245, 240, 255), (26, 26, 26, 255), (246, 245, 240, 255), (247, 245, 240, 0)]
+    original.putdata(pixels)
+    variant = paper_copy(original, "#F5F5F5")
+    assert variant.getpixel((0, 0)) == (245, 245, 245, 255)
+    assert [variant.getpixel((index, 0)) for index in range(1, 4)] == pixels[1:]

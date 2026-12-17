@@ -1,140 +1,114 @@
-# Unstuck
+<div align="center">
+  <h1>Has Technological Progress Become Unstuck?</h1>
+  <p>
+    <a href="#progress-beyond-the-frontier">Overview</a> ·
+    <a href="#explore-the-evidence">Analyses</a> ·
+    <a href="#setup">Setup</a> ·
+    <a href="downloads/unstuck-pilot.zip">Complete download</a>
+  </p>
+</div>
 
-An evidence-led research project asking whether technological progress has
-escaped stagnation, and whether its benefits are reaching society.
+---
 
-The [first pilot report](reports/pilot.md) separates productivity-window
-sensitivity, renewable deployment and household electricity prices, and
-sequencing production costs. [Publication figures](publication/substack/) and
-the [complete replayable data download](downloads/unstuck-pilot.zip) accompany
-the report. This is initial evidence, not a society-wide verdict.
+## Progress beyond the frontier
 
-## Research question
+Peter Thiel's stagnation argument already allows rapid progress in computing.
+The harder question is whether advances beyond computing have produced sustained,
+widespread improvements in what society can do, what gets deployed, and how people
+live. This project tests that question rather than assuming stagnation has ended.
 
-Have advances since Peter Thiel's 2011 stagnation argument produced sustained,
-broad-based improvements beyond information technology, or do we still have
-exceptional progress in a few fields alongside stagnation elsewhere?
+The first pilot examines U.S. productivity, renewable electricity deployment and
+retail prices, and DNA sequencing production costs. These measure different parts
+of progress; they are **not a composite index or a society-wide verdict**. Annual
+economic and electricity observations run through 2025, while the NHGRI sequencing
+workbook ends in May 2022. Partial 2026 productivity quarters remain separate.
 
-The project will test the thesis, not assume its refutation. Thiel's argument
-already recognizes progress in computing, so better computers or AI alone are
-not sufficient counterevidence. His claims about energy, transport, medicine,
-and economic prosperity provide more demanding tests.
+<p align="center">
+  <img src="publication/substack/productivity.png" width="1200" alt="Five- and ten-year U.S. nonfarm business labor productivity growth, showing sensitivity to the comparison window">
+</p>
 
-We will distinguish three questions:
+The productivity overview compares **compound growth over five and ten years**,
+not quarterly annualized rates. Pandemic employment-composition changes affect
+the result; labor productivity does not isolate technology's contribution.
 
-1. **Capability:** Can technology do more, more reliably, or at lower real cost?
-2. **Deployment:** Is that capability used at meaningful scale outside the lab?
-3. **Public benefit:** Are people experiencing better health, affordability,
-   productivity, safety, or access?
+## Explore the evidence
 
-A frontier breakthrough is not automatically a deployed improvement. A deployed
-improvement is not automatically an economy-wide acceleration.
+**Economy and productivity:** the [pilot report](reports/pilot.md) compares recent
+output-per-hour growth with earlier periods and tests sensitivity to the chosen
+window. [Historical comparisons](reports/productivity_windows.csv) and the
+[complete annual index](data/processed/productivity_annual.csv) retain the numbers
+behind the discussion. Total factor productivity and sectoral breadth remain
+priorities for the next data expansion.
 
-## Initial scope
+**Energy and household costs:** [generation and retail-price evidence](reports/pilot.md)
+distinguishes wind and utility-scale solar deployment from the price paid per kWh.
+The [electricity figure](publication/substack/electricity.png) keeps the measures
+in separate panels, uses inflation-adjusted prices, and marks the 1996 retail
+coverage change. It does not estimate renewables' causal effect on prices or bills.
 
-- U.S. economic and societal outcomes, with global technology-frontier
-  comparisons where appropriate. This is a starting scope, not a claim about
-  the whole world.
-- Historical context from approximately 1970 onward, using longer series where
-  available. Compare the pre-2011 record, the 2010s, and the most recent observed
-  period without treating short post-pandemic rebounds as a new regime.
-- Use each dataset's actual latest observation. Do not extrapolate missing
-  years or describe older data as current.
-- Begin with productivity, energy, biotechnology, and computing. Add transport
-  and the built environment before drawing conclusions about broad progress.
-- Start with reproducible research and an explanatory essay or series, not a
-  dashboard or a single composite progress index.
+**Biotechnology and health:** [sequencing production costs](publication/substack/sequencing.png)
+document a large technical advance, including the 2008 platform/coverage change.
+They are not clinical prices, treatment-access measures, or evidence that
+sequencing caused better health. Disease-specific outcomes are still needed.
 
-## Measurement framework
+The [research design](research/README.md) defines capability, deployment and public
+benefit as separate tests. The [evidence matrix](reports/evidence_matrix.csv)
+records remaining gaps, including computing and AI, transport, and construction.
 
-| Area | Capability or cost | Deployment | Public benefit and checks |
-| --- | --- | --- | --- |
-| Computing and AI | Quality-adjusted computing prices; cost per successful, fixed task | Firm adoption and actual workflow use | Measured task productivity and aggregate spillovers; distinguish demonstrations from realized gains |
-| Energy | Observed generation and storage costs, with consistent assumptions | Generation shares, installed capacity, and storage use | Real retail electricity prices, reliability, and emissions; distinguish plant costs from system costs |
-| Biotechnology and health | Sequencing costs; clinically demonstrated treatment improvements | Treatment uptake and patient access | Age-standardized disease-specific outcomes and treatment costs; sequencing is not a health-outcome proxy |
-| Transport | Delivered passenger/freight service costs and performance | Utilization and service availability | Travel time, safety, and affordability; speed alone is insufficient |
-| Built environment | Construction productivity and delivery costs | Completed housing and infrastructure | Delivery times and access; separate technology from land prices, financing, and regulation |
-| Economy-wide cross-check | Labor and total factor productivity | Sectoral breadth of gains | Real median income and essential-service affordability, with distributional breakdowns where available |
+## Working with the charts
 
-Productivity and welfare measures are cross-checks, not direct estimates of the
-causal contribution of technology. Capital deepening, business cycles, public
-health, policy, and distribution can change these outcomes independently.
+The [figure collection](publication/substack/) uses the shared UK Decline visual
+language: warm paper, serif type, restrained gridlines, centered headings,
+direct labels and italic source notes. The implementation is local to this
+repository; no sibling checkout is needed.
 
-## Initial source inventory
+[Page-background versions](publication/page_background/) use **#F5F5F5** for an
+article page. Only fully opaque source-background pixels change; chart colors,
+labels, dimensions and transparency are preserved. The existing
+[Margin of Error paper versions](publication/marginoferror/) remain available.
+Every figure also has an SVG, [exact plotted CSV](publication/data/),
+[caption and alt text](publication/captions.json), and verified article/mobile
+previews. All collecting organizations and important qualifications are named
+on the figures or in the [data documentation](data/README.md).
 
-The pilot archives complete BLS, EIA, and NHGRI source responses and normalizes
-their historical observations. See [data definitions and reproduction](data/README.md)
-for units, coverage rules, and the source and processed-data manifests.
+## Setup
 
-| Source | Intended use | Coverage or qualification |
-| --- | --- | --- |
-| [Thiel, The End of the Future (2011)](https://www.nationalreview.com/articles/end-future-peter-thiel) | Define the original claims and possible counterevidence | Primary argument, not a dataset |
-| [BLS public API](https://www.bls.gov/developers/) | Nonfarm business output per hour and all-items CPI-U | Direct BLS index `PRS85006093` and CPI `CUUR0000SA0`; preserve annual/quarterly distinctions and revision footnotes |
-| [EIA electricity data](https://www.eia.gov/electricity/data.php) | Prices, generation, capacity, and reliability | Coverage varies by table; distinguish nominal prices, real prices, capacity, and generation |
-| [NHGRI DNA sequencing costs](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data) | Historical sequencing production costs | The linked workbook covers 2001 through May 2022; excludes downstream interpretation and is not a clinical-outcome series |
+Use Python 3.12 or newer, from the repository root:
 
-Additional source candidates to validate before use: BLS total factor and
-industry productivity; BEA computing price indexes; IRENA observed renewable
-costs; NREL cost benchmarks; CDC/NCHS and SEER health outcomes; Census housing
-data; and U.S. DOT transport statistics. Published projections, vendor claims,
-and isolated technology demonstrations must remain separate from observations.
+```bash
+python3.12 -m venv .venv
+./.venv/bin/python -m pip install -r requirements.lock
+```
 
-## Analysis rules
+The archived source inputs support a complete offline rebuild:
 
-- Define the metric, direction of improvement, units, deflator, geography,
-  coverage, and comparison windows before selecting results for the narrative.
-- Show native-unit levels and rates of improvement. Use log scales for
-  multiplicative cost changes, with clearly labeled axes.
-- Compare full historical trajectories and rolling five- and ten-year growth
-  where coverage permits. Distinguish continued improvement from acceleration.
-- Check alternative windows, revisions, pandemic effects, changing technology
-  definitions, and quality adjustments. Treat short histories as provisional.
-- Do not mix global frontier costs with U.S. household prices as if they were
-  directly comparable. Use separate panels and explain the delivery chain.
-- Include weak or stagnant sectors; do not select only solar, AI, and genomics.
-- Do not treat patents, spending, valuations, approvals, or benchmark scores as
-  sufficient evidence of societal progress.
-- Report missing evidence explicitly. An unavailable series is not evidence of
-  stagnation, and an improved outcome is not by itself causal proof.
-- Keep a sector-level evidence matrix rather than hide conflicting results in
-  an arbitrarily weighted index.
+```bash
+./.venv/bin/python -m unstuck build
+./.venv/bin/python -m unstuck analyze
+./.venv/bin/python -m unstuck charts
+./.venv/bin/python -m unstuck bundle
+./.venv/bin/python -m unstuck verify
+```
 
-Before interpreting the pilot, specify the evidence needed for three possible
-conclusions: **frontier-only progress**, **sectoral escape from stagnation**, and
-**broad-based escape**. The latter requires sustained deployed gains across
-multiple non-computing domains and corroborating economic or societal outcomes.
-The choice of domains, duration, and thresholds must be disclosed and tested for
-sensitivity rather than chosen to obtain a preferred verdict.
+For new observations, run `./.venv/bin/python -m unstuck fetch --refresh` before
+rebuilding. Review source vintages, coverage changes and chart exports before
+publishing; there is no scheduled automatic refresh yet.
 
-## Milestones and deliverables
+## Data integrity
 
-1. **Charter and measurement design:** establish the question, scope, source
-   inventory, and evidence rules. This README is the initial charter.
-2. **Validated data foundation:** acquire the productivity, EIA, and NHGRI
-   histories; record source URLs, retrieval dates, units, licenses, source
-   vintages, checksums, and coverage. Check duplicates, missing periods, and
-   transformations. Retain complete permitted source downloads.
-3. **Pilot analysis:** connect capability, deployment, and outcomes in energy
-   and health; establish the computing comparison and productivity baseline.
-   Document evidence gaps before expanding the scope.
-4. **Breadth and robustness:** add transport and construction, test alternative
-   historical windows, and assess whether gains are concentrated or widespread.
-5. **Publication:** produce an evidence-led essay, a reproducible chart set,
-   complete analysis-data downloads, and a limitations/methods explanation.
+No API keys are required. Complete public-source responses, retrieval times,
+request parameters, source rights and hashes are retained under [`data/raw/`](data/raw/).
+The [data documentation](data/README.md) defines populations, units, deflation,
+coverage breaks, missingness and reproduction commands. Missing observations
+are never replaced with zero or invented extensions.
 
-The initial chart set should cover the productivity timeline; energy costs
-versus deployment and household outcomes; sequencing costs versus clinical
-outcomes; computing progress versus realized use; and a sector evidence matrix
-that includes transport and construction. The three pilot figures cover only
-the available portions of this agenda; system costs, clinical outcomes,
-computing, transport, and construction still require data and analysis.
+The [complete download](downloads/unstuck-pilot.zip) contains source data,
+normalized observations, analysis tables, figures, documentation and reproduction
+code, not metadata alone. Verification checks every archived member against
+the published files. Tests and style checks run with:
 
-Keep raw sources, cleaned data, transformations, and figures separate. Large or
-redistribution-restricted data should use an appropriate external archive and
-reproducible retrieval instructions rather than be copied indiscriminately into
-Git. Downloadable analysis data should contain the complete underlying rows,
-not only metadata.
-
-Commit and push verified, coherent milestones to GitHub as they are completed,
-including data-validation and analysis progress. Do not publish an interim
-finding as a settled verdict.
+```bash
+./.venv/bin/python -m pytest
+./.venv/bin/ruff check .
+./.venv/bin/ruff format --check .
+```

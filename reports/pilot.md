@@ -91,8 +91,9 @@ is not evidence that the underlying progress is absent.
 ## Figures, data, and reproduction
 
 The publication directory contains three chart bundles, each with a PNG, SVG,
-exact plotted CSV, caption, alt text, and provenance. Warm-paper variants share
-the same content. The download bundle includes complete source responses,
+exact plotted CSV, caption, alt text, and provenance. Warm-paper and neutral
+article-page copies preserve the same content. The download includes complete
+source responses,
 normalized observations, chart data, reports, and reproduction code, not just
 metadata. See `data/README.md` for definitions and commands.
 
