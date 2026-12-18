@@ -1,7 +1,7 @@
 {
   "file": "unstuck-pilot.zip",
-  "sha256": "05118060b831e28eb07c403137bfdba31222a6685edfdcca370d2d3ec8d0a9f4",
-  "bytes": 37287216,
+  "sha256": "6d6b71826bc444d9c28e799d4400f78b04d472e4b3f04db1154299240fa441c6",
+  "bytes": 37287221,
   "code_sha256": "11aaa715ffe3c4817e40f0c2b08312a10414318f0c0ed06812aefc1193d56cbd",
   "files": [
     {
@@ -11,8 +11,8 @@
     },
     {
       "path": ".github/workflows/validate.yml",
-      "sha256": "9fb2b816addb2a11a9762ca7ab70561b75c9392fa7fb6181489ff18aee22da6c",
-      "bytes": 1169
+      "sha256": "87dafa589c60092514829b3b4ed276e60509dc05d33c1bb1105e7d00a4905f87",
+      "bytes": 1177
     },
     {
       "path": ".gitignore",
