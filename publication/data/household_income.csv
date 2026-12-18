@@ -1,0 +1,19 @@
+panel,year,value,unit,source_table
+Real median income,2017,78600.0,2025 USD,household_income_annual
+Real median income,2018,79620.0,2025 USD,household_income_annual
+Real median income,2019,85320.0,2025 USD,household_income_annual
+Real median income,2020,83590.0,2025 USD,household_income_annual
+Real median income,2021,83270.0,2025 USD,household_income_annual
+Real median income,2022,81460.0,2025 USD,household_income_annual
+Real median income,2023,84730.0,2025 USD,household_income_annual
+Real median income,2024,85210.0,2025 USD,household_income_annual
+Real median income,2025,87460.0,2025 USD,household_income_annual
+Money-income Gini,2017,0.489,"Coefficient, 0-1",household_inequality_annual
+Money-income Gini,2018,0.486,"Coefficient, 0-1",household_inequality_annual
+Money-income Gini,2019,0.484,"Coefficient, 0-1",household_inequality_annual
+Money-income Gini,2020,0.488,"Coefficient, 0-1",household_inequality_annual
+Money-income Gini,2021,0.494,"Coefficient, 0-1",household_inequality_annual
+Money-income Gini,2022,0.488,"Coefficient, 0-1",household_inequality_annual
+Money-income Gini,2023,0.485,"Coefficient, 0-1",household_inequality_annual
+Money-income Gini,2024,0.489,"Coefficient, 0-1",household_inequality_annual
+Money-income Gini,2025,0.49,"Coefficient, 0-1",household_inequality_annual

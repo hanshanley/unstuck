@@ -15,6 +15,12 @@ grouped here into **20 non-overlapping major sectors**.
 It covers 1997-2024, in the April 2026 release. All industries are retained,
 not just the fastest-growing or most technology-associated examples.
 
+The [thematic chapters](../reports/chapters/README.md) connect accounting to
+capability, deployment and public outcomes. The
+[20-sector coverage map](../reports/sector_outcome_coverage.md)
+states which measures are direct, selected-subsector context or still missing;
+national outcomes are not silently assigned to a single producer industry.
+
 **These are integrated production-account estimates, not the official BLS
 industry productivity series.** Industry TFP uses gross output and KLEMS
 inputs. Integrated labor productivity is **gross output per hour**, not the

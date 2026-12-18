@@ -154,3 +154,106 @@ panel_keys = ["sector_code"]
 core = ["334", "514", "5415"]
 broad = ["334", "511", "513", "514", "5415"]
 qualification = "Analyst-defined production-account groupings, not all AI or all digital activity. Code 513 combines broadcasting and telecommunications; 511 includes publishing and software. Other industries also use computing."
+
+[[metrics]]
+id = "household_income"
+domain = "households"
+table = "household_income_annual"
+field = "real_median_household_income_usd"
+unit = "publisher real USD/household; price base recorded in table"
+role = "outcome"
+change = "log"
+direction = 1
+breaks = [2013, 2017]
+
+[[metrics]]
+id = "household_gini"
+domain = "households"
+table = "household_inequality_annual"
+field = "money_income_gini"
+unit = "money-income Gini coefficient, 0-1"
+role = "outcome"
+change = "difference"
+direction = -1
+breaks = [2013, 2017]
+
+[[metrics]]
+id = "electricity_budget"
+domain = "energy"
+table = "electricity_affordability_benchmark"
+field = "fixed_usage_cost_share_of_median_income_pct"
+unit = "10,000 kWh benchmark / pretax median household income, percent"
+role = "outcome"
+change = "difference"
+direction = -1
+breaks = [1996, 2013, 2017]
+
+[[metrics]]
+id = "farm_tfp"
+domain = "agriculture"
+table = "agricultural_productivity_annual"
+field = "tfp_index"
+unit = "USDA aggregate farm TFP, 2015=1"
+role = "accounting"
+change = "log"
+direction = 1
+breaks = []
+
+[[metrics]]
+id = "energy_co2"
+domain = "energy"
+table = "energy_co2_per_person_annual"
+field = "energy_co2_metric_tons_per_person"
+unit = "territorial energy-related CO2, metric tonnes/person"
+role = "outcome"
+change = "log"
+direction = -1
+breaks = []
+
+[[metrics]]
+id = "reliability"
+domain = "energy"
+table = "electricity_reliability_annual"
+field = "ieee_all_events_saidi_minutes"
+unit = "IEEE SAIDI minutes/customer/year; reporting utilities"
+role = "outcome"
+change = "difference"
+direction = -1
+breaks = []
+
+[[metrics]]
+id = "peer_gdp"
+domain = "international"
+table = "peer_real_gdp_annual"
+field = "value"
+unit = "output/person, constant-2021-PPP international dollars"
+role = "outcome"
+change = "log"
+direction = 1
+breaks = []
+panel_keys = ["country_code"]
+
+[[metrics]]
+id = "peer_life"
+domain = "international"
+table = "peer_life_expectancy_annual"
+field = "value"
+unit = "WDI country period life expectancy, years"
+role = "outcome"
+change = "difference"
+direction = 1
+breaks = []
+panel_keys = ["country_code"]
+
+[[metrics]]
+id = "learning"
+domain = "education"
+table = "learning_outcomes_assessments"
+field = "mean_scale_score"
+unit = "NAEP grade 4 subject-specific scale points; not percentages"
+role = "outcome"
+change = "difference"
+direction = 1
+breaks = []
+frequency = "assessment years only"
+panel_keys = ["subject"]

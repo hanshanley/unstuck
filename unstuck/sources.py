@@ -4,8 +4,13 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
+import subprocess
+import tempfile
 import urllib.request
+import urllib.response
 from datetime import UTC, datetime
+from email.parser import BytesHeaderParser
 from io import BytesIO
 from pathlib import Path
 
@@ -13,8 +18,66 @@ ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "UnstuckResearch/0.1 (https://github.com/hanshanley/unstuck)"
 
 
+def open_download(source: dict, request, cache: Path):
+    if source.get("transport") != "curl":
+        return urllib.request.urlopen(request, timeout=source.get("timeout_seconds", 90))
+    if "request_json" in source:
+        raise ValueError("The secure curl transport supports GET sources only")
+    timeout = source.get("timeout_seconds", 90)
+    with tempfile.TemporaryDirectory(prefix="source-curl-", dir=cache) as folder:
+        body, headers = Path(folder) / "body", Path(folder) / "headers"
+        result = subprocess.run(
+            [
+                "curl",
+                "--fail",
+                "--location",
+                "--silent",
+                "--show-error",
+                "--proto",
+                "=https",
+                "--max-time",
+                str(timeout),
+                "--max-filesize",
+                str(80 * 1024 * 1024),
+                "--user-agent",
+                USER_AGENT,
+                "--output",
+                str(body),
+                "--dump-header",
+                str(headers),
+                "--write-out",
+                "%{url_effective}",
+                source["url"],
+            ],
+            capture_output=True,
+            check=True,
+            timeout=timeout + 5,
+        )
+        blocks = [
+            block
+            for block in re.split(rb"\r?\n\r?\n", headers.read_bytes())
+            if block.startswith(b"HTTP/")
+        ]
+        if not blocks:
+            raise ValueError("Missing secure curl response headers")
+        header_bytes = b"\n".join(blocks[-1].splitlines()[1:])
+        metadata = BytesHeaderParser().parsebytes(header_bytes)
+        data = body.read_bytes()
+        if len(data) > 80 * 1024 * 1024:
+            raise ValueError("Source exceeds the 80 MiB limit")
+        return urllib.response.addinfourl(BytesIO(data), metadata, result.stdout.decode(), 200)
+
+
 def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def request_sha256(source: dict) -> str:
+    return hashlib.sha256(
+        json.dumps(
+            {"url": source["url"], "body": source.get("request_json")}, sort_keys=True
+        ).encode()
+    ).hexdigest()
 
 
 def retrieve(source: dict, root: Path = ROOT, *, refresh: bool = False) -> tuple[bytes, dict]:
@@ -22,11 +85,7 @@ def retrieve(source: dict, root: Path = ROOT, *, refresh: bool = False) -> tuple
     cache.mkdir(parents=True, exist_ok=True)
     target = cache / f"{source['id']}.bin"
     receipt = cache / f"{source['id']}.json"
-    request_hash = hashlib.sha256(
-        json.dumps(
-            {"url": source["url"], "body": source.get("request_json")}, sort_keys=True
-        ).encode()
-    ).hexdigest()
+    request_hash = request_sha256(source)
     if target.exists() and receipt.exists() and not refresh:
         metadata = json.loads(receipt.read_text())
         if (
@@ -41,7 +100,7 @@ def retrieve(source: dict, root: Path = ROOT, *, refresh: bool = False) -> tuple
         headers["Content-Type"] = "application/json"
     request = urllib.request.Request(source["url"], data=body, headers=headers)
     limit = 80 * 1024 * 1024
-    with urllib.request.urlopen(request, timeout=source.get("timeout_seconds", 90)) as response:
+    with open_download(source, request, cache) as response:
         parts = []
         size = 0
         while chunk := response.read(1024 * 1024):
@@ -392,7 +451,9 @@ def source_requests(end_year: int) -> list[dict]:
                 "rights": "Federal government data; cite BLS.",
             }
         )
-    return sources
+    from .holistic_sources import source_requests as holistic_requests
+
+    return sources + holistic_requests()
 
 
 def extract_workbook(data: bytes, source: dict) -> bytes:
@@ -435,6 +496,57 @@ def validate_download(source: dict, data: bytes) -> None:
                 len(row) != sheet["max_column"] for row in sheet["rows"]
             ):
                 raise ValueError(f"{name}: incomplete source rows or columns")
+    elif source["format"] == "clinical_trial_json":
+        payload = json.loads(data)
+        identity = payload.get("protocolSection", {}).get("identificationModule", {})
+        if identity.get("nctId") != source["trial_id"] or not payload.get("resultsSection"):
+            raise ValueError(f"{source['id']}: missing trial identity or full results")
+    elif source["format"] == "naep_json":
+        payload = json.loads(data)
+        rows = payload.get("result")
+        if payload.get("status") != 200 or not isinstance(rows, list) or not rows:
+            raise ValueError(f"{source['id']}: unsuccessful or empty NAEP query")
+        q = source["query"]
+        if any(
+            row.get("subject") != q["subject"]
+            or row.get("grade") != 4
+            or row.get("jurisdiction") != "NT"
+            or row.get("variable") != "TOTAL"
+            or row.get("scale") != q["subscale"]
+            or row.get("stattype", row.get("statType")) != q["stattype"]
+            for row in rows
+        ):
+            raise ValueError(f"{source['id']}: NAEP population/query mismatch")
+        years = {int(year[:4]) for year in q["Year"].split(",")}
+        if q["type"] == "data" and (
+            {row["year"] for row in rows} != years or len(rows) != len(years)
+        ):
+            raise ValueError(f"{source['id']}: incomplete NAEP assessment-year response")
+        if q["type"] == "sigacrossyear":
+            pairs = {(a, b) for a in years for b in years if a != b}
+            if (
+                len(rows) != len(pairs)
+                or {(row["focalYear"], row["targetYear"]) for row in rows} != pairs
+            ):
+                raise ValueError(f"{source['id']}: incomplete NAEP paired-year response")
+    elif source["format"] == "owid_indicator_metadata":
+        payload = json.loads(data)
+        if payload.get("nonRedistributable") is not False or not payload.get("origins"):
+            raise ValueError(f"{source['id']}: missing redistribution/provenance declaration")
+    elif source["format"] == "owid_metadata":
+        payload = json.loads(data)
+        if not isinstance(payload.get("columns"), dict) or not payload.get("chart"):
+            raise ValueError(f"{source['id']}: missing provider definitions")
+    elif source["format"] == "owid_csv":
+        import csv
+        from io import StringIO
+
+        reader = csv.DictReader(StringIO(data.decode("utf-8-sig")))
+        if not {"Entity", "Code", "Year", source["value_column"]} <= set(reader.fieldnames or []):
+            raise ValueError(f"{source['id']}: incomplete provider CSV schema")
+        codes = {row["Code"] for row in reader}
+        if not {"USA", "GBR", "DEU", "FRA", "JPN", "KOR"} <= codes:
+            raise ValueError(f"{source['id']}: lost required peer coverage")
     elif source["format"] == "html":
         html = data.decode("utf-8-sig")
         if any(marker not in html for marker in source["expected_markers"]):
@@ -477,43 +589,64 @@ def fetch(root: Path = ROOT, *, refresh: bool = False, end_year: int | None = No
     requests = source_requests(end_year)
     active_ids = {source["id"] for source in requests}
     entries = {key: value for key, value in entries.items() if key in active_ids}
-    for source in requests:
-        target = raw / source["file"]
-        if target.exists() and not refresh:
-            entry = entries.get(source["id"])
-            if not entry or sha256(target) != entry["sha256"]:
-                raise ValueError(
-                    f"{target}: untracked or changed raw source; inspect before refreshing"
-                )
-            validate_download(source, target.read_bytes())
-            entries[source["id"]] = {**entry, **source}
-            print(f"Verified cached {source['file']}", flush=True)
-            continue
-        data, response_metadata = retrieve(source, root, refresh=refresh)
-        if source["format"] == "workbook_sheet_extract":
-            data = extract_workbook(data, source)
-        validate_download(source, data)
-        target.write_bytes(data)
-        entries[source["id"]] = {
-            **source,
-            **response_metadata,
-            "bytes": len(data),
-            "sha256": sha256(target),
-        }
-        manifest_path.write_text(
-            json.dumps({"sources": sorted(entries.values(), key=lambda item: item["id"])}, indent=2)
+    with tempfile.TemporaryDirectory(prefix="raw-stage-", dir=root / "data") as folder:
+        staged = Path(folder)
+        for source in requests:
+            target = raw / source["file"]
+            if target.exists() and not refresh:
+                entry = entries.get(source["id"])
+                if not entry or sha256(target) != entry["sha256"]:
+                    raise ValueError(
+                        f"{target}: untracked or changed raw source; inspect before refreshing"
+                    )
+                archived_request = entry.get("request_sha256") or request_sha256(entry)
+                if archived_request != request_sha256(source):
+                    raise ValueError(f"{source['id']}: request changed; review and refresh")
+                validate_download(source, target.read_bytes())
+                entries[source["id"]] = {**entry, **source, "request_sha256": archived_request}
+                print(f"Verified cached {source['file']}", flush=True)
+                continue
+            data, response_metadata = retrieve(source, root, refresh=refresh)
+            if source["format"] == "workbook_sheet_extract":
+                data = extract_workbook(data, source)
+            validate_download(source, data)
+            candidate = staged / source["file"]
+            candidate.write_bytes(data)
+            entries[source["id"]] = {
+                **source,
+                **response_metadata,
+                "bytes": len(data),
+                "sha256": sha256(candidate),
+            }
+            print(f"Staged {source['file']}: {len(data):,} bytes", flush=True)
+        candidate_manifest = staged / "manifest.json"
+        candidate_manifest.write_text(
+            json.dumps(
+                {
+                    "request_end_year": end_year,
+                    "sources": sorted(entries.values(), key=lambda item: item["id"]),
+                },
+                indent=2,
+            )
             + "\n"
         )
-        print(f"Downloaded {source['file']}: {len(data):,} bytes", flush=True)
-    manifest_path.write_text(
-        json.dumps({"sources": sorted(entries.values(), key=lambda item: item["id"])}, indent=2)
-        + "\n"
-    )
+        for source in requests:
+            candidate = staged / source["file"]
+            if candidate.exists():
+                candidate.replace(raw / source["file"])
+        candidate_manifest.replace(manifest_path)
 
 
 def verify_raw(root: Path = ROOT) -> list[dict]:
     raw = root / "data" / "raw"
-    sources = json.loads((raw / "manifest.json").read_text())["sources"]
+    manifest = json.loads((raw / "manifest.json").read_text())
+    sources = manifest["sources"]
+    if "request_end_year" in manifest:
+        expected = {item["id"]: item for item in source_requests(manifest["request_end_year"])}
+        if len(sources) != len(expected) or {item["id"] for item in sources} != set(expected):
+            raise ValueError("Raw source manifest has incomplete requested coverage")
+        if any(item["request_sha256"] != request_sha256(expected[item["id"]]) for item in sources):
+            raise ValueError("Declared source request changed; inspect and fetch before rebuilding")
     for source in sources:
         path = raw / source["file"]
         if sha256(path) != source["sha256"] or path.stat().st_size != source["bytes"]:

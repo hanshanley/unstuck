@@ -288,3 +288,106 @@ the automated text-bound and hash checks before publishing a new vintage.
 `downloads/unstuck-pilot.zip` contains complete source responses and all analysis
 inputs, outputs, and code. Its separate manifest checks every archived member
 against the working files; it is not a metadata-only download.
+
+## Holistic outcome and benchmark additions
+
+| File | Definition and scope |
+| --- | --- |
+| `household_income_annual.csv` | Census household money income before taxes, via FRED, 1984-2025. Both published nominal and real medians are retained. The current real series is in **2025 C-CPI-U dollars**: C-CPI-U from 2000, R-CPI-U-RS before 2000. It is not equivalised disposable income or individual earnings. |
+| `household_inequality_annual.csv` | Published Census household money-income Gini, 1967-2025, coefficient **0-1**, not a percentage. Older collection/processing methods are not harmonised by us. |
+| `electricity_affordability_benchmark.csv` | Same-year nominal EIA residential unit price times a **fixed 10,000 kWh annual benchmark**, divided by nominal median household income. This is an illustration, not observed bills, tariffs, median household energy burden or a distributional affordability estimate. No incompatible real deflators are divided. |
+| `agricultural_productivity_annual.csv` | Every Table 1 farm output/input/TFP index, USDA ERS June 2026 national account, 1948-2023, **2015=1**. Published five-decimal values are retained. The complete Table 1a price/implicit-quantity workbook is also archived; it is not used to invent a new food-price measure. |
+| `electricity_reliability_annual.csv` | EIA Electric Power Annual Table 11.1, 2015-2025. All IEEE and any-method SAIDI, SAIFI and CAIDI columns are retained separately. SAIDI/CAIDI units are minutes; SAIFI is interruption frequency. Reporting utilities change over time. |
+| `energy_co2_annual.csv` | All annual series in EIA MER Table 11.1, 1973-2025, million metric tonnes of energy-related CO2. Use the publisher's total `TETCEUS`, not an improvised sum of selected fuel components. |
+| `energy_co2_per_person_annual.csv` | Published total energy CO2 x 1,000 / same-year BEA population in thousands, yielding metric tonnes/person. These are territorial energy emissions, not all greenhouse gases, lifecycle emissions or emissions embodied in imports. |
+| `peer_real_gdp_annual.csv` | Six preselected countries, 1990-2025, WDI/Eurostat/OECD/IMF via OWID. Constant-2021-PPP output/person, not current PPPs, market FX, median income or welfare. Complete provider response and original-source metadata/licenses are retained. |
+| `peer_life_expectancy_annual.csv` | World Bank WDI country estimates via FRED, six countries, 1960-2024. The direct comparison uses the complete shared 2011-2024 period. Country methods and release vintages still vary. |
+| `peer_life_expectancy_un_annual.csv` | Provider sensitivity: UN WPP 2024 historical estimates, six countries, 1950-2023, via OWID. Source inputs exclude pre-1950 mixed historical numbers and later projections. Never append these estimates to the main WDI or NCHS series. |
+| `learning_outcomes_assessments.csv` | NCES NAEP grade 4, national **all students**, reading and mathematics, seven requested assessment years 2011-2024. Separate subject scale points, not percentages correct or grade-equivalent years. No annual interpolation. |
+| `learning_official_comparisons.csv` | Every official ordered comparison among 2011, 2019 and 2024 for both subjects. Differences are **focal minus target**, reconciled to the mean estimates. Published significance classifications are not our tests or causal effects. |
+| `holistic_data_checks.csv` | Farm output/input/TFP identity within five-decimal publication rounding. This is internal accounting QA, not independent validation of a production model or causal technology attribution. |
+
+### Household comparability and uncertainty
+
+Census documents redesigned income questions for income year **2013** and a
+processing update with revised observations available from **2017**. The main
+income/Gini panels begin in 2017; the takeaway comparison begins in 2019. We do
+not apply a fixed historical rescaling to claim a constant-method income history.
+See the archived `census_income_methods.html`. Earlier histories remain in the
+tables with their qualifications, not silently deleted. Survey nonresponse,
+household composition and sampling uncertainty also matter. No income/Gini
+significance claim is inferred from annual fluctuations or an unavailable SE.
+
+### Physical production and energy delivery
+
+Farm output/input/TFP indexes reconcile under the source identity and base.
+Their log changes therefore admit an **accounting** split, not a causal estimate
+of mechanisation, genetics, management or R&D. The indices are weighted economic
+quantities, not tonnes of food. Labor input is not a farmer headcount. USDA TFP
+and integrated BEA-BLS industry TFP have different definitions and are not forced
+to match or spliced to make one continuous account.
+
+IEEE reliability metrics are kept apart from EIA's any-method aggregates.
+Major-event days use the IEEE rolling five-year duration threshold; non-IEEE
+utilities define major events differently. The chart converts published minutes
+to hours and records both columns. Excluding major events is not an all-weather
+performance estimate, a causal climate classification or a renewables effect.
+Utility/customer coverage changes, so this is not a fixed-panel comparison.
+
+### International reconciliation and attribution
+
+The six countries are the U.S., UK, Germany, France, Japan and South Korea.
+They are selected benchmarks, not a representative global sample; South Korea
+is an explicit catch-up comparator. Matched comparisons use the same observed
+country-years and provider definition. Raw longer histories remain available.
+GDP uses constant-2021-PPP volumes; no current-year exchange-rate conversion or
+second CPI adjustment is applied. Indexing does not itself harmonise definitions.
+
+The national U.S. chapter retains NCHS. The peer comparison retains WDI for every
+country. `reports/life_expectancy_source_comparison.csv` shows the NCHS/WDI/UN
+overlap: different provider estimates are not described as an actual jump in
+life expectancy. No UN estimate or national extra year is appended to the WDI
+comparison. Period estimates are not forecasts of a birth cohort's lifespan.
+
+### Learning and causal evidence
+
+NAEP service requests, result flags and service versions are archived. Mean
+estimates and paired comparisons must reconcile and share a service version.
+Missing/suppressed statistics are not zero. The public service warns that
+results can be revised: these are explicitly versioned snapshots, not a claim
+that a saved response is a perpetually current live estimate. Official paired
+classifications are retained without fabricating standard errors or attributing
+score changes to technology, pandemic policy or school resources.
+
+`reports/causal_evidence.csv` contains the complete selected estimate-level
+research dataset: randomized clinical primary endpoints and mortality contrasts,
+plus explicitly curated published writing-experiment estimates. Full public
+ClinicalTrials.gov protocol/results/adverse-event JSON is archived. Hazard
+ratios remain hazard ratios, with their reported 95% intervals—not absolute risk
+reductions or percentage-point benefits. The trials have specific populations,
+industry sponsors and limited follow-up. Selected cases are not a systematic
+review or a score for all medical innovation.
+
+The Noy-Zhang numeric extract is identified as a published-result synthesis,
+not our participant-level reanalysis. Its original participant essays and code
+are not redistributed. The recorded feasibility review does not assert that
+reuse is prohibited; original data/design/reuse prerequisites are simply not
+treated as satisfied by a public link alone. No national AI effect, experience-
+curve causal coefficient or refitted clinical hazard model is claimed.
+
+### Rights and refresh integrity
+
+Credit Census, USDA ERS, EIA, NCES/NAEP, BEA, BLS, NCHS/NCI, FRED, the original
+study investigators/sponsors, World Bank and OWID as applicable. WDI metadata
+retain **CC BY 4.0** attribution; the UN observations used here retain
+**CC BY 3.0 IGO**. OWID metadata and processing are credited separately.
+No pre-1950 Riley/JSTOR numerical series is republished in the selected life input.
+
+USDA downloads use system `curl` with ordinary TLS verification for provider
+certificate compatibility; TLS verification is never disabled. Provider
+responses are byte-preserved. A refresh stages every new source and manifest
+before promotion; a failed provider cannot partially replace the saved source
+snapshot. Cached responses must match the archived URL/body request, and the
+manifest records the request end-year so future offline verification does not
+silently switch catalogues. Required history, peer coverage and assessment
+coordinates are checked; a different statistic cannot be relabelled as a mean.

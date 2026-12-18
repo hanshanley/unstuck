@@ -1,0 +1,743 @@
+year,series_id,description,emissions_million_metric_tons,source_value,source_id
+1973,AVTCEUS,Aviation Gasoline CO2 Emissions,5.771,5.771,eia_energy_co2
+1973,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1220.714,1220.714,eia_energy_co2
+1973,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",485.041,485.041,eia_energy_co2
+1973,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,79.54,79.54,eia_energy_co2
+1973,JFTCEUS,Jet Fuel CO2 Emissions,154.162,154.162,eia_energy_co2
+1973,KSTCEUS,Kerosene CO2 Emissions,32.747,32.747,eia_energy_co2
+1973,LUTCEUS,Lubricants CO2 Emissions,13.29,13.29,eia_energy_co2
+1973,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",911.241,911.241,eia_energy_co2
+1973,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1175.252,1175.252,eia_energy_co2
+1973,OPTCEUS,Other Petroleum Products CO2 Emissions,102.153,102.153,eia_energy_co2
+1973,PCTCEUS,Petroleum Coke CO2 Emissions,55.137,55.137,eia_energy_co2
+1973,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2325.281,2325.281,eia_energy_co2
+1973,RFTCEUS,Residual Fuel Oil CO2 Emissions,486.2,486.2,eia_energy_co2
+1973,TETCEUS,Total Energy CO2 Emissions,4721.247,4721.247,eia_energy_co2
+1974,AVTCEUS,Aviation Gasoline CO2 Emissions,5.66,5.66,eia_energy_co2
+1974,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1199.352,1199.352,eia_energy_co2
+1974,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",462.397,462.397,eia_energy_co2
+1974,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,76.569,76.569,eia_energy_co2
+1974,JFTCEUS,Jet Fuel CO2 Emissions,144.427,144.427,eia_energy_co2
+1974,KSTCEUS,Kerosene CO2 Emissions,26.704,26.704,eia_energy_co2
+1974,LUTCEUS,Lubricants CO2 Emissions,12.728,12.728,eia_energy_co2
+1974,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",892.546,892.546,eia_energy_co2
+1974,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1134.594,1134.594,eia_energy_co2
+1974,OPTCEUS,Other Petroleum Products CO2 Emissions,101.288,101.288,eia_energy_co2
+1974,PCTCEUS,Petroleum Coke CO2 Emissions,50.473,50.473,eia_energy_co2
+1974,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2227.39,2227.39,eia_energy_co2
+1974,RFTCEUS,Residual Fuel Oil CO2 Emissions,454.598,454.598,eia_energy_co2
+1974,TETCEUS,Total Energy CO2 Emissions,4561.336,4561.336,eia_energy_co2
+1975,AVTCEUS,Aviation Gasoline CO2 Emissions,4.911,4.911,eia_energy_co2
+1975,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1195.102,1195.102,eia_energy_co2
+1975,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",447.176,447.176,eia_energy_co2
+1975,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,72.841,72.841,eia_energy_co2
+1975,JFTCEUS,Jet Fuel CO2 Emissions,145.616,145.616,eia_energy_co2
+1975,KSTCEUS,Kerosene CO2 Emissions,24.064,24.064,eia_energy_co2
+1975,LUTCEUS,Lubricants CO2 Emissions,11.268,11.268,eia_energy_co2
+1975,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",911.268,911.268,eia_energy_co2
+1975,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1042.853,1042.853,eia_energy_co2
+1975,OPTCEUS,Other Petroleum Products CO2 Emissions,96.927,96.927,eia_energy_co2
+1975,PCTCEUS,Petroleum Coke CO2 Emissions,52.102,52.102,eia_energy_co2
+1975,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2190.27,2190.27,eia_energy_co2
+1975,RFTCEUS,Residual Fuel Oil CO2 Emissions,424.097,424.097,eia_energy_co2
+1975,TETCEUS,Total Energy CO2 Emissions,4428.225,4428.225,eia_energy_co2
+1976,AVTCEUS,Aviation Gasoline CO2 Emissions,4.664,4.664,eia_energy_co2
+1976,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1281.249,1281.249,eia_energy_co2
+1976,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",492.737,492.737,eia_energy_co2
+1976,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,75.039,75.039,eia_energy_co2
+1976,JFTCEUS,Jet Fuel CO2 Emissions,144.116,144.116,eia_energy_co2
+1976,KSTCEUS,Kerosene CO2 Emissions,25.695,25.695,eia_energy_co2
+1976,LUTCEUS,Lubricants CO2 Emissions,12.518,12.518,eia_energy_co2
+1976,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",955.258,955.258,eia_energy_co2
+1976,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1063.161,1063.161,eia_energy_co2
+1976,OPTCEUS,Other Petroleum Products CO2 Emissions,105.092,105.092,eia_energy_co2
+1976,PCTCEUS,Petroleum Coke CO2 Emissions,51.548,51.548,eia_energy_co2
+1976,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2350.496,2350.496,eia_energy_co2
+1976,RFTCEUS,Residual Fuel Oil CO2 Emissions,483.828,483.828,eia_energy_co2
+1976,TETCEUS,Total Energy CO2 Emissions,4694.906,4694.906,eia_energy_co2
+1977,AVTCEUS,Aviation Gasoline CO2 Emissions,4.863,4.863,eia_energy_co2
+1977,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1315.802,1315.802,eia_energy_co2
+1977,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",525.595,525.595,eia_energy_co2
+1977,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,73.753,73.753,eia_energy_co2
+1977,JFTCEUS,Jet Fuel CO2 Emissions,151.264,151.264,eia_energy_co2
+1977,KSTCEUS,Kerosene CO2 Emissions,26.542,26.542,eia_energy_co2
+1977,LUTCEUS,Lubricants CO2 Emissions,13.097,13.097,eia_energy_co2
+1977,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",979.835,979.835,eia_energy_co2
+1977,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1041.406,1041.406,eia_energy_co2
+1977,OPTCEUS,Other Petroleum Products CO2 Emissions,117.689,117.689,eia_energy_co2
+1977,PCTCEUS,Petroleum Coke CO2 Emissions,56.553,56.553,eia_energy_co2
+1977,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2478.228,2478.228,eia_energy_co2
+1977,RFTCEUS,Residual Fuel Oil CO2 Emissions,529.037,529.037,eia_energy_co2
+1977,TETCEUS,Total Energy CO2 Emissions,4835.436,4835.436,eia_energy_co2
+1978,AVTCEUS,Aviation Gasoline CO2 Emissions,4.941,4.941,eia_energy_co2
+1978,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1314.266,1314.266,eia_energy_co2
+1978,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",538.161,538.161,eia_energy_co2
+1978,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,71.192,71.192,eia_energy_co2
+1978,JFTCEUS,Jet Fuel CO2 Emissions,153.919,153.919,eia_energy_co2
+1978,KSTCEUS,Kerosene CO2 Emissions,26.575,26.575,eia_energy_co2
+1978,LUTCEUS,Lubricants CO2 Emissions,14.065,14.065,eia_energy_co2
+1978,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1011.917,1011.917,eia_energy_co2
+1978,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1045.577,1045.577,eia_energy_co2
+1978,OPTCEUS,Other Petroleum Products CO2 Emissions,129.028,129.028,eia_energy_co2
+1978,PCTCEUS,Petroleum Coke CO2 Emissions,54.057,54.057,eia_energy_co2
+1978,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2524.557,2524.557,eia_energy_co2
+1978,RFTCEUS,Residual Fuel Oil CO2 Emissions,520.702,520.702,eia_energy_co2
+1978,TETCEUS,Total Energy CO2 Emissions,4884.4,4884.4,eia_energy_co2
+1979,AVTCEUS,Aviation Gasoline CO2 Emissions,4.862,4.862,eia_energy_co2
+1979,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1427.55,1427.55,eia_energy_co2
+1979,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",519.151,519.151,eia_energy_co2
+1979,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,81.865,81.865,eia_energy_co2
+1979,JFTCEUS,Jet Fuel CO2 Emissions,156.752,156.752,eia_energy_co2
+1979,KSTCEUS,Kerosene CO2 Emissions,28.454,28.454,eia_energy_co2
+1979,LUTCEUS,Lubricants CO2 Emissions,14.717,14.717,eia_energy_co2
+1979,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",960.397,960.397,eia_energy_co2
+1979,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1080.846,1080.846,eia_energy_co2
+1979,OPTCEUS,Other Petroleum Products CO2 Emissions,136.718,136.718,eia_energy_co2
+1979,PCTCEUS,Petroleum Coke CO2 Emissions,52.031,52.031,eia_energy_co2
+1979,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2441.816,2441.816,eia_energy_co2
+1979,RFTCEUS,Residual Fuel Oil CO2 Emissions,486.868,486.868,eia_energy_co2
+1979,TETCEUS,Total Energy CO2 Emissions,4950.212,4950.212,eia_energy_co2
+1980,AVTCEUS,Aviation Gasoline CO2 Emissions,4.45,4.45,eia_energy_co2
+1980,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1453.891,1453.891,eia_energy_co2
+1980,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",450.809,450.809,eia_energy_co2
+1980,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,78.025,78.025,eia_energy_co2
+1980,JFTCEUS,Jet Fuel CO2 Emissions,155.811,155.811,eia_energy_co2
+1980,KSTCEUS,Kerosene CO2 Emissions,24.056,24.056,eia_energy_co2
+1980,LUTCEUS,Lubricants CO2 Emissions,13.105,13.105,eia_energy_co2
+1980,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",900.614,900.614,eia_energy_co2
+1980,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1058.408,1058.408,eia_energy_co2
+1980,OPTCEUS,Other Petroleum Products CO2 Emissions,134.068,134.068,eia_energy_co2
+1980,PCTCEUS,Petroleum Coke CO2 Emissions,50.116,50.116,eia_energy_co2
+1980,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2244.35,2244.35,eia_energy_co2
+1980,RFTCEUS,Residual Fuel Oil CO2 Emissions,433.295,433.295,eia_energy_co2
+1980,TETCEUS,Total Energy CO2 Emissions,4756.649,4756.649,eia_energy_co2
+1981,AVTCEUS,Aviation Gasoline CO2 Emissions,3.891,3.891,eia_energy_co2
+1981,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1503.037,1503.037,eia_energy_co2
+1981,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",443.648,443.648,eia_energy_co2
+1981,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,77.922,77.922,eia_energy_co2
+1981,JFTCEUS,Jet Fuel CO2 Emissions,146.691,146.691,eia_energy_co2
+1981,KSTCEUS,Kerosene CO2 Emissions,19.215,19.215,eia_energy_co2
+1981,LUTCEUS,Lubricants CO2 Emissions,12.569,12.569,eia_energy_co2
+1981,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",899.38,899.38,eia_energy_co2
+1981,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1032.434,1032.434,eia_energy_co2
+1981,OPTCEUS,Other Petroleum Products CO2 Emissions,85.381,85.381,eia_energy_co2
+1981,PCTCEUS,Petroleum Coke CO2 Emissions,53.167,53.167,eia_energy_co2
+1981,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2101.535,2101.535,eia_energy_co2
+1981,RFTCEUS,Residual Fuel Oil CO2 Emissions,359.671,359.671,eia_energy_co2
+1981,TETCEUS,Total Energy CO2 Emissions,4637.006,4637.006,eia_energy_co2
+1982,AVTCEUS,Aviation Gasoline CO2 Emissions,3.249,3.249,eia_energy_co2
+1982,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1449.193,1449.193,eia_energy_co2
+1982,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",418.891,418.891,eia_energy_co2
+1982,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,79.278,79.278,eia_energy_co2
+1982,JFTCEUS,Jet Fuel CO2 Emissions,147.354,147.354,eia_energy_co2
+1982,KSTCEUS,Kerosene CO2 Emissions,19.488,19.488,eia_energy_co2
+1982,LUTCEUS,Lubricants CO2 Emissions,11.461,11.461,eia_energy_co2
+1982,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",892.788,892.788,eia_energy_co2
+1982,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",961.223,961.223,eia_energy_co2
+1982,OPTCEUS,Other Petroleum Products CO2 Emissions,73.787,73.787,eia_energy_co2
+1982,PCTCEUS,Petroleum Coke CO2 Emissions,52.375,52.375,eia_energy_co2
+1982,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",1994.365,1994.365,eia_energy_co2
+1982,RFTCEUS,Residual Fuel Oil CO2 Emissions,295.693,295.693,eia_energy_co2
+1982,TETCEUS,Total Energy CO2 Emissions,4404.781,4404.781,eia_energy_co2
+1983,AVTCEUS,Aviation Gasoline CO2 Emissions,3.297,3.297,eia_energy_co2
+1983,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1504.91,1504.91,eia_energy_co2
+1983,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",422.074,422.074,eia_energy_co2
+1983,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,73.586,73.586,eia_energy_co2
+1983,JFTCEUS,Jet Fuel CO2 Emissions,152.29,152.29,eia_energy_co2
+1983,KSTCEUS,Kerosene CO2 Emissions,19.235,19.235,eia_energy_co2
+1983,LUTCEUS,Lubricants CO2 Emissions,12.0,12,eia_energy_co2
+1983,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",904.107,904.107,eia_energy_co2
+1983,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",901.395,901.395,eia_energy_co2
+1983,OPTCEUS,Other Petroleum Products CO2 Emissions,98.288,98.288,eia_energy_co2
+1983,PCTCEUS,Petroleum Coke CO2 Emissions,48.327,48.327,eia_energy_co2
+1983,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",1977.975,1977.975,eia_energy_co2
+1983,RFTCEUS,Residual Fuel Oil CO2 Emissions,244.771,244.771,eia_energy_co2
+1983,TETCEUS,Total Energy CO2 Emissions,4384.28,4384.28,eia_energy_co2
+1984,AVTCEUS,Aviation Gasoline CO2 Emissions,3.034,3.034,eia_energy_co2
+1984,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1616.224,1616.224,eia_energy_co2
+1984,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",447.566,447.566,eia_energy_co2
+1984,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,79.848,79.848,eia_energy_co2
+1984,JFTCEUS,Jet Fuel CO2 Emissions,171.696,171.696,eia_energy_co2
+1984,KSTCEUS,Kerosene CO2 Emissions,17.505,17.505,eia_energy_co2
+1984,LUTCEUS,Lubricants CO2 Emissions,12.796,12.796,eia_energy_co2
+1984,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",916.217,916.217,eia_energy_co2
+1984,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",962.574,962.574,eia_energy_co2
+1984,OPTCEUS,Other Petroleum Products CO2 Emissions,96.794,96.794,eia_energy_co2
+1984,PCTCEUS,Petroleum Coke CO2 Emissions,52.421,52.421,eia_energy_co2
+1984,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2034.423,2034.423,eia_energy_co2
+1984,RFTCEUS,Residual Fuel Oil CO2 Emissions,236.546,236.546,eia_energy_co2
+1984,TETCEUS,Total Energy CO2 Emissions,4613.221,4613.221,eia_energy_co2
+1985,AVTCEUS,Aviation Gasoline CO2 Emissions,3.48,3.48,eia_energy_co2
+1985,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1655.15,1655.15,eia_energy_co2
+1985,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",450.052,450.052,eia_energy_co2
+1985,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,81.895,81.895,eia_energy_co2
+1985,JFTCEUS,Jet Fuel CO2 Emissions,177.612,177.612,eia_energy_co2
+1985,KSTCEUS,Kerosene CO2 Emissions,17.249,17.249,eia_energy_co2
+1985,LUTCEUS,Lubricants CO2 Emissions,11.926,11.926,eia_energy_co2
+1985,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",932.638,932.638,eia_energy_co2
+1985,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",926.826,926.826,eia_energy_co2
+1985,OPTCEUS,Other Petroleum Products CO2 Emissions,85.883,85.883,eia_energy_co2
+1985,PCTCEUS,Petroleum Coke CO2 Emissions,55.886,55.886,eia_energy_co2
+1985,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2023.737,2023.737,eia_energy_co2
+1985,RFTCEUS,Residual Fuel Oil CO2 Emissions,207.118,207.118,eia_energy_co2
+1985,TETCEUS,Total Energy CO2 Emissions,4605.714,4605.714,eia_energy_co2
+1986,AVTCEUS,Aviation Gasoline CO2 Emissions,4.075,4.075,eia_energy_co2
+1986,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1635.859,1635.859,eia_energy_co2
+1986,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",457.304,457.304,eia_energy_co2
+1986,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,79.025,79.025,eia_energy_co2
+1986,JFTCEUS,Jet Fuel CO2 Emissions,190.805,190.805,eia_energy_co2
+1986,KSTCEUS,Kerosene CO2 Emissions,14.881,14.881,eia_energy_co2
+1986,LUTCEUS,Lubricants CO2 Emissions,11.661,11.661,eia_energy_co2
+1986,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",960.346,960.346,eia_energy_co2
+1986,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",868.157,868.157,eia_energy_co2
+1986,OPTCEUS,Other Petroleum Products CO2 Emissions,92.821,92.821,eia_energy_co2
+1986,PCTCEUS,Petroleum Coke CO2 Emissions,56.715,56.715,eia_energy_co2
+1986,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2111.99,2111.99,eia_energy_co2
+1986,RFTCEUS,Residual Fuel Oil CO2 Emissions,244.357,244.357,eia_energy_co2
+1986,TETCEUS,Total Energy CO2 Emissions,4616.006,4616.006,eia_energy_co2
+1987,AVTCEUS,Aviation Gasoline CO2 Emissions,3.156,3.156,eia_energy_co2
+1987,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1709.615,1709.615,eia_energy_co2
+1987,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",467.087,467.087,eia_energy_co2
+1987,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,80.842,80.842,eia_energy_co2
+1987,JFTCEUS,Jet Fuel CO2 Emissions,202.219,202.219,eia_energy_co2
+1987,KSTCEUS,Kerosene CO2 Emissions,14.322,14.322,eia_energy_co2
+1987,LUTCEUS,Lubricants CO2 Emissions,13.183,13.183,eia_energy_co2
+1987,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",983.781,983.781,eia_energy_co2
+1987,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",923.281,923.281,eia_energy_co2
+1987,OPTCEUS,Other Petroleum Products CO2 Emissions,97.456,97.456,eia_energy_co2
+1987,PCTCEUS,Petroleum Coke CO2 Emissions,63.141,63.141,eia_energy_co2
+1987,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2143.019,2143.019,eia_energy_co2
+1987,RFTCEUS,Residual Fuel Oil CO2 Emissions,217.832,217.832,eia_energy_co2
+1987,TETCEUS,Total Energy CO2 Emissions,4775.915,4775.915,eia_energy_co2
+1988,AVTCEUS,Aviation Gasoline CO2 Emissions,3.388,3.388,eia_energy_co2
+1988,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1792.863,1792.863,eia_energy_co2
+1988,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",491.933,491.933,eia_energy_co2
+1988,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,84.015,84.015,eia_energy_co2
+1988,JFTCEUS,Jet Fuel CO2 Emissions,212.103,212.103,eia_energy_co2
+1988,KSTCEUS,Kerosene CO2 Emissions,14.607,14.607,eia_energy_co2
+1988,LUTCEUS,Lubricants CO2 Emissions,12.713,12.713,eia_energy_co2
+1988,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1004.375,1004.375,eia_energy_co2
+1988,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",964.695,964.695,eia_energy_co2
+1988,OPTCEUS,Other Petroleum Products CO2 Emissions,113.821,113.821,eia_energy_co2
+1988,PCTCEUS,Petroleum Coke CO2 Emissions,66.058,66.058,eia_energy_co2
+1988,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2241.039,2241.039,eia_energy_co2
+1988,RFTCEUS,Residual Fuel Oil CO2 Emissions,238.027,238.027,eia_energy_co2
+1988,TETCEUS,Total Energy CO2 Emissions,4998.597,4998.597,eia_energy_co2
+1989,AVTCEUS,Aviation Gasoline CO2 Emissions,3.291,3.291,eia_energy_co2
+1989,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1813.282,1813.282,eia_energy_co2
+1989,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",496.116,496.116,eia_energy_co2
+1989,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,82.648,82.648,eia_energy_co2
+1989,JFTCEUS,Jet Fuel CO2 Emissions,217.59,217.59,eia_energy_co2
+1989,KSTCEUS,Kerosene CO2 Emissions,12.762,12.762,eia_energy_co2
+1989,LUTCEUS,Lubricants CO2 Emissions,13.04,13.04,eia_energy_co2
+1989,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1000.456,1000.456,eia_energy_co2
+1989,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1027.299,1027.299,eia_energy_co2
+1989,OPTCEUS,Other Petroleum Products CO2 Emissions,112.738,112.738,eia_energy_co2
+1989,PCTCEUS,Petroleum Coke CO2 Emissions,64.967,64.967,eia_energy_co2
+1989,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2239.66,2239.66,eia_energy_co2
+1989,RFTCEUS,Residual Fuel Oil CO2 Emissions,236.053,236.053,eia_energy_co2
+1989,TETCEUS,Total Energy CO2 Emissions,5084.97,5084.97,eia_energy_co2
+1990,AVTCEUS,Aviation Gasoline CO2 Emissions,3.11,3.11,eia_energy_co2
+1990,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1820.162,1820.162,eia_energy_co2
+1990,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",474.693,474.693,eia_energy_co2
+1990,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,74.877,74.877,eia_energy_co2
+1990,JFTCEUS,Jet Fuel CO2 Emissions,222.611,222.611,eia_energy_co2
+1990,KSTCEUS,Kerosene CO2 Emissions,6.442,6.442,eia_energy_co2
+1990,LUTCEUS,Lubricants CO2 Emissions,13.419,13.419,eia_energy_co2
+1990,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",987.766,987.766,eia_energy_co2
+1990,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1026.598,1026.598,eia_energy_co2
+1990,OPTCEUS,Other Petroleum Products CO2 Emissions,119.057,119.057,eia_energy_co2
+1990,PCTCEUS,Petroleum Coke CO2 Emissions,71.684,71.684,eia_energy_co2
+1990,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2185.376,2185.376,eia_energy_co2
+1990,RFTCEUS,Residual Fuel Oil CO2 Emissions,211.717,211.717,eia_energy_co2
+1990,TETCEUS,Total Energy CO2 Emissions,5038.314,5038.314,eia_energy_co2
+1991,AVTCEUS,Aviation Gasoline CO2 Emissions,2.885,2.885,eia_energy_co2
+1991,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1806.099,1806.099,eia_energy_co2
+1991,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",459.003,459.003,eia_energy_co2
+1991,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,80.318,80.318,eia_energy_co2
+1991,JFTCEUS,Jet Fuel CO2 Emissions,215.179,215.179,eia_energy_co2
+1991,KSTCEUS,Kerosene CO2 Emissions,7.012,7.012,eia_energy_co2
+1991,LUTCEUS,Lubricants CO2 Emissions,12.005,12.005,eia_energy_co2
+1991,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",982.306,982.306,eia_energy_co2
+1991,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1047.623,1047.623,eia_energy_co2
+1991,OPTCEUS,Other Petroleum Products CO2 Emissions,103.811,103.811,eia_energy_co2
+1991,PCTCEUS,Petroleum Coke CO2 Emissions,69.507,69.507,eia_energy_co2
+1991,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2131.523,2131.523,eia_energy_co2
+1991,RFTCEUS,Residual Fuel Oil CO2 Emissions,199.497,199.497,eia_energy_co2
+1991,TETCEUS,Total Energy CO2 Emissions,4992.85,4992.85,eia_energy_co2
+1992,AVTCEUS,Aviation Gasoline CO2 Emissions,2.839,2.839,eia_energy_co2
+1992,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1821.862,1821.862,eia_energy_co2
+1992,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",469.418,469.418,eia_energy_co2
+1992,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,85.68,85.68,eia_energy_co2
+1992,JFTCEUS,Jet Fuel CO2 Emissions,213.385,213.385,eia_energy_co2
+1992,KSTCEUS,Kerosene CO2 Emissions,6.288,6.288,eia_energy_co2
+1992,LUTCEUS,Lubricants CO2 Emissions,12.239,12.239,eia_energy_co2
+1992,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",998.523,998.523,eia_energy_co2
+1992,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1083.124,1083.124,eia_energy_co2
+1992,OPTCEUS,Other Petroleum Products CO2 Emissions,121.223,121.223,eia_energy_co2
+1992,PCTCEUS,Petroleum Coke CO2 Emissions,81.204,81.204,eia_energy_co2
+1992,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2179.86,2179.86,eia_energy_co2
+1992,RFTCEUS,Residual Fuel Oil CO2 Emissions,189.062,189.062,eia_energy_co2
+1992,TETCEUS,Total Energy CO2 Emissions,5093.723,5093.723,eia_energy_co2
+1993,AVTCEUS,Aviation Gasoline CO2 Emissions,2.655,2.655,eia_energy_co2
+1993,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1881.855,1881.855,eia_energy_co2
+1993,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",477.932,477.932,eia_energy_co2
+1993,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,86.135,86.135,eia_energy_co2
+1993,JFTCEUS,Jet Fuel CO2 Emissions,215.059,215.059,eia_energy_co2
+1993,KSTCEUS,Kerosene CO2 Emissions,7.517,7.517,eia_energy_co2
+1993,LUTCEUS,Lubricants CO2 Emissions,12.463,12.463,eia_energy_co2
+1993,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1007.809,1007.809,eia_energy_co2
+1993,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1110.563,1110.563,eia_energy_co2
+1993,OPTCEUS,Other Petroleum Products CO2 Emissions,110.912,110.912,eia_energy_co2
+1993,PCTCEUS,Petroleum Coke CO2 Emissions,77.694,77.694,eia_energy_co2
+1993,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2184.274,2184.274,eia_energy_co2
+1993,RFTCEUS,Residual Fuel Oil CO2 Emissions,186.098,186.098,eia_energy_co2
+1993,TETCEUS,Total Energy CO2 Emissions,5185.699,5185.699,eia_energy_co2
+1994,AVTCEUS,Aviation Gasoline CO2 Emissions,2.637,2.637,eia_energy_co2
+1994,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1892.298,1892.298,eia_energy_co2
+1994,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",496.554,496.554,eia_energy_co2
+1994,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,90.125,90.125,eia_energy_co2
+1994,JFTCEUS,Jet Fuel CO2 Emissions,223.812,223.812,eia_energy_co2
+1994,KSTCEUS,Kerosene CO2 Emissions,7.413,7.413,eia_energy_co2
+1994,LUTCEUS,Lubricants CO2 Emissions,13.026,13.026,eia_energy_co2
+1994,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1019.146,1019.146,eia_energy_co2
+1994,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1136.165,1136.165,eia_energy_co2
+1994,OPTCEUS,Other Petroleum Products CO2 Emissions,119.434,119.434,eia_energy_co2
+1994,PCTCEUS,Petroleum Coke CO2 Emissions,76.575,76.575,eia_energy_co2
+1994,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2224.589,2224.589,eia_energy_co2
+1994,RFTCEUS,Residual Fuel Oil CO2 Emissions,175.867,175.867,eia_energy_co2
+1994,TETCEUS,Total Energy CO2 Emissions,5262.76,5262.76,eia_energy_co2
+1995,AVTCEUS,Aviation Gasoline CO2 Emissions,2.737,2.737,eia_energy_co2
+1995,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1912.311,1912.311,eia_energy_co2
+1995,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",503.523,503.523,eia_energy_co2
+1995,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,89.956,89.956,eia_energy_co2
+1995,JFTCEUS,Jet Fuel CO2 Emissions,222.114,222.114,eia_energy_co2
+1995,KSTCEUS,Kerosene CO2 Emissions,8.185,8.185,eia_energy_co2
+1995,LUTCEUS,Lubricants CO2 Emissions,12.802,12.802,eia_energy_co2
+1995,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1041.864,1041.864,eia_energy_co2
+1995,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1185.835,1185.835,eia_energy_co2
+1995,OPTCEUS,Other Petroleum Products CO2 Emissions,111.2,111.2,eia_energy_co2
+1995,PCTCEUS,Petroleum Coke CO2 Emissions,77.502,77.502,eia_energy_co2
+1995,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2216.64,2216.64,eia_energy_co2
+1995,RFTCEUS,Residual Fuel Oil CO2 Emissions,146.756,146.756,eia_energy_co2
+1995,TETCEUS,Total Energy CO2 Emissions,5325.123,5325.123,eia_energy_co2
+1996,AVTCEUS,Aviation Gasoline CO2 Emissions,2.583,2.583,eia_energy_co2
+1996,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1994.485,1994.485,eia_energy_co2
+1996,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",529.879,529.879,eia_energy_co2
+1996,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,96.895,96.895,eia_energy_co2
+1996,JFTCEUS,Jet Fuel CO2 Emissions,236.509,236.509,eia_energy_co2
+1996,KSTCEUS,Kerosene CO2 Emissions,9.376,9.376,eia_energy_co2
+1996,LUTCEUS,Lubricants CO2 Emissions,12.424,12.424,eia_energy_co2
+1996,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1061.765,1061.765,eia_energy_co2
+1996,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1207.144,1207.144,eia_energy_co2
+1996,OPTCEUS,Other Petroleum Products CO2 Emissions,129.558,129.558,eia_energy_co2
+1996,PCTCEUS,Petroleum Coke CO2 Emissions,80.813,80.813,eia_energy_co2
+1996,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2306.365,2306.365,eia_energy_co2
+1996,RFTCEUS,Residual Fuel Oil CO2 Emissions,146.562,146.562,eia_energy_co2
+1996,TETCEUS,Total Energy CO2 Emissions,5518.28,5518.28,eia_energy_co2
+1997,AVTCEUS,Aviation Gasoline CO2 Emissions,2.745,2.745,eia_energy_co2
+1997,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2038.836,2038.836,eia_energy_co2
+1997,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",539.456,539.456,eia_energy_co2
+1997,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,95.069,95.069,eia_energy_co2
+1997,JFTCEUS,Jet Fuel CO2 Emissions,238.96,238.96,eia_energy_co2
+1997,KSTCEUS,Kerosene CO2 Emissions,9.978,9.978,eia_energy_co2
+1997,LUTCEUS,Lubricants CO2 Emissions,13.125,13.125,eia_energy_co2
+1997,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1073.605,1073.605,eia_energy_co2
+1997,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1214.178,1214.178,eia_energy_co2
+1997,OPTCEUS,Other Petroleum Products CO2 Emissions,135.998,135.998,eia_energy_co2
+1997,PCTCEUS,Petroleum Coke CO2 Emissions,80.234,80.234,eia_energy_co2
+1997,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2326.433,2326.433,eia_energy_co2
+1997,RFTCEUS,Residual Fuel Oil CO2 Emissions,137.263,137.263,eia_energy_co2
+1997,TETCEUS,Total Energy CO2 Emissions,5590.151,5590.151,eia_energy_co2
+1998,AVTCEUS,Aviation Gasoline CO2 Emissions,2.455,2.455,eia_energy_co2
+1998,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2063.432,2063.432,eia_energy_co2
+1998,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",543.29,543.29,eia_energy_co2
+1998,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,85.844,85.844,eia_energy_co2
+1998,JFTCEUS,Jet Fuel CO2 Emissions,242.472,242.472,eia_energy_co2
+1998,KSTCEUS,Kerosene CO2 Emissions,11.822,11.822,eia_energy_co2
+1998,LUTCEUS,Lubricants CO2 Emissions,13.74,13.74,eia_energy_co2
+1998,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1104.858,1104.858,eia_energy_co2
+1998,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1191.44,1191.44,eia_energy_co2
+1998,OPTCEUS,Other Petroleum Products CO2 Emissions,120.88,120.88,eia_energy_co2
+1998,PCTCEUS,Petroleum Coke CO2 Emissions,93.385,93.385,eia_energy_co2
+1998,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2371.597,2371.597,eia_energy_co2
+1998,RFTCEUS,Residual Fuel Oil CO2 Emissions,152.85,152.85,eia_energy_co2
+1998,TETCEUS,Total Energy CO2 Emissions,5637.009,5637.009,eia_energy_co2
+1999,AVTCEUS,Aviation Gasoline CO2 Emissions,2.709,2.709,eia_energy_co2
+1999,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2061.388,2061.388,eia_energy_co2
+1999,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",560.665,560.665,eia_energy_co2
+1999,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,101.638,101.638,eia_energy_co2
+1999,JFTCEUS,Jet Fuel CO2 Emissions,250.056,250.056,eia_energy_co2
+1999,KSTCEUS,Kerosene CO2 Emissions,11.047,11.047,eia_energy_co2
+1999,LUTCEUS,Lubricants CO2 Emissions,13.884,13.884,eia_energy_co2
+1999,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1125.321,1125.321,eia_energy_co2
+1999,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1196.782,1196.782,eia_energy_co2
+1999,OPTCEUS,Other Petroleum Products CO2 Emissions,123.252,123.252,eia_energy_co2
+1999,PCTCEUS,Petroleum Coke CO2 Emissions,99.524,99.524,eia_energy_co2
+1999,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2431.127,2431.127,eia_energy_co2
+1999,RFTCEUS,Residual Fuel Oil CO2 Emissions,143.031,143.031,eia_energy_co2
+1999,TETCEUS,Total Energy CO2 Emissions,5699.945,5699.945,eia_energy_co2
+2000,AVTCEUS,Aviation Gasoline CO2 Emissions,2.509,2.509,eia_energy_co2
+2000,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2154.575,2154.575,eia_energy_co2
+2000,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",592.241,592.241,eia_energy_co2
+2000,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,106.027,106.027,eia_energy_co2
+2000,JFTCEUS,Jet Fuel CO2 Emissions,258.621,258.621,eia_energy_co2
+2000,KSTCEUS,Kerosene CO2 Emissions,10.236,10.236,eia_energy_co2
+2000,LUTCEUS,Lubricants CO2 Emissions,13.675,13.675,eia_energy_co2
+2000,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1141.299,1141.299,eia_energy_co2
+2000,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1246.173,1246.173,eia_energy_co2
+2000,OPTCEUS,Other Petroleum Products CO2 Emissions,110.919,110.919,eia_energy_co2
+2000,PCTCEUS,Petroleum Coke CO2 Emissions,84.974,84.974,eia_energy_co2
+2000,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2477.471,2477.471,eia_energy_co2
+2000,RFTCEUS,Residual Fuel Oil CO2 Emissions,156.969,156.969,eia_energy_co2
+2000,TETCEUS,Total Energy CO2 Emissions,5888.726,5888.726,eia_energy_co2
+2001,AVTCEUS,Aviation Gasoline CO2 Emissions,2.416,2.416,eia_energy_co2
+2001,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2087.517,2087.517,eia_energy_co2
+2001,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",609.478,609.478,eia_energy_co2
+2001,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,95.902,95.902,eia_energy_co2
+2001,JFTCEUS,Jet Fuel CO2 Emissions,247.47,247.47,eia_energy_co2
+2001,KSTCEUS,Kerosene CO2 Emissions,10.957,10.957,eia_energy_co2
+2001,LUTCEUS,Lubricants CO2 Emissions,12.53,12.53,eia_energy_co2
+2001,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1148.602,1148.602,eia_energy_co2
+2001,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1191.883,1191.883,eia_energy_co2
+2001,OPTCEUS,Other Petroleum Products CO2 Emissions,129.346,129.346,eia_energy_co2
+2001,PCTCEUS,Petroleum Coke CO2 Emissions,91.23,91.23,eia_energy_co2
+2001,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2487.696,2487.696,eia_energy_co2
+2001,RFTCEUS,Residual Fuel Oil CO2 Emissions,139.765,139.765,eia_energy_co2
+2001,TETCEUS,Total Energy CO2 Emissions,5778.345,5778.345,eia_energy_co2
+2002,AVTCEUS,Aviation Gasoline CO2 Emissions,2.333,2.333,eia_energy_co2
+2002,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2092.834,2092.834,eia_energy_co2
+2002,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",598.269,598.269,eia_energy_co2
+2002,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,97.502,97.502,eia_energy_co2
+2002,JFTCEUS,Jet Fuel CO2 Emissions,241.282,241.282,eia_energy_co2
+2002,KSTCEUS,Kerosene CO2 Emissions,6.564,6.564,eia_energy_co2
+2002,LUTCEUS,Lubricants CO2 Emissions,12.381,12.381,eia_energy_co2
+2002,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1179.376,1179.376,eia_energy_co2
+2002,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1231.363,1231.363,eia_energy_co2
+2002,OPTCEUS,Other Petroleum Products CO2 Emissions,125.538,125.538,eia_energy_co2
+2002,PCTCEUS,Petroleum Coke CO2 Emissions,98.901,98.901,eia_energy_co2
+2002,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2482.688,2482.688,eia_energy_co2
+2002,RFTCEUS,Residual Fuel Oil CO2 Emissions,120.541,120.541,eia_energy_co2
+2002,TETCEUS,Total Energy CO2 Emissions,5820.006,5820.006,eia_energy_co2
+2003,AVTCEUS,Aviation Gasoline CO2 Emissions,2.09,2.09,eia_energy_co2
+2003,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2134.157,2134.157,eia_energy_co2
+2003,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",622.551,622.551,eia_energy_co2
+2003,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,95.354,95.354,eia_energy_co2
+2003,JFTCEUS,Jet Fuel CO2 Emissions,235.875,235.875,eia_energy_co2
+2003,KSTCEUS,Kerosene CO2 Emissions,8.274,8.274,eia_energy_co2
+2003,LUTCEUS,Lubricants CO2 Emissions,11.447,11.447,eia_energy_co2
+2003,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1201.421,1201.421,eia_energy_co2
+2003,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1195.504,1195.504,eia_energy_co2
+2003,OPTCEUS,Other Petroleum Products CO2 Emissions,138.257,138.257,eia_energy_co2
+2003,PCTCEUS,Petroleum Coke CO2 Emissions,97.185,97.185,eia_energy_co2
+2003,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2545.489,2545.489,eia_energy_co2
+2003,RFTCEUS,Residual Fuel Oil CO2 Emissions,133.035,133.035,eia_energy_co2
+2003,TETCEUS,Total Energy CO2 Emissions,5886.964,5886.964,eia_energy_co2
+2004,AVTCEUS,Aviation Gasoline CO2 Emissions,2.16,2.16,eia_energy_co2
+2004,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2158.049,2158.049,eia_energy_co2
+2004,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",645.637,645.637,eia_energy_co2
+2004,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,96.148,96.148,eia_energy_co2
+2004,JFTCEUS,Jet Fuel CO2 Emissions,244.331,244.331,eia_energy_co2
+2004,KSTCEUS,Kerosene CO2 Emissions,9.768,9.768,eia_energy_co2
+2004,LUTCEUS,Lubricants CO2 Emissions,11.597,11.597,eia_energy_co2
+2004,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1212.18,1212.18,eia_energy_co2
+2004,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1201.329,1201.329,eia_energy_co2
+2004,OPTCEUS,Other Petroleum Products CO2 Emissions,140.193,140.193,eia_energy_co2
+2004,PCTCEUS,Petroleum Coke CO2 Emissions,111.667,111.667,eia_energy_co2
+2004,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2623.077,2623.077,eia_energy_co2
+2004,RFTCEUS,Residual Fuel Oil CO2 Emissions,149.394,149.394,eia_energy_co2
+2004,TETCEUS,Total Energy CO2 Emissions,5994.0,5994,eia_energy_co2
+2005,AVTCEUS,Aviation Gasoline CO2 Emissions,2.446,2.446,eia_energy_co2
+2005,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2180.383,2180.383,eia_energy_co2
+2005,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",652.7,652.7,eia_energy_co2
+2005,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,91.732,91.732,eia_energy_co2
+2005,JFTCEUS,Jet Fuel CO2 Emissions,250.993,250.993,eia_energy_co2
+2005,KSTCEUS,Kerosene CO2 Emissions,10.573,10.573,eia_energy_co2
+2005,LUTCEUS,Lubricants CO2 Emissions,11.536,11.536,eia_energy_co2
+2005,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1205.21,1205.21,eia_energy_co2
+2005,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1182.588,1182.588,eia_energy_co2
+2005,OPTCEUS,Other Petroleum Products CO2 Emissions,139.661,139.661,eia_energy_co2
+2005,PCTCEUS,Petroleum Coke CO2 Emissions,109.592,109.592,eia_energy_co2
+2005,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2632.95,2632.95,eia_energy_co2
+2005,RFTCEUS,Residual Fuel Oil CO2 Emissions,158.507,158.507,eia_energy_co2
+2005,TETCEUS,Total Energy CO2 Emissions,6007.546,6007.546,eia_energy_co2
+2006,AVTCEUS,Aviation Gasoline CO2 Emissions,2.313,2.313,eia_energy_co2
+2006,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2146.258,2146.258,eia_energy_co2
+2006,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",657.614,657.614,eia_energy_co2
+2006,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,86.143,86.143,eia_energy_co2
+2006,JFTCEUS,Jet Fuel CO2 Emissions,244.104,244.104,eia_energy_co2
+2006,KSTCEUS,Kerosene CO2 Emissions,8.131,8.131,eia_energy_co2
+2006,LUTCEUS,Lubricants CO2 Emissions,11.239,11.239,eia_energy_co2
+2006,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1216.88,1216.88,eia_energy_co2
+2006,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1169.817,1169.817,eia_energy_co2
+2006,OPTCEUS,Other Petroleum Products CO2 Emissions,150.881,150.881,eia_energy_co2
+2006,PCTCEUS,Petroleum Coke CO2 Emissions,105.939,105.939,eia_energy_co2
+2006,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2601.926,2601.926,eia_energy_co2
+2006,RFTCEUS,Residual Fuel Oil CO2 Emissions,118.682,118.682,eia_energy_co2
+2006,TETCEUS,Total Energy CO2 Emissions,5929.904,5929.904,eia_energy_co2
+2007,AVTCEUS,Aviation Gasoline CO2 Emissions,2.185,2.185,eia_energy_co2
+2007,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2170.982,2170.982,eia_energy_co2
+2007,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",657.079,657.079,eia_energy_co2
+2007,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,89.698,89.698,eia_energy_co2
+2007,JFTCEUS,Jet Fuel CO2 Emissions,242.531,242.531,eia_energy_co2
+2007,KSTCEUS,Kerosene CO2 Emissions,4.868,4.868,eia_energy_co2
+2007,LUTCEUS,Lubricants CO2 Emissions,11.607,11.607,eia_energy_co2
+2007,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1208.621,1208.621,eia_energy_co2
+2007,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1244.998,1244.998,eia_energy_co2
+2007,OPTCEUS,Other Petroleum Products CO2 Emissions,147.23,147.23,eia_energy_co2
+2007,PCTCEUS,Petroleum Coke CO2 Emissions,99.24,99.24,eia_energy_co2
+2007,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2587.613,2587.613,eia_energy_co2
+2007,RFTCEUS,Residual Fuel Oil CO2 Emissions,124.555,124.555,eia_energy_co2
+2007,TETCEUS,Total Energy CO2 Emissions,6015.262,6015.262,eia_energy_co2
+2008,AVTCEUS,Aviation Gasoline CO2 Emissions,1.956,1.956,eia_energy_co2
+2008,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",2138.882,2138.882,eia_energy_co2
+2008,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",619.032,619.032,eia_energy_co2
+2008,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,88.657,88.657,eia_energy_co2
+2008,JFTCEUS,Jet Fuel CO2 Emissions,230.629,230.629,eia_energy_co2
+2008,KSTCEUS,Kerosene CO2 Emissions,2.161,2.161,eia_energy_co2
+2008,LUTCEUS,Lubricants CO2 Emissions,10.775,10.775,eia_energy_co2
+2008,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1133.592,1133.592,eia_energy_co2
+2008,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1254.361,1254.361,eia_energy_co2
+2008,OPTCEUS,Other Petroleum Products CO2 Emissions,129.808,129.808,eia_energy_co2
+2008,PCTCEUS,Petroleum Coke CO2 Emissions,93.993,93.993,eia_energy_co2
+2008,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2418.099,2418.099,eia_energy_co2
+2008,RFTCEUS,Residual Fuel Oil CO2 Emissions,107.495,107.495,eia_energy_co2
+2008,TETCEUS,Total Energy CO2 Emissions,5823.338,5823.338,eia_energy_co2
+2009,AVTCEUS,Aviation Gasoline CO2 Emissions,1.837,1.837,eia_energy_co2
+2009,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1875.146,1875.146,eia_energy_co2
+2009,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",562.744,562.744,eia_energy_co2
+2009,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,86.097,86.097,eia_energy_co2
+2009,JFTCEUS,Jet Fuel CO2 Emissions,208.269,208.269,eia_energy_co2
+2009,KSTCEUS,Kerosene CO2 Emissions,2.658,2.658,eia_energy_co2
+2009,LUTCEUS,Lubricants CO2 Emissions,9.688,9.688,eia_energy_co2
+2009,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1126.547,1126.547,eia_energy_co2
+2009,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1233.512,1233.512,eia_energy_co2
+2009,OPTCEUS,Other Petroleum Products CO2 Emissions,111.175,111.175,eia_energy_co2
+2009,PCTCEUS,Petroleum Coke CO2 Emissions,86.601,86.601,eia_energy_co2
+2009,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2283.68,2283.68,eia_energy_co2
+2009,RFTCEUS,Residual Fuel Oil CO2 Emissions,88.065,88.065,eia_energy_co2
+2009,TETCEUS,Total Energy CO2 Emissions,5403.968,5403.968,eia_energy_co2
+2010,AVTCEUS,Aviation Gasoline CO2 Emissions,1.87,1.87,eia_energy_co2
+2010,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1985.939,1985.939,eia_energy_co2
+2010,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",590.974,590.974,eia_energy_co2
+2010,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,84.365,84.365,eia_energy_co2
+2010,JFTCEUS,Jet Fuel CO2 Emissions,214.018,214.018,eia_energy_co2
+2010,KSTCEUS,Kerosene CO2 Emissions,3.019,3.019,eia_energy_co2
+2010,LUTCEUS,Lubricants CO2 Emissions,10.764,10.764,eia_energy_co2
+2010,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1106.996,1106.996,eia_energy_co2
+2010,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1292.438,1292.438,eia_energy_co2
+2010,OPTCEUS,Other Petroleum Products CO2 Emissions,119.109,119.109,eia_energy_co2
+2010,PCTCEUS,Petroleum Coke CO2 Emissions,80.951,80.951,eia_energy_co2
+2010,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2304.037,2304.037,eia_energy_co2
+2010,RFTCEUS,Residual Fuel Oil CO2 Emissions,91.973,91.973,eia_energy_co2
+2010,TETCEUS,Total Energy CO2 Emissions,5593.816,5593.816,eia_energy_co2
+2011,AVTCEUS,Aviation Gasoline CO2 Emissions,1.871,1.871,eia_energy_co2
+2011,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1875.601,1875.601,eia_energy_co2
+2011,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",600.258,600.258,eia_energy_co2
+2011,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,78.833,78.833,eia_energy_co2
+2011,JFTCEUS,Jet Fuel CO2 Emissions,213.075,213.075,eia_energy_co2
+2011,KSTCEUS,Kerosene CO2 Emissions,1.854,1.854,eia_energy_co2
+2011,LUTCEUS,Lubricants CO2 Emissions,10.213,10.213,eia_energy_co2
+2011,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1073.745,1073.745,eia_energy_co2
+2011,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1312.328,1312.328,eia_energy_co2
+2011,OPTCEUS,Other Petroleum Products CO2 Emissions,118.056,118.056,eia_energy_co2
+2011,PCTCEUS,Petroleum Coke CO2 Emissions,78.107,78.107,eia_energy_co2
+2011,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2255.2,2255.2,eia_energy_co2
+2011,RFTCEUS,Residual Fuel Oil CO2 Emissions,79.188,79.188,eia_energy_co2
+2011,TETCEUS,Total Energy CO2 Emissions,5454.851,5454.851,eia_energy_co2
+2012,AVTCEUS,Aviation Gasoline CO2 Emissions,1.737,1.737,eia_energy_co2
+2012,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1657.873,1657.873,eia_energy_co2
+2012,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",576.76,576.76,eia_energy_co2
+2012,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,75.539,75.539,eia_energy_co2
+2012,JFTCEUS,Jet Fuel CO2 Emissions,209.58,209.58,eia_energy_co2
+2012,KSTCEUS,Kerosene CO2 Emissions,0.801,0.801,eia_energy_co2
+2012,LUTCEUS,Lubricants CO2 Emissions,9.396,9.396,eia_energy_co2
+2012,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1065.783,1065.783,eia_energy_co2
+2012,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1371.561,1371.561,eia_energy_co2
+2012,OPTCEUS,Other Petroleum Products CO2 Emissions,114.144,114.144,eia_energy_co2
+2012,PCTCEUS,Petroleum Coke CO2 Emissions,77.886,77.886,eia_energy_co2
+2012,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2195.206,2195.206,eia_energy_co2
+2012,RFTCEUS,Residual Fuel Oil CO2 Emissions,63.581,63.581,eia_energy_co2
+2012,TETCEUS,Total Energy CO2 Emissions,5236.478,5236.478,eia_energy_co2
+2013,AVTCEUS,Aviation Gasoline CO2 Emissions,1.546,1.546,eia_energy_co2
+2013,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1717.845,1717.845,eia_energy_co2
+2013,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",581.181,581.181,eia_energy_co2
+2013,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,85.046,85.046,eia_energy_co2
+2013,JFTCEUS,Jet Fuel CO2 Emissions,214.429,214.429,eia_energy_co2
+2013,KSTCEUS,Kerosene CO2 Emissions,0.787,0.787,eia_energy_co2
+2013,LUTCEUS,Lubricants CO2 Emissions,9.942,9.942,eia_energy_co2
+2013,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1077.386,1077.386,eia_energy_co2
+2013,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1408.38,1408.38,eia_energy_co2
+2013,OPTCEUS,Other Petroleum Products CO2 Emissions,119.629,119.629,eia_energy_co2
+2013,PCTCEUS,Petroleum Coke CO2 Emissions,76.568,76.568,eia_energy_co2
+2013,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2221.313,2221.313,eia_energy_co2
+2013,RFTCEUS,Residual Fuel Oil CO2 Emissions,54.799,54.799,eia_energy_co2
+2013,TETCEUS,Total Energy CO2 Emissions,5359.017,5359.017,eia_energy_co2
+2014,AVTCEUS,Aviation Gasoline CO2 Emissions,1.5,1.5,eia_energy_co2
+2014,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1713.367,1713.367,eia_energy_co2
+2014,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",614.182,614.182,eia_energy_co2
+2014,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,86.021,86.021,eia_energy_co2
+2014,JFTCEUS,Jet Fuel CO2 Emissions,219.74,219.74,eia_energy_co2
+2014,KSTCEUS,Kerosene CO2 Emissions,1.363,1.363,eia_energy_co2
+2014,LUTCEUS,Lubricants CO2 Emissions,10.37,10.37,eia_energy_co2
+2014,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1084.819,1084.819,eia_energy_co2
+2014,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1437.536,1437.536,eia_energy_co2
+2014,OPTCEUS,Other Petroleum Products CO2 Emissions,112.231,112.231,eia_energy_co2
+2014,PCTCEUS,Petroleum Coke CO2 Emissions,77.109,77.109,eia_energy_co2
+2014,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2251.576,2251.576,eia_energy_co2
+2014,RFTCEUS,Residual Fuel Oil CO2 Emissions,44.24,44.24,eia_energy_co2
+2014,TETCEUS,Total Energy CO2 Emissions,5414.028,5414.028,eia_energy_co2
+2015,AVTCEUS,Aviation Gasoline CO2 Emissions,1.462,1.462,eia_energy_co2
+2015,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1481.898,1481.898,eia_energy_co2
+2015,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",606.135,606.135,eia_energy_co2
+2015,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,86.316,86.316,eia_energy_co2
+2015,JFTCEUS,Jet Fuel CO2 Emissions,231.448,231.448,eia_energy_co2
+2015,KSTCEUS,Kerosene CO2 Emissions,0.967,0.967,eia_energy_co2
+2015,LUTCEUS,Lubricants CO2 Emissions,11.293,11.293,eia_energy_co2
+2015,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1114.4,1114.4,eia_energy_co2
+2015,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1478.884,1478.884,eia_energy_co2
+2015,OPTCEUS,Other Petroleum Products CO2 Emissions,115.867,115.867,eia_energy_co2
+2015,PCTCEUS,Petroleum Coke CO2 Emissions,77.421,77.421,eia_energy_co2
+2015,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2289.93,2289.93,eia_energy_co2
+2015,RFTCEUS,Residual Fuel Oil CO2 Emissions,44.621,44.621,eia_energy_co2
+2015,TETCEUS,Total Energy CO2 Emissions,5262.2,5262.2,eia_energy_co2
+2016,AVTCEUS,Aviation Gasoline CO2 Emissions,1.415,1.415,eia_energy_co2
+2016,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1355.2,1355.2,eia_energy_co2
+2016,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",583.06,583.06,eia_energy_co2
+2016,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,83.149,83.149,eia_energy_co2
+2016,JFTCEUS,Jet Fuel CO2 Emissions,241.973,241.973,eia_energy_co2
+2016,KSTCEUS,Kerosene CO2 Emissions,1.317,1.317,eia_energy_co2
+2016,LUTCEUS,Lubricants CO2 Emissions,10.721,10.721,eia_energy_co2
+2016,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1133.517,1133.517,eia_energy_co2
+2016,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1489.851,1489.851,eia_energy_co2
+2016,OPTCEUS,Other Petroleum Products CO2 Emissions,123.898,123.898,eia_energy_co2
+2016,PCTCEUS,Petroleum Coke CO2 Emissions,77.026,77.026,eia_energy_co2
+2016,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2312.343,2312.343,eia_energy_co2
+2016,RFTCEUS,Residual Fuel Oil CO2 Emissions,56.266,56.266,eia_energy_co2
+2016,TETCEUS,Total Energy CO2 Emissions,5169.044,5169.044,eia_energy_co2
+2017,AVTCEUS,Aviation Gasoline CO2 Emissions,1.449,1.449,eia_energy_co2
+2017,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1317.952,1317.952,eia_energy_co2
+2017,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",591.203,591.203,eia_energy_co2
+2017,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,85.57,85.57,eia_energy_co2
+2017,JFTCEUS,Jet Fuel CO2 Emissions,251.469,251.469,eia_energy_co2
+2017,KSTCEUS,Kerosene CO2 Emissions,0.784,0.784,eia_energy_co2
+2017,LUTCEUS,Lubricants CO2 Emissions,9.883,9.883,eia_energy_co2
+2017,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1131.251,1131.251,eia_energy_co2
+2017,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1470.638,1470.638,eia_energy_co2
+2017,OPTCEUS,Other Petroleum Products CO2 Emissions,130.463,130.463,eia_energy_co2
+2017,PCTCEUS,Petroleum Coke CO2 Emissions,70.659,70.659,eia_energy_co2
+2017,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2331.516,2331.516,eia_energy_co2
+2017,RFTCEUS,Residual Fuel Oil CO2 Emissions,58.786,58.786,eia_energy_co2
+2017,TETCEUS,Total Energy CO2 Emissions,5131.203,5131.203,eia_energy_co2
+2018,AVTCEUS,Aviation Gasoline CO2 Emissions,1.549,1.549,eia_energy_co2
+2018,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1262.555,1262.555,eia_energy_co2
+2018,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",626.456,626.456,eia_energy_co2
+2018,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,97.83,97.83,eia_energy_co2
+2018,JFTCEUS,Jet Fuel CO2 Emissions,255.183,255.183,eia_energy_co2
+2018,KSTCEUS,Kerosene CO2 Emissions,0.82,0.82,eia_energy_co2
+2018,LUTCEUS,Lubricants CO2 Emissions,9.591,9.591,eia_energy_co2
+2018,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1131.4,1131.4,eia_energy_co2
+2018,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1626.908,1626.908,eia_energy_co2
+2018,OPTCEUS,Other Petroleum Products CO2 Emissions,127.146,127.146,eia_energy_co2
+2018,PCTCEUS,Petroleum Coke CO2 Emissions,72.712,72.712,eia_energy_co2
+2018,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2377.323,2377.323,eia_energy_co2
+2018,RFTCEUS,Residual Fuel Oil CO2 Emissions,54.637,54.637,eia_energy_co2
+2018,TETCEUS,Total Energy CO2 Emissions,5278.222,5278.222,eia_energy_co2
+2019,AVTCEUS,Aviation Gasoline CO2 Emissions,1.617,1.617,eia_energy_co2
+2019,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1077.52,1077.52,eia_energy_co2
+2019,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",620.825,620.825,eia_energy_co2
+2019,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,107.291,107.291,eia_energy_co2
+2019,JFTCEUS,Jet Fuel CO2 Emissions,260.619,260.619,eia_energy_co2
+2019,KSTCEUS,Kerosene CO2 Emissions,1.026,1.026,eia_energy_co2
+2019,LUTCEUS,Lubricants CO2 Emissions,9.245,9.245,eia_energy_co2
+2019,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1127.677,1127.677,eia_energy_co2
+2019,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1684.624,1684.624,eia_energy_co2
+2019,OPTCEUS,Other Petroleum Products CO2 Emissions,130.804,130.804,eia_energy_co2
+2019,PCTCEUS,Petroleum Coke CO2 Emissions,67.478,67.478,eia_energy_co2
+2019,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2373.897,2373.897,eia_energy_co2
+2019,RFTCEUS,Residual Fuel Oil CO2 Emissions,47.314,47.314,eia_energy_co2
+2019,TETCEUS,Total Energy CO2 Emissions,5146.993,5146.993,eia_energy_co2
+2020,AVTCEUS,Aviation Gasoline CO2 Emissions,1.397,1.397,eia_energy_co2
+2020,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",876.195,876.195,eia_energy_co2
+2020,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",572.245,572.245,eia_energy_co2
+2020,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,104.668,104.668,eia_energy_co2
+2020,JFTCEUS,Jet Fuel CO2 Emissions,161.358,161.358,eia_energy_co2
+2020,KSTCEUS,Kerosene CO2 Emissions,1.138,1.138,eia_energy_co2
+2020,LUTCEUS,Lubricants CO2 Emissions,8.396,8.396,eia_energy_co2
+2020,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",977.444,977.444,eia_energy_co2
+2020,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1654.558,1654.558,eia_energy_co2
+2020,OPTCEUS,Other Petroleum Products CO2 Emissions,122.979,122.979,eia_energy_co2
+2020,PCTCEUS,Petroleum Coke CO2 Emissions,58.027,58.027,eia_energy_co2
+2020,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2043.519,2043.519,eia_energy_co2
+2020,RFTCEUS,Residual Fuel Oil CO2 Emissions,35.867,35.867,eia_energy_co2
+2020,TETCEUS,Total Energy CO2 Emissions,4585.247,4585.247,eia_energy_co2
+2021,AVTCEUS,Aviation Gasoline CO2 Emissions,1.49,1.49,eia_energy_co2
+2021,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",1002.938,1002.938,eia_energy_co2
+2021,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",610.967,610.967,eia_energy_co2
+2021,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,111.372,111.372,eia_energy_co2
+2021,JFTCEUS,Jet Fuel CO2 Emissions,204.785,204.785,eia_energy_co2
+2021,KSTCEUS,Kerosene CO2 Emissions,0.9,0.9,eia_energy_co2
+2021,LUTCEUS,Lubricants CO2 Emissions,8.611,8.611,eia_energy_co2
+2021,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1066.533,1066.533,eia_energy_co2
+2021,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1656.12,1656.12,eia_energy_co2
+2021,OPTCEUS,Other Petroleum Products CO2 Emissions,116.055,116.055,eia_energy_co2
+2021,PCTCEUS,Petroleum Coke CO2 Emissions,60.046,60.046,eia_energy_co2
+2021,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2234.824,2234.824,eia_energy_co2
+2021,RFTCEUS,Residual Fuel Oil CO2 Emissions,54.065,54.065,eia_energy_co2
+2021,TETCEUS,Total Energy CO2 Emissions,4905.91,4905.91,eia_energy_co2
+2022,AVTCEUS,Aviation Gasoline CO2 Emissions,1.543,1.543,eia_energy_co2
+2022,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",938.209,938.209,eia_energy_co2
+2022,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",619.453,619.453,eia_energy_co2
+2022,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,96.937,96.937,eia_energy_co2
+2022,JFTCEUS,Jet Fuel CO2 Emissions,233.162,233.162,eia_energy_co2
+2022,KSTCEUS,Kerosene CO2 Emissions,0.795,0.795,eia_energy_co2
+2022,LUTCEUS,Lubricants CO2 Emissions,9.071,9.071,eia_energy_co2
+2022,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1065.004,1065.004,eia_energy_co2
+2022,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1748.133,1748.133,eia_energy_co2
+2022,OPTCEUS,Other Petroleum Products CO2 Emissions,111.158,111.158,eia_energy_co2
+2022,PCTCEUS,Petroleum Coke CO2 Emissions,57.62,57.62,eia_energy_co2
+2022,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2251.413,2251.413,eia_energy_co2
+2022,RFTCEUS,Residual Fuel Oil CO2 Emissions,56.671,56.671,eia_energy_co2
+2022,TETCEUS,Total Energy CO2 Emissions,4945.217,4945.217,eia_energy_co2
+2023,AVTCEUS,Aviation Gasoline CO2 Emissions,1.464,1.464,eia_energy_co2
+2023,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",776.47,776.47,eia_energy_co2
+2023,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",602.141,602.141,eia_energy_co2
+2023,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,96.003,96.003,eia_energy_co2
+2023,JFTCEUS,Jet Fuel CO2 Emissions,247.148,247.148,eia_energy_co2
+2023,KSTCEUS,Kerosene CO2 Emissions,1.601,1.601,eia_energy_co2
+2023,LUTCEUS,Lubricants CO2 Emissions,6.806,6.806,eia_energy_co2
+2023,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1081.443,1081.443,eia_energy_co2
+2023,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1763.661,1763.661,eia_energy_co2
+2023,OPTCEUS,Other Petroleum Products CO2 Emissions,109.806,109.806,eia_energy_co2
+2023,PCTCEUS,Petroleum Coke CO2 Emissions,57.459,57.459,eia_energy_co2
+2023,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2251.016,2251.016,eia_energy_co2
+2023,RFTCEUS,Residual Fuel Oil CO2 Emissions,47.145,47.145,eia_energy_co2
+2023,TETCEUS,Total Energy CO2 Emissions,4798.6,4798.6,eia_energy_co2
+2024,AVTCEUS,Aviation Gasoline CO2 Emissions,1.575,1.575,eia_energy_co2
+2024,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",751.237,751.237,eia_energy_co2
+2024,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",584.92,584.92,eia_energy_co2
+2024,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,97.699,97.699,eia_energy_co2
+2024,JFTCEUS,Jet Fuel CO2 Emissions,253.355,253.355,eia_energy_co2
+2024,KSTCEUS,Kerosene CO2 Emissions,1.144,1.144,eia_energy_co2
+2024,LUTCEUS,Lubricants CO2 Emissions,6.471,6.471,eia_energy_co2
+2024,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1087.502,1087.502,eia_energy_co2
+2024,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1790.121,1790.121,eia_energy_co2
+2024,OPTCEUS,Other Petroleum Products CO2 Emissions,107.143,107.143,eia_energy_co2
+2024,PCTCEUS,Petroleum Coke CO2 Emissions,50.61,50.61,eia_energy_co2
+2024,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2240.92,2240.92,eia_energy_co2
+2024,RFTCEUS,Residual Fuel Oil CO2 Emissions,50.501,50.501,eia_energy_co2
+2024,TETCEUS,Total Energy CO2 Emissions,4789.102,4789.102,eia_energy_co2
+2025,AVTCEUS,Aviation Gasoline CO2 Emissions,1.585,1.585,eia_energy_co2
+2025,CKTCEUS,"Coal, Including Coal Coke Net Imports, CO2 Emissions",827.455,827.455,eia_energy_co2
+2025,DMTCEUS,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions",603.169,603.169,eia_energy_co2
+2025,HLTCEUS,Hydrocarbon Gas Liquids CO2 Emissions,104.154,104.154,eia_energy_co2
+2025,JFTCEUS,Jet Fuel CO2 Emissions,259.735,259.735,eia_energy_co2
+2025,KSTCEUS,Kerosene CO2 Emissions,1.685,1.685,eia_energy_co2
+2025,LUTCEUS,Lubricants CO2 Emissions,7.392,7.392,eia_energy_co2
+2025,MMTCEUS,"Motor Gasoline, Excluding Ethanol, CO2 Emissions",1079.241,1079.241,eia_energy_co2
+2025,NNTCEUS,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions",1813.328,1813.328,eia_energy_co2
+2025,OPTCEUS,Other Petroleum Products CO2 Emissions,106.941,106.941,eia_energy_co2
+2025,PCTCEUS,Petroleum Coke CO2 Emissions,50.112,50.112,eia_energy_co2
+2025,PMTCEUS,"Petroleum, Excluding Biofuels, CO2 Emissions",2269.463,2269.463,eia_energy_co2
+2025,RFTCEUS,Residual Fuel Oil CO2 Emissions,55.45,55.45,eia_energy_co2
+2025,TETCEUS,Total Energy CO2 Emissions,4917.07,4917.07,eia_energy_co2

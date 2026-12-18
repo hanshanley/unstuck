@@ -18,6 +18,16 @@ from PIL import Image, PngImagePlugin
 from .analysis import read_table, verify_analysis
 from .data import number, write_csv
 from .extra_charts import cancer_mortality_chart, solar_cost_chart, tfp_chart
+from .holistic_charts import (
+    carbon_chart,
+    farm_chart,
+    household_chart,
+    learning_chart,
+    outcomes_overview,
+    peer_gdp_chart,
+    peer_life_chart,
+    reliability_chart,
+)
 from .inference_charts import breadth_chart, rate_comparison_chart
 from .outcome_charts import computer_chart, construction_chart, fare_chart
 from .postwar_charts import energy_history_chart, gdp_history_chart, life_history_chart
@@ -369,6 +379,14 @@ def chart_specs() -> list[tuple]:
         ("computer_prices", computer_chart),
         ("rate_comparison", rate_comparison_chart),
         ("breadth_diffusion", breadth_chart),
+        ("household_income", household_chart),
+        ("farm_productivity", farm_chart),
+        ("electricity_reliability", reliability_chart),
+        ("energy_co2", carbon_chart),
+        ("peer_gdp_growth", peer_gdp_chart),
+        ("peer_life_expectancy", peer_life_chart),
+        ("learning_outcomes", learning_chart),
+        ("outcomes_overview", outcomes_overview),
     ]
 
 
@@ -402,6 +420,7 @@ def charts(root: Path = ROOT) -> dict:
                 "sector_charts.py",
                 "outcome_charts.py",
                 "inference_charts.py",
+                "holistic_charts.py",
                 "vizstyle.py",
             )
         },

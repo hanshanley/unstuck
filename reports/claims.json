@@ -26,7 +26,25 @@
     "fare_change": -41.14069230764561,
     "fare_sensitivity": -38.31075300688782,
     "computer_change": -0.241886716387818,
-    "computer_end": 2025
+    "computer_end": 2025,
+    "co2_change": -17.674658284299603,
+    "income_change": 2.5082044069385745,
+    "income_end": 2025,
+    "gdp_2019_change": 11.71684215404174,
+    "farm_output_fold": 3.104358312766435,
+    "farm_input_change": 9.144942985431403,
+    "farm_tfp_fold": 2.8442684864428416,
+    "farm_tfp_change": 184.42684864428415,
+    "farm_end": 2023,
+    "farm_recent_rate": 0.7177575520883839,
+    "farm_postwar_rate": 1.5204200263374705,
+    "peer_gdp_end": 2025,
+    "peer_life_end": 2024,
+    "peer_us_growth": 27.680033873054022,
+    "peer_uk_growth": 13.159217081507446,
+    "peer_korea_growth": 36.78325966256679,
+    "peer_us_life": 78.890243902439,
+    "peer_japan_life": 84.0363414634146
   },
   "claims": [
     {
@@ -51,8 +69,8 @@
         "data/processed/total_factor_productivity_annual.csv:index_2017_100",
         "data/processed/real_gdp_per_capita_annual.csv:derived_real_gdp_per_capita_chained_2017_usd"
       ],
-      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
-      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
+      "snapshot": "2026-12-18T21:30:36.592175+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -76,8 +94,8 @@
         "data/processed/industry_productivity_annual.csv:tfp_index",
         "data/processed/sector_growth_contributions_annual.csv:integrated_tfp_growth_contribution_pp"
       ],
-      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
-      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
+      "snapshot": "2026-12-18T21:30:36.592175+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -90,23 +108,27 @@
       ],
       "title": "Plant costs, deployment and household prices answer different questions",
       "kind": "observed/derived fact",
-      "statement": "In LBNL's changing project sample, preliminary 2025 solar capex per DC watt changed -72.3% since 2011. Wind plus utility-scale solar reached 17.2% of generation, while real residential electricity prices changed +3.1%.",
+      "statement": "Preliminary 2025 solar capex per DC watt changed -72.3% since 2011 in LBNL's changing sample, while real residential electricity prices changed +3.1%. Territorial energy CO2 per person changed -17.7% over the same baseline.",
       "metrics": [
         "solar_capex",
         "renewables",
-        "electricity_price"
+        "electricity_price",
+        "energy_co2",
+        "reliability"
       ],
       "figure": "electricity",
       "limitation": "Latest solar costs are preliminary and sample composition changes; installed PV cost is not the cost of reliable delivered electricity.",
       "counterevidence": "Retail prices include delivery and other costs. Their co-movement does not estimate what prices would have been without renewables.",
-      "changes_view": "Consistent evidence on delivered system cost, reliability, bills and household affordability, not equipment prices alone.",
+      "changes_view": "Consistent delivered-system costs and household burdens. Reliability and a fixed-usage affordability illustration are now measured, but they do not isolate a renewables effect.",
       "metric_refs": [
         "data/processed/solar_capex_annual.csv:weighted_mean_usd_per_w_dc",
         "data/processed/electricity_mix_annual.csv:wind_solar_share_pct",
-        "data/processed/residential_electricity_annual.csv:real_cents_per_kwh"
+        "data/processed/residential_electricity_annual.csv:real_cents_per_kwh",
+        "data/processed/energy_co2_per_person_annual.csv:energy_co2_metric_tons_per_person",
+        "data/processed/electricity_reliability_annual.csv:ieee_all_events_saidi_minutes"
       ],
-      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
-      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
+      "snapshot": "2026-12-18T21:30:36.592175+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -129,71 +151,115 @@
         "data/processed/cancer_mortality_annual.csv:observed_deaths_per_100k",
         "data/processed/life_expectancy_annual.csv:period_life_expectancy_at_birth_years"
       ],
-      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
-      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
+      "snapshot": "2026-12-18T21:30:36.592175+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
-      "id": "building",
+      "id": "physical_services",
       "require_positive": [
         "build_change"
       ],
-      "title": "Delivery time tests a different part of physical-world progress",
-      "kind": "observed/derived fact",
-      "statement": "Published mean one-unit building duration moved from 6.6 months in 2011 to 7.4 in 2025, a +12.1% change.",
-      "metrics": [
-        "construction_time"
-      ],
-      "figure": "construction_time",
-      "limitation": "Completion cohorts, building size/mix, financing and weather affect duration; this excludes permitting time and is not a construction-cost or output/hour estimate.",
-      "counterevidence": "The latest mean is below the pandemic-era peak; a longer comparison does not imply continuous deterioration.",
-      "changes_view": "Better fixed-quality construction costs, delivery, housing access and infrastructure outcomes across multiple windows.",
-      "metric_refs": [
-        "data/processed/construction_time_annual.csv:mean_months_start_to_completion"
-      ],
-      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
-      "snapshot": "2026-12-17T19:26:17.178644+00:00",
-      "status": "reviewed_exploratory_interpretation"
-    },
-    {
-      "id": "transport",
       "require_negative": [
         "fare_change"
       ],
-      "title": "Lower relative fares are a genuine but narrow price outcome",
+      "title": "Physical-world delivery is neither uniformly stuck nor uniformly improving",
       "kind": "observed/derived fact",
-      "statement": "Published airline fares relative to all-items CPI changed -41.1% since 2011; the last endpoint with 12 available monthly observations gives -38.3%.",
+      "statement": "Mean one-unit building duration changed +12.1% since 2011, from 6.6 to 7.4 months. Relative airline fares changed -41.1%. These are different final-service outcomes, not votes in a technology score.",
       "metrics": [
+        "construction_time",
         "airfares"
       ],
-      "figure": "airline_fares",
-      "limitation": "Official annuals are retained despite October 2025 unavailability; this is not dollars per trip, income affordability, journey time or all freight/transport.",
-      "counterevidence": "Competition, energy, regulation, taxes and service quality also affect prices; earlier history is less favourable to a simple continuous-decline narrative.",
-      "changes_view": "Corroborating safety, access, journey-time and passenger/freight service evidence.",
+      "figure": "outcomes_overview",
+      "limitation": "Building mix and completion cohorts affect duration. Fares are a relative CPI, not journey time or all freight. Neither identifies a causal innovation effect.",
+      "counterevidence": "Building duration is below its pandemic-era peak; lower fares can reflect competition, energy, taxes and service changes.",
+      "changes_view": "Fixed-quality construction costs, transport safety/access and infrastructure delivery across robust windows.",
       "metric_refs": [
+        "data/processed/construction_time_annual.csv:mean_months_start_to_completion",
         "data/processed/airline_fares_annual.csv:relative_fare_price_2011_100"
       ],
-      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
-      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
+      "snapshot": "2026-12-18T21:30:36.592175+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
-      "id": "computing",
-      "title": "Computing needs a capability measure, not just an accounting price index",
-      "kind": "hypothesis",
-      "statement": "The BEA computer-investment price index changed -0.24% in 2011-2025. That does not establish an equivalent change in fixed-task compute performance, software capability or AI adoption.",
+      "id": "households",
+      "require_less_than": [
+        "income_change:gdp_2019_change"
+      ],
+      "title": "Output growth and typical-household income tell different stories",
+      "kind": "observed/derived fact",
+      "statement": "Real median household money income changed +2.5% in 2019-2025, versus +11.7% for real output per person. The two measures have different populations and deflators; their gap is not an inequality decomposition.",
       "metrics": [
-        "computer_prices"
+        "household_income",
+        "household_gini",
+        "gdp_person",
+        "electricity_budget"
       ],
-      "figure": "computer_prices",
-      "limitation": "Quality adjustment and equipment composition matter. The original stagnation argument already allows computing progress.",
-      "counterevidence": "A nearly flat investment price index can coexist with better performance on particular tasks; it is not evidence that computing stopped improving.",
-      "changes_view": "Stable-quality task cost/performance, representative adoption and credible measured workflow benefits, kept distinct from national spillovers.",
+      "figure": "household_income",
+      "limitation": "Census pretax household money income is not equivalised disposable income or individual welfare. These are point estimates; no survey significance test is invented.",
+      "counterevidence": "Longer income comparisons look stronger but span questionnaire/processing breaks. Household size, hours, taxes/transfers and distribution can change the interpretation.",
+      "changes_view": "Comparable disposable-income, percentile, essential-service and distributional outcomes, not GDP alone.",
       "metric_refs": [
-        "data/processed/computer_investment_prices_annual.csv:published_price_index_2017_100"
+        "data/processed/household_income_annual.csv:real_median_household_income_usd",
+        "data/processed/household_inequality_annual.csv:money_income_gini",
+        "data/processed/real_gdp_per_capita_annual.csv:derived_real_gdp_per_capita_chained_2017_usd",
+        "data/processed/electricity_affordability_benchmark.csv:fixed_usage_cost_share_of_median_income_pct"
       ],
-      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
-      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
+      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    },
+    {
+      "id": "agriculture",
+      "require_less_than": [
+        "farm_recent_rate:farm_postwar_rate"
+      ],
+      "require_positive": [
+        "farm_tfp_change",
+        "farm_input_change"
+      ],
+      "title": "Substantial physical productivity progress predates the AI boom",
+      "kind": "accounting decomposition",
+      "statement": "USDA accounts estimate farm output at 3.10 times its 1948 level by 2023, with aggregate inputs changing +9.1%. Farm TFP is 2.84 times its initial level, but its 2011-2023 growth rate is slower than in 1948-1973.",
+      "metrics": [
+        "farm_tfp"
+      ],
+      "figure": "farm_productivity",
+      "limitation": "TFP is an accounting residual, not an identified effect of mechanisation or biotechnology. Weather, composition, quality and unmeasured environmental costs matter.",
+      "counterevidence": "A large long-run gain is not evidence of renewed recent acceleration; food affordability, nutrition and environmental outcomes are separate.",
+      "changes_view": "Sustained improvement in input efficiency, deployment and consumer/environmental outcomes, not production volume alone.",
+      "metric_refs": [
+        "data/processed/agricultural_productivity_annual.csv:tfp_index"
+      ],
+      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
+      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    },
+    {
+      "id": "peers",
+      "require_less_than": [
+        "peer_uk_growth:peer_us_growth",
+        "peer_us_growth:peer_korea_growth",
+        "peer_us_life:peer_japan_life"
+      ],
+      "title": "U.S. relative performance depends on the outcome",
+      "kind": "observed/derived fact",
+      "statement": "Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.",
+      "metrics": [
+        "peer_gdp",
+        "peer_life"
+      ],
+      "figure": "peer_gdp_growth",
+      "limitation": "These preselected peers are not a representative global sample or an identified policy counterfactual. Country methods/vintages still vary.",
+      "counterevidence": "The U.S. outperforms several mature peers on output, while South Korea is an explicit catch-up comparator. Longevity magnitudes depend on the provider; the reconciliation is published.",
+      "changes_view": "Harmonised, source-robust evidence about deployment and final benefits, with international household definitions kept distinct.",
+      "metric_refs": [
+        "data/processed/peer_real_gdp_annual.csv:value",
+        "data/processed/peer_life_expectancy_annual.csv:value"
+      ],
+      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
+      "snapshot": "2026-12-18T21:30:36.592175+00:00",
       "status": "reviewed_exploratory_interpretation"
     }
   ]

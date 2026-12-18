@@ -289,10 +289,14 @@ def postwar_context(processed: Path) -> dict:
 
 def analyze(root: Path = ROOT) -> dict:
     from .breadth import analyze_breadth
+    from .causal_analysis import analyze_causal
+    from .chapters import build_chapters
+    from .holistic_analysis import analyze_holistic
     from .inference import analyze_inference
+    from .international import analyze_international
     from .registry import load_contract
     from .sector_analysis import analyze_sectors
-    from .synthesis import render_synthesis
+    from .synthesis import claim_facts, render_synthesis
 
     verify_processed(root)
     processed = root / "data" / "processed"
@@ -503,6 +507,10 @@ def analyze(root: Path = ROOT) -> dict:
     contract, claims = load_contract(root)
     summary["inference"], inference_files = analyze_inference(root, contract)
     summary["breadth"], breadth_files = analyze_breadth(root, contract)
+    summary["holistic"], holistic_files = analyze_holistic(root)
+    summary["international"], international_files = analyze_international(root)
+    summary["causal"], causal_files = analyze_causal(root)
+    summary["chapters"], chapter_files = build_chapters(root, summary, claim_facts(summary))
     synthesis_files = render_synthesis(root, summary, contract, claims)
     evidence = [
         {
@@ -566,6 +574,10 @@ def analyze(root: Path = ROOT) -> dict:
                 "inference.py",
                 "breadth.py",
                 "synthesis.py",
+                "holistic_analysis.py",
+                "international.py",
+                "causal_analysis.py",
+                "chapters.py",
             )
         },
         "research_inputs_sha256": {
@@ -574,6 +586,7 @@ def analyze(root: Path = ROOT) -> dict:
                 "research/metrics.toml",
                 "research/claims.toml",
                 "research/sector_domain_map.csv",
+                "research/causal_studies.toml",
             )
         },
         "requirements_lock_sha256": sha256(root / "requirements.lock"),
@@ -598,7 +611,11 @@ def analyze(root: Path = ROOT) -> dict:
         + sector_files
         + inference_files
         + breadth_files
-        + synthesis_files,
+        + synthesis_files
+        + holistic_files
+        + international_files
+        + causal_files
+        + chapter_files,
     }
     (reports / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     return summary

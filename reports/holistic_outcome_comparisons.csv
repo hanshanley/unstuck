@@ -1,0 +1,8 @@
+metric,source_table,field,start_year,end_year,first_value,last_value,change,change_pct,dollar_base_year
+income,household_income_annual,real_median_household_income_usd,2019,2025,85320.0,87460.0,2140.0,2.5082044069385745,2025
+gini,household_inequality_annual,money_income_gini,2019,2025,0.484,0.49,0.006000000000000005,1.2396694214876103,
+electricity_budget,electricity_affordability_benchmark,fixed_usage_cost_share_of_median_income_pct,2019,2025,1.8937409024745269,1.9780471072490282,0.08430620477450135,4.451834179867986,
+outages_all,electricity_reliability_annual,ieee_all_events_saidi_minutes,2015,2025,209.0,269.2,60.19999999999999,28.803827751196167,
+outages_ordinary,electricity_reliability_annual,ieee_without_major_days_saidi_minutes,2015,2025,117.0,125.3,8.299999999999997,7.094017094017091,
+co2_person,energy_co2_per_person_annual,energy_co2_metric_tons_per_person,2011,2025,17.466981539890167,14.379752240132888,-3.087229299757279,-17.674658284299603,
+co2_total,energy_co2_per_person_annual,energy_co2_million_metric_tons,2011,2025,5454.851,4917.07,-537.781,-9.858766078120196,

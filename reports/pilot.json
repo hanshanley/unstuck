@@ -1,5 +1,5 @@
 {
-  "snapshot_retrieved_at_utc": "2026-12-17T19:26:17.178644+00:00",
+  "snapshot_retrieved_at_utc": "2026-12-18T21:30:36.592175+00:00",
   "productivity": {
     "latest_complete_year": 2025,
     "windows": [
@@ -1689,6 +1689,366 @@
         "improvement_rate": 0.01729855249401811,
         "rate_scale": "log-points/year",
         "status": "available"
+      },
+      {
+        "metric": "household_income",
+        "start_year": 1950,
+        "end_year": 1973,
+        "elapsed_years": 23,
+        "native_unit": "publisher real USD/household; price base recorded in table",
+        "improvement_rate": null,
+        "rate_scale": "log-points/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "household_income",
+        "start_year": 1997,
+        "end_year": 2011,
+        "elapsed_years": 14,
+        "native_unit": "publisher real USD/household; price base recorded in table",
+        "improvement_rate": -0.03301629864697129,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "household_income",
+        "start_year": 2011,
+        "end_year": 2019,
+        "elapsed_years": 8,
+        "native_unit": "publisher real USD/household; price base recorded in table",
+        "improvement_rate": null,
+        "rate_scale": "log-points/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "household_income",
+        "start_year": 2019,
+        "end_year": 2025,
+        "elapsed_years": 6,
+        "native_unit": "publisher real USD/household; price base recorded in table",
+        "improvement_rate": 0.41287753969374535,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "household_income",
+        "start_year": 2021,
+        "end_year": 2025,
+        "elapsed_years": 4,
+        "native_unit": "publisher real USD/household; price base recorded in table",
+        "improvement_rate": 1.227330143426166,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "household_income",
+        "start_year": 2011,
+        "end_year": 2025,
+        "elapsed_years": 14,
+        "native_unit": "publisher real USD/household; price base recorded in table",
+        "improvement_rate": null,
+        "rate_scale": "log-points/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "household_gini",
+        "start_year": 1950,
+        "end_year": 1973,
+        "elapsed_years": 23,
+        "native_unit": "money-income Gini coefficient, 0-1",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "household_gini",
+        "start_year": 1997,
+        "end_year": 2011,
+        "elapsed_years": 14,
+        "native_unit": "money-income Gini coefficient, 0-1",
+        "improvement_rate": -0.0012857142857142828,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "household_gini",
+        "start_year": 2011,
+        "end_year": 2019,
+        "elapsed_years": 8,
+        "native_unit": "money-income Gini coefficient, 0-1",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "household_gini",
+        "start_year": 2019,
+        "end_year": 2025,
+        "elapsed_years": 6,
+        "native_unit": "money-income Gini coefficient, 0-1",
+        "improvement_rate": -0.0010000000000000009,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "household_gini",
+        "start_year": 2021,
+        "end_year": 2025,
+        "elapsed_years": 4,
+        "native_unit": "money-income Gini coefficient, 0-1",
+        "improvement_rate": 0.0010000000000000009,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "household_gini",
+        "start_year": 2011,
+        "end_year": 2025,
+        "elapsed_years": 14,
+        "native_unit": "money-income Gini coefficient, 0-1",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "electricity_budget",
+        "start_year": 1950,
+        "end_year": 1973,
+        "elapsed_years": 23,
+        "native_unit": "10,000 kWh benchmark / pretax median household income, percent",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "electricity_budget",
+        "start_year": 1997,
+        "end_year": 2011,
+        "elapsed_years": 14,
+        "native_unit": "10,000 kWh benchmark / pretax median household income, percent",
+        "improvement_rate": -0.0045639696313259604,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "electricity_budget",
+        "start_year": 2011,
+        "end_year": 2019,
+        "elapsed_years": 8,
+        "native_unit": "10,000 kWh benchmark / pretax median household income, percent",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "electricity_budget",
+        "start_year": 2019,
+        "end_year": 2025,
+        "elapsed_years": 6,
+        "native_unit": "10,000 kWh benchmark / pretax median household income, percent",
+        "improvement_rate": -0.014051034129083559,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "electricity_budget",
+        "start_year": 2021,
+        "end_year": 2025,
+        "elapsed_years": 4,
+        "native_unit": "10,000 kWh benchmark / pretax median household income, percent",
+        "improvement_rate": -0.012030849996772452,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "electricity_budget",
+        "start_year": 2011,
+        "end_year": 2025,
+        "elapsed_years": 14,
+        "native_unit": "10,000 kWh benchmark / pretax median household income, percent",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "farm_tfp",
+        "start_year": 1950,
+        "end_year": 1973,
+        "elapsed_years": 23,
+        "native_unit": "USDA aggregate farm TFP, 2015=1",
+        "improvement_rate": 1.9922173053215593,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "farm_tfp",
+        "start_year": 1997,
+        "end_year": 2011,
+        "elapsed_years": 14,
+        "native_unit": "USDA aggregate farm TFP, 2015=1",
+        "improvement_rate": 1.1543247562791252,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "farm_tfp",
+        "start_year": 2011,
+        "end_year": 2019,
+        "elapsed_years": 8,
+        "native_unit": "USDA aggregate farm TFP, 2015=1",
+        "improvement_rate": -0.4957630746120355,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "farm_tfp",
+        "start_year": 2019,
+        "end_year": 2023,
+        "elapsed_years": 4,
+        "native_unit": "USDA aggregate farm TFP, 2015=1",
+        "improvement_rate": 3.137107946156593,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "farm_tfp",
+        "start_year": 2021,
+        "end_year": 2023,
+        "elapsed_years": 2,
+        "native_unit": "USDA aggregate farm TFP, 2015=1",
+        "improvement_rate": -0.2962816077833149,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "farm_tfp",
+        "start_year": 2011,
+        "end_year": 2023,
+        "elapsed_years": 12,
+        "native_unit": "USDA aggregate farm TFP, 2015=1",
+        "improvement_rate": 0.7151939323108406,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "energy_co2",
+        "start_year": 1950,
+        "end_year": 1973,
+        "elapsed_years": 23,
+        "native_unit": "territorial energy-related CO2, metric tonnes/person",
+        "improvement_rate": null,
+        "rate_scale": "log-points/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "energy_co2",
+        "start_year": 1997,
+        "end_year": 2011,
+        "elapsed_years": 14,
+        "native_unit": "territorial energy-related CO2, metric tonnes/person",
+        "improvement_rate": 1.1366522251553235,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "energy_co2",
+        "start_year": 2011,
+        "end_year": 2019,
+        "elapsed_years": 8,
+        "native_unit": "territorial energy-related CO2, metric tonnes/person",
+        "improvement_rate": 1.4348797851641844,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "energy_co2",
+        "start_year": 2019,
+        "end_year": 2025,
+        "elapsed_years": 6,
+        "native_unit": "territorial energy-related CO2, metric tonnes/person",
+        "improvement_rate": 1.32834706846497,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "energy_co2",
+        "start_year": 2021,
+        "end_year": 2025,
+        "elapsed_years": 4,
+        "native_unit": "territorial energy-related CO2, metric tonnes/person",
+        "improvement_rate": 0.643146862160914,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "energy_co2",
+        "start_year": 2011,
+        "end_year": 2025,
+        "elapsed_years": 14,
+        "native_unit": "territorial energy-related CO2, metric tonnes/person",
+        "improvement_rate": 1.3892229065788069,
+        "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "reliability",
+        "start_year": 1950,
+        "end_year": 1973,
+        "elapsed_years": 23,
+        "native_unit": "IEEE SAIDI minutes/customer/year; reporting utilities",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "reliability",
+        "start_year": 1997,
+        "end_year": 2011,
+        "elapsed_years": 14,
+        "native_unit": "IEEE SAIDI minutes/customer/year; reporting utilities",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "reliability",
+        "start_year": 2011,
+        "end_year": 2019,
+        "elapsed_years": 8,
+        "native_unit": "IEEE SAIDI minutes/customer/year; reporting utilities",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "reliability",
+        "start_year": 2019,
+        "end_year": 2025,
+        "elapsed_years": 6,
+        "native_unit": "IEEE SAIDI minutes/customer/year; reporting utilities",
+        "improvement_rate": 4.3833333333333355,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "reliability",
+        "start_year": 2021,
+        "end_year": 2025,
+        "elapsed_years": 4,
+        "native_unit": "IEEE SAIDI minutes/customer/year; reporting utilities",
+        "improvement_rate": 51.650000000000006,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "reliability",
+        "start_year": 2011,
+        "end_year": 2025,
+        "elapsed_years": 14,
+        "native_unit": "IEEE SAIDI minutes/customer/year; reporting utilities",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
       }
     ],
     "primary_hac_lag": 2,
@@ -2302,5 +2662,553 @@
     ],
     "grouping_qualification": "Analyst-defined production-account groupings, not all AI or all digital activity. Code 513 combines broadcasting and telecommunications; 511 includes publishing and software. Other industries also use computing.",
     "qualification": "Nominal accounting weights, not real-output, population or welfare weights. Exclusions are sensitivity analyses, not a corrected economy. These observed industry counts have no binomial sampling confidence interval."
-  }
+  },
+  "holistic": {
+    "income": {
+      "start_year": 2019,
+      "end_year": 2025,
+      "first_value": 85320.0,
+      "last_value": 87460.0,
+      "change": 2140.0,
+      "change_pct": 2.5082044069385745,
+      "dollar_base_year": 2025
+    },
+    "gini": {
+      "start_year": 2019,
+      "end_year": 2025,
+      "first_value": 0.484,
+      "last_value": 0.49,
+      "change": 0.006000000000000005,
+      "change_pct": 1.2396694214876103
+    },
+    "electricity_budget": {
+      "start_year": 2019,
+      "end_year": 2025,
+      "first_value": 1.8937409024745269,
+      "last_value": 1.9780471072490282,
+      "change": 0.08430620477450135,
+      "change_pct": 4.451834179867986
+    },
+    "outages_all": {
+      "start_year": 2015,
+      "end_year": 2025,
+      "first_value": 209.0,
+      "last_value": 269.2,
+      "change": 60.19999999999999,
+      "change_pct": 28.803827751196167
+    },
+    "outages_ordinary": {
+      "start_year": 2015,
+      "end_year": 2025,
+      "first_value": 117.0,
+      "last_value": 125.3,
+      "change": 8.299999999999997,
+      "change_pct": 7.094017094017091
+    },
+    "co2_person": {
+      "start_year": 2011,
+      "end_year": 2025,
+      "first_value": 17.466981539890167,
+      "last_value": 14.379752240132888,
+      "change": -3.087229299757279,
+      "change_pct": -17.674658284299603
+    },
+    "co2_total": {
+      "start_year": 2011,
+      "end_year": 2025,
+      "first_value": 5454.851,
+      "last_value": 4917.07,
+      "change": -537.781,
+      "change_pct": -9.858766078120196
+    },
+    "gdp_person_since_2019": {
+      "start_year": 2019,
+      "end_year": 2025,
+      "first_value": 62677.32585405112,
+      "last_value": 70021.12919074469,
+      "change": 7343.803336693563,
+      "change_pct": 11.71684215404174
+    },
+    "agriculture": {
+      "start_year": 1948,
+      "end_year": 2023,
+      "elapsed_years": 75,
+      "output_index_fold_change": 3.104358312766435,
+      "output_index_cagr_pct": 1.5218737044127444,
+      "output_index_log_change": 1.1328070314727001,
+      "input_index_fold_change": 1.091449429854314,
+      "input_index_cagr_pct": 0.11674351233274113,
+      "input_index_log_change": 0.08750656506356323,
+      "tfp_index_fold_change": 2.8442684864428416,
+      "tfp_index_cagr_pct": 1.4034990692603635,
+      "tfp_index_log_change": 1.0453059120009356,
+      "log_identity_rounding_residual": -5.445591798602933e-06,
+      "recent_tfp_cagr_pct": 0.7177575520883839,
+      "postwar_tfp_cagr_pct": 1.5204200263374705,
+      "labor_input_fold_change": 0.271000366619891
+    },
+    "education": [
+      {
+        "subject": "MAT",
+        "grade": "4",
+        "focal_year": "2024",
+        "target_year": "2019",
+        "focal_mean": "237.490934055562",
+        "target_mean": "240.526149981042",
+        "difference_points": "-3.03521592548",
+        "provider_significance": "LOWER",
+        "significance_displayable": "1",
+        "source_id": "naep_grade4_comparison_MAT"
+      },
+      {
+        "subject": "MAT",
+        "grade": "4",
+        "focal_year": "2024",
+        "target_year": "2011",
+        "focal_mean": "237.490934055562",
+        "target_mean": "240.6832058282",
+        "difference_points": "-3.19227177263798",
+        "provider_significance": "LOWER",
+        "significance_displayable": "1",
+        "source_id": "naep_grade4_comparison_MAT"
+      },
+      {
+        "subject": "RED",
+        "grade": "4",
+        "focal_year": "2024",
+        "target_year": "2019",
+        "focal_mean": "215.044096718576",
+        "target_mean": "220.474059149004",
+        "difference_points": "-5.42996243042802",
+        "provider_significance": "LOWER",
+        "significance_displayable": "1",
+        "source_id": "naep_grade4_comparison_RED"
+      },
+      {
+        "subject": "RED",
+        "grade": "4",
+        "focal_year": "2024",
+        "target_year": "2011",
+        "focal_mean": "215.044096718576",
+        "target_mean": "221.214563315162",
+        "difference_points": "-6.17046659658601",
+        "provider_significance": "LOWER",
+        "significance_displayable": "1",
+        "source_id": "naep_grade4_comparison_RED"
+      }
+    ]
+  },
+  "international": {
+    "gdp": {
+      "first_year": 2011,
+      "last_year": 2025,
+      "countries": [
+        {
+          "measure": "gdp",
+          "country_code": "USA",
+          "country": "United States",
+          "start_year": 2011,
+          "end_year": 2025,
+          "first_value": 60253.203,
+          "last_value": 76931.31,
+          "native_unit": "international-$ in 2021 prices",
+          "change": 27.680033873054022,
+          "change_unit": "real-volume percent",
+          "observation_count": 15
+        },
+        {
+          "measure": "gdp",
+          "country_code": "GBR",
+          "country": "United Kingdom",
+          "start_year": 2011,
+          "end_year": 2025,
+          "first_value": 47714.29,
+          "last_value": 53993.117,
+          "native_unit": "international-$ in 2021 prices",
+          "change": 13.159217081507446,
+          "change_unit": "real-volume percent",
+          "observation_count": 15
+        },
+        {
+          "measure": "gdp",
+          "country_code": "DEU",
+          "country": "Germany",
+          "start_year": 2011,
+          "end_year": 2025,
+          "first_value": 57950.957,
+          "last_value": 62823.773,
+          "native_unit": "international-$ in 2021 prices",
+          "change": 8.40851687746933,
+          "change_unit": "real-volume percent",
+          "observation_count": 15
+        },
+        {
+          "measure": "gdp",
+          "country_code": "FRA",
+          "country": "France",
+          "start_year": 2011,
+          "end_year": 2025,
+          "first_value": 50085.684,
+          "last_value": 55124.54,
+          "native_unit": "international-$ in 2021 prices",
+          "change": 10.060471571078079,
+          "change_unit": "real-volume percent",
+          "observation_count": 15
+        },
+        {
+          "measure": "gdp",
+          "country_code": "JPN",
+          "country": "Japan",
+          "start_year": 2011,
+          "end_year": 2025,
+          "first_value": 41640.66,
+          "last_value": 48283.37,
+          "native_unit": "international-$ in 2021 prices",
+          "change": 15.95246088798785,
+          "change_unit": "real-volume percent",
+          "observation_count": 15
+        },
+        {
+          "measure": "gdp",
+          "country_code": "KOR",
+          "country": "South Korea",
+          "start_year": 2011,
+          "end_year": 2025,
+          "first_value": 40719.227,
+          "last_value": 55697.086,
+          "native_unit": "international-$ in 2021 prices",
+          "change": 36.78325966256679,
+          "change_unit": "real-volume percent",
+          "observation_count": 15
+        }
+      ]
+    },
+    "life": {
+      "first_year": 2011,
+      "last_year": 2024,
+      "countries": [
+        {
+          "measure": "life",
+          "country_code": "USA",
+          "country": "United States",
+          "start_year": 2011,
+          "end_year": 2024,
+          "first_value": 78.6414634146341,
+          "last_value": 78.890243902439,
+          "native_unit": "years",
+          "change": 0.24878048780489337,
+          "change_unit": "life-expectancy years",
+          "observation_count": 14
+        },
+        {
+          "measure": "life",
+          "country_code": "GBR",
+          "country": "United Kingdom",
+          "start_year": 2011,
+          "end_year": 2024,
+          "first_value": 80.9512195121951,
+          "last_value": 81.3868536585366,
+          "native_unit": "years",
+          "change": 0.4356341463414992,
+          "change_unit": "life-expectancy years",
+          "observation_count": 14
+        },
+        {
+          "measure": "life",
+          "country_code": "DEU",
+          "country": "Germany",
+          "start_year": 2011,
+          "end_year": 2024,
+          "first_value": 80.4365853658537,
+          "last_value": 80.7926829268293,
+          "native_unit": "years",
+          "change": 0.3560975609755985,
+          "change_unit": "life-expectancy years",
+          "observation_count": 14
+        },
+        {
+          "measure": "life",
+          "country_code": "FRA",
+          "country": "France",
+          "start_year": 2011,
+          "end_year": 2024,
+          "first_value": 82.1146341463415,
+          "last_value": 82.9804878048781,
+          "native_unit": "years",
+          "change": 0.8658536585365937,
+          "change_unit": "life-expectancy years",
+          "observation_count": 14
+        },
+        {
+          "measure": "life",
+          "country_code": "JPN",
+          "country": "Japan",
+          "start_year": 2011,
+          "end_year": 2024,
+          "first_value": 82.5912195121951,
+          "last_value": 84.0363414634146,
+          "native_unit": "years",
+          "change": 1.4451219512195053,
+          "change_unit": "life-expectancy years",
+          "observation_count": 14
+        },
+        {
+          "measure": "life",
+          "country_code": "KOR",
+          "country": "South Korea",
+          "start_year": 2011,
+          "end_year": 2024,
+          "first_value": 80.5682926829269,
+          "last_value": 83.6292682926829,
+          "native_unit": "years",
+          "change": 3.0609756097559995,
+          "change_unit": "life-expectancy years",
+          "observation_count": 14
+        }
+      ]
+    },
+    "life_source_reconciliation": {
+      "year": 2023,
+      "nchs_period_years": 78.4,
+      "wdi_period_years": 78.3853658536585,
+      "un_wpp_2024_period_years": 79.3043,
+      "wdi_minus_nchs_years": -0.014634146341506948,
+      "un_minus_nchs_years": 0.9042999999999921
+    }
+  },
+  "causal": {
+    "scope": "Illustrative assessed studies, not a systematic review or a representative innovation sample",
+    "estimates": [
+      {
+        "study": "fourier",
+        "domain": "health",
+        "design": "randomized clinical trial",
+        "enrolled": 27564,
+        "outcome_role": "primary",
+        "outcome": "Time to Cardiovascular Death, Myocardial Infarction, Hospitalization for Unstable Angina, Stroke, or Coronary Revascularization",
+        "metric": "hazard ratio vs placebo",
+        "estimate": 0.85,
+        "ci95_low": 0.79,
+        "ci95_high": 0.92,
+        "p_value_text": "< 0.0001",
+        "time_frame": "Events that occurred from randomization to the last confirmed survival status date; the median duration of follow-up was 26 months. KM estimates at 6, 12, 18, 24, 30 and 36 months are reported.",
+        "population": "Selected patients with established atherosclerotic cardiovascular disease receiving statin therapy; multinational trial",
+        "treatment": "Evolocumab plus background therapy",
+        "control": "Placebo plus background therapy",
+        "sponsor": "Amgen",
+        "source_id": "clinical_fourier",
+        "source_outcome_index": 0,
+        "source_url": "https://clinicaltrials.gov/study/NCT01764633",
+        "doi": "10.1056/NEJMoa1615664",
+        "limitation": "Primary composite includes nonfatal events and revascularization. The original follow-up did not establish an all-cause mortality reduction; this is not a nationwide life-expectancy effect."
+      },
+      {
+        "study": "fourier",
+        "domain": "health",
+        "design": "randomized clinical trial",
+        "enrolled": 27564,
+        "outcome_role": "secondary_all_cause",
+        "outcome": "Time to All Cause Death",
+        "metric": "hazard ratio vs placebo",
+        "estimate": 1.04,
+        "ci95_low": 0.91,
+        "ci95_high": 1.19,
+        "p_value_text": "0.5368",
+        "time_frame": "Events that occurred from randomization to the last confirmed survival status date; the median duration of follow-up was 26 months. KM estimates at 6, 12, 18, 24, 30 and 36 months are reported.",
+        "population": "Selected patients with established atherosclerotic cardiovascular disease receiving statin therapy; multinational trial",
+        "treatment": "Evolocumab plus background therapy",
+        "control": "Placebo plus background therapy",
+        "sponsor": "Amgen",
+        "source_id": "clinical_fourier",
+        "source_outcome_index": 3,
+        "source_url": "https://clinicaltrials.gov/study/NCT01764633",
+        "doi": "10.1056/NEJMoa1615664",
+        "limitation": "Primary composite includes nonfatal events and revascularization. The original follow-up did not establish an all-cause mortality reduction; this is not a nationwide life-expectancy effect."
+      },
+      {
+        "study": "dapa_hf",
+        "domain": "health",
+        "design": "randomized clinical trial",
+        "enrolled": 4744,
+        "outcome_role": "primary",
+        "outcome": "Subjects Included in the Composite Endpoint of CV Death, Hospitalization Due to Heart Failure or Urgent Visit Due to Heart Failure.",
+        "metric": "hazard ratio vs placebo",
+        "estimate": 0.74,
+        "ci95_low": 0.65,
+        "ci95_high": 0.85,
+        "p_value_text": "<0.0001",
+        "time_frame": "Up to 27.8 months.",
+        "population": "Selected symptomatic heart-failure patients with reduced ejection fraction, with or without diabetes; multinational trial",
+        "treatment": "Dapagliflozin 10 mg plus standard care",
+        "control": "Placebo plus standard care",
+        "sponsor": "AstraZeneca",
+        "source_id": "clinical_dapa_hf",
+        "source_outcome_index": 0,
+        "source_url": "https://clinicaltrials.gov/study/NCT03036124",
+        "doi": "10.1056/NEJMoa1911303",
+        "limitation": "The estimate concerns a defined heart-failure population and follow-up. Treatment access, costs, harms and realised national uptake are separate questions."
+      },
+      {
+        "study": "dapa_hf",
+        "domain": "health",
+        "design": "randomized clinical trial",
+        "enrolled": 4744,
+        "outcome_role": "secondary_all_cause",
+        "outcome": "Subjects Included in the Endpoint of All-cause Mortality.",
+        "metric": "hazard ratio vs placebo",
+        "estimate": 0.83,
+        "ci95_low": 0.71,
+        "ci95_high": 0.97,
+        "p_value_text": "0.0217",
+        "time_frame": "Up to 27.8 months.",
+        "population": "Selected symptomatic heart-failure patients with reduced ejection fraction, with or without diabetes; multinational trial",
+        "treatment": "Dapagliflozin 10 mg plus standard care",
+        "control": "Placebo plus standard care",
+        "sponsor": "AstraZeneca",
+        "source_id": "clinical_dapa_hf",
+        "source_outcome_index": 5,
+        "source_url": "https://clinicaltrials.gov/study/NCT03036124",
+        "doi": "10.1056/NEJMoa1911303",
+        "limitation": "The estimate concerns a defined heart-failure population and follow-up. Treatment access, costs, harms and realised national uptake are separate questions."
+      },
+      {
+        "study": "evolve",
+        "domain": "health",
+        "design": "randomized clinical trial",
+        "enrolled": 3883,
+        "outcome_role": "primary",
+        "outcome": "Time to Primary Composite Endpoint (All-cause Mortality, Myocardial Infarction, Hospitalization for Unstable Angina, Heart Failure or Peripheral Vascular Event)",
+        "metric": "hazard ratio vs placebo",
+        "estimate": 0.93,
+        "ci95_low": 0.85,
+        "ci95_high": 1.02,
+        "p_value_text": "0.112",
+        "time_frame": "From date of randomization until date of first confirmed primary composite endpoint event, assessed up to 5.4 years",
+        "population": "Selected dialysis patients with secondary hyperparathyroidism; multinational trial",
+        "treatment": "Cinacalcet",
+        "control": "Placebo",
+        "sponsor": "Amgen",
+        "source_id": "clinical_evolve",
+        "source_outcome_index": 0,
+        "source_url": "https://clinicaltrials.gov/study/NCT00345839",
+        "doi": "10.1056/NEJMoa1205624",
+        "limitation": "The primary unadjusted analysis did not establish benefit. Nonadherence, crossover and alternative adjusted analyses matter; a null primary result is not proof of no possible effect."
+      },
+      {
+        "study": "noy_zhang",
+        "domain": "computing",
+        "design": "randomized online experiment",
+        "enrolled": 453,
+        "outcome_role": "published_experimental_result",
+        "outcome": "Writing-task completion time",
+        "metric": "percent change, published rounded estimate",
+        "estimate": -40.0,
+        "ci95_low": null,
+        "ci95_high": null,
+        "p_value_text": "<0.001 (published comparisons); CI not extracted here",
+        "time_frame": "Short incentivized writing tasks",
+        "population": "453 college-educated professionals recruited online for incentivized occupation-specific writing tasks, not a representative sample of firms",
+        "treatment": "Random assignment to a ChatGPT-availability condition",
+        "control": "Control condition; some control participants also used ChatGPT",
+        "sponsor": "Not coded in this extract",
+        "source_id": "research/causal_studies.toml",
+        "source_outcome_index": null,
+        "source_url": "https://www.science.org/doi/10.1126/science.adh2586",
+        "doi": "10.1126/science.adh2586",
+        "limitation": "Published rounded results, not our reanalysis. Assignment is not identical to actual use. Short tasks and evaluator grades do not identify firm-wide or national productivity; follow-up use is self-reported."
+      },
+      {
+        "study": "noy_zhang",
+        "domain": "computing",
+        "design": "randomized online experiment",
+        "enrolled": 453,
+        "outcome_role": "published_experimental_result",
+        "outcome": "Evaluator-rated writing quality",
+        "metric": "percent change, published rounded estimate",
+        "estimate": 18.0,
+        "ci95_low": null,
+        "ci95_high": null,
+        "p_value_text": "<0.001 (published comparisons); CI not extracted here",
+        "time_frame": "Short incentivized writing tasks",
+        "population": "453 college-educated professionals recruited online for incentivized occupation-specific writing tasks, not a representative sample of firms",
+        "treatment": "Random assignment to a ChatGPT-availability condition",
+        "control": "Control condition; some control participants also used ChatGPT",
+        "sponsor": "Not coded in this extract",
+        "source_id": "research/causal_studies.toml",
+        "source_outcome_index": null,
+        "source_url": "https://www.science.org/doi/10.1126/science.adh2586",
+        "doi": "10.1126/science.adh2586",
+        "limitation": "Published rounded results, not our reanalysis. Assignment is not identical to actual use. Short tasks and evaluator grades do not identify firm-wide or national productivity; follow-up use is self-reported."
+      }
+    ],
+    "design_review": [
+      {
+        "candidate": "National AI before/after comparison",
+        "decision": "Reject identification",
+        "reason": "No assignment; pandemic, capital and composition confound timing"
+      },
+      {
+        "candidate": "Solar experience-curve causal coefficient",
+        "decision": "Reject identification",
+        "reason": "Costs and deployment jointly determined; finance and mix affect both"
+      },
+      {
+        "candidate": "Refit clinical hazard ratios from registry aggregates",
+        "decision": "Not identified from these inputs",
+        "reason": "Individual event/censoring histories unavailable; use reported estimates"
+      },
+      {
+        "candidate": "Noy-Zhang original participant-level replication",
+        "decision": "Not included pending data/reuse review",
+        "reason": "OSF project node_license is null; neither public replication README states an explicit reuse license. No full-text participant essays or unlicensed original code/data are redistributed. This does not assert that reuse is legally prohibited."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "economy",
+      "title": "Economy, productivity and household prosperity",
+      "path": "reports/chapters/economy.md"
+    },
+    {
+      "id": "energy",
+      "title": "Energy: plant cost, deployment, delivery and environmental outcomes",
+      "path": "reports/chapters/energy.md"
+    },
+    {
+      "id": "health",
+      "title": "Biotechnology, treatment and population health",
+      "path": "reports/chapters/health.md"
+    },
+    {
+      "id": "computing",
+      "title": "Computing and AI: task capability versus realised use",
+      "path": "reports/chapters/computing.md"
+    },
+    {
+      "id": "built_environment",
+      "title": "Housing, construction and infrastructure delivery",
+      "path": "reports/chapters/built_environment.md"
+    },
+    {
+      "id": "transport",
+      "title": "Transport and logistics: a narrow price gain is not the whole system",
+      "path": "reports/chapters/transport.md"
+    },
+    {
+      "id": "agriculture",
+      "title": "Agriculture and food: a substantial physical-production counterexample",
+      "path": "reports/chapters/agriculture.md"
+    },
+    {
+      "id": "manufacturing",
+      "title": "Manufacturing, materials and automation: inspect the industries",
+      "path": "reports/chapters/manufacturing.md"
+    },
+    {
+      "id": "services",
+      "title": "Learning, public services and market services",
+      "path": "reports/chapters/services.md"
+    }
+  ]
 }

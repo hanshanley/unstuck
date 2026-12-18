@@ -1,0 +1,13 @@
+measure,country_code,country,start_year,end_year,first_value,last_value,native_unit,change,change_unit,observation_count
+gdp,USA,United States,2011,2025,60253.203,76931.31,international-$ in 2021 prices,27.680033873054022,real-volume percent,15
+gdp,GBR,United Kingdom,2011,2025,47714.29,53993.117,international-$ in 2021 prices,13.159217081507446,real-volume percent,15
+gdp,DEU,Germany,2011,2025,57950.957,62823.773,international-$ in 2021 prices,8.40851687746933,real-volume percent,15
+gdp,FRA,France,2011,2025,50085.684,55124.54,international-$ in 2021 prices,10.060471571078079,real-volume percent,15
+gdp,JPN,Japan,2011,2025,41640.66,48283.37,international-$ in 2021 prices,15.95246088798785,real-volume percent,15
+gdp,KOR,South Korea,2011,2025,40719.227,55697.086,international-$ in 2021 prices,36.78325966256679,real-volume percent,15
+life,USA,United States,2011,2024,78.6414634146341,78.890243902439,years,0.24878048780489337,life-expectancy years,14
+life,GBR,United Kingdom,2011,2024,80.9512195121951,81.3868536585366,years,0.4356341463414992,life-expectancy years,14
+life,DEU,Germany,2011,2024,80.4365853658537,80.7926829268293,years,0.3560975609755985,life-expectancy years,14
+life,FRA,France,2011,2024,82.1146341463415,82.9804878048781,years,0.8658536585365937,life-expectancy years,14
+life,JPN,Japan,2011,2024,82.5912195121951,84.0363414634146,years,1.4451219512195053,life-expectancy years,14
+life,KOR,South Korea,2011,2024,80.5682926829269,83.6292682926829,years,3.0609756097559995,life-expectancy years,14

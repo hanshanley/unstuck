@@ -1,0 +1,5 @@
+candidate,decision,reason
+National AI before/after comparison,Reject identification,"No assignment; pandemic, capital and composition confound timing"
+Solar experience-curve causal coefficient,Reject identification,Costs and deployment jointly determined; finance and mix affect both
+Refit clinical hazard ratios from registry aggregates,Not identified from these inputs,Individual event/censoring histories unavailable; use reported estimates
+Noy-Zhang original participant-level replication,Not included pending data/reuse review,OSF project node_license is null; neither public replication README states an explicit reuse license. No full-text participant essays or unlicensed original code/data are redistributed. This does not assert that reuse is legally prohibited.

@@ -3,11 +3,13 @@
 An evidence-led research project asking whether technological progress has
 escaped stagnation, and whether its benefits are reaching society.
 
-The [first pilot report](../reports/pilot.md) separates productivity-window
-sensitivity, renewable deployment and household electricity prices, and
-sequencing production costs. [Publication figures](../publication/substack/) and
-the [complete replayable data download](../downloads/unstuck-pilot.zip) accompany
-the report. This is initial evidence, not a society-wide verdict.
+The [flagship synthesis](../reports/overview.md) gives quantitative takeaways,
+counterevidence and inference limits, with [thematic chapters](../reports/chapters/README.md),
+[international benchmarks](../reports/international.md) and
+[assessed causal evidence](../reports/causal_evidence.md). The
+[technical baseline](../reports/pilot.md), [figures](../publication/substack/)
+and [complete replayable download](../downloads/unstuck-pilot.zip) retain the
+underlying comparisons. There is no composite society-wide progress score.
 
 ## Research question
 
@@ -83,10 +85,18 @@ for units, coverage rules, and the source and processed-data manifests.
 | Historical BEA-BLS research tables from that catalogue | Postwar sector context, 1947-2016 | Experimental, explicitly lower-quality 2020 vintage; not spliced to the current account |
 
 Additional source candidates to validate before use: BLS industry productivity;
-BEA computing price indexes; IRENA observed renewable
-costs; NREL cost benchmarks; other CDC/NCHS and SEER health outcomes; Census housing
-data; and U.S. DOT transport statistics. Published projections, vendor claims,
+IRENA observed renewable costs; NREL cost benchmarks; broader CDC/NCHS and SEER
+outcomes; representative workflow adoption; fixed-quality construction costs;
+and U.S. DOT safety/journey/freight statistics. Published projections, vendor claims,
 and isolated technology demonstrations must remain separate from observations.
+
+The current edition also archives Census income/Gini definitions, USDA farm
+accounts, EIA reliability and energy CO2, WDI/UN peer metadata, NCES NAEP means
+and official paired comparisons, and complete public randomized clinical results.
+The [20-sector outcome map](../reports/sector_outcome_coverage.md) distinguishes
+direct measures, selected-subsector context and still-unmeasured service quality.
+Source selection does not imply that every country's data begin in 1945 or that
+every current sector has a measured welfare outcome.
 
 ## Analysis rules
 

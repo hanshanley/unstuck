@@ -1,12 +1,14 @@
 {
-  "raw_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
+  "raw_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
   "code_sha256": {
-    "sources.py": "a864f27fcfd1e80d90e4d7a3aed30ed383718962d8e3d46632fee41d8ee783d9",
-    "data.py": "afca26adac773abe8b2029068b62d83dcee18480f227d508bf0c949f53400ffc",
+    "sources.py": "d60f79f6f472bcff6e49916acc77856ad6b5d08789999d388c7f9b8f18b116e4",
+    "data.py": "753c294e0d3b32149cd2d96816b45f40710694054352da89397c72493551988e",
     "extra_data.py": "f10a880afa64587e25ed2b56de15b90c4d94baf65f1d5232a050b2038ef33b59",
     "postwar_data.py": "d3b55400f7a8a35458096a39a0ab5bc62124905dce4ea3d2a67d237bce0da0e8",
     "sector_data.py": "5fa7e7384897bc8f95ac5cb923cb86b2f5371ff6c41d8d91c1aa12872a4cd663",
-    "outcome_data.py": "1288b39514859b18a48736b1075541d7d2ffe3b31fb14d1ba922ed9292b99a5b"
+    "outcome_data.py": "1288b39514859b18a48736b1075541d7d2ffe3b31fb14d1ba922ed9292b99a5b",
+    "holistic_data.py": "a6c05807c365c3a2d1b79d0f40763c45c8e7509c915909bd691e494c8e35f8d4",
+    "holistic_sources.py": "5270d78c1774afd0fca3f4e168dd9cd93f0d8c78757cf30575ac8aa1dd4f9f11"
   },
   "files": [
     {
@@ -242,6 +244,123 @@
       "first_period": 1959,
       "last_period": 2025,
       "units": "BEA chained price index, computers/peripherals private fixed investment, 2017=100",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/household_income_annual.csv",
+      "sha256": "54328019775b46cf7c5923b47b1864b9a1ba692cf38082261b028a21b41af7cf",
+      "rows": 42,
+      "first_period": 1984,
+      "last_period": 2025,
+      "units": "Census household money income; real 2025 USD and nominal",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/household_inequality_annual.csv",
+      "sha256": "451c88e1f41619859ee1f5d72c71f2d505e827e1ab074531da2fac65f0a512d1",
+      "rows": 59,
+      "first_period": 1967,
+      "last_period": 2025,
+      "units": "Census household money-income Gini, coefficient 0-1",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/electricity_affordability_benchmark.csv",
+      "sha256": "6e64f109e0008cbf4e8a16e550d8d3741ea58a311c1352f87ffb25faeab71c69",
+      "rows": 42,
+      "first_period": 1984,
+      "last_period": 2025,
+      "units": "Cost of 10,000 kWh / median pretax household income; nominal same-year ratio",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/agricultural_productivity_annual.csv",
+      "sha256": "5004e214a025e88c25c6309903a7b3e31d1d840a24971b81ab2f219072e388cc",
+      "rows": 76,
+      "first_period": 1948,
+      "last_period": 2023,
+      "units": "USDA farm quantity/TFP indexes, 2015=1",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/electricity_reliability_annual.csv",
+      "sha256": "3d7faff52117c0760530762bd761da1b2000caa014ff3407ad5c23345c6d2324",
+      "rows": 11,
+      "first_period": 2015,
+      "last_period": 2025,
+      "units": "EIA SAIDI/CAIDI minutes and SAIFI interruptions; methods kept separate",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/peer_real_gdp_annual.csv",
+      "sha256": "d59526cda23f9a68bd7cd9d8370d665a5cf85f61fe7ecdeaa6771e1ffa5d79fa",
+      "rows": 216,
+      "first_period": 1990,
+      "last_period": 2025,
+      "units": "Selected peers, constant-2021-PPP output/person; not median income",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/peer_life_expectancy_un_annual.csv",
+      "sha256": "9dd5ae14dcfea8575f2646193df3dac5b590598dd1de402b0b79792e6b57e8f3",
+      "rows": 444,
+      "first_period": 1950,
+      "last_period": 2023,
+      "units": "Provider sensitivity: selected peers, UN WPP 2024 history from 1950 through 2023",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/peer_life_expectancy_annual.csv",
+      "sha256": "648afc6c6a5581e74f5698da276f2da0ca4ea444afd9cbb5d41db4d29692ad02",
+      "rows": 390,
+      "first_period": 1960,
+      "last_period": 2024,
+      "units": "Selected WDI country estimates via FRED; no splice to the U.S. NCHS series",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/learning_outcomes_assessments.csv",
+      "sha256": "c77385b55bbdbf9379d5eeacafa08562efc68dcb0c117e87312cc5b8e7502ea2",
+      "rows": 14,
+      "first_period": 2011,
+      "last_period": 2024,
+      "units": "NAEP grade 4 national all students; subject scale points, assessment years only",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/learning_official_comparisons.csv",
+      "sha256": "13a35226de3cd775f2c0d8134bed977143efb66458725a9909cbd7a6fc88200d",
+      "rows": 12,
+      "first_period": null,
+      "last_period": null,
+      "units": "NCES paired-year differences and significance; focal minus target, not our p-values",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/holistic_data_checks.csv",
+      "sha256": "579e172dbec840df180cd0668e3cf67824d2c5f3bf6c5129a579200b89755c33",
+      "rows": 1,
+      "first_period": null,
+      "last_period": null,
+      "units": "Internal source accounting and rounding QA",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/energy_co2_annual.csv",
+      "sha256": "fd0f41ae030832ec8bc9045a7d44f3a78337dbaf930ff47cf3e00dbb1730f8b4",
+      "rows": 742,
+      "first_period": 1973,
+      "last_period": 2025,
+      "units": "EIA territorial energy-related CO2, million metric tons",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/energy_co2_per_person_annual.csv",
+      "sha256": "071da2be8d178dbaa0bbb605bda8bf2c5e470ae0fac793a9c7a13ece60de4e45",
+      "rows": 53,
+      "first_period": 1973,
+      "last_period": 2025,
+      "units": "EIA energy CO2 million tonnes x 1000 / BEA population thousands = tonnes/person",
       "missing_values": {}
     }
   ]

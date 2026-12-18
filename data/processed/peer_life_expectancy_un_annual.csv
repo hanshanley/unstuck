@@ -1,0 +1,445 @@
+country_code,country,year,value,unit,estimate_kind,source_id,metadata_source_id
+DEU,Germany,1950,66.8112,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1951,67.1418,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1952,67.4591,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1953,67.7647,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1954,68.0585,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1955,68.3412,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1956,68.5853,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1957,68.4992,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1958,69.2328,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1959,69.3345,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1960,69.2509,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1961,69.837,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1962,69.9991,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1963,70.1167,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1964,70.6493,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1965,70.6251,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1966,70.7413,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1967,70.9581,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1968,70.6078,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1969,70.4581,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1970,70.6782,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1971,70.9119,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1972,71.1482,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1973,71.362,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1974,71.6776,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1975,71.5162,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1976,71.9791,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1977,72.5901,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1978,72.5703,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1979,72.9181,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1980,73.0883,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1981,73.331,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1982,73.6277,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1983,73.9176,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1984,74.3796,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1985,74.4919,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1986,74.6953,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1987,75.1073,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1988,75.2806,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1989,75.467,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1990,75.3414,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1991,75.5597,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1992,76.0035,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1993,76.0803,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1994,76.3799,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1995,76.5515,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1996,76.7833,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1997,77.2182,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1998,77.5759,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,1999,77.7977,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2000,78.0563,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2001,78.4023,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2002,78.4749,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2003,78.5361,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2004,79.1186,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2005,79.254,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2006,79.5862,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2007,79.7306,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2008,79.8161,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2009,79.9151,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2010,80.0814,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2011,80.3549,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2012,80.5017,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2013,80.454,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2014,80.9056,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2015,80.5658,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2016,80.8371,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2017,80.9371,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2018,80.8747,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2019,81.1893,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2020,81.0036,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2021,81.1059,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2022,80.5796,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+DEU,Germany,2023,81.3777,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1950,66.3819,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1951,66.0968,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1952,67.3912,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1953,67.3191,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1954,68.1882,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1955,68.4442,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1956,68.4647,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1957,68.8972,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1958,70.1071,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1959,70.1683,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1960,70.3675,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1961,70.9582,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1962,70.4704,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1963,70.3204,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1964,71.2802,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1965,71.1067,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1966,71.5138,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1967,71.4983,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1968,71.4857,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1969,71.2063,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1970,72.0915,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1971,72.0735,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1972,72.3134,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1973,72.4756,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1974,72.8037,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1975,72.9001,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1976,73.122,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1977,73.7282,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1978,73.8445,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1979,74.125,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1980,74.2335,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1981,74.3965,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1982,74.7657,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1983,74.7344,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1984,75.2175,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1985,75.309,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1986,75.5776,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1987,76.1465,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1988,76.398,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1989,76.5432,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1990,76.8351,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1991,77.0162,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1992,77.2973,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1993,77.3488,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1994,77.7681,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1995,77.8715,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1996,78.0613,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1997,78.4246,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1998,78.5879,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,1999,78.7457,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2000,79.0438,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2001,79.2208,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2002,79.4109,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2003,79.419,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2004,80.3363,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2005,80.3367,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2006,80.7449,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2007,80.9602,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2008,81.0392,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2009,81.1635,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2010,81.4047,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2011,81.781,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2012,81.739,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2013,81.9786,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2014,82.4366,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2015,82.1487,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2016,82.4008,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2017,82.4385,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2018,82.5682,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2019,82.7304,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2020,82.1993,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2021,82.3216,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2022,82.4753,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+FRA,France,2023,83.3253,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1950,68.631,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1951,68.2386,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1952,69.5267,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1953,69.8047,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1954,70.1715,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1955,70.1344,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1956,70.4055,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1957,70.5245,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1958,70.7048,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1959,70.8276,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1960,71.0251,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1961,70.7895,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1962,70.8576,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1963,70.7609,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1964,71.5407,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1965,71.5157,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1966,71.4329,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1967,72.0706,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1968,71.6842,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1969,71.6625,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1970,71.8819,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1971,72.234,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1972,71.9882,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1973,72.1846,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1974,72.376,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1975,72.65,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1976,72.6341,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1977,73.1111,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1978,73.0429,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1979,73.1607,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1980,73.5906,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1981,73.9162,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1982,74.0388,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1983,74.2927,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1984,74.6741,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1985,74.5362,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1986,74.7948,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1987,75.147,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1988,75.2593,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1989,75.3971,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1990,75.7377,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1991,75.9108,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1992,76.3074,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1993,76.1602,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1994,76.7198,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1995,76.614,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1996,76.8719,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1997,77.1389,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1998,77.2745,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,1999,77.3728,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2000,77.8491,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2001,78.1208,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2002,78.237,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2003,78.3302,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2004,78.8998,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2005,79.1061,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2006,79.3474,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2007,79.5337,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2008,79.6554,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2009,80.1556,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2010,80.3908,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2011,80.7961,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2012,80.8594,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2013,80.9232,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2014,81.1529,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2015,80.919,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2016,81.0675,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2017,81.164,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2018,81.1229,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2019,81.4426,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2020,80.3854,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2021,80.708,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2022,81.0744,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+GBR,United Kingdom,2023,81.3015,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1950,59.2548,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1951,60.9885,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1952,62.9959,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1953,63.3252,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1954,64.5367,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1955,65.7115,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1956,65.5598,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1957,65.4387,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1958,67.0429,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1959,67.4564,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1960,67.718,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1961,68.3705,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1962,68.6668,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1963,69.7463,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1964,70.1973,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1965,70.257,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1966,71.0552,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1967,71.401,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1968,71.6718,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1969,71.9225,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1970,72.0073,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1971,72.827,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1972,73.2584,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1973,73.4218,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1974,73.8494,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1975,74.3569,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1976,74.7611,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1977,75.3257,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1978,75.6571,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1979,76.1671,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1980,76.1408,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1981,76.5629,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1982,77.0723,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1983,77.1069,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1984,77.5068,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1985,77.799,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1986,78.2119,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1987,78.6307,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1988,78.5454,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1989,78.9799,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1990,78.9928,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1991,79.262,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1992,79.303,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1993,79.4461,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1994,79.8366,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1995,79.6837,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1996,80.3627,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1997,80.5836,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1998,80.6487,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,1999,80.6129,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2000,81.1788,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2001,81.5101,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2002,81.7952,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2003,81.854,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2004,82.1275,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2005,82.0073,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2006,82.3699,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2007,82.5488,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2008,82.6332,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2009,82.9699,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2010,82.916,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2011,82.6705,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2012,83.1676,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2013,83.4018,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2014,83.6434,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2015,83.8832,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2016,84.0568,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2017,84.1891,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2018,84.289,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2019,84.4177,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2020,84.6703,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2021,84.55,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2022,84.0541,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+JPN,Japan,2023,84.7123,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1950,22.2262,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1951,26.6418,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1952,36.5663,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1953,40.5054,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1954,46.0778,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1955,48.3534,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1956,50.2037,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1957,51.5543,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1958,51.8362,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1959,52.9353,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1960,53.7567,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1961,54.444,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1962,55.0328,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1963,54.9881,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1964,55.3355,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1965,55.7837,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1966,55.4226,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1967,60.8709,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1968,60.8684,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1969,61.426,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1970,62.1754,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1971,62.6697,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1972,63.2199,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1973,63.7732,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1974,64.2389,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1975,64.667,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1976,65.0115,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1977,64.6207,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1978,64.9607,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1979,66.1067,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1980,64.8484,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1981,67.1406,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1982,67.0612,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1983,66.7252,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1984,68.1088,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1985,68.4083,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1986,69.0349,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1987,69.315,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1988,70.1603,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1989,70.684,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1990,70.9936,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1991,71.4024,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1992,72.1755,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1993,72.7453,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1994,72.889,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1995,73.3752,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1996,74.0207,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1997,74.5313,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1998,75.035,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,1999,75.6173,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2000,76.2351,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2001,76.9195,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2002,77.2304,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2003,77.4974,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2004,77.9571,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2005,78.4486,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2006,79.0348,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2007,79.4323,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2008,79.9956,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2009,80.5504,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2010,80.7172,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2011,81.1685,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2012,81.3075,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2013,81.8356,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2014,82.3641,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2015,82.5404,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2016,82.9204,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2017,83.2784,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2018,83.34,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2019,83.6846,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2020,83.6752,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2021,83.8517,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2022,82.727,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+KOR,South Korea,2023,84.3288,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1950,68.0669,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1951,68.1743,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1952,68.38,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1953,68.7112,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1954,69.4996,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1955,69.5573,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1956,69.643,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1957,69.4183,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1958,69.6733,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1959,69.9044,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1960,69.8293,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1961,70.2536,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1962,70.1162,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1963,69.9428,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1964,70.1993,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1965,70.2495,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1966,70.21,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1967,70.5202,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1968,70.2004,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1969,70.4763,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1970,70.7343,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1971,71.0979,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1972,71.1779,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1973,71.3966,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1974,71.9592,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1975,72.5434,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1976,72.8448,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1977,73.2267,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1978,73.4091,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1979,73.8331,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1980,73.73,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1981,74.1174,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1982,74.4635,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1983,74.5528,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1984,74.6747,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1985,74.65,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1986,74.7284,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1987,74.8599,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1988,74.8333,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1989,75.1091,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1990,75.3743,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1991,75.5243,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1992,75.779,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1993,75.5677,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1994,75.7381,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1995,75.8522,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1996,76.1749,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1997,76.4981,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1998,76.6592,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,1999,76.6691,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2000,76.8058,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2001,76.9194,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2002,76.9883,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2003,77.1369,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2004,77.535,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2005,77.5264,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2006,77.7976,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2007,78.0471,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2008,78.1273,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2009,78.4758,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2010,78.6681,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2011,78.7023,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2012,78.8169,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2013,78.8175,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2014,78.8785,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2015,78.7219,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2016,78.686,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2017,78.6483,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2018,78.7997,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2019,78.916,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2020,77.0115,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2021,76.3836,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2022,77.9789,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata
+USA,United States,2023,79.3043,years,UN WPP 2024 historical period estimates; no projections,owid_peer_life_filtered,owid_peer_life_metadata

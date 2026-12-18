@@ -1,0 +1,7 @@
+measure,country_code,country,start_year,end_year,first_value,last_value,native_unit,change,change_unit,observation_count
+life,USA,United States,2011,2024,78.6414634146341,78.890243902439,years,0.24878048780489337,life-expectancy years,14
+life,GBR,United Kingdom,2011,2024,80.9512195121951,81.3868536585366,years,0.4356341463414992,life-expectancy years,14
+life,DEU,Germany,2011,2024,80.4365853658537,80.7926829268293,years,0.3560975609755985,life-expectancy years,14
+life,FRA,France,2011,2024,82.1146341463415,82.9804878048781,years,0.8658536585365937,life-expectancy years,14
+life,JPN,Japan,2011,2024,82.5912195121951,84.0363414634146,years,1.4451219512195053,life-expectancy years,14
+life,KOR,South Korea,2011,2024,80.5682926829269,83.6292682926829,years,3.0609756097559995,life-expectancy years,14

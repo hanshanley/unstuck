@@ -31,12 +31,12 @@ require_negative = ["solar_change"]
 require_positive = ["power_change"]
 title = "Plant costs, deployment and household prices answer different questions"
 kind = "observed/derived fact"
-statement = "In LBNL's changing project sample, preliminary {solar_year} solar capex per DC watt changed {solar_change:+.1f}% since 2011. Wind plus utility-scale solar reached {renewables:.1f}% of generation, while real residential electricity prices changed {power_change:+.1f}%."
-metrics = ["solar_capex", "renewables", "electricity_price"]
+statement = "Preliminary {solar_year} solar capex per DC watt changed {solar_change:+.1f}% since 2011 in LBNL's changing sample, while real residential electricity prices changed {power_change:+.1f}%. Territorial energy CO2 per person changed {co2_change:+.1f}% over the same baseline."
+metrics = ["solar_capex", "renewables", "electricity_price", "energy_co2", "reliability"]
 figure = "electricity"
 limitation = "Latest solar costs are preliminary and sample composition changes; installed PV cost is not the cost of reliable delivered electricity."
 counterevidence = "Retail prices include delivery and other costs. Their co-movement does not estimate what prices would have been without renewables."
-changes_view = "Consistent evidence on delivered system cost, reliability, bills and household affordability, not equipment prices alone."
+changes_view = "Consistent delivered-system costs and household burdens. Reliability and a fixed-usage affordability illustration are now measured, but they do not isolate a renewables effect."
 
 [[claims]]
 id = "health"
@@ -51,36 +51,51 @@ counterevidence = "Prevention, smoking, cardiovascular disease, injuries, public
 changes_view = "Broader disease/age-specific improvements, equitable treatment uptake and credible evidence connecting interventions to their appropriate outcomes."
 
 [[claims]]
-id = "building"
+id = "physical_services"
 require_positive = ["build_change"]
-title = "Delivery time tests a different part of physical-world progress"
-kind = "observed/derived fact"
-statement = "Published mean one-unit building duration moved from {build_start:.1f} months in 2011 to {build_end:.1f} in {build_year}, a {build_change:+.1f}% change."
-metrics = ["construction_time"]
-figure = "construction_time"
-limitation = "Completion cohorts, building size/mix, financing and weather affect duration; this excludes permitting time and is not a construction-cost or output/hour estimate."
-counterevidence = "The latest mean is below the pandemic-era peak; a longer comparison does not imply continuous deterioration."
-changes_view = "Better fixed-quality construction costs, delivery, housing access and infrastructure outcomes across multiple windows."
-
-[[claims]]
-id = "transport"
 require_negative = ["fare_change"]
-title = "Lower relative fares are a genuine but narrow price outcome"
+title = "Physical-world delivery is neither uniformly stuck nor uniformly improving"
 kind = "observed/derived fact"
-statement = "Published airline fares relative to all-items CPI changed {fare_change:+.1f}% since 2011; the last endpoint with 12 available monthly observations gives {fare_sensitivity:+.1f}%."
-metrics = ["airfares"]
-figure = "airline_fares"
-limitation = "Official annuals are retained despite October 2025 unavailability; this is not dollars per trip, income affordability, journey time or all freight/transport."
-counterevidence = "Competition, energy, regulation, taxes and service quality also affect prices; earlier history is less favourable to a simple continuous-decline narrative."
-changes_view = "Corroborating safety, access, journey-time and passenger/freight service evidence."
+statement = "Mean one-unit building duration changed {build_change:+.1f}% since 2011, from {build_start:.1f} to {build_end:.1f} months. Relative airline fares changed {fare_change:+.1f}%. These are different final-service outcomes, not votes in a technology score."
+metrics = ["construction_time", "airfares"]
+figure = "outcomes_overview"
+limitation = "Building mix and completion cohorts affect duration. Fares are a relative CPI, not journey time or all freight. Neither identifies a causal innovation effect."
+counterevidence = "Building duration is below its pandemic-era peak; lower fares can reflect competition, energy, taxes and service changes."
+changes_view = "Fixed-quality construction costs, transport safety/access and infrastructure delivery across robust windows."
 
 [[claims]]
-id = "computing"
-title = "Computing needs a capability measure, not just an accounting price index"
-kind = "hypothesis"
-statement = "The BEA computer-investment price index changed {computer_change:+.2f}% in 2011-{computer_end}. That does not establish an equivalent change in fixed-task compute performance, software capability or AI adoption."
-metrics = ["computer_prices"]
-figure = "computer_prices"
-limitation = "Quality adjustment and equipment composition matter. The original stagnation argument already allows computing progress."
-counterevidence = "A nearly flat investment price index can coexist with better performance on particular tasks; it is not evidence that computing stopped improving."
-changes_view = "Stable-quality task cost/performance, representative adoption and credible measured workflow benefits, kept distinct from national spillovers."
+id = "households"
+require_less_than = ["income_change:gdp_2019_change"]
+title = "Output growth and typical-household income tell different stories"
+kind = "observed/derived fact"
+statement = "Real median household money income changed {income_change:+.1f}% in 2019-{income_end}, versus {gdp_2019_change:+.1f}% for real output per person. The two measures have different populations and deflators; their gap is not an inequality decomposition."
+metrics = ["household_income", "household_gini", "gdp_person", "electricity_budget"]
+figure = "household_income"
+limitation = "Census pretax household money income is not equivalised disposable income or individual welfare. These are point estimates; no survey significance test is invented."
+counterevidence = "Longer income comparisons look stronger but span questionnaire/processing breaks. Household size, hours, taxes/transfers and distribution can change the interpretation."
+changes_view = "Comparable disposable-income, percentile, essential-service and distributional outcomes, not GDP alone."
+
+[[claims]]
+id = "agriculture"
+require_less_than = ["farm_recent_rate:farm_postwar_rate"]
+require_positive = ["farm_tfp_change", "farm_input_change"]
+title = "Substantial physical productivity progress predates the AI boom"
+kind = "accounting decomposition"
+statement = "USDA accounts estimate farm output at {farm_output_fold:.2f} times its 1948 level by {farm_end}, with aggregate inputs changing {farm_input_change:+.1f}%. Farm TFP is {farm_tfp_fold:.2f} times its initial level, but its 2011-{farm_end} growth rate is slower than in 1948-1973."
+metrics = ["farm_tfp"]
+figure = "farm_productivity"
+limitation = "TFP is an accounting residual, not an identified effect of mechanisation or biotechnology. Weather, composition, quality and unmeasured environmental costs matter."
+counterevidence = "A large long-run gain is not evidence of renewed recent acceleration; food affordability, nutrition and environmental outcomes are separate."
+changes_view = "Sustained improvement in input efficiency, deployment and consumer/environmental outcomes, not production volume alone."
+
+[[claims]]
+id = "peers"
+require_less_than = ["peer_uk_growth:peer_us_growth", "peer_us_growth:peer_korea_growth", "peer_us_life:peer_japan_life"]
+title = "U.S. relative performance depends on the outcome"
+kind = "observed/derived fact"
+statement = "Over the common 2011-{peer_gdp_end} window, real GDP/person changed {peer_us_growth:+.1f}% in the U.S., {peer_uk_growth:+.1f}% in the UK and {peer_korea_growth:+.1f}% in South Korea. In the matched {peer_life_end} WDI comparison, U.S. life expectancy is {peer_us_life:.1f} years versus Japan's {peer_japan_life:.1f}."
+metrics = ["peer_gdp", "peer_life"]
+figure = "peer_gdp_growth"
+limitation = "These preselected peers are not a representative global sample or an identified policy counterfactual. Country methods/vintages still vary."
+counterevidence = "The U.S. outperforms several mature peers on output, while South Korea is an explicit catch-up comparator. Longevity magnitudes depend on the provider; the reconciliation is published."
+changes_view = "Harmonised, source-robust evidence about deployment and final benefits, with international household definitions kept distinct."

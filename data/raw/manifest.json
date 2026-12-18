@@ -1,4 +1,5 @@
 {
+  "request_end_year": 2026,
   "sources": [
     {
       "id": "bea_klems_2024",
@@ -117,7 +118,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:46:23.672995+00:00",
       "bytes": 15780,
-      "sha256": "23da946c0ebd6abaa4c744033044ce0308a39a0a79b963a2e366038ecff68e9a"
+      "sha256": "23da946c0ebd6abaa4c744033044ce0308a39a0a79b963a2e366038ecff68e9a",
+      "request_sha256": "9532ab34eb50adeff45400af24dd1c8255d041abb797282baec75caf06160870"
     },
     {
       "id": "bls_1957_1966",
@@ -141,7 +143,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:46:23.806647+00:00",
       "bytes": 15780,
-      "sha256": "8e64614d086b8e36d3bc0918c859c4053f47aeb1cdcfdfe4e533f37acc133f76"
+      "sha256": "8e64614d086b8e36d3bc0918c859c4053f47aeb1cdcfdfe4e533f37acc133f76",
+      "request_sha256": "076f9fa92758695267a40b265ddf99e261ac7e5d8b446426f8f25d79d86e1717"
     },
     {
       "id": "bls_1967_1976",
@@ -165,7 +168,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:46:24.000392+00:00",
       "bytes": 15780,
-      "sha256": "c5ec915271dac2d6d2828dfff3e1976d5fe5ad2d7a7a2342932f84aba128cd0c"
+      "sha256": "c5ec915271dac2d6d2828dfff3e1976d5fe5ad2d7a7a2342932f84aba128cd0c",
+      "request_sha256": "e11898a3d7a6155546a728acde4fc711a149995acf2e1ada15df9863614e7aac"
     },
     {
       "id": "bls_1977_1986",
@@ -189,7 +193,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:46:24.165880+00:00",
       "bytes": 15824,
-      "sha256": "b8f2357521e98ea46e9a0f20214e4ed5d74d3592465bd89b21d00870c7f1714b"
+      "sha256": "b8f2357521e98ea46e9a0f20214e4ed5d74d3592465bd89b21d00870c7f1714b",
+      "request_sha256": "1ae1b300097627c61e41cfbc5c606b255a099862344dbe4077db9a16f5ea2b0f"
     },
     {
       "id": "bls_1987_1996",
@@ -213,7 +218,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:46:24.377141+00:00",
       "bytes": 15910,
-      "sha256": "b66832f3469d2667fc91f4eb7d0838f2ace5035468c55d132c74fef60f696545"
+      "sha256": "b66832f3469d2667fc91f4eb7d0838f2ace5035468c55d132c74fef60f696545",
+      "request_sha256": "8fb8252c28a775ce6d7be438807c480bf96ec4a6aa4a9e3e6a233dababe19992"
     },
     {
       "id": "bls_1997_2006",
@@ -237,7 +243,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:46:24.526287+00:00",
       "bytes": 15910,
-      "sha256": "7463a042f46fb1b8d34d9185873a45f1809c622f99ffb515b7a76667baefac4d"
+      "sha256": "7463a042f46fb1b8d34d9185873a45f1809c622f99ffb515b7a76667baefac4d",
+      "request_sha256": "f751372b27ae7bef726feaaf4d7ed5e18021956f2b2cf60b3ef44139d32de1af"
     },
     {
       "id": "bls_2007_2016",
@@ -261,7 +268,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:46:24.658963+00:00",
       "bytes": 16170,
-      "sha256": "01442a8ad2adcde47e378d7e828e0e82f127b2987bd69b241f78d872ad879f19"
+      "sha256": "01442a8ad2adcde47e378d7e828e0e82f127b2987bd69b241f78d872ad879f19",
+      "request_sha256": "f22cb2e089def2cec3a6cf4c05f6a785d754cf07c287ade49e4f3bdd7d4a15cb"
     },
     {
       "id": "bls_2017_2026",
@@ -285,7 +293,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:46:24.799109+00:00",
       "bytes": 15988,
-      "sha256": "6ccce654c49b31cb89c11734e4bd403196f852a063f00ab09289c45c5fd09aa7"
+      "sha256": "6ccce654c49b31cb89c11734e4bd403196f852a063f00ab09289c45c5fd09aa7",
+      "request_sha256": "40a5c49f3ee080b216d0724ae0e5c45863ff62f7734dea5fb761fa67224ade1f"
     },
     {
       "id": "bls_airfares_1964_1973",
@@ -645,6 +654,122 @@
       "sha256": "ac2d6c5abad5615aa531cb9f8843c9c8bb9e861094ee11f2c4573de49b01961c"
     },
     {
+      "id": "census_income_methods",
+      "file": "census_income_methods.html",
+      "url": "https://www.census.gov/library/stories/2019/09/us-median-household-income-not-significantly-different-from-2017.html",
+      "publisher": "U.S. Census Bureau",
+      "title": "Income survey redesign and processing comparability",
+      "format": "html",
+      "expected_markers": [
+        "2013",
+        "2017",
+        "processing system"
+      ],
+      "rights": "Federal government methods; cite U.S. Census Bureau.",
+      "resolved_url": "https://www.census.gov/library/stories/2019/09/us-median-household-income-not-significantly-different-from-2017.html",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T20:34:52.839328+00:00",
+      "upstream_sha256": "58df9c34a96e8c2913ecd778df16245f82cf7f3efc3dfdcab4aaefd3edf91acd",
+      "upstream_bytes": 365765,
+      "request_sha256": "05c4c1bb8a693e4395778a475bb5b409e1992c16d7e84fcb0b216beadff07bd2",
+      "bytes": 365765,
+      "sha256": "58df9c34a96e8c2913ecd778df16245f82cf7f3efc3dfdcab4aaefd3edf91acd"
+    },
+    {
+      "id": "clinical_dapa_hf",
+      "file": "clinical_dapa_hf.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT03036124",
+      "publisher": "ClinicalTrials.gov / NLM; sponsor-reported results",
+      "title": "NCT03036124: complete protocol, randomized results and adverse-event tables",
+      "format": "clinical_trial_json",
+      "trial_id": "NCT03036124",
+      "rights": "Credit investigators, sponsors and ClinicalTrials.gov.",
+      "resolved_url": "https://clinicaltrials.gov/api/v2/studies/NCT03036124",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:03:22.144739+00:00",
+      "upstream_sha256": "44edf3d5be71f19202f0fc74c58d8476e19e796ecbe54a309e12cbd80028ac67",
+      "upstream_bytes": 293340,
+      "request_sha256": "6cca6f1902351390cc4d4cbaf570f18a2095988d12f3e97b6f0e5e27037b43dd",
+      "bytes": 293340,
+      "sha256": "44edf3d5be71f19202f0fc74c58d8476e19e796ecbe54a309e12cbd80028ac67"
+    },
+    {
+      "id": "clinical_evolve",
+      "file": "clinical_evolve.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT00345839",
+      "publisher": "ClinicalTrials.gov / NLM; sponsor-reported results",
+      "title": "NCT00345839: complete protocol, randomized results and adverse-event tables",
+      "format": "clinical_trial_json",
+      "trial_id": "NCT00345839",
+      "rights": "Credit investigators, sponsors and ClinicalTrials.gov.",
+      "resolved_url": "https://clinicaltrials.gov/api/v2/studies/NCT00345839",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:30:36.592175+00:00",
+      "upstream_sha256": "7884d1321e4f56f350c5cd4964d37ee8fc706e8f5797ba211ea5c62b1590d413",
+      "upstream_bytes": 403230,
+      "request_sha256": "5904431ed8e95120920f7df2104f06ab114ed16c810893b863b4d1624f22a213",
+      "bytes": 403230,
+      "sha256": "7884d1321e4f56f350c5cd4964d37ee8fc706e8f5797ba211ea5c62b1590d413"
+    },
+    {
+      "id": "clinical_fourier",
+      "file": "clinical_fourier.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT01764633",
+      "publisher": "ClinicalTrials.gov / NLM; sponsor-reported results",
+      "title": "NCT01764633: complete protocol, randomized results and adverse-event tables",
+      "format": "clinical_trial_json",
+      "trial_id": "NCT01764633",
+      "rights": "Credit investigators, sponsors and ClinicalTrials.gov.",
+      "resolved_url": "https://clinicaltrials.gov/api/v2/studies/NCT01764633",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:03:22.168910+00:00",
+      "upstream_sha256": "f69f5779a0ffd71f6e15d3de9352fa5fe4e32922a0214b104fdaa95e6cae3dc2",
+      "upstream_bytes": 727706,
+      "request_sha256": "5243121bb2082f01b2ba04fda162b975672c24e7747d01c51a0fc13217273580",
+      "bytes": 727706,
+      "sha256": "f69f5779a0ffd71f6e15d3de9352fa5fe4e32922a0214b104fdaa95e6cae3dc2"
+    },
+    {
+      "id": "eia_energy_co2",
+      "file": "eia_energy_co2.csv",
+      "url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T11.01",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Monthly Energy Review 11.1: energy-related CO2 by source",
+      "format": "csv",
+      "rights": "Federal data; cite EIA and retain scope qualifications.",
+      "resolved_url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T11.01",
+      "content_type": "text/csv; charset=utf-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T20:47:13.849308+00:00",
+      "upstream_sha256": "9a419de6d18f5f4ccf5031548b36992cad2b390372b78af8b89035b4afffe389",
+      "upstream_bytes": 1106878,
+      "request_sha256": "81bacfee75c4953a62cd170bde13fa1081f18e6846364323e3874a6dc0a0e004",
+      "bytes": 1106878,
+      "sha256": "9a419de6d18f5f4ccf5031548b36992cad2b390372b78af8b89035b4afffe389"
+    },
+    {
+      "id": "eia_energy_co2_notes",
+      "file": "eia_energy_co2_notes.xlsx",
+      "url": "https://www.eia.gov/totalenergy/data/browser/xls.php?tbl=T11.01&freq=a",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Monthly Energy Review 11.1: energy-related CO2 by source",
+      "format": "xlsx",
+      "rights": "Federal data; cite EIA and retain scope qualifications.",
+      "resolved_url": "https://www.eia.gov/totalenergy/data/browser/xls.php?tbl=T11.01&freq=a",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T20:54:37.497117+00:00",
+      "upstream_sha256": "d6c5a41be17cfa7df3092ac81e8502d812a6a5683e9c7f8627d44ac86ecd866e",
+      "upstream_bytes": 76805,
+      "request_sha256": "7e0f368919a5af0d75bf58c141b066ca361513e00cdd5c68b5ab27531d60aab3",
+      "bytes": 76805,
+      "sha256": "d6c5a41be17cfa7df3092ac81e8502d812a6a5683e9c7f8627d44ac86ecd866e"
+    },
+    {
       "id": "eia_generation",
       "file": "eia_generation.csv",
       "url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A",
@@ -657,7 +782,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:46:22.472272+00:00",
       "bytes": 1147351,
-      "sha256": "f75f3e7c70c8c2b6c35b5d1cb2990e7fccb28de5347036fb2daeabc2964138f9"
+      "sha256": "f75f3e7c70c8c2b6c35b5d1cb2990e7fccb28de5347036fb2daeabc2964138f9",
+      "request_sha256": "6f89e09e41415e29c9316bd1a914da419bd1f09285e80a3b3608bd8e5e1eab67"
     },
     {
       "id": "eia_generation_footnotes",
@@ -672,7 +798,8 @@
       "last_modified": "Tue, 24 Nov 2026 20:42:57 GMT",
       "retrieved_at_utc": "2026-12-17T13:52:13.826959+00:00",
       "bytes": 173326,
-      "sha256": "899cb5c9bebd1038f19ed6d89afac8827123c88a73425f86ed43fa7ef6e102a4"
+      "sha256": "899cb5c9bebd1038f19ed6d89afac8827123c88a73425f86ed43fa7ef6e102a4",
+      "request_sha256": "c60710f3abc568800f76037240c7390f511b0930d9a5b09e391d24f079f81109"
     },
     {
       "id": "eia_generation_notes",
@@ -687,7 +814,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:49:09.175272+00:00",
       "bytes": 87689,
-      "sha256": "0f729a3f983ff28e3cc173c4763cc1e7be3e38778f724e3532194982b95db234"
+      "sha256": "0f729a3f983ff28e3cc173c4763cc1e7be3e38778f724e3532194982b95db234",
+      "request_sha256": "63e3cfb98728bb0b94a061e8d663b6435edfff9fb41ed3b99f2b3a62e0f80104"
     },
     {
       "id": "eia_prices",
@@ -702,7 +830,8 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:46:23.343272+00:00",
       "bytes": 569493,
-      "sha256": "6117a405dde5b274622f43b5c7e720ccddc021ae9ccbcf862dbd0d5d1e86f9a8"
+      "sha256": "6117a405dde5b274622f43b5c7e720ccddc021ae9ccbcf862dbd0d5d1e86f9a8",
+      "request_sha256": "52a6e348be9b16b84a3851e465bb8d1e4a7c11b1355612c2f39d13bf235db504"
     },
     {
       "id": "eia_prices_footnotes",
@@ -717,7 +846,8 @@
       "last_modified": "Tue, 24 Nov 2026 20:43:23 GMT",
       "retrieved_at_utc": "2026-12-17T13:52:14.090643+00:00",
       "bytes": 126379,
-      "sha256": "6c1755c1a14dd98cd0e7e28c62b39fd348f5be838ed5d92ba72561ef2b38c782"
+      "sha256": "6c1755c1a14dd98cd0e7e28c62b39fd348f5be838ed5d92ba72561ef2b38c782",
+      "request_sha256": "820ba7515e81e8624da6289320780ff48f89c3137a9ffd6d8ea3a3a6ca730787"
     },
     {
       "id": "eia_prices_notes",
@@ -732,7 +862,54 @@
       "last_modified": null,
       "retrieved_at_utc": "2026-12-17T13:49:09.731859+00:00",
       "bytes": 33028,
-      "sha256": "632c2a34e2d7e3d5a1bc03e2317184502c3cc44f688ddf25217c92b726a0a3d3"
+      "sha256": "632c2a34e2d7e3d5a1bc03e2317184502c3cc44f688ddf25217c92b726a0a3d3",
+      "request_sha256": "33f1ed014ec78459caebb11fe3f3e9e1087d533efb8724bb86dce097406ec5ef"
+    },
+    {
+      "id": "eia_reliability_history",
+      "file": "eia_reliability.xlsx",
+      "url": "https://www.eia.gov/electricity/annual/xls/epa_11_01.xlsx",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Electric Power Annual, Table 11.1: distribution-system reliability",
+      "format": "xlsx",
+      "expected_markers": [
+        "Reliability",
+        "IEEE",
+        "SAIDI"
+      ],
+      "rights": "Federal government data; cite EIA and distinguish reporting methods.",
+      "resolved_url": "https://www.eia.gov/electricity/annual/xls/epa_11_01.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": "Mon, 19 Oct 2026 22:56:08 GMT",
+      "retrieved_at_utc": "2026-12-18T20:26:42.083017+00:00",
+      "upstream_sha256": "6c1690b4498158beb01cb6b181d2d019fff9e1fe74a8b5eab5ee3efcc7922252",
+      "upstream_bytes": 13583,
+      "request_sha256": "64f0596afe7b8ee92ec9fd6d21ea79081588da8228b1bf78cff4de990bb208e9",
+      "bytes": 13583,
+      "sha256": "6c1690b4498158beb01cb6b181d2d019fff9e1fe74a8b5eab5ee3efcc7922252"
+    },
+    {
+      "id": "eia_reliability_methods",
+      "file": "eia_reliability.html",
+      "url": "https://www.eia.gov/electricity/annual/html/epa_11_01.html",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Electric Power Annual, Table 11.1: distribution-system reliability",
+      "format": "html",
+      "expected_markers": [
+        "Reliability",
+        "IEEE",
+        "SAIDI"
+      ],
+      "rights": "Federal government data; cite EIA and distinguish reporting methods.",
+      "resolved_url": "https://www.eia.gov/electricity/annual/html/epa_11_01.html",
+      "content_type": "text/html",
+      "last_modified": "Mon, 19 Oct 2026 21:58:06 GMT",
+      "retrieved_at_utc": "2026-12-18T20:26:41.964822+00:00",
+      "upstream_sha256": "d3fd52a698e72366cef4142d70c924a988adb3a336d337432d11e88d58c38410",
+      "upstream_bytes": 18222,
+      "request_sha256": "9e952df2b638db6a75163557051690116887d308eef7460dc922b7a676789e65",
+      "bytes": 18222,
+      "sha256": "d3fd52a698e72366cef4142d70c924a988adb3a336d337432d11e88d58c38410"
     },
     {
       "id": "fred_bea_population",
@@ -780,6 +957,204 @@
       "request_sha256": "cf64652bca6c0e27f185f6bd2f9ba3ee2ff62c82909ff44f338ff71853e8a8ef",
       "bytes": 43136,
       "sha256": "86b8fd5081172fdddf8af7478106005d990f2bfedd5c2de4448ddcfc695cee78"
+    },
+    {
+      "id": "fred_household_gini",
+      "file": "fred_household_gini.html",
+      "url": "https://fred.stlouisfed.org/data/GINIALLRH.txt",
+      "publisher": "U.S. Census Bureau, distributed by FRED",
+      "title": "Household money-income Gini, all races",
+      "format": "html",
+      "expected_markers": [
+        "GINIALLRH",
+        "Annual"
+      ],
+      "rights": "Federal government statistics; cite Census and FRED.",
+      "resolved_url": "https://fred.stlouisfed.org/data/GINIALLRH",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T20:22:31.486512+00:00",
+      "upstream_sha256": "bf303e2ac45a4fe0ea09d4fd14686d6d0319f9597edad7d162ee76343c69ddbe",
+      "upstream_bytes": 41360,
+      "request_sha256": "73e24e600734c44131f47da8c2a711451f523236d840ed40825fdc471686788c",
+      "bytes": 41360,
+      "sha256": "bf303e2ac45a4fe0ea09d4fd14686d6d0319f9597edad7d162ee76343c69ddbe"
+    },
+    {
+      "id": "fred_median_household_income",
+      "file": "fred_median_household_income.html",
+      "url": "https://fred.stlouisfed.org/data/MEHOINUSA672N.txt",
+      "publisher": "U.S. Census Bureau, distributed by FRED",
+      "title": "Real median household money income",
+      "format": "html",
+      "expected_markers": [
+        "MEHOINUSA672N",
+        "Annual"
+      ],
+      "rights": "Federal government statistics; cite Census and FRED.",
+      "resolved_url": "https://fred.stlouisfed.org/data/MEHOINUSA672N",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T20:22:31.106109+00:00",
+      "upstream_sha256": "f58f9e10cdfb972284f1df8dafb6cfdb6f6bcc3f6a971212bd2f33329978a11f",
+      "upstream_bytes": 39129,
+      "request_sha256": "2cb7963e18e0b01cabfbc52124de82442cde424b5f155ea28bf7440c60254abf",
+      "bytes": 39129,
+      "sha256": "f58f9e10cdfb972284f1df8dafb6cfdb6f6bcc3f6a971212bd2f33329978a11f"
+    },
+    {
+      "id": "fred_nominal_household_income",
+      "file": "fred_nominal_household_income.html",
+      "url": "https://fred.stlouisfed.org/data/MEHOINUSA646N.txt",
+      "publisher": "U.S. Census Bureau, distributed by FRED",
+      "title": "Nominal median household money income",
+      "format": "html",
+      "expected_markers": [
+        "MEHOINUSA646N",
+        "Annual"
+      ],
+      "rights": "Federal government statistics; cite Census and FRED.",
+      "resolved_url": "https://fred.stlouisfed.org/data/MEHOINUSA646N",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T20:28:59.843396+00:00",
+      "upstream_sha256": "4db3cbf69a47de016acc3a543479a2b5db6b6a3aedeb1d1c9353ad22be08f28a",
+      "upstream_bytes": 39020,
+      "request_sha256": "ccfca9f3399313c02e49808fa748ba95dab9d70d6e7894d3d14b0b626ed9cd08",
+      "bytes": 39020,
+      "sha256": "4db3cbf69a47de016acc3a543479a2b5db6b6a3aedeb1d1c9353ad22be08f28a"
+    },
+    {
+      "id": "fred_peer_life_DEU",
+      "file": "fred_peer_life_DEU.html",
+      "url": "https://fred.stlouisfed.org/data/SPDYNLE00INDEU.txt",
+      "publisher": "World Bank World Development Indicators, distributed by FRED",
+      "title": "Period life expectancy at birth, both sexes, DEU",
+      "format": "html",
+      "expected_markers": [
+        "SPDYNLE00INDEU",
+        "Annual"
+      ],
+      "rights": "World Bank CC BY 4.0; credit World Bank, national providers and FRED.",
+      "resolved_url": "https://fred.stlouisfed.org/data/SPDYNLE00INDEU",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:05:43.993282+00:00",
+      "upstream_sha256": "0694c8c6b5be0dc65188c30c609fc762c81c0db45b6bc16c7b947cbb69b91417",
+      "upstream_bytes": 42770,
+      "request_sha256": "ad97f4bc2ed6e06f1567bf7c9ca2393dd6ea5aec51978082117ba705bbb3037a",
+      "bytes": 42770,
+      "sha256": "0694c8c6b5be0dc65188c30c609fc762c81c0db45b6bc16c7b947cbb69b91417"
+    },
+    {
+      "id": "fred_peer_life_FRA",
+      "file": "fred_peer_life_FRA.html",
+      "url": "https://fred.stlouisfed.org/data/SPDYNLE00INFRA.txt",
+      "publisher": "World Bank World Development Indicators, distributed by FRED",
+      "title": "Period life expectancy at birth, both sexes, FRA",
+      "format": "html",
+      "expected_markers": [
+        "SPDYNLE00INFRA",
+        "Annual"
+      ],
+      "rights": "World Bank CC BY 4.0; credit World Bank, national providers and FRED.",
+      "resolved_url": "https://fred.stlouisfed.org/data/SPDYNLE00INFRA",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:05:43.845157+00:00",
+      "upstream_sha256": "8c234699bbbff8c75c75ed9a41a941ff424d6c13448131bd6b2ddd3bd8fdabaf",
+      "upstream_bytes": 42765,
+      "request_sha256": "b5152105c86354262d6ae476f15b5198cef68fcada222a049f47188216f71caf",
+      "bytes": 42765,
+      "sha256": "8c234699bbbff8c75c75ed9a41a941ff424d6c13448131bd6b2ddd3bd8fdabaf"
+    },
+    {
+      "id": "fred_peer_life_GBR",
+      "file": "fred_peer_life_GBR.html",
+      "url": "https://fred.stlouisfed.org/data/SPDYNLE00INGBR.txt",
+      "publisher": "World Bank World Development Indicators, distributed by FRED",
+      "title": "Period life expectancy at birth, both sexes, GBR",
+      "format": "html",
+      "expected_markers": [
+        "SPDYNLE00INGBR",
+        "Annual"
+      ],
+      "rights": "World Bank CC BY 4.0; credit World Bank, national providers and FRED.",
+      "resolved_url": "https://fred.stlouisfed.org/data/SPDYNLE00INGBR",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:05:43.870646+00:00",
+      "upstream_sha256": "95ea1de250de55cad6ff49b4e4065112a8741e8c9416b3d2c45561f2bcce3e47",
+      "upstream_bytes": 42825,
+      "request_sha256": "c340f7471ac16fa5eb4c1f4d3273e15c1fcfc874907ef998d20bc47226a2d167",
+      "bytes": 42825,
+      "sha256": "95ea1de250de55cad6ff49b4e4065112a8741e8c9416b3d2c45561f2bcce3e47"
+    },
+    {
+      "id": "fred_peer_life_JPN",
+      "file": "fred_peer_life_JPN.html",
+      "url": "https://fred.stlouisfed.org/data/SPDYNLE00INJPN.txt",
+      "publisher": "World Bank World Development Indicators, distributed by FRED",
+      "title": "Period life expectancy at birth, both sexes, JPN",
+      "format": "html",
+      "expected_markers": [
+        "SPDYNLE00INJPN",
+        "Annual"
+      ],
+      "rights": "World Bank CC BY 4.0; credit World Bank, national providers and FRED.",
+      "resolved_url": "https://fred.stlouisfed.org/data/SPDYNLE00INJPN",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:03:22.379216+00:00",
+      "upstream_sha256": "e102e9c59237d87f46b591c71ba6db774826076723f84ee16221948aa9fa68a2",
+      "upstream_bytes": 42760,
+      "request_sha256": "55fa9ed388bb5346f95e6a0cc31aed22510bb5a4a2636820aee8c87b8f416ff5",
+      "bytes": 42760,
+      "sha256": "e102e9c59237d87f46b591c71ba6db774826076723f84ee16221948aa9fa68a2"
+    },
+    {
+      "id": "fred_peer_life_KOR",
+      "file": "fred_peer_life_KOR.html",
+      "url": "https://fred.stlouisfed.org/data/SPDYNLE00INKOR.txt",
+      "publisher": "World Bank World Development Indicators, distributed by FRED",
+      "title": "Period life expectancy at birth, both sexes, KOR",
+      "format": "html",
+      "expected_markers": [
+        "SPDYNLE00INKOR",
+        "Annual"
+      ],
+      "rights": "World Bank CC BY 4.0; credit World Bank, national providers and FRED.",
+      "resolved_url": "https://fred.stlouisfed.org/data/SPDYNLE00INKOR",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:05:44.119887+00:00",
+      "upstream_sha256": "c88b6133cf4e0459872f27cf722a12e371dd7825d36850009145f933d5a77c80",
+      "upstream_bytes": 42840,
+      "request_sha256": "538f72deed2d161b3d83007d952f9ec734d7242a4d194f2efad477f767da5889",
+      "bytes": 42840,
+      "sha256": "c88b6133cf4e0459872f27cf722a12e371dd7825d36850009145f933d5a77c80"
+    },
+    {
+      "id": "fred_peer_life_USA",
+      "file": "fred_peer_life_USA.html",
+      "url": "https://fred.stlouisfed.org/data/SPDYNLE00INUSA.txt",
+      "publisher": "World Bank World Development Indicators, distributed by FRED",
+      "title": "Period life expectancy at birth, both sexes, USA",
+      "format": "html",
+      "expected_markers": [
+        "SPDYNLE00INUSA",
+        "Annual"
+      ],
+      "rights": "World Bank CC BY 4.0; credit World Bank, national providers and FRED.",
+      "resolved_url": "https://fred.stlouisfed.org/data/SPDYNLE00INUSA",
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:03:22.363312+00:00",
+      "upstream_sha256": "d5bbebe8aadce77018f87c887701ba0511691dff080ee5a3b6feebf7f0c63e17",
+      "upstream_bytes": 42820,
+      "request_sha256": "9499bbf562e2cb6544ddb6937ea91c177df3d98e3c02bba499a4339b320afb38",
+      "bytes": 42820,
+      "sha256": "d5bbebe8aadce77018f87c887701ba0511691dff080ee5a3b6feebf7f0c63e17"
     },
     {
       "id": "fred_real_gdp",
@@ -853,6 +1228,140 @@
       "request_sha256": "540c3fba858ce2c44c20669e54f24cf71dd7744fd85ed56ddd6f05c7733006e2",
       "bytes": 85451,
       "sha256": "2f065da677460178904662d933f30583a2e0b50c9e1f954008e142cc25000bc6"
+    },
+    {
+      "id": "naep_api_methods",
+      "file": "naep_api_methods.html",
+      "url": "https://www.nationsreportcard.gov/api_documentation.aspx",
+      "publisher": "National Center for Education Statistics",
+      "title": "NAEP official data service definitions and comparison semantics",
+      "format": "html",
+      "expected_markers": [
+        "GetAdhocData.aspx",
+        "MN:MN"
+      ],
+      "rights": "Federal statistical documentation; cite NCES/NAEP.",
+      "resolved_url": "https://www.nationsreportcard.gov/api_documentation.aspx",
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:19:58.625239+00:00",
+      "upstream_sha256": "ad8bc6eaaf65893c1d5beddac668aac2b1a4eac1284e9688b62718532210a767",
+      "upstream_bytes": 60441,
+      "request_sha256": "35a36ac82cbe884eff1614895a3d19042f0f63c7a11b9a7d706854f0a5b28b81",
+      "bytes": 60441,
+      "sha256": "ad8bc6eaaf65893c1d5beddac668aac2b1a4eac1284e9688b62718532210a767"
+    },
+    {
+      "id": "naep_grade4_comparison_MAT",
+      "file": "naep_grade4_comparison_MAT.json",
+      "url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=sigacrossyear&subject=MAT&grade=4&subscale=MRPCM&jurisdiction=NT&variable=TOTAL&stattype=MN%3AMN&Year=2024R3%2C2019R3%2C2011R3",
+      "publisher": "National Center for Education Statistics, NAEP",
+      "title": "Grade 4 national MAT: official year comparisons",
+      "format": "naep_json",
+      "query": {
+        "type": "sigacrossyear",
+        "subject": "MAT",
+        "grade": "4",
+        "subscale": "MRPCM",
+        "jurisdiction": "NT",
+        "variable": "TOTAL",
+        "stattype": "MN:MN",
+        "Year": "2024R3,2019R3,2011R3"
+      },
+      "rights": "Federal estimates; cite NCES and the archived query vintage.",
+      "resolved_url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=sigacrossyear&subject=MAT&grade=4&subscale=MRPCM&jurisdiction=NT&variable=TOTAL&stattype=MN%3AMN&Year=2024R3%2C2019R3%2C2011R3",
+      "content_type": "application/json; charset=utf-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:13:13.383716+00:00",
+      "upstream_sha256": "1b49d76f67cfd6c8dcdf188e9678c8460d7c130b709f7ac966562463fc058350",
+      "upstream_bytes": 3540,
+      "request_sha256": "20d9cb19e94ba62fba9379b83b549917f50eec339512dc5aa22e83e9a94b2ab5",
+      "bytes": 3540,
+      "sha256": "1b49d76f67cfd6c8dcdf188e9678c8460d7c130b709f7ac966562463fc058350"
+    },
+    {
+      "id": "naep_grade4_comparison_RED",
+      "file": "naep_grade4_comparison_RED.json",
+      "url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=sigacrossyear&subject=RED&grade=4&subscale=RRPCM&jurisdiction=NT&variable=TOTAL&stattype=MN%3AMN&Year=2024R3%2C2019R3%2C2011R3",
+      "publisher": "National Center for Education Statistics, NAEP",
+      "title": "Grade 4 national RED: official year comparisons",
+      "format": "naep_json",
+      "query": {
+        "type": "sigacrossyear",
+        "subject": "RED",
+        "grade": "4",
+        "subscale": "RRPCM",
+        "jurisdiction": "NT",
+        "variable": "TOTAL",
+        "stattype": "MN:MN",
+        "Year": "2024R3,2019R3,2011R3"
+      },
+      "rights": "Federal estimates; cite NCES and the archived query vintage.",
+      "resolved_url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=sigacrossyear&subject=RED&grade=4&subscale=RRPCM&jurisdiction=NT&variable=TOTAL&stattype=MN%3AMN&Year=2024R3%2C2019R3%2C2011R3",
+      "content_type": "application/json; charset=utf-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:13:13.375334+00:00",
+      "upstream_sha256": "59a78cd2fb061217a6b8ea3e878f49a43631ef04a72e3dca7d1a770c2e3915cd",
+      "upstream_bytes": 3552,
+      "request_sha256": "7fd0d97f00497e9be84cf2465747d9191ab363ffced872a9acb4d5cdbece904d",
+      "bytes": 3552,
+      "sha256": "59a78cd2fb061217a6b8ea3e878f49a43631ef04a72e3dca7d1a770c2e3915cd"
+    },
+    {
+      "id": "naep_grade4_service_MAT",
+      "file": "naep_grade4_service_MAT.json",
+      "url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=data&subject=MAT&grade=4&subscale=MRPCM&jurisdiction=NT&variable=TOTAL&stattype=MN%3AMN&Year=2024R3%2C2022R3%2C2019R3%2C2017R3%2C2015R3%2C2013R3%2C2011R3",
+      "publisher": "National Center for Education Statistics, NAEP",
+      "title": "Grade 4 national MAT: mean scores",
+      "format": "naep_json",
+      "query": {
+        "type": "data",
+        "subject": "MAT",
+        "grade": "4",
+        "subscale": "MRPCM",
+        "jurisdiction": "NT",
+        "variable": "TOTAL",
+        "stattype": "MN:MN",
+        "Year": "2024R3,2022R3,2019R3,2017R3,2015R3,2013R3,2011R3"
+      },
+      "rights": "Federal estimates; cite NCES and the archived query vintage.",
+      "resolved_url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=data&subject=MAT&grade=4&subscale=MRPCM&jurisdiction=NT&variable=TOTAL&stattype=MN%3AMN&Year=2024R3%2C2022R3%2C2019R3%2C2017R3%2C2015R3%2C2013R3%2C2011R3",
+      "content_type": "application/json; charset=utf-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:10:51.619479+00:00",
+      "upstream_sha256": "d9bbb972dd973dac1533ab13ba1f9b4b73c2879bccc83ae8cae334a928aec609",
+      "upstream_bytes": 2605,
+      "request_sha256": "0e83522077a2d7c5293afcca31f3683ed450e4d8141a6fa7e1e31368eb05fc89",
+      "bytes": 2605,
+      "sha256": "d9bbb972dd973dac1533ab13ba1f9b4b73c2879bccc83ae8cae334a928aec609"
+    },
+    {
+      "id": "naep_grade4_service_RED",
+      "file": "naep_grade4_service_RED.json",
+      "url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=data&subject=RED&grade=4&subscale=RRPCM&jurisdiction=NT&variable=TOTAL&stattype=MN%3AMN&Year=2024R3%2C2022R3%2C2019R3%2C2017R3%2C2015R3%2C2013R3%2C2011R3",
+      "publisher": "National Center for Education Statistics, NAEP",
+      "title": "Grade 4 national RED: mean scores",
+      "format": "naep_json",
+      "query": {
+        "type": "data",
+        "subject": "RED",
+        "grade": "4",
+        "subscale": "RRPCM",
+        "jurisdiction": "NT",
+        "variable": "TOTAL",
+        "stattype": "MN:MN",
+        "Year": "2024R3,2022R3,2019R3,2017R3,2015R3,2013R3,2011R3"
+      },
+      "rights": "Federal estimates; cite NCES and the archived query vintage.",
+      "resolved_url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=data&subject=RED&grade=4&subscale=RRPCM&jurisdiction=NT&variable=TOTAL&stattype=MN%3AMN&Year=2024R3%2C2022R3%2C2019R3%2C2017R3%2C2015R3%2C2013R3%2C2011R3",
+      "content_type": "application/json; charset=utf-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T21:10:51.633413+00:00",
+      "upstream_sha256": "d4f3e30a3a92f8b3870c0b0abfcd1493c0b58d9bb932ad52290f54b20e403121",
+      "upstream_bytes": 2606,
+      "request_sha256": "ae6dc33b3b2606ece5886805325de233719fa9810c93737dcf015e2e2236be11",
+      "bytes": 2606,
+      "sha256": "d4f3e30a3a92f8b3870c0b0abfcd1493c0b58d9bb932ad52290f54b20e403121"
     },
     {
       "id": "nchs_life_definition",
@@ -930,7 +1439,120 @@
       "last_modified": "Tue, 16 May 2023 16:53:36 GMT",
       "retrieved_at_utc": "2026-12-17T13:46:23.448796+00:00",
       "bytes": 86016,
-      "sha256": "b65205dd4df72f9032b1ca3cd94cc329d8d1f5ee5eb9994a2a51d4e9aa6a5fbd"
+      "sha256": "b65205dd4df72f9032b1ca3cd94cc329d8d1f5ee5eb9994a2a51d4e9aa6a5fbd",
+      "request_sha256": "8abfcc366a7af763100849a4904ac9772aaf1a44557454636faf725d059da33f"
+    },
+    {
+      "id": "owid_peer_gdp",
+      "file": "owid_peer_gdp.csv",
+      "url": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank.csv",
+      "publisher": "Eurostat, OECD, IMF and World Bank (2026), distributed by Our World in Data",
+      "title": "GDP per capita",
+      "format": "owid_csv",
+      "value_column": "GDP per capita",
+      "rights": "Credit original providers and Our World in Data. OWID CC BY 4.0; World Bank open data/UN source terms retained in provider metadata.",
+      "resolved_url": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank.csv",
+      "content_type": "text/csv",
+      "last_modified": "Fri, 18 Dec 2026 20:25:05 GMT",
+      "retrieved_at_utc": "2026-12-18T20:25:05.054509+00:00",
+      "upstream_sha256": "18018aea4360d625b274c8a773ebd7a54b7e22e1d79e19587d5af4f0eedac111",
+      "upstream_bytes": 276698,
+      "request_sha256": "af5429de5aabff2ea2ecdeae91c2e986c8299ac66f83f1fa323b8f5112593b67",
+      "bytes": 276698,
+      "sha256": "18018aea4360d625b274c8a773ebd7a54b7e22e1d79e19587d5af4f0eedac111"
+    },
+    {
+      "id": "owid_peer_gdp_metadata",
+      "file": "owid_peer_gdp.metadata.json",
+      "url": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank.metadata.json",
+      "publisher": "Eurostat, OECD, IMF and World Bank (2026), distributed by Our World in Data",
+      "title": "GDP per capita: provider metadata",
+      "format": "owid_metadata",
+      "value_column": "GDP per capita",
+      "rights": "Credit original providers and Our World in Data. OWID CC BY 4.0; World Bank open data/UN source terms retained in provider metadata.",
+      "resolved_url": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank.metadata.json",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T20:25:05.046355+00:00",
+      "upstream_sha256": "032f2494c2532df695062ea27b4274b1f60714af7314bace1f27ec073b6189ef",
+      "upstream_bytes": 3400,
+      "request_sha256": "4942d691e2d0a9f0d963e571cdd5a0b182929753b7347977667c68050422d290",
+      "bytes": 3400,
+      "sha256": "032f2494c2532df695062ea27b4274b1f60714af7314bace1f27ec073b6189ef"
+    },
+    {
+      "id": "owid_peer_gdp_source_metadata",
+      "file": "owid_peer_gdp.source_metadata.json",
+      "url": "https://api.ourworldindata.org/v1/indicators/1294305.metadata.json",
+      "publisher": "Eurostat, OECD, IMF and World Bank (2026), distributed by Our World in Data",
+      "title": "GDP per capita: original-source provenance and licenses",
+      "format": "owid_indicator_metadata",
+      "rights": "Provider metadata: original licenses and attribution retained in full.",
+      "resolved_url": "https://api.ourworldindata.org/v1/indicators/1294305.metadata.json",
+      "content_type": "application/json",
+      "last_modified": "Thu, 10 Sep 2026 01:06:15 GMT",
+      "retrieved_at_utc": "2026-12-18T20:47:11.441380+00:00",
+      "upstream_sha256": "dea503acb63d2a835178c8336f1ec5f2430fe082158a9295c4db57449a69ae03",
+      "upstream_bytes": 24702,
+      "request_sha256": "777c8a9d941f65754d3316e9d803bc684c1f7b8cf69c5aa9b6ce22788083c998",
+      "bytes": 24702,
+      "sha256": "dea503acb63d2a835178c8336f1ec5f2430fe082158a9295c4db57449a69ae03"
+    },
+    {
+      "id": "owid_peer_life_filtered",
+      "file": "owid_peer_life.csv",
+      "url": "https://ourworldindata.org/grapher/life-expectancy.csv?tab=table&time=1950..2023&country=USA~GBR~DEU~FRA~JPN~KOR&csvType=filtered",
+      "publisher": "United Nations World Population Prospects (2024), distributed by Our World in Data",
+      "title": "Life expectancy",
+      "format": "owid_csv",
+      "value_column": "Life expectancy",
+      "rights": "Credit original providers and Our World in Data. OWID CC BY 4.0; World Bank open data/UN source terms retained in provider metadata.",
+      "resolved_url": "https://ourworldindata.org/grapher/life-expectancy.csv?tab=table&time=1950..2023&country=USA~GBR~DEU~FRA~JPN~KOR&csvType=filtered",
+      "content_type": "text/csv",
+      "last_modified": "Fri, 18 Dec 2026 20:49:25 GMT",
+      "retrieved_at_utc": "2026-12-18T20:49:25.170002+00:00",
+      "upstream_sha256": "c0bec2d3ed30f7933bb0dd4fad0d994a7364fbbff29e45e2b01443c075337df2",
+      "upstream_bytes": 476698,
+      "request_sha256": "4b9f868b7b36120f458c49f0231cc89bebf9bf24444313b9b338966c1aa4eb0d",
+      "bytes": 476698,
+      "sha256": "c0bec2d3ed30f7933bb0dd4fad0d994a7364fbbff29e45e2b01443c075337df2"
+    },
+    {
+      "id": "owid_peer_life_metadata",
+      "file": "owid_peer_life.metadata.json",
+      "url": "https://ourworldindata.org/grapher/life-expectancy.metadata.json",
+      "publisher": "United Nations World Population Prospects (2024), distributed by Our World in Data",
+      "title": "Life expectancy: provider metadata",
+      "format": "owid_metadata",
+      "value_column": "Life expectancy",
+      "rights": "Credit original providers and Our World in Data. OWID CC BY 4.0; World Bank open data/UN source terms retained in provider metadata.",
+      "resolved_url": "https://ourworldindata.org/grapher/life-expectancy.metadata.json",
+      "content_type": "application/json",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T20:25:05.005017+00:00",
+      "upstream_sha256": "cd84c2b509437445cb985ae17634913275e78ec04b3f04152bff1ecc7e509091",
+      "upstream_bytes": 4323,
+      "request_sha256": "858f98091caa1a3e4d96c68148110428b108ad1de047b6aaae947b30e2f95ba9",
+      "bytes": 4323,
+      "sha256": "cd84c2b509437445cb985ae17634913275e78ec04b3f04152bff1ecc7e509091"
+    },
+    {
+      "id": "owid_peer_life_source_metadata",
+      "file": "owid_peer_life.source_metadata.json",
+      "url": "https://api.ourworldindata.org/v1/indicators/1118466.metadata.json",
+      "publisher": "United Nations World Population Prospects (2024), distributed by Our World in Data",
+      "title": "Life expectancy: original-source provenance and licenses",
+      "format": "owid_indicator_metadata",
+      "rights": "Provider metadata: original licenses and attribution retained in full.",
+      "resolved_url": "https://api.ourworldindata.org/v1/indicators/1118466.metadata.json",
+      "content_type": "application/json",
+      "last_modified": "Thu, 10 Sep 2026 00:56:25 GMT",
+      "retrieved_at_utc": "2026-12-18T20:47:11.563165+00:00",
+      "upstream_sha256": "d51aae4450c299e765a26c6a1951bff0531823ff1b30ca199d4d815be1c727b5",
+      "upstream_bytes": 46358,
+      "request_sha256": "5fa5b2d522bc1cfee173089d51db7e59914a20521373ca8855c474f3a4993294",
+      "bytes": 46358,
+      "sha256": "d51aae4450c299e765a26c6a1951bff0531823ff1b30ca199d4d815be1c727b5"
     },
     {
       "id": "seer_all",
@@ -954,6 +1576,46 @@
       "request_sha256": "43b077c92b7d56700ebebccf4aab21b744f86b9e40959537bada19f62549ca28",
       "bytes": 86535,
       "sha256": "ad96a2d77a1addd813ca5e4cc8b8c40e8e455390430ff5944ed8ccb894522d52"
+    },
+    {
+      "id": "usda_national_inputs",
+      "file": "usda_national_inputs.xlsx",
+      "url": "https://www.ers.usda.gov/media/5409/table-1a-price-indices-and-implicit-quantities-of-farm-outputs-and-inputs-for-the-united-states-1948-2023.xlsx?v=72656",
+      "publisher": "U.S. Department of Agriculture, Economic Research Service",
+      "title": "National agricultural productivity accounts, 1948-2023, 2026 release",
+      "documentation_url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states",
+      "format": "xlsx",
+      "transport": "curl",
+      "rights": "Federal government data; cite USDA ERS and source qualifications.",
+      "resolved_url": "https://www.ers.usda.gov/media/5409/table-1a-price-indices-and-implicit-quantities-of-farm-outputs-and-inputs-for-the-united-states-1948-2023.xlsx?v=72656",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T20:34:53.651055+00:00",
+      "upstream_sha256": "bd9dd14b220a0f8fd9440c6bf7222bef214afb14a4d8c2ff16b90115a138b966",
+      "upstream_bytes": 67330,
+      "request_sha256": "9fd9d0bae7b822fcdf2b418a0c59569736b118d5a27f7c97e83a5b72ff9db1ee",
+      "bytes": 67330,
+      "sha256": "bd9dd14b220a0f8fd9440c6bf7222bef214afb14a4d8c2ff16b90115a138b966"
+    },
+    {
+      "id": "usda_national_productivity",
+      "file": "usda_national_productivity.xlsx",
+      "url": "https://www.ers.usda.gov/media/5408/table-1-indices-of-farm-outputs-inputs-and-total-factor-productivity-for-the-united-states-1948-2023.xlsx?v=42931",
+      "publisher": "U.S. Department of Agriculture, Economic Research Service",
+      "title": "National agricultural productivity accounts, 1948-2023, 2026 release",
+      "documentation_url": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states",
+      "format": "xlsx",
+      "transport": "curl",
+      "rights": "Federal government data; cite USDA ERS and source qualifications.",
+      "resolved_url": "https://www.ers.usda.gov/media/5408/table-1-indices-of-farm-outputs-inputs-and-total-factor-productivity-for-the-united-states-1948-2023.xlsx?v=42931",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-12-18T20:34:53.227234+00:00",
+      "upstream_sha256": "a3df621b7c806f8b150d628feeaa279d98701151866f3945c6d8672f5de885dc",
+      "upstream_bytes": 32065,
+      "request_sha256": "5d4e12f60b5963673292e67b6f6847db191399aceaf0b1d7d08049c02fb21fc8",
+      "bytes": 32065,
+      "sha256": "a3df621b7c806f8b150d628feeaa279d98701151866f3945c6d8672f5de885dc"
     }
   ]
 }

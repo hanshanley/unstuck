@@ -230,6 +230,7 @@ def write_csv(path: Path, rows: list[dict]) -> None:
 
 def build(root: Path = ROOT) -> dict:
     from .extra_data import cancer_mortality, solar_costs, total_factor_productivity
+    from .holistic_data import holistic_tables
     from .outcome_data import outcome_tables
     from .postwar_data import life_expectancy, postwar_energy, real_gdp_per_person
     from .sector_data import sector_tables
@@ -301,6 +302,7 @@ def build(root: Path = ROOT) -> dict:
     }
     tables.update(sector_tables(raw))
     tables.update(outcome_tables(raw, sources, cpi))
+    tables.update(holistic_tables(raw, prices, macro))
     files = []
     for name, (rows, units) in tables.items():
         path = root / "data" / "processed" / f"{name}.csv"
@@ -336,6 +338,8 @@ def build(root: Path = ROOT) -> dict:
                 "postwar_data.py",
                 "sector_data.py",
                 "outcome_data.py",
+                "holistic_data.py",
+                "holistic_sources.py",
             )
         },
         "files": files,

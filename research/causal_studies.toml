@@ -1,0 +1,53 @@
+version = 1
+scope = "Illustrative assessed studies, not a systematic review or a representative innovation sample"
+
+[[studies]]
+id = "fourier"
+reviewed_primary_ci = "below_one"
+reviewed_mortality_ci = "includes_one"
+source_id = "clinical_fourier"
+doi = "10.1056/NEJMoa1615664"
+population = "Selected patients with established atherosclerotic cardiovascular disease receiving statin therapy; multinational trial"
+treatment = "Evolocumab plus background therapy"
+control = "Placebo plus background therapy"
+primary_outcome_index = 0
+mortality_outcome_index = 3
+limitation = "Primary composite includes nonfatal events and revascularization. The original follow-up did not establish an all-cause mortality reduction; this is not a nationwide life-expectancy effect."
+
+[[studies]]
+id = "dapa_hf"
+reviewed_primary_ci = "below_one"
+reviewed_mortality_ci = "below_one"
+source_id = "clinical_dapa_hf"
+doi = "10.1056/NEJMoa1911303"
+population = "Selected symptomatic heart-failure patients with reduced ejection fraction, with or without diabetes; multinational trial"
+treatment = "Dapagliflozin 10 mg plus standard care"
+control = "Placebo plus standard care"
+primary_outcome_index = 0
+mortality_outcome_index = 5
+limitation = "The estimate concerns a defined heart-failure population and follow-up. Treatment access, costs, harms and realised national uptake are separate questions."
+
+[[studies]]
+id = "evolve"
+reviewed_primary_ci = "includes_one"
+source_id = "clinical_evolve"
+doi = "10.1056/NEJMoa1205624"
+population = "Selected dialysis patients with secondary hyperparathyroidism; multinational trial"
+treatment = "Cinacalcet"
+control = "Placebo"
+primary_outcome_index = 0
+limitation = "The primary unadjusted analysis did not establish benefit. Nonadherence, crossover and alternative adjusted analyses matter; a null primary result is not proof of no possible effect."
+
+[[published_experiments]]
+id = "noy_zhang"
+doi = "10.1126/science.adh2586"
+source_url = "https://www.science.org/doi/10.1126/science.adh2586"
+data_repository = "https://osf.io/xd7qw/"
+population = "453 college-educated professionals recruited online for incentivized occupation-specific writing tasks, not a representative sample of firms"
+treatment = "Random assignment to a ChatGPT-availability condition"
+control = "Control condition; some control participants also used ChatGPT"
+time_change_pct = -40.0
+quality_change_pct = 18.0
+p_value_text = "<0.001 (published comparisons); CI not extracted here"
+limitation = "Published rounded results, not our reanalysis. Assignment is not identical to actual use. Short tasks and evaluator grades do not identify firm-wide or national productivity; follow-up use is self-reported."
+reuse_review = "OSF project node_license is null; neither public replication README states an explicit reuse license. No full-text participant essays or unlicensed original code/data are redistributed. This does not assert that reuse is legally prohibited."

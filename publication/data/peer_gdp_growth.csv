@@ -1,0 +1,7 @@
+measure,country_code,country,start_year,end_year,first_value,last_value,native_unit,change,change_unit,observation_count
+gdp,USA,United States,2011,2025,60253.203,76931.31,international-$ in 2021 prices,27.680033873054022,real-volume percent,15
+gdp,GBR,United Kingdom,2011,2025,47714.29,53993.117,international-$ in 2021 prices,13.159217081507446,real-volume percent,15
+gdp,DEU,Germany,2011,2025,57950.957,62823.773,international-$ in 2021 prices,8.40851687746933,real-volume percent,15
+gdp,FRA,France,2011,2025,50085.684,55124.54,international-$ in 2021 prices,10.060471571078079,real-volume percent,15
+gdp,JPN,Japan,2011,2025,41640.66,48283.37,international-$ in 2021 prices,15.95246088798785,real-volume percent,15
+gdp,KOR,South Korea,2011,2025,40719.227,55697.086,international-$ in 2021 prices,36.78325966256679,real-volume percent,15

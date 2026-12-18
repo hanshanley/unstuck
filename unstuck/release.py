@@ -25,6 +25,7 @@ def bundle_paths(root: Path) -> list[Path]:
     }
     for directory in ["unstuck", "tests"]:
         paths.update((root / directory).rglob("*.py"))
+    paths.update((root / ".github/workflows").glob("*.yml"))
     paths.update(
         path
         for path in (root / "research").rglob("*")

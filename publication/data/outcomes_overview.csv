@@ -1,0 +1,70 @@
+panel,year,value,unit,source_table
+Real median household income (2025 USD),2017,78600.0,2025 USD,household_income_annual
+Real median household income (2025 USD),2018,79620.0,2025 USD,household_income_annual
+Real median household income (2025 USD),2019,85320.0,2025 USD,household_income_annual
+Real median household income (2025 USD),2020,83590.0,2025 USD,household_income_annual
+Real median household income (2025 USD),2021,83270.0,2025 USD,household_income_annual
+Real median household income (2025 USD),2022,81460.0,2025 USD,household_income_annual
+Real median household income (2025 USD),2023,84730.0,2025 USD,household_income_annual
+Real median household income (2025 USD),2024,85210.0,2025 USD,household_income_annual
+Real median household income (2025 USD),2025,87460.0,2025 USD,household_income_annual
+Period life expectancy (years),2011,78.7,years,life_expectancy_annual
+Period life expectancy (years),2012,78.8,years,life_expectancy_annual
+Period life expectancy (years),2013,78.8,years,life_expectancy_annual
+Period life expectancy (years),2014,78.9,years,life_expectancy_annual
+Period life expectancy (years),2015,78.7,years,life_expectancy_annual
+Period life expectancy (years),2016,78.7,years,life_expectancy_annual
+Period life expectancy (years),2017,78.6,years,life_expectancy_annual
+Period life expectancy (years),2018,78.7,years,life_expectancy_annual
+Period life expectancy (years),2019,78.8,years,life_expectancy_annual
+Period life expectancy (years),2020,77.0,years,life_expectancy_annual
+Period life expectancy (years),2021,76.4,years,life_expectancy_annual
+Period life expectancy (years),2022,77.5,years,life_expectancy_annual
+Period life expectancy (years),2023,78.4,years,life_expectancy_annual
+Period life expectancy (years),2024,79.0,years,life_expectancy_annual
+Grade 4 reading (scale points),2011,221.214563315162,NAEP points,learning_outcomes_assessments
+Grade 4 reading (scale points),2013,221.832168044373,NAEP points,learning_outcomes_assessments
+Grade 4 reading (scale points),2015,222.51778238114,NAEP points,learning_outcomes_assessments
+Grade 4 reading (scale points),2017,221.892902768779,NAEP points,learning_outcomes_assessments
+Grade 4 reading (scale points),2019,220.474059149004,NAEP points,learning_outcomes_assessments
+Grade 4 reading (scale points),2022,217.494490502989,NAEP points,learning_outcomes_assessments
+Grade 4 reading (scale points),2024,215.044096718576,NAEP points,learning_outcomes_assessments
+One-unit building duration (months),2011,6.6,months,construction_time_annual
+One-unit building duration (months),2012,6.0,months,construction_time_annual
+One-unit building duration (months),2013,6.0,months,construction_time_annual
+One-unit building duration (months),2014,6.2,months,construction_time_annual
+One-unit building duration (months),2015,6.3,months,construction_time_annual
+One-unit building duration (months),2016,6.6,months,construction_time_annual
+One-unit building duration (months),2017,6.5,months,construction_time_annual
+One-unit building duration (months),2018,6.7,months,construction_time_annual
+One-unit building duration (months),2019,7.0,months,construction_time_annual
+One-unit building duration (months),2020,6.8,months,construction_time_annual
+One-unit building duration (months),2021,7.2,months,construction_time_annual
+One-unit building duration (months),2022,8.3,months,construction_time_annual
+One-unit building duration (months),2023,8.6,months,construction_time_annual
+One-unit building duration (months),2024,7.7,months,construction_time_annual
+One-unit building duration (months),2025,7.4,months,construction_time_annual
+Relative airline fares (2011=100),2011,100.0,index,airline_fares_annual
+Relative airline fares (2011=100),2012,98.27026738592411,index,airline_fares_annual
+Relative airline fares (2011=100),2013,99.31586977137056,index,airline_fares_annual
+Relative airline fares (2011=100),2014,96.16754218249612,index,airline_fares_annual
+Relative airline fares (2011=100),2015,91.22101017287162,index,airline_fares_annual
+Relative airline fares (2011=100),2016,87.10361846721227,index,airline_fares_annual
+Relative airline fares (2011=100),2017,83.24205212206454,index,airline_fares_annual
+Relative airline fares (2011=100),2018,78.05341842828805,index,airline_fares_annual
+Relative airline fares (2011=100),2019,76.80666373032132,index,airline_fares_annual
+Relative airline fares (2011=100),2020,62.19026480408395,index,airline_fares_annual
+Relative airline fares (2011=100),2021,59.40047453409101,index,airline_fares_annual
+Relative airline fares (2011=100),2022,71.58201432175804,index,airline_fares_annual
+Relative airline fares (2011=100),2023,64.88574784645445,index,airline_fares_annual
+Relative airline fares (2011=100),2024,61.68924699311218,index,airline_fares_annual
+Relative airline fares (2011=100),2025,58.85930769235439,index,airline_fares_annual
+Fixed-use electricity / income (%),2017,2.108276087667648,percent,electricity_affordability_benchmark
+Fixed-use electricity / income (%),2018,2.037037037037037,percent,electricity_affordability_benchmark
+Fixed-use electricity / income (%),2019,1.8937409024745269,percent,electricity_affordability_benchmark
+Fixed-use electricity / income (%),2020,1.9335391854139097,percent,electricity_affordability_benchmark
+Fixed-use electricity / income (%),2021,1.9299237072619384,percent,electricity_affordability_benchmark
+Fixed-use electricity / income (%),2022,2.0166264414052026,percent,electricity_affordability_benchmark
+Fixed-use electricity / income (%),2023,1.9848654013149734,percent,electricity_affordability_benchmark
+Fixed-use electricity / income (%),2024,1.9817219817219818,percent,electricity_affordability_benchmark
+Fixed-use electricity / income (%),2025,1.9780471072490282,percent,electricity_affordability_benchmark

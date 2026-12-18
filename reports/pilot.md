@@ -1,6 +1,6 @@
 # Unstuck: technological progress since 1945
 
-Source snapshot retrieved through 2026-12-17.
+Source snapshot retrieved through 2026-12-18.
 Annual economic observations end in 2025, national health series in
 2024, and the sequencing workbook on 2022-05-31.
 This technical baseline contains descriptive comparisons, not causal estimates.

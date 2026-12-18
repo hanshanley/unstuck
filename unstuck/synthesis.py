@@ -28,6 +28,10 @@ def claim_facts(s: dict) -> dict:
         for row in s["breadth"]["coverage"]
         if row["group"] == "all_industries" and row["nominal_weight_year"] == 2011
     }
+    h, international = s["holistic"], s["international"]
+    farms = h["agriculture"]
+    peer_gdp = {row["country_code"]: row for row in international["gdp"]["countries"]}
+    peer_life = {row["country_code"]: row for row in international["life"]["countries"]}
     return {
         "end": end,
         "lp_recent": windows[(2019, end)],
@@ -60,6 +64,24 @@ def claim_facts(s: dict) -> dict:
         "fare_sensitivity": fare["change_to_full_coverage_endpoint_pct"],
         "computer_change": computer["change_since_2011_pct"],
         "computer_end": computer["latest_year"],
+        "co2_change": h["co2_person"]["change_pct"],
+        "income_change": h["income"]["change_pct"],
+        "income_end": h["income"]["end_year"],
+        "gdp_2019_change": h["gdp_person_since_2019"]["change_pct"],
+        "farm_output_fold": farms["output_index_fold_change"],
+        "farm_input_change": 100 * (farms["input_index_fold_change"] - 1),
+        "farm_tfp_fold": farms["tfp_index_fold_change"],
+        "farm_tfp_change": 100 * (farms["tfp_index_fold_change"] - 1),
+        "farm_end": farms["end_year"],
+        "farm_recent_rate": farms["recent_tfp_cagr_pct"],
+        "farm_postwar_rate": farms["postwar_tfp_cagr_pct"],
+        "peer_gdp_end": international["gdp"]["last_year"],
+        "peer_life_end": international["life"]["last_year"],
+        "peer_us_growth": peer_gdp["USA"]["change"],
+        "peer_uk_growth": peer_gdp["GBR"]["change"],
+        "peer_korea_growth": peer_gdp["KOR"]["change"],
+        "peer_us_life": peer_life["USA"]["last_value"],
+        "peer_japan_life": peer_life["JPN"]["last_value"],
     }
 
 
@@ -112,6 +134,7 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
     )
     for index, claim in enumerate(claims, start=1):
         body += (
+            f'<a id="{claim["id"]}"></a>\n\n'
             f"### {index}. {claim['title']}\n\n{claim['statement']}\n\n"
             f"**Inference:** {claim['kind']}. **Limit:** {claim['limitation']}\n\n"
             f"**Counterevidence:** {claim['counterevidence']}\n\n"
@@ -158,14 +181,21 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
         "## What this does and does not settle\n\n"
         "The available evidence contradicts a literal claim of no meaningful progress outside "
         "computing, but that is weaker than disproving a claim about slower, uneven or poorly "
-        "distributed progress. Household distribution, representative adoption, direct service "
-        "quality and credible intervention evidence are needed to distinguish these claims. "
+        "distributed progress. Household and learning outcomes, selected peer comparisons "
+        "and scoped randomized evidence now sharpen that distinction. Representative uptake "
+        "and direct quality measures remain incomplete. "
         "No regression here identifies AI's contribution or the causal effect of a national "
-        "technology regime. Published causal evidence and international benchmarks belong in "
-        "separate, scoped analyses, not an unexplained confidence badge.\n\n"
+        "technology regime. Experimental findings are assessed in "
+        "[causal evidence](causal_evidence.md), including a primary-null trial and a mortality "
+        "counterexample. [International benchmarks](international.md) retain matched periods "
+        "and publish the provider reconciliation, not an unexplained confidence badge.\n\n"
         "[Claim ledger with exact metric references](claims.json) · "
         "[Complete data, code and figures](../downloads/unstuck-pilot.zip)\n"
     )
+    body += "\n## Thematic chapters and all-sector coverage\n\n"
+    for chapter in summary["chapters"]:
+        body += f"- [{chapter['title']}](chapters/{chapter['id']}.md)\n"
+    body += "\n[Every sector: outcome coverage and gaps](sector_outcome_coverage.md).\n"
     overview = root / "reports/overview.md"
     overview.write_text(body)
     ledger = root / "reports/claims.json"
@@ -175,11 +205,25 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
     if text.count(START) != 1 or text.count(END) != 1:
         raise ValueError("README requires exactly one generated-takeaways block")
     compact = "## Key takeaways\n\n" + conclusion + "\n\n"
+    compact += (
+        '<p align="center"><img src="publication/substack/outcomes_overview.png" '
+        'width="1200" alt="Six selected U.S. outcomes in their own units and periods"></p>\n\n'
+    )
     for claim in claims:
-        compact += f"**{claim['title']}.** {claim['statement']}\n\n"
+        compact += (
+            f"[**{claim['title']}**](reports/overview.md#{claim['id']}). {claim['statement']}\n\n"
+        )
     compact += (
         "[Full inference-led synthesis, counterevidence and robustness](reports/overview.md) · "
-        "[Traceable claim ledger](reports/claims.json)\n"
+        "[Traceable claim ledger](reports/claims.json) · "
+        "[Assessed causal evidence](reports/causal_evidence.md)\n\n"
+        "## Explore the thematic evidence\n\n"
+    )
+    for chapter in summary["chapters"]:
+        compact += f"- [{chapter['title']}]({chapter['path']})\n"
+    compact += (
+        "\n[International benchmarks](reports/international.md) · "
+        "[All-sector outcome coverage](reports/sector_outcome_coverage.md)\n"
     )
     before, remainder = text.split(START)
     _, after = remainder.split(END)

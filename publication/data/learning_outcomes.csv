@@ -1,0 +1,15 @@
+year,subject,grade,jurisdiction,mean_scale_score,source_error_flag,sample,source_api_version,source_id
+2011,MAT,4,NT,240.6832058282,0,R3,12.3.2026.1,naep_grade4_service_MAT
+2013,MAT,4,NT,241.550783175736,0,R3,12.3.2026.1,naep_grade4_service_MAT
+2015,MAT,4,NT,240.389287044695,0,R3,12.3.2026.1,naep_grade4_service_MAT
+2017,MAT,4,NT,239.722230131194,0,R3,12.3.2026.1,naep_grade4_service_MAT
+2019,MAT,4,NT,240.526149981042,0,R3,12.3.2026.1,naep_grade4_service_MAT
+2022,MAT,4,NT,235.956261835704,0,R3,12.3.2026.1,naep_grade4_service_MAT
+2024,MAT,4,NT,237.490934055562,0,R3,12.3.2026.1,naep_grade4_service_MAT
+2011,RED,4,NT,221.214563315162,0,R3,12.3.2026.1,naep_grade4_service_RED
+2013,RED,4,NT,221.832168044373,0,R3,12.3.2026.1,naep_grade4_service_RED
+2015,RED,4,NT,222.51778238114,0,R3,12.3.2026.1,naep_grade4_service_RED
+2017,RED,4,NT,221.892902768779,0,R3,12.3.2026.1,naep_grade4_service_RED
+2019,RED,4,NT,220.474059149004,0,R3,12.3.2026.1,naep_grade4_service_RED
+2022,RED,4,NT,217.494490502989,0,R3,12.3.2026.1,naep_grade4_service_RED
+2024,RED,4,NT,215.044096718576,0,R3,12.3.2026.1,naep_grade4_service_RED
