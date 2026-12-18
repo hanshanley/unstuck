@@ -13,7 +13,9 @@ def main() -> None:
         "--refresh", action="store_true", help="Replace sources with a new vintage"
     )
     commands.add_parser("build", help="Normalize the archived data without network access")
-    commands.add_parser("analyze", help="Create descriptive comparisons and the pilot report")
+    commands.add_parser(
+        "analyze", help="Create comparisons, inference and the takeaway-led synthesis"
+    )
     commands.add_parser("charts", help="Render publication charts and exact plotted data")
     commands.add_parser("bundle", help="Package complete data, charts, and reproduction code")
     commands.add_parser("verify", help="Verify complete source files against provenance hashes")
@@ -33,7 +35,7 @@ def main() -> None:
         from .analysis import analyze
 
         analyze()
-        print("Wrote reports/pilot.md, sectors/README.md and complete analysis tables")
+        print("Wrote reports/overview.md, technical baseline, sector report and claim ledger")
     elif args.command == "charts":
         from .charts import charts
 

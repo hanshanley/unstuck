@@ -1,0 +1,67 @@
+metric,start_year,end_year,elapsed_years,native_unit,improvement_rate,rate_scale,status
+labor_productivity,1950,1973,23,"nonfarm business output/hour, 2017=100",2.5746271480178637,log-points/year,available
+labor_productivity,1997,2011,14,"nonfarm business output/hour, 2017=100",2.6219782904492535,log-points/year,available
+labor_productivity,2011,2019,8,"nonfarm business output/hour, 2017=100",1.1790438796238933,log-points/year,available
+labor_productivity,2019,2025,6,"nonfarm business output/hour, 2017=100",2.2253221754000707,log-points/year,available
+labor_productivity,2021,2025,4,"nonfarm business output/hour, 2017=100",1.4596738879718807,log-points/year,available
+labor_productivity,2011,2025,14,"nonfarm business output/hour, 2017=100",1.6274488635279694,log-points/year,available
+tfp,1950,1973,23,"private nonfarm business TFP, 2017=100",1.7098014727722688,log-points/year,available
+tfp,1997,2011,14,"private nonfarm business TFP, 2017=100",1.0957489752294949,log-points/year,available
+tfp,2011,2019,8,"private nonfarm business TFP, 2017=100",0.6564063040664853,log-points/year,available
+tfp,2019,2025,6,"private nonfarm business TFP, 2017=100",1.093718831859577,log-points/year,available
+tfp,2021,2025,4,"private nonfarm business TFP, 2017=100",0.7658323705466709,log-points/year,available
+tfp,2011,2025,14,"private nonfarm business TFP, 2017=100",0.8438259588349531,log-points/year,available
+gdp_person,1950,1973,23,chained 2017 USD/person,2.5011701763968093,log-points/year,available
+gdp_person,1997,2011,14,chained 2017 USD/person,1.3311633464352028,log-points/year,available
+gdp_person,2011,2019,8,chained 2017 USD/person,1.7237648166396096,log-points/year,available
+gdp_person,2019,2025,6,chained 2017 USD/person,1.8466214828651486,log-points/year,available
+gdp_person,2021,2025,4,chained 2017 USD/person,1.9259088215458648,log-points/year,available
+gdp_person,2011,2025,14,chained 2017 USD/person,1.776417673593412,log-points/year,available
+life_expectancy,1950,1973,23,"period life expectancy, years",,units/year,unavailable_or_definition_break
+life_expectancy,1997,2011,14,"period life expectancy, years",0.15714285714285733,units/year,available
+life_expectancy,2011,2019,8,"period life expectancy, years",0.01249999999999929,units/year,available
+life_expectancy,2019,2024,5,"period life expectancy, years",0.04000000000000057,units/year,available
+life_expectancy,2021,2024,3,"period life expectancy, years",0.8666666666666648,units/year,available
+life_expectancy,2011,2024,13,"period life expectancy, years",0.02307692307692286,units/year,available
+cancer_mortality,1950,1973,23,"age-adjusted deaths/100,000, 2000 U.S. standard",,log-points/year,unavailable_or_definition_break
+cancer_mortality,1997,2011,14,"age-adjusted deaths/100,000, 2000 U.S. standard",,log-points/year,unavailable_or_definition_break
+cancer_mortality,2011,2019,8,"age-adjusted deaths/100,000, 2000 U.S. standard",1.5693628622582971,log-points/year,available
+cancer_mortality,2019,2024,5,"age-adjusted deaths/100,000, 2000 U.S. standard",1.4233280060814002,log-points/year,available
+cancer_mortality,2021,2024,3,"age-adjusted deaths/100,000, 2000 U.S. standard",1.5543704437579664,log-points/year,available
+cancer_mortality,2011,2024,13,"age-adjusted deaths/100,000, 2000 U.S. standard",1.5131956098825676,log-points/year,available
+solar_capex,1950,1973,23,publisher real USD/Wdc; changing project sample,,log-points/year,unavailable_or_definition_break
+solar_capex,1997,2011,14,publisher real USD/Wdc; changing project sample,,log-points/year,unavailable_or_definition_break
+solar_capex,2011,2019,8,publisher real USD/Wdc; changing project sample,14.10821833874372,log-points/year,available
+solar_capex,2019,2025,6,publisher real USD/Wdc; changing project sample,2.5873433031880633,log-points/year,available
+solar_capex,2021,2025,4,publisher real USD/Wdc; changing project sample,-0.7752559185640095,log-points/year,available
+solar_capex,2011,2025,14,publisher real USD/Wdc; changing project sample,9.170700466362725,log-points/year,available
+renewables,1950,1973,23,percent of utility-scale generation,,units/year,unavailable_or_definition_break
+renewables,1997,2011,14,percent of utility-scale generation,0.20475545498090833,units/year,available
+renewables,2011,2019,8,percent of utility-scale generation,0.7411788460487122,units/year,available
+renewables,2019,2025,6,percent of utility-scale generation,1.3757144948733027,units/year,available
+renewables,2021,2025,4,percent of utility-scale generation,1.2880007315114566,units/year,available
+renewables,2011,2025,14,percent of utility-scale generation,1.0131226955449653,units/year,available
+electricity_price,1950,1973,23,CPI-adjusted cents/kWh; base year recorded in table,,log-points/year,unavailable_or_definition_break
+electricity_price,1997,2011,14,CPI-adjusted cents/kWh; base year recorded in table,0.05739499736339093,log-points/year,available
+electricity_price,2011,2019,8,CPI-adjusted cents/kWh; base year recorded in table,0.2948242453096175,log-points/year,available
+electricity_price,2019,2025,6,CPI-adjusted cents/kWh; base year recorded in table,-0.9075066679077302,log-points/year,available
+electricity_price,2021,2025,4,CPI-adjusted cents/kWh; base year recorded in table,-1.59670624411848,log-points/year,available
+electricity_price,2011,2025,14,CPI-adjusted cents/kWh; base year recorded in table,-0.22046043178353147,log-points/year,available
+construction_time,1950,1973,23,"months, one-unit completion cohorts in permit areas",,units/year,unavailable_or_definition_break
+construction_time,1997,2011,14,"months, one-unit completion cohorts in permit areas",-0.04285714285714283,units/year,available
+construction_time,2011,2019,8,"months, one-unit completion cohorts in permit areas",-0.050000000000000044,units/year,available
+construction_time,2019,2025,6,"months, one-unit completion cohorts in permit areas",-0.06666666666666672,units/year,available
+construction_time,2021,2025,4,"months, one-unit completion cohorts in permit areas",-0.050000000000000044,units/year,available
+construction_time,2011,2025,14,"months, one-unit completion cohorts in permit areas",-0.0571428571428572,units/year,available
+airfares,1950,1973,23,"published airfare CPI / all-items CPI, 2011=100",,log-points/year,unavailable_or_definition_break
+airfares,1997,2011,14,"published airfare CPI / all-items CPI, 2011=100",-0.6090611939169234,log-points/year,available
+airfares,2011,2019,8,"published airfare CPI / all-items CPI, 2011=100",3.2984847784579903,log-points/year,available
+airfares,2019,2025,6,"published airfare CPI / all-items CPI, 2011=100",4.435690381881196,log-points/year,available
+airfares,2021,2025,4,"published airfare CPI / all-items CPI, 2011=100",0.22880585818798682,log-points/year,available
+airfares,2011,2025,14,"published airfare CPI / all-items CPI, 2011=100",3.785858608496507,log-points/year,available
+computer_prices,1950,1973,23,"BEA investment chained price index, 2017=100; not task performance",,log-points/year,unavailable_or_definition_break
+computer_prices,1997,2011,14,"BEA investment chained price index, 2017=100; not task performance",12.810829168248318,log-points/year,available
+computer_prices,2011,2019,8,"BEA investment chained price index, 2017=100; not task performance",0.7364988803904539,log-points/year,available
+computer_prices,2019,2025,6,"BEA investment chained price index, 2017=100; not task performance",-0.9416352180345628,log-points/year,available
+computer_prices,2021,2025,4,"BEA investment chained price index, 2017=100; not task performance",-1.5264877096842364,log-points/year,available
+computer_prices,2011,2025,14,"BEA investment chained price index, 2017=100; not task performance",0.01729855249401811,log-points/year,available

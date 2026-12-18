@@ -1,0 +1,86 @@
+version = 1
+status = "Exploratory synthesis of inspected data; not a retrospective preregistration"
+
+[[claims]]
+id = "pace"
+require_less_than = ["lp_recent:lp_postwar"]
+title = "Rising output is not the same as a new growth regime"
+kind = "observed/derived fact"
+statement = "Output/hour grew {lp_recent:.2f}% a year in 2019-{end}, against {lp_prior:.2f}% in 2011-2019 and {lp_postwar:.2f}% in 1947-1973. Recent improvement must be tested against temporary shocks and longer windows."
+metrics = ["labor_productivity", "tfp", "gdp_person"]
+figure = "productivity"
+limitation = "The recent period contains pandemic composition effects; neither productivity nor GDP identifies the causal contribution of technology."
+counterevidence = "Shorter and longer recent windows disagree about the pace; postwar growth provides a more demanding comparator than the weak 2010s."
+changes_view = "A persistent, robust acceleration in improvement rates, corroborated across output, inputs and final outcomes."
+
+[[claims]]
+id = "breadth"
+require_less_than = ["positive_recent:positive_prior", "tfp_pp_prior:tfp_pp_recent"]
+title = "Breadth looks different when industries are counted or economically weighted"
+kind = "accounting decomposition"
+statement = "{positive_recent} of {industry_count} industries had positive measured TFP growth in 2019-2024, versus {positive_prior} in 2011-2019. With fixed 2011 nominal weights, positive industries cover {weighted_recent:.1f}% of the account versus {weighted_prior:.1f}% before. The mean TFP contribution moved from {tfp_pp_prior:.3f} to {tfp_pp_recent:.3f} pp/year."
+metrics = ["industry_tfp", "sector_tfp_contribution"]
+figure = "breadth_diffusion"
+limitation = "These are unweighted counts from an observed accounting universe, not independent samples or a direct welfare measure."
+counterevidence = "Industry acceleration, positive growth, economic coverage and contribution concentration are different concepts; imputation-sensitive property output contributes substantially."
+changes_view = "Broad improvement across non-digital activities that remains visible under economic weights and alternative groupings."
+
+[[claims]]
+id = "energy"
+require_negative = ["solar_change"]
+require_positive = ["power_change"]
+title = "Plant costs, deployment and household prices answer different questions"
+kind = "observed/derived fact"
+statement = "In LBNL's changing project sample, preliminary {solar_year} solar capex per DC watt changed {solar_change:+.1f}% since 2011. Wind plus utility-scale solar reached {renewables:.1f}% of generation, while real residential electricity prices changed {power_change:+.1f}%."
+metrics = ["solar_capex", "renewables", "electricity_price"]
+figure = "electricity"
+limitation = "Latest solar costs are preliminary and sample composition changes; installed PV cost is not the cost of reliable delivered electricity."
+counterevidence = "Retail prices include delivery and other costs. Their co-movement does not estimate what prices would have been without renewables."
+changes_view = "Consistent evidence on delivered system cost, reliability, bills and household affordability, not equipment prices alone."
+
+[[claims]]
+id = "health"
+require_negative = ["cancer_change"]
+title = "Disease-specific progress is not the whole population-health story"
+kind = "observed/derived fact"
+statement = "Age-adjusted cancer mortality changed {cancer_change:+.1f}% since 2011, while period life expectancy gained {life_gain:.1f} years through {health_end}. The pre-pandemic 2011-2019 life-expectancy gain was also small: {life_gain_precovid:.1f} years."
+metrics = ["cancer_mortality", "life_expectancy"]
+figure = "life_expectancy"
+limitation = "Period life expectancy is not a birth-cohort forecast; neither series attributes national outcomes to sequencing or any particular treatment."
+counterevidence = "Prevention, smoking, cardiovascular disease, injuries, public health and access can change the aggregate picture."
+changes_view = "Broader disease/age-specific improvements, equitable treatment uptake and credible evidence connecting interventions to their appropriate outcomes."
+
+[[claims]]
+id = "building"
+require_positive = ["build_change"]
+title = "Delivery time tests a different part of physical-world progress"
+kind = "observed/derived fact"
+statement = "Published mean one-unit building duration moved from {build_start:.1f} months in 2011 to {build_end:.1f} in {build_year}, a {build_change:+.1f}% change."
+metrics = ["construction_time"]
+figure = "construction_time"
+limitation = "Completion cohorts, building size/mix, financing and weather affect duration; this excludes permitting time and is not a construction-cost or output/hour estimate."
+counterevidence = "The latest mean is below the pandemic-era peak; a longer comparison does not imply continuous deterioration."
+changes_view = "Better fixed-quality construction costs, delivery, housing access and infrastructure outcomes across multiple windows."
+
+[[claims]]
+id = "transport"
+require_negative = ["fare_change"]
+title = "Lower relative fares are a genuine but narrow price outcome"
+kind = "observed/derived fact"
+statement = "Published airline fares relative to all-items CPI changed {fare_change:+.1f}% since 2011; the last endpoint with 12 available monthly observations gives {fare_sensitivity:+.1f}%."
+metrics = ["airfares"]
+figure = "airline_fares"
+limitation = "Official annuals are retained despite October 2025 unavailability; this is not dollars per trip, income affordability, journey time or all freight/transport."
+counterevidence = "Competition, energy, regulation, taxes and service quality also affect prices; earlier history is less favourable to a simple continuous-decline narrative."
+changes_view = "Corroborating safety, access, journey-time and passenger/freight service evidence."
+
+[[claims]]
+id = "computing"
+title = "Computing needs a capability measure, not just an accounting price index"
+kind = "hypothesis"
+statement = "The BEA computer-investment price index changed {computer_change:+.2f}% in 2011-{computer_end}. That does not establish an equivalent change in fixed-task compute performance, software capability or AI adoption."
+metrics = ["computer_prices"]
+figure = "computer_prices"
+limitation = "Quality adjustment and equipment composition matter. The original stagnation argument already allows computing progress."
+counterevidence = "A nearly flat investment price index can coexist with better performance on particular tasks; it is not evidence that computing stopped improving."
+changes_view = "Stable-quality task cost/performance, representative adoption and credible measured workflow benefits, kept distinct from national spillovers."

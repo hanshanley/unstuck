@@ -1,6 +1,7 @@
 <div align="center">
   <h1>Has Technological Progress Become Unstuck?</h1>
   <p>
+    <a href="#key-takeaways">Key takeaways</a> ·
     <a href="#us-since-1945">Overview</a> ·
     <a href="#sector-by-sector">Sectors</a> ·
     <a href="#explore-the-evidence">Analyses</a> ·
@@ -10,6 +11,28 @@
 </div>
 
 ---
+
+<!-- BEGIN GENERATED TAKEAWAYS -->
+## Key takeaways
+
+**Real progress is evident, but it is uneven across technologies, industries and final outcomes. The evidence supports sectoral advances more clearly than a durable, broad-based post-2011 acceleration.** This is not a verdict that nothing improved: it distinguishes cheaper capabilities, actual deployment and improvements in people's lives. Computing alone cannot settle an argument that already allows computing progress.
+
+**Rising output is not the same as a new growth regime.** Output/hour grew 2.25% a year in 2019-2025, against 1.19% in 2011-2019 and 2.78% in 1947-1973. Recent improvement must be tested against temporary shocks and longer windows.
+
+**Breadth looks different when industries are counted or economically weighted.** 37 of 63 industries had positive measured TFP growth in 2019-2024, versus 39 in 2011-2019. With fixed 2011 nominal weights, positive industries cover 66.7% of the account versus 77.8% before. The mean TFP contribution moved from 0.464 to 0.860 pp/year.
+
+**Plant costs, deployment and household prices answer different questions.** In LBNL's changing project sample, preliminary 2025 solar capex per DC watt changed -72.3% since 2011. Wind plus utility-scale solar reached 17.2% of generation, while real residential electricity prices changed +3.1%.
+
+**Disease-specific progress is not the whole population-health story.** Age-adjusted cancer mortality changed -17.9% since 2011, while period life expectancy gained 0.3 years through 2024. The pre-pandemic 2011-2019 life-expectancy gain was also small: 0.1 years.
+
+**Delivery time tests a different part of physical-world progress.** Published mean one-unit building duration moved from 6.6 months in 2011 to 7.4 in 2025, a +12.1% change.
+
+**Lower relative fares are a genuine but narrow price outcome.** Published airline fares relative to all-items CPI changed -41.1% since 2011; the last endpoint with 12 available monthly observations gives -38.3%.
+
+**Computing needs a capability measure, not just an accounting price index.** The BEA computer-investment price index changed -0.24% in 2011-2025. That does not establish an equivalent change in fixed-task compute performance, software capability or AI adoption.
+
+[Full inference-led synthesis, counterevidence and robustness](reports/overview.md) · [Traceable claim ledger](reports/claims.json)
+<!-- END GENERATED TAKEAWAYS -->
 
 ## U.S. since 1945
 

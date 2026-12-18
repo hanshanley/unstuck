@@ -1,17 +1,33 @@
 {
   "processed_manifest_sha256": "cc50aadbecbedf78429f54cf199d892abf76a487a9afddb4bc1f0fcd7155ec60",
   "code_sha256": {
-    "analysis.py": "00518ec529155c4a7cb842d04f9fc0fc13d58f9949c6b3b7f52b01d2485e3dca",
-    "sector_analysis.py": "b536e1a7fe8ec0b4fad88c5c14fbdc9eb4a8a05d476dc4465116461e9ae9d39b"
+    "analysis.py": "f85f93abe50f7895e43c998b5ef4b47f109a0940f3f06a2a5a90896793a76a07",
+    "sector_analysis.py": "b536e1a7fe8ec0b4fad88c5c14fbdc9eb4a8a05d476dc4465116461e9ae9d39b",
+    "registry.py": "2cf06e5973feb94acf45dbfd53f15f868be4d6bb6054a34e6b5c378db5a76282",
+    "inference.py": "8cba69d2486f73c922cf08496b4138572e7d95a23716af4e80b21f064715539f",
+    "breadth.py": "a5fe03c594c1683603fb334d1059d15c752ceb20f99e2577ba4a564484bcf92e",
+    "synthesis.py": "acfa9d6e77a35f438eee1885537e6118886d448fd1e39c347aeb556290a8f874"
+  },
+  "research_inputs_sha256": {
+    "research/metrics.toml": "9fe6920b6687f1eeefe0d34d5ae31281aadcf0bc39c44ef01c62de66949be791",
+    "research/claims.toml": "607ab4bf4cdfa14bd12cc252a3c7069efaed4f34179cc110e34ec7d547f1808a",
+    "research/sector_domain_map.csv": "021240593f65c48e86ab392e8d34c5e4c02daeddb1454e2b05085d9a7a41070f"
+  },
+  "requirements_lock_sha256": "3257a7f69af26c86e67886cb35ebc93fed2f6f9dc19868812021ee575c113999",
+  "statistical_environment": {
+    "statsmodels": "0.14.6",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2"
   },
   "files": [
     {
       "path": "reports/pilot.json",
-      "sha256": "30995e590718ce5993835ce0ec123d9ad2206506a23c2409c3169e4a48240cf8"
+      "sha256": "3724dfdc7e1269b0313961e8be383ebf1a5f563b3be900bd7598b6b1dcf0d30e"
     },
     {
       "path": "reports/pilot.md",
-      "sha256": "8e020f27a62c4094acaf9cbf3ba4fb5ab0c6381a11094f9a2958a95afc378fc4"
+      "sha256": "efe22a606f0a1a6fa6c50ddf1ca9b26bdb68a850509831f8e26094fa6699ffd0"
     },
     {
       "path": "reports/productivity_windows.csv",
@@ -64,6 +80,34 @@
     {
       "path": "sectors/README.md",
       "sha256": "eb4d9a9f4e20cf23aa28038896a9d67150e17cf6bfaebd439c16d6fc41fd6fe8"
+    },
+    {
+      "path": "reports/improvement_windows.csv",
+      "sha256": "ecc35c7e40cee29c1aeb86d83ea8930e84ac002d43221f999050e0816a1250e2"
+    },
+    {
+      "path": "reports/rate_comparisons.csv",
+      "sha256": "7ea2396b7f2759f9e1a00ef7aa4d9ff946bfa6a882b7689b875899448df068fa"
+    },
+    {
+      "path": "reports/breadth_coverage.csv",
+      "sha256": "1753c5b8d35b066a55dd06323e85262ec33b65b43034e29aa3e7d7e81e4fdcfe"
+    },
+    {
+      "path": "reports/contribution_concentration.csv",
+      "sha256": "76b11a81ecd18a76d16ebd193d93b1731314262576dd06bb0aaeb364a8ee0e70"
+    },
+    {
+      "path": "reports/overview.md",
+      "sha256": "053fb3c722d982e0925609fd01e875d966a2229cc97e68ed062dee5dd8845f1f"
+    },
+    {
+      "path": "reports/claims.json",
+      "sha256": "11d6af26c931dcf6d4fbbeeaa7766fc2af5687d403c3ecc4b702b68ac65fdd81"
+    },
+    {
+      "path": "README.md",
+      "sha256": "af26d65432e39af3c632e928d8046ef960de8216a85ea6e9caee538a99967962"
     }
   ]
 }

@@ -24,7 +24,12 @@ def bundle_paths(root: Path) -> list[Path]:
         ]
     }
     for directory in ["unstuck", "tests"]:
-        paths.update((root / directory).glob("*.py"))
+        paths.update((root / directory).rglob("*.py"))
+    paths.update(
+        path
+        for path in (root / "research").rglob("*")
+        if path.is_file() and path.suffix in {".md", ".toml", ".csv", ".json"}
+    )
     for directory in ["data/raw", "data/processed", "reports", "publication"]:
         manifest_path = root / directory / "manifest.json"
         paths.add(manifest_path)

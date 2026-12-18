@@ -1,0 +1,156 @@
+version = 1
+frame_start = 1945
+baseline = 2011
+minimum_regime_observations = 8
+hac_lags = 2
+scope = "United States; international comparisons must use harmonized provider definitions"
+
+[[metrics]]
+id = "labor_productivity"
+domain = "economy"
+table = "productivity_annual"
+field = "index_2017_100"
+unit = "nonfarm business output/hour, 2017=100"
+role = "outcome"
+change = "log"
+direction = 1
+breaks = []
+
+[[metrics]]
+id = "tfp"
+domain = "economy"
+table = "total_factor_productivity_annual"
+field = "index_2017_100"
+unit = "private nonfarm business TFP, 2017=100"
+role = "accounting"
+change = "log"
+direction = 1
+breaks = [1987]
+
+[[metrics]]
+id = "gdp_person"
+domain = "economy"
+table = "real_gdp_per_capita_annual"
+field = "derived_real_gdp_per_capita_chained_2017_usd"
+unit = "chained 2017 USD/person"
+role = "outcome"
+change = "log"
+direction = 1
+breaks = []
+
+[[metrics]]
+id = "life_expectancy"
+domain = "health"
+table = "life_expectancy_annual"
+field = "period_life_expectancy_at_birth_years"
+unit = "period life expectancy, years"
+role = "outcome"
+change = "difference"
+direction = 1
+breaks = [1970, 1997]
+
+[[metrics]]
+id = "cancer_mortality"
+domain = "health"
+table = "cancer_mortality_annual"
+field = "observed_deaths_per_100k"
+unit = "age-adjusted deaths/100,000, 2000 U.S. standard"
+role = "outcome"
+change = "log"
+direction = -1
+breaks = [1979, 1999]
+
+[[metrics]]
+id = "solar_capex"
+domain = "energy"
+table = "solar_capex_annual"
+field = "weighted_mean_usd_per_w_dc"
+unit = "publisher real USD/Wdc; changing project sample"
+role = "capability"
+change = "log"
+direction = -1
+breaks = []
+
+[[metrics]]
+id = "renewables"
+domain = "energy"
+table = "electricity_mix_annual"
+field = "wind_solar_share_pct"
+unit = "percent of utility-scale generation"
+role = "deployment"
+change = "difference"
+direction = 1
+breaks = [1989]
+
+[[metrics]]
+id = "electricity_price"
+domain = "energy"
+table = "residential_electricity_annual"
+field = "real_cents_per_kwh"
+unit = "CPI-adjusted cents/kWh; base year recorded in table"
+role = "outcome"
+change = "log"
+direction = -1
+breaks = [1980, 1983, 1984, 1996]
+
+[[metrics]]
+id = "construction_time"
+domain = "built_environment"
+table = "construction_time_annual"
+field = "mean_months_start_to_completion"
+unit = "months, one-unit completion cohorts in permit areas"
+role = "outcome"
+change = "difference"
+direction = -1
+breaks = []
+
+[[metrics]]
+id = "airfares"
+domain = "transport"
+table = "airline_fares_annual"
+field = "relative_fare_price_2011_100"
+unit = "published airfare CPI / all-items CPI, 2011=100"
+role = "outcome"
+change = "log"
+direction = -1
+breaks = []
+
+[[metrics]]
+id = "computer_prices"
+domain = "computing"
+table = "computer_investment_prices_annual"
+field = "published_price_index_2017_100"
+unit = "BEA investment chained price index, 2017=100; not task performance"
+role = "capability_context"
+change = "log"
+direction = -1
+breaks = []
+
+[[metrics]]
+id = "industry_tfp"
+domain = "sectors"
+table = "industry_productivity_annual"
+field = "tfp_index"
+unit = "BEA-BLS integrated gross-output TFP index, 2017=100"
+role = "accounting"
+change = "log"
+direction = 1
+breaks = []
+panel_keys = ["industry_code"]
+
+[[metrics]]
+id = "sector_tfp_contribution"
+domain = "sectors"
+table = "sector_growth_contributions_annual"
+field = "integrated_tfp_growth_contribution_pp"
+unit = "percentage-point contribution to aggregate real value-added growth"
+role = "accounting"
+change = "difference"
+direction = 1
+breaks = []
+panel_keys = ["sector_code"]
+
+[digital_groupings]
+core = ["334", "514", "5415"]
+broad = ["334", "511", "513", "514", "5415"]
+qualification = "Analyst-defined production-account groupings, not all AI or all digital activity. Code 513 combines broadcasting and telecommunications; 511 includes publishing and software. Other industries also use computing."

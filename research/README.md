@@ -70,7 +70,7 @@ for units, coverage rules, and the source and processed-data manifests.
 
 | Source | Intended use | Coverage or qualification |
 | --- | --- | --- |
-| [Thiel, The End of the Future (2011)](https://www.nationalreview.com/articles/end-future-peter-thiel) | Define the original claims and possible counterevidence | Primary argument, not a dataset |
+| [Thiel, The End of the Future (2011)](https://www.nationalreview.com/2011/10/end-future-peter-thiel) | Define the original claims and possible counterevidence | Primary argument, not a dataset |
 | [BLS public API](https://www.bls.gov/developers/) | Nonfarm business output per hour and all-items CPI-U | Direct BLS index `PRS85006093` and CPI `CUUR0000SA0`; preserve annual/quarterly distinctions and revision footnotes |
 | [EIA electricity data](https://www.eia.gov/electricity/data.php) | Prices, generation, capacity, and reliability | Coverage varies by table; distinguish nominal prices, real prices, capacity, and generation |
 | [NHGRI DNA sequencing costs](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data) | Historical sequencing production costs | The linked workbook covers 2001 through May 2022; excludes downstream interpretation and is not a clinical-outcome series |
@@ -89,6 +89,11 @@ data; and U.S. DOT transport statistics. Published projections, vendor claims,
 and isolated technology demonstrations must remain separate from observations.
 
 ## Analysis rules
+
+The [question/claim map and inference methods](inference.md) operationalise the
+argument without treating a descriptive comparison as causal. Machine-readable
+contracts are `metrics.toml`, `claims.toml` and `sector_domain_map.csv`; the
+generated [synthesis](../reports/overview.md) records the current takeaways.
 
 - Define the metric, direction of improvement, units, deflator, geography,
   coverage, and comparison windows before selecting results for the narrative.

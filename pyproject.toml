@@ -9,6 +9,8 @@ dependencies = [
     "pillow>=11,<14",
     "pypdf>=6,<8",
     "xlrd>=2.0.2,<3",
+    "statsmodels>=0.14.6,<0.15",
+    "numpy>=2,<3",
 ]
 
 [dependency-groups]

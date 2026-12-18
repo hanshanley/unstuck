@@ -3,7 +3,9 @@
 Source snapshot retrieved through 2026-12-17.
 Annual economic observations end in 2025, national health series in
 2024, and the sequencing workbook on 2022-05-31.
-All comparisons below are descriptive, not causal estimates or formal break tests.
+This technical baseline contains descriptive comparisons, not causal estimates.
+See the [inference-led synthesis](overview.md) for rate comparisons, key takeaways
+and their counterevidence; this file is the detailed baseline appendix.
 
 ## A 1945 historical frame, not invented 1945 data for every measure
 
@@ -352,4 +354,4 @@ Postwar context: [BEA real GDP](https://fred.stlouisfed.org/series/GDPCA),
 [BEA population](https://fred.stlouisfed.org/series/B230RC0A052NBEA), and
 [NCHS life tables, 2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf), Table 19.
 The thesis being tested is Peter Thiel's
-[The End of the Future (2011)](https://www.nationalreview.com/articles/end-future-peter-thiel).
+[The End of the Future (2011)](https://www.nationalreview.com/2011/10/end-future-peter-thiel).

@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import json
 import math
+from importlib.metadata import version
 from pathlib import Path
 
 from .data import number, verify_processed, write_csv
@@ -287,7 +288,11 @@ def postwar_context(processed: Path) -> dict:
 
 
 def analyze(root: Path = ROOT) -> dict:
+    from .breadth import analyze_breadth
+    from .inference import analyze_inference
+    from .registry import load_contract
     from .sector_analysis import analyze_sectors
+    from .synthesis import render_synthesis
 
     verify_processed(root)
     processed = root / "data" / "processed"
@@ -495,6 +500,10 @@ def analyze(root: Path = ROOT) -> dict:
     }
     sector_summary, sector_files = analyze_sectors(root)
     summary["sectors"] = sector_summary
+    contract, claims = load_contract(root)
+    summary["inference"], inference_files = analyze_inference(root, contract)
+    summary["breadth"], breadth_files = analyze_breadth(root, contract)
+    synthesis_files = render_synthesis(root, summary, contract, claims)
     evidence = [
         {
             "domain": "Productivity",
@@ -549,7 +558,27 @@ def analyze(root: Path = ROOT) -> dict:
     manifest = {
         "processed_manifest_sha256": sha256(processed / "manifest.json"),
         "code_sha256": {
-            name: sha256(ROOT / "unstuck" / name) for name in ("analysis.py", "sector_analysis.py")
+            name: sha256(ROOT / "unstuck" / name)
+            for name in (
+                "analysis.py",
+                "sector_analysis.py",
+                "registry.py",
+                "inference.py",
+                "breadth.py",
+                "synthesis.py",
+            )
+        },
+        "research_inputs_sha256": {
+            path: sha256(root / path)
+            for path in (
+                "research/metrics.toml",
+                "research/claims.toml",
+                "research/sector_domain_map.csv",
+            )
+        },
+        "requirements_lock_sha256": sha256(root / "requirements.lock"),
+        "statistical_environment": {
+            name: version(name) for name in ("statsmodels", "numpy", "scipy", "pandas")
         },
         "files": [
             {"path": f"reports/{name}", "sha256": sha256(reports / name)}
@@ -566,7 +595,10 @@ def analyze(root: Path = ROOT) -> dict:
                 "life_expectancy_windows.csv",
             ]
         ]
-        + sector_files,
+        + sector_files
+        + inference_files
+        + breadth_files
+        + synthesis_files,
     }
     (reports / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     return summary
@@ -614,7 +646,9 @@ def pilot_text(summary: dict, evidence: list[dict]) -> str:
 Source snapshot retrieved through {summary["snapshot_retrieved_at_utc"][:10]}.
 Annual economic observations end in {end}, national health series in
 {c["latest_year"]}, and the sequencing workbook on {s["last_date"]}.
-All comparisons below are descriptive, not causal estimates or formal break tests.
+This technical baseline contains descriptive comparisons, not causal estimates.
+See the [inference-led synthesis](overview.md) for rate comparisons, key takeaways
+and their counterevidence; this file is the detailed baseline appendix.
 
 ## A 1945 historical frame, not invented 1945 data for every measure
 
@@ -948,7 +982,7 @@ Postwar context: [BEA real GDP](https://fred.stlouisfed.org/series/GDPCA),
 [BEA population](https://fred.stlouisfed.org/series/B230RC0A052NBEA), and
 [NCHS life tables, 2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf), Table 19.
 The thesis being tested is Peter Thiel's
-[The End of the Future (2011)](https://www.nationalreview.com/articles/end-future-peter-thiel).
+[The End of the Future (2011)](https://www.nationalreview.com/2011/10/end-future-peter-thiel).
 """
     return text
 
@@ -964,6 +998,13 @@ def verify_analysis(root: Path = ROOT) -> dict:
     for name, digest in manifest["code_sha256"].items():
         if sha256(ROOT / "unstuck" / name) != digest:
             raise ValueError(f"{name} changed; rerun the analysis")
+    for path, digest in manifest["research_inputs_sha256"].items():
+        if sha256(root / path) != digest:
+            raise ValueError(f"{path} changed; rerun the analysis")
+    if sha256(root / "requirements.lock") != manifest["requirements_lock_sha256"]:
+        raise ValueError("Dependency lock changed; rerun the analysis")
+    if any(version(name) != value for name, value in manifest["statistical_environment"].items()):
+        raise ValueError("Statistical environment changed; rerun the analysis")
     for item in manifest["files"]:
         if sha256(root / item["path"]) != item["sha256"]:
             raise ValueError(f"{item['path']}: analysis checksum mismatch")

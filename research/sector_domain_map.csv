@@ -1,0 +1,21 @@
+sector_code,primary_domain,other_domains,qualification
+11,agriculture,food,Production and consumer outcomes are distinct
+21,energy,materials,Includes extraction beyond energy
+22,energy,,Utilities include water and other services
+23,built_environment,energy;transport,Construction is not all real estate
+31-33,manufacturing,computing;health;transport;energy,Hardware spans multiple technology domains
+42,market_services,logistics,Wholesale is not a technology capability metric
+44-45,market_services,logistics,Retail quality and access need direct measures
+48-49,transport,logistics,Passenger fares do not cover all freight
+51,computing,communications;market_services,Includes publishing and media not just software
+52,market_services,,Financial output can be imputation-sensitive
+53,built_environment,market_services,Imputed property services are not building technology
+54,market_services,computing;health;manufacturing,Only some professional activity is systems design or R&D
+55,market_services,,Management is not a standalone technology domain
+56,market_services,environment,Administrative and waste services have different outcomes
+61,education,,Measured inputs are not learning
+62,health,,Accounting productivity is not clinical quality
+71,market_services,,Arts and recreation need their own service outcomes
+72,market_services,,Hospitality and food service are not agricultural production
+81,market_services,,Other services are heterogeneous
+GOV,public_services,education;health;transport,Government industry is not identical to all publicly funded services

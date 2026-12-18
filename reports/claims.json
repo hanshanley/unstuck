@@ -1,0 +1,200 @@
+{
+  "facts": {
+    "end": 2025,
+    "lp_recent": 2.250267161110273,
+    "lp_prior": 1.1860220000409287,
+    "lp_postwar": 2.781587184642803,
+    "industry_count": 63,
+    "positive_prior": 39,
+    "positive_recent": 37,
+    "tfp_pp_prior": 0.464125,
+    "tfp_pp_recent": 0.8604,
+    "weighted_recent": 66.7302075147839,
+    "weighted_prior": 77.8413676296675,
+    "solar_change": -72.3044397463002,
+    "solar_year": 2025,
+    "renewables": 17.1590860767188,
+    "power_change": 3.134570627944555,
+    "cancer_change": -17.857564662808556,
+    "life_gain": 0.29999999999999716,
+    "life_gain_precovid": 0.09999999999999432,
+    "health_end": 2024,
+    "build_start": 6.6,
+    "build_end": 7.4,
+    "build_year": 2025,
+    "build_change": 12.121212121212132,
+    "fare_change": -41.14069230764561,
+    "fare_sensitivity": -38.31075300688782,
+    "computer_change": -0.241886716387818,
+    "computer_end": 2025
+  },
+  "claims": [
+    {
+      "id": "pace",
+      "require_less_than": [
+        "lp_recent:lp_postwar"
+      ],
+      "title": "Rising output is not the same as a new growth regime",
+      "kind": "observed/derived fact",
+      "statement": "Output/hour grew 2.25% a year in 2019-2025, against 1.19% in 2011-2019 and 2.78% in 1947-1973. Recent improvement must be tested against temporary shocks and longer windows.",
+      "metrics": [
+        "labor_productivity",
+        "tfp",
+        "gdp_person"
+      ],
+      "figure": "productivity",
+      "limitation": "The recent period contains pandemic composition effects; neither productivity nor GDP identifies the causal contribution of technology.",
+      "counterevidence": "Shorter and longer recent windows disagree about the pace; postwar growth provides a more demanding comparator than the weak 2010s.",
+      "changes_view": "A persistent, robust acceleration in improvement rates, corroborated across output, inputs and final outcomes.",
+      "metric_refs": [
+        "data/processed/productivity_annual.csv:index_2017_100",
+        "data/processed/total_factor_productivity_annual.csv:index_2017_100",
+        "data/processed/real_gdp_per_capita_annual.csv:derived_real_gdp_per_capita_chained_2017_usd"
+      ],
+      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
+      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    },
+    {
+      "id": "breadth",
+      "require_less_than": [
+        "positive_recent:positive_prior",
+        "tfp_pp_prior:tfp_pp_recent"
+      ],
+      "title": "Breadth looks different when industries are counted or economically weighted",
+      "kind": "accounting decomposition",
+      "statement": "37 of 63 industries had positive measured TFP growth in 2019-2024, versus 39 in 2011-2019. With fixed 2011 nominal weights, positive industries cover 66.7% of the account versus 77.8% before. The mean TFP contribution moved from 0.464 to 0.860 pp/year.",
+      "metrics": [
+        "industry_tfp",
+        "sector_tfp_contribution"
+      ],
+      "figure": "breadth_diffusion",
+      "limitation": "These are unweighted counts from an observed accounting universe, not independent samples or a direct welfare measure.",
+      "counterevidence": "Industry acceleration, positive growth, economic coverage and contribution concentration are different concepts; imputation-sensitive property output contributes substantially.",
+      "changes_view": "Broad improvement across non-digital activities that remains visible under economic weights and alternative groupings.",
+      "metric_refs": [
+        "data/processed/industry_productivity_annual.csv:tfp_index",
+        "data/processed/sector_growth_contributions_annual.csv:integrated_tfp_growth_contribution_pp"
+      ],
+      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
+      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    },
+    {
+      "id": "energy",
+      "require_negative": [
+        "solar_change"
+      ],
+      "require_positive": [
+        "power_change"
+      ],
+      "title": "Plant costs, deployment and household prices answer different questions",
+      "kind": "observed/derived fact",
+      "statement": "In LBNL's changing project sample, preliminary 2025 solar capex per DC watt changed -72.3% since 2011. Wind plus utility-scale solar reached 17.2% of generation, while real residential electricity prices changed +3.1%.",
+      "metrics": [
+        "solar_capex",
+        "renewables",
+        "electricity_price"
+      ],
+      "figure": "electricity",
+      "limitation": "Latest solar costs are preliminary and sample composition changes; installed PV cost is not the cost of reliable delivered electricity.",
+      "counterevidence": "Retail prices include delivery and other costs. Their co-movement does not estimate what prices would have been without renewables.",
+      "changes_view": "Consistent evidence on delivered system cost, reliability, bills and household affordability, not equipment prices alone.",
+      "metric_refs": [
+        "data/processed/solar_capex_annual.csv:weighted_mean_usd_per_w_dc",
+        "data/processed/electricity_mix_annual.csv:wind_solar_share_pct",
+        "data/processed/residential_electricity_annual.csv:real_cents_per_kwh"
+      ],
+      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
+      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    },
+    {
+      "id": "health",
+      "require_negative": [
+        "cancer_change"
+      ],
+      "title": "Disease-specific progress is not the whole population-health story",
+      "kind": "observed/derived fact",
+      "statement": "Age-adjusted cancer mortality changed -17.9% since 2011, while period life expectancy gained 0.3 years through 2024. The pre-pandemic 2011-2019 life-expectancy gain was also small: 0.1 years.",
+      "metrics": [
+        "cancer_mortality",
+        "life_expectancy"
+      ],
+      "figure": "life_expectancy",
+      "limitation": "Period life expectancy is not a birth-cohort forecast; neither series attributes national outcomes to sequencing or any particular treatment.",
+      "counterevidence": "Prevention, smoking, cardiovascular disease, injuries, public health and access can change the aggregate picture.",
+      "changes_view": "Broader disease/age-specific improvements, equitable treatment uptake and credible evidence connecting interventions to their appropriate outcomes.",
+      "metric_refs": [
+        "data/processed/cancer_mortality_annual.csv:observed_deaths_per_100k",
+        "data/processed/life_expectancy_annual.csv:period_life_expectancy_at_birth_years"
+      ],
+      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
+      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    },
+    {
+      "id": "building",
+      "require_positive": [
+        "build_change"
+      ],
+      "title": "Delivery time tests a different part of physical-world progress",
+      "kind": "observed/derived fact",
+      "statement": "Published mean one-unit building duration moved from 6.6 months in 2011 to 7.4 in 2025, a +12.1% change.",
+      "metrics": [
+        "construction_time"
+      ],
+      "figure": "construction_time",
+      "limitation": "Completion cohorts, building size/mix, financing and weather affect duration; this excludes permitting time and is not a construction-cost or output/hour estimate.",
+      "counterevidence": "The latest mean is below the pandemic-era peak; a longer comparison does not imply continuous deterioration.",
+      "changes_view": "Better fixed-quality construction costs, delivery, housing access and infrastructure outcomes across multiple windows.",
+      "metric_refs": [
+        "data/processed/construction_time_annual.csv:mean_months_start_to_completion"
+      ],
+      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
+      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    },
+    {
+      "id": "transport",
+      "require_negative": [
+        "fare_change"
+      ],
+      "title": "Lower relative fares are a genuine but narrow price outcome",
+      "kind": "observed/derived fact",
+      "statement": "Published airline fares relative to all-items CPI changed -41.1% since 2011; the last endpoint with 12 available monthly observations gives -38.3%.",
+      "metrics": [
+        "airfares"
+      ],
+      "figure": "airline_fares",
+      "limitation": "Official annuals are retained despite October 2025 unavailability; this is not dollars per trip, income affordability, journey time or all freight/transport.",
+      "counterevidence": "Competition, energy, regulation, taxes and service quality also affect prices; earlier history is less favourable to a simple continuous-decline narrative.",
+      "changes_view": "Corroborating safety, access, journey-time and passenger/freight service evidence.",
+      "metric_refs": [
+        "data/processed/airline_fares_annual.csv:relative_fare_price_2011_100"
+      ],
+      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
+      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    },
+    {
+      "id": "computing",
+      "title": "Computing needs a capability measure, not just an accounting price index",
+      "kind": "hypothesis",
+      "statement": "The BEA computer-investment price index changed -0.24% in 2011-2025. That does not establish an equivalent change in fixed-task compute performance, software capability or AI adoption.",
+      "metrics": [
+        "computer_prices"
+      ],
+      "figure": "computer_prices",
+      "limitation": "Quality adjustment and equipment composition matter. The original stagnation argument already allows computing progress.",
+      "counterevidence": "A nearly flat investment price index can coexist with better performance on particular tasks; it is not evidence that computing stopped improving.",
+      "changes_view": "Stable-quality task cost/performance, representative adoption and credible measured workflow benefits, kept distinct from national spillovers.",
+      "metric_refs": [
+        "data/processed/computer_investment_prices_annual.csv:published_price_index_2017_100"
+      ],
+      "source_manifest_sha256": "041dce100f742add77362e8414a6b94a8894e06a87cf8ee3bf026cbb78006921",
+      "snapshot": "2026-12-17T19:26:17.178644+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    }
+  ]
+}
