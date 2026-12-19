@@ -1,0 +1,302 @@
+series,panel,year,value,unit
+transistors,Transistors per chip,1971,2308.2417,transistors
+transistors,Transistors per chip,1972,3554.5222,transistors
+transistors,Transistors per chip,1974,6097.5625,transistors
+transistors,Transistors per chip,1979,29163.777,transistors
+transistors,Transistors per chip,1982,135772.72,transistors
+transistors,Transistors per chip,1985,273841.94,transistors
+transistors,Transistors per chip,1986,273841.94,transistors
+transistors,Transistors per chip,1988,273841.94,transistors
+transistors,Transistors per chip,1989,1207900.8,transistors
+transistors,Transistors per chip,1990,1207900.8,transistors
+transistors,Transistors per chip,1992,3105900.2,transistors
+transistors,Transistors per chip,1993,3105900.2,transistors
+transistors,Transistors per chip,1994,3105900.2,transistors
+transistors,Transistors per chip,1995,9646616.0,transistors
+transistors,Transistors per chip,1996,9646616.0,transistors
+transistors,Transistors per chip,1997,9646616.0,transistors
+transistors,Transistors per chip,1998,15261378.0,transistors
+transistors,Transistors per chip,1999,21673922.0,transistors
+transistors,Transistors per chip,2000,37180264.0,transistors
+transistors,Transistors per chip,2001,42550656.0,transistors
+transistors,Transistors per chip,2002,220673400.0,transistors
+transistors,Transistors per chip,2003,220673400.0,transistors
+transistors,Transistors per chip,2004,273842000.0,transistors
+transistors,Transistors per chip,2005,305052770.0,transistors
+transistors,Transistors per chip,2006,582941600.0,transistors
+transistors,Transistors per chip,2007,805842200.0,transistors
+transistors,Transistors per chip,2008,805842200.0,transistors
+transistors,Transistors per chip,2009,2308241400.0,transistors
+transistors,Transistors per chip,2010,2308241400.0,transistors
+transistors,Transistors per chip,2011,2600000000.0,transistors
+transistors,Transistors per chip,2012,2600000000.0,transistors
+transistors,Transistors per chip,2013,5000000000.0,transistors
+transistors,Transistors per chip,2014,5700000000.0,transistors
+transistors,Transistors per chip,2016,8000000000.0,transistors
+transistors,Transistors per chip,2017,19200000000.0,transistors
+transistors,Transistors per chip,2018,21100000000.0,transistors
+transistors,Transistors per chip,2019,39500000000.0,transistors
+transistors,Transistors per chip,2020,39500000000.0,transistors
+transistors,Transistors per chip,2021,58200000000.0,transistors
+supercomputer,Fastest supercomputer,1993,124.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,1994,170.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,1995,170.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,1996,368.2,gigaFLOP/s
+supercomputer,Fastest supercomputer,1997,1338.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,1998,1338.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,1999,2379.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2000,4938.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2001,7226.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2002,35860.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2003,35860.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2004,70720.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2005,280600.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2006,280600.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2007,478200.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2008,1105000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2009,1759000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2010,2566000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2011,10510000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2012,17590000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2013,33862700.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2014,33862700.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2015,33862700.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2016,93014593.88,gigaFLOP/s
+supercomputer,Fastest supercomputer,2017,93014594.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2018,143500000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2019,148600000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2020,442010000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2021,442010000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2022,1102000000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2023,1194000000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2024,1742000000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2025,1809000000.0,gigaFLOP/s
+supercomputer,Fastest supercomputer,2026,2198400000.0,gigaFLOP/s
+memory_price,Memory price,1957,3785841300000000.0,constant 2020 USD per TB
+memory_price,Memory price,1959,604316800000000.0,constant 2020 USD per TB
+memory_price,Memory price,1960,45841725000000.0,constant 2020 USD per TB
+memory_price,Memory price,1965,21710640000000.0,constant 2020 USD per TB
+memory_price,Memory price,1970,4896085000000.0,constant 2020 USD per TB
+memory_price,Memory price,1973,2327900000000.0,constant 2020 USD per TB
+memory_price,Memory price,1974,1651418000000.0,constant 2020 USD per TB
+memory_price,Memory price,1975,240145830000.0,constant 2020 USD per TB
+memory_price,Memory price,1976,104797980000.0,constant 2020 USD per TB
+memory_price,Memory price,1977,98399430000.0,constant 2020 USD per TB
+memory_price,Memory price,1978,60336312000.0,constant 2020 USD per TB
+memory_price,Memory price,1979,23899023000.0,constant 2020 USD per TB
+memory_price,Memory price,1980,20353098000.0,constant 2020 USD per TB
+memory_price,Memory price,1981,12753204000.0,constant 2020 USD per TB
+memory_price,Memory price,1982,5310319000.0,constant 2020 USD per TB
+memory_price,Memory price,1983,5145038000.0,constant 2020 USD per TB
+memory_price,Memory price,1984,3314640600.0,constant 2020 USD per TB
+memory_price,Memory price,1985,720389300.0,constant 2020 USD per TB
+memory_price,Memory price,1986,447488000.0,constant 2020 USD per TB
+memory_price,Memory price,1987,303009340.0,constant 2020 USD per TB
+memory_price,Memory price,1988,290970940.0,constant 2020 USD per TB
+memory_price,Memory price,1989,236112860.0,constant 2020 USD per TB
+memory_price,Memory price,1990,90098700.0,constant 2020 USD per TB
+memory_price,Memory price,1991,75534056.0,constant 2020 USD per TB
+memory_price,Memory price,1992,48423300.0,constant 2020 USD per TB
+memory_price,Memory price,1993,47015840.0,constant 2020 USD per TB
+memory_price,Memory price,1994,45842030.0,constant 2020 USD per TB
+memory_price,Memory price,1995,44578668.0,constant 2020 USD per TB
+memory_price,Memory price,1996,8660024.0,constant 2020 USD per TB
+memory_price,Memory price,1997,3477017.0,constant 2020 USD per TB
+memory_price,Memory price,1998,1339704.2,constant 2020 USD per TB
+memory_price,Memory price,1999,1213540.6,constant 2020 USD per TB
+memory_price,Memory price,2000,1045032.1,constant 2020 USD per TB
+memory_price,Memory price,2001,215668.22,constant 2020 USD per TB
+memory_price,Memory price,2002,192136.88,constant 2020 USD per TB
+memory_price,Memory price,2003,107141.97,constant 2020 USD per TB
+memory_price,Memory price,2004,104362.74,constant 2020 USD per TB
+memory_price,Memory price,2005,100942.766,constant 2020 USD per TB
+memory_price,Memory price,2006,93394.086,constant 2020 USD per TB
+memory_price,Memory price,2007,30443.953,constant 2020 USD per TB
+memory_price,Memory price,2008,11736.104,constant 2020 USD per TB
+memory_price,Memory price,2009,11778.007,constant 2020 USD per TB
+memory_price,Memory price,2010,11587.933,constant 2020 USD per TB
+memory_price,Memory price,2011,5897.5786,constant 2020 USD per TB
+memory_price,Memory price,2012,4126.757,constant 2020 USD per TB
+memory_price,Memory price,2013,4067.1821,constant 2020 USD per TB
+memory_price,Memory price,2014,4002.2583,constant 2020 USD per TB
+memory_price,Memory price,2015,3997.5132,constant 2020 USD per TB
+memory_price,Memory price,2016,2961.1104,constant 2020 USD per TB
+memory_price,Memory price,2017,2899.3442,constant 2020 USD per TB
+memory_price,Memory price,2018,2830.2168,constant 2020 USD per TB
+memory_price,Memory price,2019,2779.8467,constant 2020 USD per TB
+memory_price,Memory price,2020,2745.97,constant 2020 USD per TB
+memory_price,Memory price,2021,2477.3057,constant 2020 USD per TB
+memory_price,Memory price,2022,1861.9304,constant 2020 USD per TB
+memory_price,Memory price,2023,1088.4346,constant 2020 USD per TB
+disk_price,Disk price,1956,87539016000.0,constant 2020 USD per TB
+disk_price,Disk price,1959,67593253000.0,constant 2020 USD per TB
+disk_price,Disk price,1960,31477012000.0,constant 2020 USD per TB
+disk_price,Disk price,1964,29376050000.0,constant 2020 USD per TB
+disk_price,Disk price,1966,8365506600.0,constant 2020 USD per TB
+disk_price,Disk price,1970,1732299500.0,constant 2020 USD per TB
+disk_price,Disk price,1973,1513811200.0,constant 2020 USD per TB
+disk_price,Disk price,1974,971197500.0,constant 2020 USD per TB
+disk_price,Disk price,1975,889963500.0,constant 2020 USD per TB
+disk_price,Disk price,1979,659504640.0,constant 2020 USD per TB
+disk_price,Disk price,1980,581068400.0,constant 2020 USD per TB
+disk_price,Disk price,1981,526733060.0,constant 2020 USD per TB
+disk_price,Disk price,1982,496166180.0,constant 2020 USD per TB
+disk_price,Disk price,1983,311560640.0,constant 2020 USD per TB
+disk_price,Disk price,1984,93411096.0,constant 2020 USD per TB
+disk_price,Disk price,1985,75509450.0,constant 2020 USD per TB
+disk_price,Disk price,1986,43568096.0,constant 2020 USD per TB
+disk_price,Disk price,1987,34098050.0,constant 2020 USD per TB
+disk_price,Disk price,1988,21804590.0,constant 2020 USD per TB
+disk_price,Disk price,1989,15619105.0,constant 2020 USD per TB
+disk_price,Disk price,1990,6473702.5,constant 2020 USD per TB
+disk_price,Disk price,1991,5305435.5,constant 2020 USD per TB
+disk_price,Disk price,1992,2581653.8,constant 2020 USD per TB
+disk_price,Disk price,1993,1285597.1,constant 2020 USD per TB
+disk_price,Disk price,1994,756563.3,constant 2020 USD per TB
+disk_price,Disk price,1995,363161.03,constant 2020 USD per TB
+disk_price,Disk price,1996,210479.83,constant 2020 USD per TB
+disk_price,Disk price,1997,78025.63,constant 2020 USD per TB
+disk_price,Disk price,1998,39446.848,constant 2020 USD per TB
+disk_price,Disk price,1999,13728.494,constant 2020 USD per TB
+disk_price,Disk price,2000,6119.5728,constant 2020 USD per TB
+disk_price,Disk price,2001,3784.983,constant 2020 USD per TB
+disk_price,Disk price,2002,1750.348,constant 2020 USD per TB
+disk_price,Disk price,2003,1054.8236,constant 2020 USD per TB
+disk_price,Disk price,2004,834.9087,constant 2020 USD per TB
+disk_price,Disk price,2005,538.3613,constant 2020 USD per TB
+disk_price,Disk price,2006,280.7894,constant 2020 USD per TB
+disk_price,Disk price,2007,249.62152,constant 2020 USD per TB
+disk_price,Disk price,2008,120.195786,constant 2020 USD per TB
+disk_price,Disk price,2009,84.43383,constant 2020 USD per TB
+disk_price,Disk price,2010,53.41057,constant 2020 USD per TB
+disk_price,Disk price,2011,42.180378,constant 2020 USD per TB
+disk_price,Disk price,2012,41.325172,constant 2020 USD per TB
+disk_price,Disk price,2013,40.728596,constant 2020 USD per TB
+disk_price,Disk price,2014,38.263657,constant 2020 USD per TB
+disk_price,Disk price,2015,30.934978,constant 2020 USD per TB
+disk_price,Disk price,2016,29.870232,constant 2020 USD per TB
+disk_price,Disk price,2017,26.396357,constant 2020 USD per TB
+disk_price,Disk price,2018,24.086998,constant 2020 USD per TB
+disk_price,Disk price,2019,18.981318,constant 2020 USD per TB
+disk_price,Disk price,2020,16.25,constant 2020 USD per TB
+disk_price,Disk price,2021,15.520827,constant 2020 USD per TB
+disk_price,Disk price,2022,12.637437,constant 2020 USD per TB
+disk_price,Disk price,2023,10.617382,constant 2020 USD per TB
+computer_prices,Computer prices (BEA),1959,813997.102,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1960,639115.323,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1961,472156.453,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1962,334924.031,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1963,219976.154,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1964,184013.269,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1965,152051.281,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1966,106577.181,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1967,86593.854,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1968,73894.728,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1969,66906.117,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1970,60097.84,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1971,45759.055,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1972,36909.205,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1973,34993.663,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1974,28571.055,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1975,26429.599,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1976,22073.765,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1977,19209.245,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1978,12993.336,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1979,10766.332,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1980,8402.847,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1981,7384.691,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1982,6709.389,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1983,5593.605,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1984,4525.404,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1985,3847.185,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1986,3314.122,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1987,2822.856,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1988,2622.062,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1989,2448.46,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1990,2221.569,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1991,1995.771,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1992,1703.117,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1993,1447.263,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1994,1272.78,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1995,1065.174,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1996,812.282,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1997,626.185,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1998,465.223,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),1999,362.248,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2000,317.007,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2001,262.461,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2002,227.658,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2003,203.344,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2004,188.628,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2005,166.533,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2006,146.358,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2007,132.121,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2008,120.622,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2009,112.275,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2010,108.385,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2011,104.181,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2012,102.375,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2013,101.543,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2014,101.556,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2015,100.913,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2016,99.795,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2017,100.0,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2018,100.678,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2019,98.22,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2020,96.277,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2021,97.773,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2022,101.423,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2023,101.8,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2024,102.12,"chained price index, 2017=100"
+computer_prices,Computer prices (BEA),2025,103.929,"chained price index, 2017=100"
+ai_training_compute,AI training compute,1950,40.0,FLOP
+ai_training_compute,AI training compute,1957,694894.9377361819,FLOP
+ai_training_compute,AI training compute,1959,600000000.0,FLOP
+ai_training_compute,AI training compute,1960,720000000.0,FLOP
+ai_training_compute,AI training compute,1962,1559250.0,FLOP
+ai_training_compute,AI training compute,1963,22500000.0,FLOP
+ai_training_compute,AI training compute,1965,1080000.0,FLOP
+ai_training_compute,AI training compute,1966,105917060.0,FLOP
+ai_training_compute,AI training compute,1975,5184000.0,FLOP
+ai_training_compute,AI training compute,1980,273738240.0,FLOP
+ai_training_compute,AI training compute,1983,324000000.0,FLOP
+ai_training_compute,AI training compute,1986,673920000.0,FLOP
+ai_training_compute,AI training compute,1987,28328002560.0,FLOP
+ai_training_compute,AI training compute,1988,296425000.0,FLOP
+ai_training_compute,AI training compute,1989,1496338054440.0,FLOP
+ai_training_compute,AI training compute,1990,78775200000.0,FLOP
+ai_training_compute,AI training compute,1991,75474000000.0,FLOP
+ai_training_compute,AI training compute,1992,18232157622832.703,FLOP
+ai_training_compute,AI training compute,1993,12869570138112.0,FLOP
+ai_training_compute,AI training compute,1994,18621900000000.0,FLOP
+ai_training_compute,AI training compute,1995,195544800000.0,FLOP
+ai_training_compute,AI training compute,1996,881733600000.0,FLOP
+ai_training_compute,AI training compute,1997,31512000000000.0,FLOP
+ai_training_compute,AI training compute,1998,2810937600000.0,FLOP
+ai_training_compute,AI training compute,1999,8013600000000.0,FLOP
+ai_training_compute,AI training compute,2000,6339000000000000.0,FLOP
+ai_training_compute,AI training compute,2001,63000000000000.0,FLOP
+ai_training_compute,AI training compute,2003,1666869200000000.0,FLOP
+ai_training_compute,AI training compute,2004,2782080000000000.0,FLOP
+ai_training_compute,AI training compute,2005,115848000000000.0,FLOP
+ai_training_compute,AI training compute,2006,745200000000000.0,FLOP
+ai_training_compute,AI training compute,2007,1.4494464e+18,FLOP
+ai_training_compute,AI training compute,2008,1614600000.0,FLOP
+ai_training_compute,AI training compute,2009,4181852160000000.0,FLOP
+ai_training_compute,AI training compute,2010,5.396e+16,FLOP
+ai_training_compute,AI training compute,2011,5.2e+16,FLOP
+ai_training_compute,AI training compute,2012,6e+17,FLOP
+ai_training_compute,AI training compute,2013,2.612736e+18,FLOP
+ai_training_compute,AI training compute,2014,2.97600000001e+20,FLOP
+ai_training_compute,AI training compute,2015,3.8e+20,FLOP
+ai_training_compute,AI training compute,2016,6.620000000001e+21,FLOP
+ai_training_compute,AI training compute,2017,8.43e+20,FLOP
+ai_training_compute,AI training compute,2018,8.74395e+21,FLOP
+ai_training_compute,AI training compute,2019,1.0773400001e+23,FLOP
+ai_training_compute,AI training compute,2020,3.14e+23,FLOP
+ai_training_compute,AI training compute,2021,2.047e+24,FLOP
+ai_training_compute,AI training compute,2022,2.7415e+24,FLOP
+ai_training_compute,AI training compute,2023,5.0000000001e+25,FLOP
+ai_training_compute,AI training compute,2024,3.8e+25,FLOP
+ai_training_compute,AI training compute,2025,5.0000000000001e+26,FLOP
+ai_training_compute,AI training compute,2026,9.4e+26,FLOP

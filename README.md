@@ -2,6 +2,7 @@
   <h1>Has Technological Progress Become Unstuck?</h1>
   <p>
     <a href="#key-takeaways">Key takeaways</a> ·
+    <a href="reports/technology.md">Technology panel</a> ·
     <a href="#explore-the-thematic-evidence">Chapters</a> ·
     <a href="#historical-frame-and-sector-coverage">Scope</a> ·
     <a href="#setup">Setup</a> ·
@@ -15,38 +16,44 @@
 <!-- BEGIN GENERATED TAKEAWAYS -->
 ## Key takeaways
 
-**Real progress is evident, but it is uneven and it is not a return to postwar dynamism.** Since 2011, output-per-hour and TFP growth have averaged 1.1 and 1.0 percentage points a year below their 1947-1973 pace (unadjusted approximate 95% intervals exclude zero; Holm-adjusted p = 0.07 across the three macro measures), and output-per-hour growth is statistically indistinguishable from the 1973-1995 slowdown. Outcomes are mixed. From 2011, or the first later comparable year after a definition break, these improved: output per hour, real GDP per person, period life expectancy, cancer mortality (age-adjusted), relative airline fares, real median household income and energy CO2 per person. These worsened: real residential electricity price, one-unit building duration, household income Gini, fixed-use electricity / income, grade 4 NAEP score, mathematics and grade 4 NAEP score, reading. The direction of outage duration (SAIDI, all events) depends on the baseline year. That is evidence of sectoral advances, not of a durable, broad-based acceleration. Computing alone cannot settle an argument that already allows computing progress.
+**Technology has not stalled, but it has not broadly accelerated either. Since 2011 the fastest progress has moved from computer hardware to AI scale-up and energy.** Of 13 registered technology series that can be tested against 1995-2011, 4 improved faster after 2011, 6 more slowly and 3 showed no detectable change. In computing, the domain the stagnation argument conceded, improvement slowed for transistors per chip, fastest supercomputer, memory price, disk price and computer prices (BEA); only AI training compute accelerated, mainly because budgets grew. Beyond computing, solar module price, onshore wind cost and fossil plant fuel per kWh improved faster, corn yield, new-vehicle fuel economy and launch cost to orbit kept their pace and genome sequencing cost slowed. Real R&D investment is 8.2 times its postwar level, yet TFP growth per research dollar is 5% of what it was. The payoff in the wider economy is modest: output-per-hour and TFP growth since 2011 are 1.1 and 1.0 percentage points a year below their 1947-1973 pace, and outcomes are mixed. From 2011, or the first later comparable year after a definition break, these improved: output per hour, real GDP per person, period life expectancy, cancer mortality (age-adjusted), relative airline fares, real median household income and energy CO2 per person. These worsened: real residential electricity price, one-unit building duration, household income Gini, fixed-use electricity / income, grade 4 NAEP score, mathematics and grade 4 NAEP score, reading. The direction of outage duration (SAIDI, all events) depends on the baseline year.
 
-<p align="center"><img src="publication/substack/outcomes_overview.png" width="1200" alt="Six selected U.S. outcomes in their own units and periods"></p>
+<p align="center"><img src="publication/substack/technology_rates.png" width="1200" alt="Improvement rates of registered technologies, 1995-2011 versus since 2011"></p>
 
-[**Productivity growth since 2011 is below the postwar pace and close to the slowdown era**](reports/overview.md#pace). Since 2011, annual log growth in output per hour averaged 1.63 points, against 2.74 in 1947-1973: a gap of -1.12 (approximate 95% interval -2.09 to -0.14). For TFP the gap is -1.02 (-1.87 to -0.16). Output-per-hour growth is statistically indistinguishable from the 1973-1995 slowdown (1.43). The faster 2.25% a year in 2019-2025 is too short to test as a new regime.
+[**Computing hardware improved more slowly after 2011, not faster**](reports/overview.md#computing_slowdown). 5 of 6 registered computing measures improved more slowly after 2011 than in 1995-2011, with 95% intervals that exclude no change. Transistors per chip doubled every 2.1 years, against 1.7; the fastest supercomputer every 1.9 years, against 1.1. Memory prices per terabyte halved every 7.0 years, against 1.4, and disk prices every 5.8, against 1.2. BEA's quality-adjusted computer price index fell 0.1 log points a year, against 14.0.
 
-[**Breadth looks different when industries are counted or economically weighted**](reports/overview.md#breadth). 37 of 63 industries had positive measured TFP growth in 2019-2024, versus 39 in 2011-2019. With fixed 2011 nominal weights, positive industries cover 66.7% of the account versus 77.8% before. The mean TFP contribution moved from 0.464 to 0.860 pp/year.
+[**The exception is AI: training compute accelerated, mostly through bigger budgets**](reports/overview.md#ai_compute). Training compute of the largest notable AI model grew 150 log points a year since 2011 (about 4.5 times a year), against 53 in 1995-2011 (difference +97, 95% interval +59 to +136). Peak price-performance of machine-learning chips improved about 35 log points a year, so roughly 115 log points a year, 76% of the growth, came from more chips, longer training runs and larger budgets rather than cheaper computation.
 
-[**Plant costs, deployment and household prices answer different questions**](reports/overview.md#energy). Preliminary 2025 solar capex per DC watt changed -72.3% since 2011 in LBNL's changing sample, while real residential electricity prices changed +3.1%. Territorial energy CO2 per person changed -17.7% over the same baseline.
+[**Energy technologies improved faster after 2011**](reports/overview.md#energy_acceleration). Solar module prices fell 16 log points a year since 2011, against 7 in 1995-2011, and onshore wind's levelized cost 9.8 against 4.5. U.S. fossil power plants cut the fuel burned per kWh by 0.84 log points a year, against 0.47. For all three, the 95% interval for the change excludes zero.
 
-[**Disease-specific progress is not the whole population-health story**](reports/overview.md#health). Age-adjusted cancer mortality changed -17.9% since 2011, while period life expectancy gained 0.3 years through 2024. The pre-pandemic 2011-2019 life-expectancy gain was also small: 0.1 years.
-
-[**Physical-world delivery is neither uniformly stuck nor uniformly improving**](reports/overview.md#physical_services). Mean one-unit building duration changed +12.1% since 2011, from 6.6 to 7.4 months. Relative airline fares changed -41.1%. These are different final-service outcomes, not votes in a technology score.
-
-[**Typical household income rose, but less than output per person**](reports/overview.md#households). Real median household money income changed +2.5% in 2019-2025 (95% interval +0.4% to +4.6% from Census margins of error), versus +11.7% for real output per person. Since 2011, bridging Census's own method overlaps, the gain is +23.2% rather than the unadjusted +26.6%.
-
-[**Substantial physical productivity progress predates the AI boom**](reports/overview.md#agriculture). USDA accounts estimate farm output at 3.10 times its 1948 level by 2023, with aggregate inputs changing +9.1%. Farm TFP is 2.84 times its initial level, but its 2011-2023 growth rate is slower than in 1948-1973.
-
-[**U.S. relative performance depends on the outcome**](reports/overview.md#peers). Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. Within the fixed G7, U.S. growth ranks 1 of 7. On World Bank median disposable income per person within one survey spell, U.S. growth of 2.75% a year over 2012-2019 ranks 1 of 7 comparable peers. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.
-
-[**Measured learning has fallen, not risen, alongside new technology**](reports/overview.md#learning). NCES grade-4 national means in 2024 were -5.4 scale points in reading and -3.0 in mathematics relative to 2019, and -6.2 and -3.2 relative to 2011. NCES classifies all four differences as statistically lower.
+[**Beyond energy, physical and biological technologies did not speed up**](reports/overview.md#physical_pace). Since 2011, corn yields grew 1.5 log points a year, against 1.6 in 1995-2011 and 4.1 in 1947-1973; new-vehicle fuel economy 1.2 against 0.6; and the cheapest launch cost to orbit fell 6.4 against 2.5. None of these changes from 1995-2011 is statistically distinguishable from zero, but corn yield growth is clearly below its postwar pace. Genome sequencing costs fell 29 log points a year, far below the 98 of the 2000s, when new sequencing methods arrived.
 
 [**On the argument's own physical examples, several frontiers moved after 2010**](reports/overview.md#frontier_examples). FDA approved 41.6 new molecular entities a year in 2011-2022, versus 23.9 in 2004-2010 under the same definition (rate ratio 1.74, 95% interval 1.33 to 2.28). The cheapest launch to low Earth orbit was $5,400/kg with Saturn V in 1967 and still $5,100 with Zenit 2 in 1985, before Falcon 9 cut it to $2,600 in 2010 and Falcon Heavy to $1,500 in 2018.
 
-[Full inference-led synthesis, counterevidence and robustness](reports/overview.md) · [Traceable claim ledger](reports/claims.json) · [Assessed causal evidence](reports/causal_evidence.md)
+[**Each research dollar buys far less measured productivity growth than after the war**](reports/overview.md#research_effort). Real U.S. research and development investment since 2011 averaged 8.2 times its 1948-1973 level, while private nonfarm TFP growth slowed from 1.86% to 0.84% a year. TFP growth per real R&D dollar is 5% of its postwar level (11% in 1995-2011).
+
+### Does it reach the economy and people?
+
+Technology is the subject; these outcomes test how far it spreads and whom it benefits. Each links to its evidence, limits and counterevidence.
+
+- [Productivity growth since 2011 is below the postwar pace and close to the slowdown era](reports/overview.md#pace)
+- [Breadth looks different when industries are counted or economically weighted](reports/overview.md#breadth)
+- [Plant costs, deployment and household prices answer different questions](reports/overview.md#energy)
+- [Disease-specific progress is not the whole population-health story](reports/overview.md#health)
+- [Physical-world delivery is neither uniformly stuck nor uniformly improving](reports/overview.md#physical_services)
+- [Typical household income rose, but less than output per person](reports/overview.md#households)
+- [Substantial physical productivity progress predates the AI boom](reports/overview.md#agriculture)
+- [U.S. relative performance depends on the outcome](reports/overview.md#peers)
+- [Measured learning has fallen, not risen, alongside new technology](reports/overview.md#learning)
+
+[Technology frontier panel: every series, era and test](reports/technology.md) · [Full inference-led synthesis, counterevidence and robustness](reports/overview.md) · [Traceable claim ledger](reports/claims.json) · [Assessed causal evidence](reports/causal_evidence.md)
 
 ## Explore the thematic evidence
 
 - [Economy, productivity and household prosperity](reports/chapters/economy.md)
 - [Energy: plant cost, deployment, delivery and environmental outcomes](reports/chapters/energy.md)
 - [Biotechnology, treatment and population health](reports/chapters/health.md)
-- [Computing and AI: task capability versus realised use](reports/chapters/computing.md)
+- [Computing and AI: hardware slowed while AI compute accelerated](reports/chapters/computing.md)
 - [Housing, construction and infrastructure delivery](reports/chapters/built_environment.md)
 - [Transport and logistics: a narrow price gain is not the whole system](reports/chapters/transport.md)
 - [Space launch: a long stall, then a break](reports/chapters/space.md)
@@ -57,12 +64,30 @@
 [International benchmarks](reports/international.md) · [All-sector outcome coverage](reports/sector_outcome_coverage.md)
 <!-- END GENERATED TAKEAWAYS -->
 
+## What is measured
+
+The subject is **technological advancement itself**: what technologies can do,
+or what they cost at roughly fixed quality, measured in their own units. The
+[technology panel](reports/technology.md) tracks 13 registered series in computing
+(transistors, supercomputers, memory and disk prices, quality-adjusted computer
+prices, AI training compute) and beyond it (solar and wind costs, power-plant
+fuel efficiency, corn yields, vehicle fuel economy, launch cost to orbit, genome
+sequencing cost). Peter Thiel's 2011 argument conceded computing, so the question
+is whether the *rate* of improvement has changed since then, in computing and
+beyond it, not whether anything improved at all. The
+[registry](research/technology.toml) fixed the series, eras and tests before any
+rate was computed.
+
+Productivity, income, health and learning are kept as a second question: does
+technology reach the economy and people? They are outcomes, not measures of
+technology.
+
 ## Historical frame and sector coverage
 
 The main study is U.S.-focused and framed from **1945**, with selected international
-benchmarks. Peter Thiel's argument already allows computing progress. The harder
-question is whether progress beyond computing has accelerated, spread widely,
-and improved what people actually experience—not whether anything improved at all.
+benchmarks. Technology series keep their real start dates (corn yields from 1866,
+power-plant efficiency from 1949, transistors from 1971) and global frontier
+series are labelled as such.
 
 GDP and national life tables have genuine 1945 observations. Later-starting
 measures keep their actual coverage; no values are backcast or filled with zero.

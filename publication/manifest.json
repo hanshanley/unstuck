@@ -1,8 +1,8 @@
 {
-  "analysis_manifest_sha256": "2bb353c2d7c09e1963ed6ce488f86d4d66fe028ba76237722c0167bca0d2d177",
-  "processed_manifest_sha256": "83a741d3a7963741a114a2966219962010a507426397bb8a58a8ca0d13651d53",
+  "analysis_manifest_sha256": "455e25a3c18b40ac67965562bfd7e35c1fd6339e8461d9e45c8e78bc2ecd581d",
+  "processed_manifest_sha256": "1331ee62963aacb8c430d4b2ef3e4831e385a98e9246202ad177d8aeb80df6af",
   "code_sha256": {
-    "charts.py": "3b2deffd7eecef9c51c8750e3cff6bc8db620bbba6c96ed3df3714ba74019e42",
+    "charts.py": "eb952efadffdbdb06903368adddcc993635cad8202a650f4ee6a9263070092ad",
     "extra_charts.py": "008b9d72356bfc2078cdf3d38e4b5f983722fd9cec7b2badac48f958883fe626",
     "postwar_charts.py": "cdc04e72248b8922aa1254e11024ce6830981b9ac83b6ebd113d9329a1ae7ea1",
     "sector_charts.py": "f8b0fb3763bf5edbe97c9e28679a5900843b92124d08bb0ce6ed887ae3f0322c",
@@ -10,6 +10,7 @@
     "inference_charts.py": "699e3bf1075dcf874e99ce69f12d7012f4e7760eac7163d5ddf8836897bc71c4",
     "holistic_charts.py": "6fda4731ac2347a37b56651b369c6885386d8c52634199b19297f7fabb85eefd",
     "frontier_charts.py": "9a62ef6ceec465369fc5c83333535739766b61c176de96a7c8f46a28000feefd",
+    "tech_charts.py": "d7b57e803883df69a9aece2fc2000391a32dc08a51728c9b9b1506975d1457a0",
     "vizstyle.py": "d720483a155865e22fbc02c162772980dbc4eec8f5fdf81fcc2b13bf854f4d06"
   },
   "export_dpi": 200,
@@ -43,7 +44,11 @@
     "drug_approvals",
     "launch_costs",
     "hardware_price_performance",
-    "peer_median_income"
+    "peer_median_income",
+    "technology_rates",
+    "computing_frontier",
+    "physical_frontier",
+    "research_effort"
   ],
   "style_reference": "UK Decline README and vizstyle; self-contained local implementation",
   "paper_variant_svg_content_matches": true,
@@ -2149,8 +2154,288 @@
       "sha256": "a4fa86d9fc73e31dfd637155b462faf0f93e9ac1575f59aceed73204e91f3fcb"
     },
     {
+      "path": "substack/technology_rates.png",
+      "sha256": "ebe15945ad3d6e4048f1bcd53fe4d1cbc1741d0c6aee032895d77f374f6984cc"
+    },
+    {
+      "path": "substack/technology_rates.svg",
+      "sha256": "594387725e8b8f5b926f939ea38fd74855d71b4228140581a52e696b5922089a"
+    },
+    {
+      "path": "previews/substack/technology_rates-1200.png",
+      "sha256": "97b0ebc624ea44aee3f0b9db93bfeaacfcfaff70a59871f28467571d41b3b469",
+      "source_png": "substack/technology_rates.png",
+      "source_png_sha256": "ebe15945ad3d6e4048f1bcd53fe4d1cbc1741d0c6aee032895d77f374f6984cc",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/technology_rates-640.png",
+      "sha256": "7350936400d75bf615b5448b45b39d77a080c28c89f0055e3abb31e3009dcb68",
+      "source_png": "substack/technology_rates.png",
+      "source_png_sha256": "ebe15945ad3d6e4048f1bcd53fe4d1cbc1741d0c6aee032895d77f374f6984cc",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/technology_rates.png",
+      "sha256": "b40674c23142f8b2fd96f919f7f4fbea2b17f9820cef1b38287608fa987df936"
+    },
+    {
+      "path": "marginoferror/technology_rates.svg",
+      "sha256": "a929e2ea3da95cf4d4ce1a7cf96d80f3e32bce04a434be72f0c31366907721e0"
+    },
+    {
+      "path": "previews/marginoferror/technology_rates-1200.png",
+      "sha256": "a074436849ae4ef03f561bd957db2b95d3a1138c2e6746549a8155ca0e062fa2",
+      "source_png": "marginoferror/technology_rates.png",
+      "source_png_sha256": "b40674c23142f8b2fd96f919f7f4fbea2b17f9820cef1b38287608fa987df936",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/technology_rates-640.png",
+      "sha256": "df661b2705395e3f563b3fef862954591f9dd0337951b93d5a383e594b6cb5d5",
+      "source_png": "marginoferror/technology_rates.png",
+      "source_png_sha256": "b40674c23142f8b2fd96f919f7f4fbea2b17f9820cef1b38287608fa987df936",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/technology_rates.png",
+      "sha256": "97a15f60bc600f98d68b365f4cd836341177114ce31b391667df9981187194c7"
+    },
+    {
+      "path": "page_background/technology_rates.svg",
+      "sha256": "94037c84964b7f1f43b363990de0e2988a341505c919c9643a76f0bb50ef6c51"
+    },
+    {
+      "path": "previews/page_background/technology_rates-1200.png",
+      "sha256": "921c824134f07951410ee39cc60b39bb5ed87a706ea1404dc3cf6f5d5796337d",
+      "source_png": "page_background/technology_rates.png",
+      "source_png_sha256": "97a15f60bc600f98d68b365f4cd836341177114ce31b391667df9981187194c7",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/technology_rates-640.png",
+      "sha256": "903d19c9138278473ac2ef6db47b5b2fdb99328c769b2d73686798aafd30479f",
+      "source_png": "page_background/technology_rates.png",
+      "source_png_sha256": "97a15f60bc600f98d68b365f4cd836341177114ce31b391667df9981187194c7",
+      "preview_width": 640
+    },
+    {
+      "path": "data/technology_rates.csv",
+      "sha256": "d4565cd67aade074cc673b26cbc9a3c7af8a7e4fa9574a0732c1872e332a3fba"
+    },
+    {
+      "path": "substack/computing_frontier.png",
+      "sha256": "d486aadf740528c97797e7b58f82565a989c1350aa07cfd84e0b8058b13abc8b"
+    },
+    {
+      "path": "substack/computing_frontier.svg",
+      "sha256": "337a4bd96883ab74406f43a3831769b403e505d94f178a8f8f18fde3200f2113"
+    },
+    {
+      "path": "previews/substack/computing_frontier-1200.png",
+      "sha256": "7a27d7d2f5d65357163aee6d8ce6a9815dc197dcc769606387adb2698530bc7f",
+      "source_png": "substack/computing_frontier.png",
+      "source_png_sha256": "d486aadf740528c97797e7b58f82565a989c1350aa07cfd84e0b8058b13abc8b",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/computing_frontier-640.png",
+      "sha256": "d5d302c697c745a4794f0d9a80c618ac8e00f023d0baf6044547808aeb30ac0a",
+      "source_png": "substack/computing_frontier.png",
+      "source_png_sha256": "d486aadf740528c97797e7b58f82565a989c1350aa07cfd84e0b8058b13abc8b",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/computing_frontier.png",
+      "sha256": "a76c07b69cd1d197ee108289dc80ee1ffc2aa0e7b5cf08a8da7820b3c74a149c"
+    },
+    {
+      "path": "marginoferror/computing_frontier.svg",
+      "sha256": "3078d7e6d5c188de34a1e37f5116a3b33226a40002edc236985d5fb112d80452"
+    },
+    {
+      "path": "previews/marginoferror/computing_frontier-1200.png",
+      "sha256": "d1772032c3a9792f4db58820a669fccf8f084f5e26601b3ce44eb8eafdf919ac",
+      "source_png": "marginoferror/computing_frontier.png",
+      "source_png_sha256": "a76c07b69cd1d197ee108289dc80ee1ffc2aa0e7b5cf08a8da7820b3c74a149c",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/computing_frontier-640.png",
+      "sha256": "1d80b70a692ac89c216d77cad744dffb0551e9d8aa181336a0a2a6425f3c3dd4",
+      "source_png": "marginoferror/computing_frontier.png",
+      "source_png_sha256": "a76c07b69cd1d197ee108289dc80ee1ffc2aa0e7b5cf08a8da7820b3c74a149c",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/computing_frontier.png",
+      "sha256": "3c5d3793d3f26663ffee56ac1fec9bfb1ecf8f575af70818d1668402f0c9cfb9"
+    },
+    {
+      "path": "page_background/computing_frontier.svg",
+      "sha256": "adeba24f060715078230d4c71e957f93be1eece83f2cae25cecd3ad3e2668318"
+    },
+    {
+      "path": "previews/page_background/computing_frontier-1200.png",
+      "sha256": "4b6d28dbfc763f5898d38b0ceb799ab9cd50b1f5aec1bee94d935fb2771eea3a",
+      "source_png": "page_background/computing_frontier.png",
+      "source_png_sha256": "3c5d3793d3f26663ffee56ac1fec9bfb1ecf8f575af70818d1668402f0c9cfb9",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/computing_frontier-640.png",
+      "sha256": "9e7a3f41527eb4cdb438c4edb5c8a88442392fa41806d30937412431c5825a03",
+      "source_png": "page_background/computing_frontier.png",
+      "source_png_sha256": "3c5d3793d3f26663ffee56ac1fec9bfb1ecf8f575af70818d1668402f0c9cfb9",
+      "preview_width": 640
+    },
+    {
+      "path": "data/computing_frontier.csv",
+      "sha256": "f1faa8b2ace2243f300a86ca1fc7b4cc3465ea30e5102bfffb8ce682a86dd5de"
+    },
+    {
+      "path": "substack/physical_frontier.png",
+      "sha256": "f1587fd5fb3e12dd6bb8b8762f0b5aa4fd5f749fc2e185d0f1be3b14172c191c"
+    },
+    {
+      "path": "substack/physical_frontier.svg",
+      "sha256": "6078911407f726697b3d7b07ce137d325127e88f7b0d16b0c2392fda3e2d844a"
+    },
+    {
+      "path": "previews/substack/physical_frontier-1200.png",
+      "sha256": "0e57cfee6ebaa1076b33d7f82fb80ceefd42baa11cbacc04a46b0a243f917978",
+      "source_png": "substack/physical_frontier.png",
+      "source_png_sha256": "f1587fd5fb3e12dd6bb8b8762f0b5aa4fd5f749fc2e185d0f1be3b14172c191c",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/physical_frontier-640.png",
+      "sha256": "62d2df1641149c6e7835491a1775281bd071732e13931abbf8764cfe50829e2b",
+      "source_png": "substack/physical_frontier.png",
+      "source_png_sha256": "f1587fd5fb3e12dd6bb8b8762f0b5aa4fd5f749fc2e185d0f1be3b14172c191c",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/physical_frontier.png",
+      "sha256": "94bb5f23ac2648012c2a38cc0622fa24d6edadd565dfd47c42751387f8da3030"
+    },
+    {
+      "path": "marginoferror/physical_frontier.svg",
+      "sha256": "faa43c0d42c10e4d78d709b6b3e35cfa46470cca09b671128b52327e82769ab8"
+    },
+    {
+      "path": "previews/marginoferror/physical_frontier-1200.png",
+      "sha256": "ec9501920fa2ac959e93b42091e057f180c2e9b4c1438c97d6b1261f5c195495",
+      "source_png": "marginoferror/physical_frontier.png",
+      "source_png_sha256": "94bb5f23ac2648012c2a38cc0622fa24d6edadd565dfd47c42751387f8da3030",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/physical_frontier-640.png",
+      "sha256": "f0d51ebc820b2e93a92217455dfc5aa5453edddf067127777dd7a8461a1b0cb0",
+      "source_png": "marginoferror/physical_frontier.png",
+      "source_png_sha256": "94bb5f23ac2648012c2a38cc0622fa24d6edadd565dfd47c42751387f8da3030",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/physical_frontier.png",
+      "sha256": "c97c550d7e3db828ee5a32e0f9a9bdcd3bb29e279377e81445a3d4514f1b0e22"
+    },
+    {
+      "path": "page_background/physical_frontier.svg",
+      "sha256": "619e7a0603493b0fc6881b60b51636efa9045076429a51d05ef5079100321da9"
+    },
+    {
+      "path": "previews/page_background/physical_frontier-1200.png",
+      "sha256": "ab768d6ff7cbe3e71217ac15b703411ecd1d94cdf1f7f0c73820542158336757",
+      "source_png": "page_background/physical_frontier.png",
+      "source_png_sha256": "c97c550d7e3db828ee5a32e0f9a9bdcd3bb29e279377e81445a3d4514f1b0e22",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/physical_frontier-640.png",
+      "sha256": "1fc104ac066e7c7f53d4a09ff2aa0ae07de6e2ea7b334c40967ed5eab84fee4e",
+      "source_png": "page_background/physical_frontier.png",
+      "source_png_sha256": "c97c550d7e3db828ee5a32e0f9a9bdcd3bb29e279377e81445a3d4514f1b0e22",
+      "preview_width": 640
+    },
+    {
+      "path": "data/physical_frontier.csv",
+      "sha256": "f5bc790df1700f6f28ea9593b04ca3389e795c20ae8a08b57c3202d5d67ab038"
+    },
+    {
+      "path": "substack/research_effort.png",
+      "sha256": "13e9b9661fe8ac70463e385267db33fe9fee3f074fa5350d19b3b7a7cca1f435"
+    },
+    {
+      "path": "substack/research_effort.svg",
+      "sha256": "577f9fa9ef9ca95a48d50fb22735ff482edffa51de81dc2536b2d9a3eb2f723e"
+    },
+    {
+      "path": "previews/substack/research_effort-1200.png",
+      "sha256": "e8ec3e1270d9b84b61db8055d2d781a7d41bd2b2f5844e210abb8fb73080acba",
+      "source_png": "substack/research_effort.png",
+      "source_png_sha256": "13e9b9661fe8ac70463e385267db33fe9fee3f074fa5350d19b3b7a7cca1f435",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/research_effort-640.png",
+      "sha256": "f677a065c307b27a8a7737cbe44af11dc18f36fb673663a777c69457d423e05c",
+      "source_png": "substack/research_effort.png",
+      "source_png_sha256": "13e9b9661fe8ac70463e385267db33fe9fee3f074fa5350d19b3b7a7cca1f435",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/research_effort.png",
+      "sha256": "eaff19fae2b408609633ff29c8d7c851ab85f0c45d21212c07650b8d1edf38f3"
+    },
+    {
+      "path": "marginoferror/research_effort.svg",
+      "sha256": "c2aee47cb22d557202ae0cec78195c816e456c63f505efc1852dcab1f2318246"
+    },
+    {
+      "path": "previews/marginoferror/research_effort-1200.png",
+      "sha256": "e83b9b1014ae62f4cd8135061ce7501527c4949a38c5252ca8b5dc5cb3fe9ba8",
+      "source_png": "marginoferror/research_effort.png",
+      "source_png_sha256": "eaff19fae2b408609633ff29c8d7c851ab85f0c45d21212c07650b8d1edf38f3",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/research_effort-640.png",
+      "sha256": "f62385081a4636dad9268b461f70fa7190b563fd147f36bc1d9de7d2c9e72114",
+      "source_png": "marginoferror/research_effort.png",
+      "source_png_sha256": "eaff19fae2b408609633ff29c8d7c851ab85f0c45d21212c07650b8d1edf38f3",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/research_effort.png",
+      "sha256": "57c3539c47b4a39e9019773785069b7298b711a074c3bd967bb78fcde39ecc8e"
+    },
+    {
+      "path": "page_background/research_effort.svg",
+      "sha256": "284dfad9fe1e566eaa16cd596bd3a11c5e702ba15e39787321c98162ef1d936b"
+    },
+    {
+      "path": "previews/page_background/research_effort-1200.png",
+      "sha256": "9a5050377e6b2e7066ecc7cdbaec5f5ea65d248e674cb6da490bbdcf150a2ad7",
+      "source_png": "page_background/research_effort.png",
+      "source_png_sha256": "57c3539c47b4a39e9019773785069b7298b711a074c3bd967bb78fcde39ecc8e",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/research_effort-640.png",
+      "sha256": "a73ed0ef76efb0ee0bda1505658b716aef038f948352181ce2254c9de686dd37",
+      "source_png": "page_background/research_effort.png",
+      "source_png_sha256": "57c3539c47b4a39e9019773785069b7298b711a074c3bd967bb78fcde39ecc8e",
+      "preview_width": 640
+    },
+    {
+      "path": "data/research_effort.csv",
+      "sha256": "02b17d9ff4b311a8fdcc90dc8b63855c59eb1529a1afbb6a0c9b3d9669ba7562"
+    },
+    {
       "path": "captions.json",
-      "sha256": "375e728c901631bffddcc574d6c50661319c5d6b88d64dc5669dd09c1ff94fb7"
+      "sha256": "ca274decd5929ab261735dc0e8cadbad9b3bdca535c4e67911f0a0db6467f977"
     }
   ]
 }

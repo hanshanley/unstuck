@@ -455,8 +455,9 @@ def source_requests(end_year: int) -> list[dict]:
         )
     from .frontier_sources import source_requests as frontier_requests
     from .holistic_sources import source_requests as holistic_requests
+    from .tech_sources import source_requests as tech_requests
 
-    return sources + holistic_requests() + frontier_requests()
+    return sources + holistic_requests() + frontier_requests() + tech_requests()
 
 
 def extract_workbook(data: bytes, source: dict) -> bytes:

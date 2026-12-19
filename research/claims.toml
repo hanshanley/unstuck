@@ -2,7 +2,94 @@ version = 1
 status = "Exploratory synthesis of inspected data; not a retrospective preregistration"
 
 [[claims]]
+id = "computing_slowdown"
+section = "technology"
+series = ["transistors", "supercomputer", "memory_price", "disk_price", "computer_prices"]
+metrics = []
+require_negative = ["t_transistors_primary_high", "t_supercomputer_primary_high", "t_memory_price_primary_high", "t_disk_price_primary_high", "t_computer_prices_primary_high"]
+title = "Computing hardware improved more slowly after 2011, not faster"
+kind = "statistical trend inference"
+statement = "{computing_slower_n} of {computing_tested} registered computing measures improved more slowly after 2011 than in 1995-2011, with 95% intervals that exclude no change. Transistors per chip doubled every {d_transistors_recent:.1f} years, against {d_transistors_it:.1f}; the fastest supercomputer every {d_supercomputer_recent:.1f} years, against {d_supercomputer_it:.1f}. Memory prices per terabyte halved every {d_memory_price_recent:.1f} years, against {d_memory_price_it:.1f}, and disk prices every {d_disk_price_recent:.1f}, against {d_disk_price_it:.1f}. BEA's quality-adjusted computer price index fell {t_computer_prices_recent:.1f} log points a year, against {t_computer_prices_it:.1f}."
+figure = "computing_frontier"
+limitation = "1995-2011 includes the late-1990s speed-up in chip improvement, a demanding benchmark: against 1973-1995, transistor growth since 2011 is similar ({t_transistors_slowdown:.0f} log points a year then, {t_transistors_recent:.0f} since 2011). Transistor counts and benchmark peaks are not delivered performance, and BEA's index depends on its quality adjustment."
+counterevidence = "AI training compute accelerated over the same years, and machine-learning accelerators doubled peak price-performance about every {hw_best:.1f} years at their best precision."
+changes_view = "Faster gains in fixed-task performance per dollar, or memory and storage price declines returning to their pre-2011 pace."
+
+[[claims]]
+id = "ai_compute"
+section = "technology"
+series = ["ai_training_compute"]
+metrics = []
+require_positive = ["t_ai_training_compute_primary_low", "ai_rest"]
+require_less_than = ["half:ai_rest_share"]
+title = "The exception is AI: training compute accelerated, mostly through bigger budgets"
+kind = "accounting decomposition"
+statement = "Training compute of the largest notable AI model grew {t_ai_training_compute_recent:.0f} log points a year since 2011 (about {ai_multiple:.1f} times a year), against {t_ai_training_compute_it:.0f} in 1995-2011 (difference {t_ai_training_compute_primary_diff:+.0f}, 95% interval {t_ai_training_compute_primary_low:+.0f} to {t_ai_training_compute_primary_high:+.0f}). Peak price-performance of machine-learning chips improved about {hw_rate:.0f} log points a year, so roughly {ai_rest:.0f} log points a year, {ai_rest_share:.0%} of the growth, came from more chips, longer training runs and larger budgets rather than cheaper computation."
+figure = "technology_rates"
+limitation = "Approximate accounting: the chip trend covers 2008-2025 at peak throughput and list price, and compute is for the largest model each year on Epoch AI's notable-model list. Training compute is an input to AI capability, not capability itself."
+counterevidence = "Algorithmic efficiency, which cuts the compute needed for a given capability, is not measured here and would make effective progress faster than compute alone. Spending growth can stop as easily as it started."
+changes_view = "Direct measures of capability per unit of compute, or a sustained slowdown in frontier training budgets."
+
+[[claims]]
+id = "energy_acceleration"
+section = "technology"
+series = ["solar_module_price", "onshore_wind_cost", "fossil_heat_rate"]
+metrics = []
+require_positive = ["t_solar_module_price_primary_low", "t_onshore_wind_cost_primary_low", "t_fossil_heat_rate_primary_low"]
+title = "Energy technologies improved faster after 2011"
+kind = "statistical trend inference"
+statement = "Solar module prices fell {t_solar_module_price_recent:.0f} log points a year since 2011, against {t_solar_module_price_it:.0f} in 1995-2011, and onshore wind's levelized cost {t_onshore_wind_cost_recent:.1f} against {t_onshore_wind_cost_it:.1f}. U.S. fossil power plants cut the fuel burned per kWh by {t_fossil_heat_rate_recent:.2f} log points a year, against {t_fossil_heat_rate_it:.2f}. For all three, the 95% interval for the change excludes zero."
+figure = "physical_frontier"
+limitation = "Module prices and new-project costs are global and are not the cost of firm delivered power. The heat rate is a fleet average, so part of its gain is the shift from coal to gas plants rather than better plants of a given type."
+counterevidence = "Real U.S. residential electricity prices changed {power_change:+.1f}% since 2011: cheaper generating equipment has not yet reached household bills."
+changes_view = "Delivered system costs including storage and transmission, and household prices that fall with equipment costs."
+
+[[claims]]
+id = "physical_pace"
+section = "technology"
+series = ["corn_yield", "vehicle_fuel_economy", "launch_cost", "sequencing_cost"]
+metrics = []
+require_negative = ["t_corn_yield_primary_low", "t_vehicle_fuel_economy_primary_low", "t_launch_cost_primary_low", "t_corn_yield_postwar_high", "t_sequencing_cost_primary_high"]
+require_positive = ["t_corn_yield_primary_high", "t_vehicle_fuel_economy_primary_high", "t_launch_cost_primary_high"]
+title = "Beyond energy, physical and biological technologies did not speed up"
+kind = "statistical trend inference"
+statement = "Since 2011, corn yields grew {t_corn_yield_recent:.1f} log points a year, against {t_corn_yield_it:.1f} in 1995-2011 and {t_corn_yield_postwar:.1f} in 1947-1973; new-vehicle fuel economy {t_vehicle_fuel_economy_recent:.1f} against {t_vehicle_fuel_economy_it:.1f}; and the cheapest launch cost to orbit fell {t_launch_cost_recent:.1f} against {t_launch_cost_it:.1f}. None of these changes from 1995-2011 is statistically distinguishable from zero, but corn yield growth is clearly below its postwar pace. Genome sequencing costs fell {t_sequencing_cost_recent:.0f} log points a year, far below the {t_sequencing_cost_it:.0f} of the 2000s, when new sequencing methods arrived."
+figure = "physical_frontier"
+limitation = "No detectable change is not proof of no change: launch costs end in 2019 and move only when a cheaper vehicle flies. Corn gains are close to constant in bushels, so log rates fall mechanically. Fuel economy is a fleet average shaped by regulation and the shift to trucks."
+counterevidence = "Within this window launch cost per kg roughly halved twice, with Falcon 9 and Falcon Heavy; a step series can hide a genuine break that a trend test averages away."
+changes_view = "Faster yield, efficiency or launch-cost declines in post-2019 data, or fixed-quality measures such as realised prices for reusable launch."
+
+[[claims]]
+id = "frontier_examples"
+section = "technology"
+require_positive = ["nme_rr_low_minus_one"]
+require_less_than = ["launch_best_cost:launch_break_cost", "launch_break_cost:launch_stall_cost"]
+title = "On the argument's own physical examples, several frontiers moved after 2010"
+kind = "observed/derived fact"
+statement = "FDA approved {nme_recent:.1f} new molecular entities a year in 2011-{nme_end}, versus {nme_prior:.1f} in 2004-2010 under the same definition (rate ratio {nme_rr:.2f}, 95% interval {nme_rr_low:.2f} to {nme_rr_high:.2f}). The cheapest launch to low Earth orbit was ${launch_plateau_cost:,.0f}/kg with {launch_plateau_vehicle} in {launch_plateau_year} and still ${launch_stall_cost:,.0f} with {launch_stall_vehicle} in {launch_stall_from}, before {launch_break_vehicle} cut it to ${launch_break_cost:,.0f} in {launch_break_year} and {launch_best_vehicle} to ${launch_best_cost:,.0f} in {launch_best_year}."
+metrics = ["fda_nme"]
+figure = "launch_costs"
+limitation = "Approval counts measure output, not therapeutic value or R&D cost per approval. Launch costs are CSIS estimates per vehicle at first launch in constant 2021 dollars, not realised prices with reuse; the series ends with vehicles first launched in 2019."
+counterevidence = "Approvals vary sharply by year and fell to {nme_end_count} in {nme_end}. Rising R&D cost per approval is not measured here. The launch break rests on {launch_post_stall} alone."
+changes_view = "Value-weighted or cost-per-approval drug evidence, realised launch prices with reuse, and diffusion of these frontiers into ordinary services."
+
+[[claims]]
+id = "research_effort"
+section = "technology"
+series = []
+metrics = ["tfp"]
+require_less_than = ["rp_recent:rp_it"]
+title = "Each research dollar buys far less measured productivity growth than after the war"
+kind = "observed/derived fact"
+statement = "Real U.S. research and development investment since 2011 averaged {rd_recent_ratio:.1f} times its {rd_tfp_start}-1973 level, while private nonfarm TFP growth slowed from {rd_tfp_postwar:.2f}% to {rd_tfp_recent:.2f}% a year. TFP growth per real R&D dollar is {rp_recent:.0f}% of its postwar level ({rp_it:.0f}% in 1995-2011)."
+figure = "research_effort"
+limitation = "This follows the logic of Bloom, Jones, Van Reenen and Webb (2020), 'Are ideas getting harder to find?', using BEA real R&D investment rather than deflated researcher counts. Aggregate R&D is not specific to any technology, includes work whose benefits TFP misses, and TFP is a residual."
+counterevidence = "Several technology series held or raised their improvement rates despite this, so harder-to-find ideas have not meant uniformly slower technical progress."
+changes_view = "Faster TFP growth without a matching rise in R&D, or evidence that R&D increasingly produces quality gains that TFP does not measure."
+
+[[claims]]
 id = "pace"
+section = "reach"
 require_negative = ["lp_postwar_high", "tfp_postwar_high", "lp_slowdown_low"]
 require_positive = ["lp_slowdown_high"]
 title = "Productivity growth since 2011 is below the postwar pace and close to the slowdown era"
@@ -16,6 +103,7 @@ changes_view = "Several more years of sustained productivity growth near postwar
 
 [[claims]]
 id = "breadth"
+section = "reach"
 require_less_than = ["positive_recent:positive_prior", "tfp_pp_prior:tfp_pp_recent"]
 title = "Breadth looks different when industries are counted or economically weighted"
 kind = "accounting decomposition"
@@ -28,6 +116,7 @@ changes_view = "Broad improvement across non-digital activities that remains vis
 
 [[claims]]
 id = "energy"
+section = "reach"
 require_negative = ["solar_change"]
 require_positive = ["power_change"]
 title = "Plant costs, deployment and household prices answer different questions"
@@ -41,6 +130,7 @@ changes_view = "Consistent delivered-system costs and household burdens. Reliabi
 
 [[claims]]
 id = "health"
+section = "reach"
 require_negative = ["cancer_change"]
 title = "Disease-specific progress is not the whole population-health story"
 kind = "observed/derived fact"
@@ -53,6 +143,7 @@ changes_view = "Broader disease/age-specific improvements, equitable treatment u
 
 [[claims]]
 id = "physical_services"
+section = "reach"
 require_positive = ["build_change"]
 require_negative = ["fare_change"]
 title = "Physical-world delivery is neither uniformly stuck nor uniformly improving"
@@ -66,6 +157,7 @@ changes_view = "Fixed-quality construction costs, transport safety/access and in
 
 [[claims]]
 id = "households"
+section = "reach"
 require_less_than = ["income_change:gdp_2019_change"]
 require_positive = ["inc_low"]
 title = "Typical household income rose, but less than output per person"
@@ -79,6 +171,7 @@ changes_view = "Comparable disposable-income, percentile and essential-service o
 
 [[claims]]
 id = "agriculture"
+section = "reach"
 require_less_than = ["farm_recent_rate:farm_postwar_rate"]
 require_positive = ["farm_tfp_change", "farm_input_change"]
 title = "Substantial physical productivity progress predates the AI boom"
@@ -92,6 +185,7 @@ changes_view = "Sustained improvement in input efficiency, deployment and consum
 
 [[claims]]
 id = "peers"
+section = "reach"
 require_less_than = ["peer_uk_growth:peer_us_growth", "peer_us_growth:peer_korea_growth", "peer_us_life:peer_japan_life"]
 title = "U.S. relative performance depends on the outcome"
 kind = "observed/derived fact"
@@ -104,6 +198,7 @@ changes_view = "Harmonised, source-robust evidence about deployment and final be
 
 [[claims]]
 id = "learning"
+section = "reach"
 require_negative = ["read_2019", "math_2019", "read_2011", "math_2011"]
 title = "Measured learning has fallen, not risen, alongside new technology"
 kind = "observed/derived fact"
@@ -114,15 +209,3 @@ limitation = "Grade 4 only, repeated cohorts rather than individual learning, an
 counterevidence = "Scores were broadly flat from 2011 to 2019, so most of the fall is recent. Older students, adults and skills outside reading and mathematics are not measured."
 changes_view = "Recovery across grades and long-term-trend assessments, plus credible evidence on how education technology affects learning."
 
-[[claims]]
-id = "frontier_examples"
-require_positive = ["nme_rr_low_minus_one"]
-require_less_than = ["launch_best_cost:launch_break_cost", "launch_break_cost:launch_stall_cost"]
-title = "On the argument's own physical examples, several frontiers moved after 2010"
-kind = "observed/derived fact"
-statement = "FDA approved {nme_recent:.1f} new molecular entities a year in 2011-{nme_end}, versus {nme_prior:.1f} in 2004-2010 under the same definition (rate ratio {nme_rr:.2f}, 95% interval {nme_rr_low:.2f} to {nme_rr_high:.2f}). The cheapest launch to low Earth orbit was ${launch_plateau_cost:,.0f}/kg with {launch_plateau_vehicle} in {launch_plateau_year} and still ${launch_stall_cost:,.0f} with {launch_stall_vehicle} in {launch_stall_from}, before {launch_break_vehicle} cut it to ${launch_break_cost:,.0f} in {launch_break_year} and {launch_best_vehicle} to ${launch_best_cost:,.0f} in {launch_best_year}."
-metrics = ["fda_nme"]
-figure = "launch_costs"
-limitation = "Approval counts measure output, not therapeutic value or R&D cost per approval. Launch costs are CSIS estimates per vehicle at first launch in constant 2021 dollars, not realised prices with reuse; the series ends with vehicles first launched in 2019."
-counterevidence = "Approvals vary sharply by year and fell to {nme_end_count} in {nme_end}. Rising R&D cost per approval is not measured here. The launch break rests on {launch_post_stall} alone."
-changes_view = "Value-weighted or cost-per-approval drug evidence, realised launch prices with reuse, and diffusion of these frontiers into ordinary services."

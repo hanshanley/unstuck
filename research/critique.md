@@ -3,8 +3,9 @@
 This is a self-critique of the study as published at commit `6ca4380`, written
 before the changes it describes. Each item states the weakness, why it matters,
 and the response: **fixed**, **partly addressed** or **accepted limitation**.
-A second round of fixes followed; those responses are marked *Second round*
-and the statuses below are current.
+A second round of fixes followed, marked *Second round*. A third round
+refocused the study on technology itself, marked *Third round*. The statuses
+below are current.
 Numbers quoted here refer to the December 2026 source snapshot; the generated
 [synthesis](../reports/overview.md) is the authoritative, regenerated version.
 
@@ -105,7 +106,7 @@ estimator, threshold and decision rule. The file's SHA-256 is pinned in the
 tests and printed in the synthesis, so a silent edit fails the build. These
 tests cannot be evaluated yet; everything already published remains exploratory.
 
-### 7. Productivity is not technology — **accepted limitation**
+### 7. Productivity is not technology — **fixed by refocusing the study**
 
 *Critique.* Labor productivity reflects capital deepening, composition and
 cycles; TFP is a residual that also absorbs measurement error, utilization and
@@ -114,6 +115,18 @@ reallocation. Neither isolates technological progress.
 *Response.* Both are labelled as accounting/outcome cross-checks, never as
 technology effects. The study pairs them with direct capability, deployment
 and outcome measures for that reason. No data available here can remove this.
+
+*Third round.* This was the deepest problem: the headline answer still rested
+mostly on productivity, income and health, and only three of twenty registered
+metrics measured technology. The study now leads with a
+[technology frontier panel](../reports/technology.md) of 13 series measured in
+their own units: transistors per chip, the fastest supercomputer, memory and
+disk prices, BEA's quality-adjusted computer prices, AI training compute, solar
+module prices, onshore wind cost, U.S. fossil power-plant fuel per kWh, corn
+yield, new-vehicle fuel economy, launch cost to orbit and genome sequencing
+cost. The [registry](technology.toml) fixed the series, eras, estimator and
+classification rule before any rate was computed. Productivity and household
+outcomes are now the second question, whether technology reaches people.
 
 ### 8. The essay's own examples are only partly tested — **mostly addressed**
 
@@ -152,7 +165,7 @@ study, plus a third that was not on the list:
 See the [space](../reports/chapters/space.md) and
 [health](../reports/chapters/health.md) chapters.
 
-### 9. The computing chapter is thin — **partly addressed**
+### 9. The computing chapter is thin — **fixed**
 
 *Critique.* It rests on an investment price index and one short writing
 experiment; there is no fixed-task performance-per-dollar series.
@@ -169,6 +182,12 @@ each chip's best supported precision, price-performance doubled every 2.0 years
 the headline gain therefore comes from lower-precision arithmetic rather than
 faster arithmetic at fixed precision. This is peak throughput at list price,
 not delivered performance, total cost of ownership or AI capability.
+
+*Third round.* Six computing series now have era trend tests. Against
+1995-2011, five improved more slowly after 2011 (transistors per chip, the
+fastest supercomputer, memory and disk prices, BEA computer prices) and one,
+AI training compute, accelerated. Fixed-task delivered performance per dollar
+is still missing.
 
 ### 10. The peer countries were chosen by the analyst — **fixed**
 
@@ -306,11 +325,27 @@ legacy `pilot` names are kept so that published links keep working.
 - **Realised launch prices with reuse.** No public series of transacted prices.
 - **Delivered compute per dollar.** Benchmarks at fixed tasks would replace
   peak throughput at list price.
-- **Productivity is not technology** (item 7). No data can remove this.
+- **Productivity still cannot isolate technology** (item 7). The study now measures
+  technology directly, but the productivity outcomes it reports remain mixtures.
 - **Pandemic years** (item 5). Only time resolves it; the preregistered tests
   are the mechanism.
+- **Transport speed and batteries.** No open series of airliner or journey
+  speed was found, and battery price series are licensed or carry no licence.
 
 ## What changed in the answer
+
+*Third round.* Measuring technology directly changed the shape of the answer
+more than any earlier fix. The essay conceded computing and doubted
+everything else; since 2011 the data show close to the reverse for hardware.
+Five of six computing measures improved more slowly than in 1995-2011, while
+solar, wind and power-plant efficiency improved faster. AI training compute
+accelerated, but roughly three quarters of that growth came from spending more,
+not cheaper chips. Corn yields, vehicle fuel economy and launch cost kept their
+pre-2011 pace, and corn yield growth is well below its postwar rate. Real R&D
+is about eight times its postwar level, while TFP growth per R&D dollar is about
+5% of what it was. The new conclusion is generated from these tests and stops
+publication if their pattern changes.
+
 
 The verdict moved from "uneven progress, no demonstrated acceleration" to a
 sharper and more falsifiable statement: progress is real but uneven, recent

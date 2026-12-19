@@ -1,27 +1,31 @@
 {
-  "processed_manifest_sha256": "83a741d3a7963741a114a2966219962010a507426397bb8a58a8ca0d13651d53",
+  "processed_manifest_sha256": "1331ee62963aacb8c430d4b2ef3e4831e385a98e9246202ad177d8aeb80df6af",
   "code_sha256": {
-    "analysis.py": "a0b67f39b82cfbded2fd1943746e054d9e96cc8b562c492891ee000f821bd6c9",
+    "analysis.py": "cb1e5ef0fa382fdf152cb06c273683376ce83ccc3af53495b8a63e18be76aee7",
     "baseline_report.py": "63b8ab89eb56c92a948567528eb3f0b6134b33c8a7e3b20d2c92741e9c0b5b2f",
     "sector_analysis.py": "543f85ddf6303cdbb38f2f50186d091020996e955b7b43de3d01d881f706d99e",
-    "registry.py": "c312c55114f2d2350558f4cb93370c770b77932ae9b6cf74804dd3ce85c48cc1",
+    "registry.py": "576c0054386873b72bcda16f99692bb92c7748327bf8844a6774e938aeb4cf45",
     "inference.py": "276a5978f068607045d2b9729f614af6efa0388ed18c9fa152e9217776fbaf46",
     "breadth.py": "a5fe03c594c1683603fb334d1059d15c752ceb20f99e2577ba4a564484bcf92e",
-    "synthesis.py": "9fc7f273181b47d254f621587a4a2bb6b17297587a33eddc36d5cb2f45edad09",
+    "synthesis.py": "563f99900876b20e0d9f9193a104f913906db46c8cb34d71a955f8fccf7fbb11",
     "holistic_analysis.py": "b5ec8a3f0b3531b860a7765ad922c278294a6372756c6e516102cdb6475e711a",
     "international.py": "a20d705881b3af86fd18abb51af8664294c012702d6f65b80198ce002e5f4e48",
     "causal_analysis.py": "e899839d6d4d6704f011d224ccb46b09ea5021b8a56f11c6f2fdfc627e2ea8c1",
-    "chapters.py": "fee5f67f22948333b461736a92befa3f34fbf4f723bf5448e3ebe55152a720aa",
+    "chapters.py": "63f7c6bc2bc675b61009e65dec640e37deaa2e8c210a05e8d5608ea29d469f15",
     "robustness.py": "1100ca06acfdd42462e68199c6272eba7d48599c7eb2acc529bb0b502d3fd60c",
     "frontier_analysis.py": "3686985369842fb67f1cdb204f24f33b6e612302a6dee17a2a12bd7a1937b6d3",
-    "preregistration.py": "98aa60ecdc5f1d90af3be855152407155cc31998b738048aedc8b1ffe1b3caca"
+    "preregistration.py": "98aa60ecdc5f1d90af3be855152407155cc31998b738048aedc8b1ffe1b3caca",
+    "tech_analysis.py": "b85d59c170627c346345161a91b548bc285cb97df63cef87198c8062e2ffb7b8",
+    "tech_data.py": "f67a9fcb1902f7fdcbc6e2ca3c56c0b84151baa0a8f223f909b202aa68576e0c",
+    "tech_report.py": "e07d644547cbc287f83a85849e08657d52c6cd43d85a82867635a4b3f608d08a"
   },
   "research_inputs_sha256": {
     "research/metrics.toml": "583b51ddb9d42cfaca1bd106b682184f267d7fac07de033a31c8cf49b6549da6",
-    "research/claims.toml": "9e947198fd93eb314081a0c53d6a2c75908ad4bf0820293baddbb3b0008f826c",
+    "research/claims.toml": "87204335c51a490eb5656bb2f8ff19f37a60e2b35990d75f7764ed535fe8f461",
     "research/sector_domain_map.csv": "021240593f65c48e86ab392e8d34c5e4c02daeddb1454e2b05085d9a7a41070f",
     "research/causal_studies.toml": "2901307c2a1bc87d0e555ac351fa14a9fc15aceda305d6596a015f09759ce45f",
-    "research/preregistration.toml": "385c8367b6e2dbc60d3edf818bbe40b6c3d3d0ddcdf8c13c2b1f244856082111"
+    "research/preregistration.toml": "385c8367b6e2dbc60d3edf818bbe40b6c3d3d0ddcdf8c13c2b1f244856082111",
+    "research/technology.toml": "887f330fbe74ff8807a556f0bd51661633816f5bf8ed2aa3c08ae9c699bfa699"
   },
   "requirements_lock_sha256": "3257a7f69af26c86e67886cb35ebc93fed2f6f9dc19868812021ee575c113999",
   "statistical_environment": {
@@ -33,11 +37,11 @@
   "files": [
     {
       "path": "reports/pilot.json",
-      "sha256": "11a44d5b38d27a684360c4d3f523a391c250572d116ff99e3510a64ee84143f3"
+      "sha256": "68d3e0499db5475aaf4329716f916c2dd5c5ebb7b276004ad706200f4127573f"
     },
     {
       "path": "reports/pilot.md",
-      "sha256": "4871154809ba60dbc22f3629ff0987331b716f5a9402e2ba3fc3416aca4778df"
+      "sha256": "f67d2f73811eee535df5a0314b6d108bf4d3a6f2e932e7d8d41bf31451d736b9"
     },
     {
       "path": "reports/productivity_windows.csv",
@@ -57,7 +61,7 @@
     },
     {
       "path": "reports/evidence_matrix.csv",
-      "sha256": "277ca36c35d8dbf08555794063384f56b2045938ba2d3be79bdecd7bfe6526b2"
+      "sha256": "f35e96acb4135ce5308ceb51dbdea11d6d20d11cc0774d186f0e45f41606d856"
     },
     {
       "path": "reports/historical_coverage.csv",
@@ -136,20 +140,36 @@
       "sha256": "e0f3809e93b2a83880294b775dafbb3457d369bcc8b5a965a7193e1c1b824e30"
     },
     {
+      "path": "reports/technology_era_rates.csv",
+      "sha256": "251e96b80737c783e055429c0375a54e252b5c7e2dfd92e95bb39a759f92647d"
+    },
+    {
+      "path": "reports/technology_contrasts.csv",
+      "sha256": "bf5521f7dcc4816b3219cb147dae2bd5bc9a8febf3440b41e2c317d15f08afa5"
+    },
+    {
+      "path": "reports/research_effort.csv",
+      "sha256": "02b17d9ff4b311a8fdcc90dc8b63855c59eb1529a1afbb6a0c9b3d9669ba7562"
+    },
+    {
+      "path": "reports/technology.md",
+      "sha256": "edff8bcc445cdb5de7703c52c9860bd604d74510861b5617f807c22dc8915fb6"
+    },
+    {
       "path": "reports/preregistration_status.csv",
       "sha256": "77fd3b6c4ea13ae616523eaf62cfd33941fd5d7c94e95225a7d3f1e756168a74"
     },
     {
       "path": "reports/overview.md",
-      "sha256": "14c1a60180338fb1baffa73e600485641ebe022020e232dcf81a57d3614a62a8"
+      "sha256": "33d02f13f825a64e8ec0a3c9f4fb92d80ed5be3c3b756fda0289cbd023f9f912"
     },
     {
       "path": "reports/claims.json",
-      "sha256": "db65aaa572da7b366d5299ef73cfbbbe7fb4409deed96f166e4d4028e2f02b74"
+      "sha256": "992c85938a032ab64a78a8913bfa62b34e7c1e2732babce69fd3cfa8e6e08c74"
     },
     {
       "path": "README.md",
-      "sha256": "8dba09cfc0d313bb82ec16468f0dd939a5d01a9c79824e47cd30aec6cc401c39"
+      "sha256": "00a65650f7af25cfb8fa20dfaea5a619fba2a3fcc25394eddd611164387b441f"
     },
     {
       "path": "reports/holistic_outcome_comparisons.csv",
@@ -201,7 +221,7 @@
     },
     {
       "path": "reports/chapters/computing.md",
-      "sha256": "6a8d3f78a3b11887c7fd39d78f6d2ad1207e3c187d96f111a4ac5a45f60d3efb"
+      "sha256": "21953bad3381070ca876c669e1ab16d38e9e8db0a133494ba16b271fa05d1ef7"
     },
     {
       "path": "reports/chapters/built_environment.md",
@@ -241,7 +261,7 @@
     },
     {
       "path": "reports/chapters/README.md",
-      "sha256": "d6852e7977af735b28e46d7f755c27576798d6175c4911c2410da4653a40f3c6"
+      "sha256": "3a258315175aa4b557482e3409e01df4f7d2a4c24616def4c801ee81eac1673a"
     }
   ]
 }

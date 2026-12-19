@@ -3,12 +3,97 @@
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
 
 from .sources import RELEASE_URL, sha256
 
 START = "<!-- BEGIN GENERATED TAKEAWAYS -->"
 END = "<!-- END GENERATED TAKEAWAYS -->"
+
+
+ERA_KEYS = {
+    "Postwar boom": "postwar",
+    "Slowdown": "slowdown",
+    "IT boom and aftermath": "it",
+    "Since the essay": "recent",
+}
+
+
+def reader_label(label: str) -> str:
+    return label if label[1:2].isupper() else label[0].lower() + label[1:]
+
+
+def series_list(labels: list[str]) -> str:
+    labels = [reader_label(label) for label in labels]
+    return labels[0] if len(labels) == 1 else ", ".join(labels[:-1]) + " and " + labels[-1]
+
+
+SECTIONS = [
+    ("technology", "Key takeaways: technology"),
+    ("reach", "Does it reach the economy and people?"),
+]
+
+
+def technology_facts(s: dict) -> dict:
+    tech, facts = s["technology"], {}
+    for series_id, series in tech["series"].items():
+        for era, row in series["eras"].items():
+            if row.get("rate") is not None:
+                facts[f"t_{series_id}_{ERA_KEYS[era]}"] = row["rate"]
+            if row.get("doubling_years") is not None:
+                facts[f"d_{series_id}_{ERA_KEYS[era]}"] = row["doubling_years"]
+    for row in tech["contrasts"]:
+        if row["difference"] is not None:
+            key = f"t_{row['series']}_{row['family']}"
+            facts.update(
+                {
+                    key + "_diff": row["difference"],
+                    key + "_low": row["ci95_low"],
+                    key + "_high": row["ci95_high"],
+                    key + "_holm": row["holm_p_value"],
+                }
+            )
+    primary = [r for r in tech["contrasts"] if r["family"] == "primary" and r["p_value"]]
+    by_realm = tech["tally"]["primary"]
+    computing = by_realm["computing"]
+    facts.update(
+        {
+            "tech_tested": len(primary),
+            "tech_faster": sum(r["classification"] == "faster" for r in primary),
+            "tech_slower": sum(r["classification"] == "slower" for r in primary),
+            "tech_same": sum(r["classification"] == "no detectable change" for r in primary),
+            "computing_tested": sum(len(v) for k, v in computing.items() if k != "not testable"),
+            "computing_slower_n": len(computing.get("slower", [])),
+            "computing_faster_n": len(computing.get("faster", [])),
+        }
+    )
+    effort = {ERA_KEYS[row["era"]]: row for row in tech["research_effort"]}
+    facts.update(
+        {
+            "rd_recent_ratio": effort["recent"]["rd_relative_to_postwar"],
+            "rd_it_ratio": effort["it"]["rd_relative_to_postwar"],
+            "rp_recent": effort["recent"]["research_productivity_index"],
+            "rp_it": effort["it"]["research_productivity_index"],
+            "rd_tfp_postwar": effort["postwar"]["tfp_growth"],
+            "rd_tfp_recent": effort["recent"]["tfp_growth"],
+            "rd_tfp_start": effort["postwar"]["start_year"],
+        }
+    )
+    hardware = s["frontier"]["hardware"]["best_precision"]
+    hw_rate = 100 * math.log(2) / hardware["doubling_time_years"]
+    ai = facts["t_ai_training_compute_recent"]
+    facts.update(
+        {
+            "hw_rate": hw_rate,
+            "ai_multiple": math.exp(ai / 100),
+            "ai_rest": ai - hw_rate,
+            "ai_rest_share": (ai - hw_rate) / ai,
+            "tech_registry_sha": tech["registry_sha256"][:12],
+            "half": 0.5,
+        }
+    )
+    return facts
 
 
 def claim_facts(s: dict) -> dict:
@@ -145,7 +230,7 @@ def claim_facts(s: dict) -> dict:
         "peer_korea_growth": peer_gdp["KOR"]["change"],
         "peer_us_life": peer_life["USA"]["last_value"],
         "peer_japan_life": peer_life["JPN"]["last_value"],
-    }
+    } | technology_facts(s)
 
 
 def validate_claim_direction(claim: dict, facts: dict) -> None:
@@ -294,37 +379,86 @@ def outcome_directions(summary: dict) -> tuple[list[dict], list[dict]]:
 def overall_conclusion(summary: dict, facts: dict) -> str:
     """Generated from results; refuses to publish if its stated premises stop holding."""
     improved, worsened, sensitive = outcome_directions(summary)
+    tally = summary["technology"]["tally"]["primary"]
+    computing, beyond = tally["computing"], tally["beyond computing"]
+    if len(computing.get("slower", [])) <= len(computing.get("faster", [])):
+        raise ValueError("Review the overall conclusion: computing no longer mostly slowed")
+    if not beyond.get("faster") or not computing.get("faster"):
+        raise ValueError("Review the overall conclusion: accelerating series changed")
     if not improved or not worsened:
         raise ValueError("Review the overall conclusion: registered outcomes are no longer mixed")
     if facts["lp_postwar_high"] >= 0 or facts["tfp_postwar_high"] >= 0:
         raise ValueError("Review the overall conclusion: the postwar-pace gap changed")
-    if not facts["lp_slowdown_low"] < 0 < facts["lp_slowdown_high"]:
-        raise ValueError("Review the overall conclusion: the slowdown comparison changed")
 
     def names(rows: list[dict]) -> str:
-        labels = [row["metric"][0].lower() + row["metric"][1:] for row in rows]
-        return labels[0] if len(labels) == 1 else ", ".join(labels[:-1]) + " and " + labels[-1]
+        return series_list([row["metric"] for row in rows])
 
+    beyond_rest = ""
+    if beyond.get("no detectable change"):
+        beyond_rest += f", {series_list(beyond['no detectable change'])} kept their pace"
+    if beyond.get("slower"):
+        beyond_rest += f" and {series_list(beyond['slower'])} slowed"
     return (
-        "**Real progress is evident, but it is uneven and it is not a return to postwar "
-        "dynamism.** Since 2011, output-per-hour and TFP growth have averaged "
+        "**Technology has not stalled, but it has not broadly accelerated either. Since 2011 "
+        "the fastest progress has moved from computer hardware to AI scale-up and energy.** "
+        f"Of {facts['tech_tested']} registered technology series that can be tested against "
+        f"1995-2011, {facts['tech_faster']} improved faster after 2011, "
+        f"{facts['tech_slower']} more slowly and {facts['tech_same']} showed no detectable "
+        "change. In computing, the domain the stagnation argument conceded, improvement "
+        f"slowed for {series_list(computing['slower'])}; only "
+        f"{series_list(computing['faster'])} accelerated, mainly because budgets grew. Beyond "
+        f"computing, {series_list(beyond['faster'])} improved faster{beyond_rest}. "
+        f"Real R&D investment is {facts['rd_recent_ratio']:.1f} times its postwar level, yet "
+        f"TFP growth per research dollar is {facts['rp_recent']:.0f}% of what it was. The "
+        "payoff in the wider economy is modest: output-per-hour and TFP growth since 2011 are "
         f"{abs(facts['lp_postwar_diff']):.1f} and {abs(facts['tfp_postwar_diff']):.1f} "
-        "percentage points a year below their 1947-1973 pace (unadjusted approximate 95% "
-        "intervals exclude zero; Holm-adjusted p = "
-        f"{max(facts['lp_postwar_adj_p'], facts['tfp_postwar_adj_p']):.2f} across the three "
-        "macro measures), and output-per-hour growth is "
-        "statistically indistinguishable from the 1973-1995 slowdown. Outcomes are mixed. "
-        "From 2011, or the first later comparable year after a definition break, these improved: "
+        "percentage points a year below their 1947-1973 pace, and outcomes are mixed. From "
+        "2011, or the first later comparable year after a definition break, these improved: "
         f"{names(improved)}. These worsened: {names(worsened)}."
         + (
             f" The direction of {names(sensitive)} depends on the baseline year."
             if sensitive
             else ""
         )
-        + " That is evidence of sectoral advances, not of a durable, "
-        "broad-based acceleration. Computing alone cannot settle an argument that already "
-        "allows computing progress."
     )
+
+
+def technology_section(summary: dict) -> str:
+    tech = summary["technology"]
+    body = (
+        "## Technology: has the rate of improvement changed?\n\n"
+        "Each row is a registered technology series in its own units. Rates are log-linear "
+        "trend slopes in log points a year, signed so that improvement is positive (for "
+        "prices, a fall). The change compares 2011-latest with 1995-2011, with Newey-West "
+        "HAC 95% intervals and Holm-adjusted p-values across series. The series, eras and "
+        "rule were [fixed before the rates were computed](../research/technology.toml).\n\n"
+        "| Technology | Realm | 1995-2011 | Since 2011 | Change [95% interval] | Holm p | "
+        "Result |\n| --- | --- | --- | --- | --- | --- | --- |\n"
+    )
+
+    def rate(value):
+        return "N.A." if value is None else f"{value:.1f}"
+
+    for row in tech["contrasts"]:
+        if row["family"] != "primary":
+            continue
+        change = (
+            f"{row['difference']:+.1f} [{row['ci95_low']:+.1f}, {row['ci95_high']:+.1f}]"
+            if row["difference"] is not None
+            else "Not testable"
+        )
+        holm = f"{row['holm_p_value']:.3f}" if row["holm_p_value"] is not None else ""
+        body += (
+            f"| {row['label']} | {row['realm']} | {rate(row['reference_rate'])} | "
+            f"{rate(row['recent_rate'])} | {change} | {holm} | {row['classification']} |\n"
+        )
+    body += (
+        "\n![Technology improvement rates by era](../publication/substack/"
+        "technology_rates.png)\n\n"
+        "[Every era, the postwar comparison, endpoint cross-checks and each series' "
+        "limitations](technology.md)\n\n"
+    )
+    return body
 
 
 def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict]) -> list[dict]:
@@ -343,6 +477,10 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
                 "metric_refs": [
                     f"data/processed/{metrics[key]['table']}.csv:{metrics[key]['field']}"
                     for key in spec["metrics"]
+                ]
+                + [
+                    f"data/processed/technology_series.csv:series={key}"
+                    for key in spec.get("series", [])
                 ],
                 "source_manifest_sha256": sha256(root / "data/raw/manifest.json"),
                 "snapshot": summary["snapshot_retrieved_at_utc"],
@@ -356,21 +494,26 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
         "measure back to that year. This synthesis is exploratory and source-backed; its claims "
         "have different scopes and are not votes in a composite index. "
         "[Technical baseline](pilot.md) · [All sectors](../sectors/README.md) · "
-        "[Research contract](../research/README.md)\n\n## Key takeaways\n\n"
+        "[Research contract](../research/README.md)\n\n"
     )
-    for index, claim in enumerate(claims, start=1):
-        body += (
-            f'<a id="{claim["id"]}"></a>\n\n'
-            f"### {index}. {claim['title']}\n\n{claim['statement']}\n\n"
-            f"**Inference:** {claim['kind']}. **Limit:** {claim['limitation']}\n\n"
-            f"**Counterevidence:** {claim['counterevidence']}\n\n"
-            f"**What would change the interpretation:** {claim['changes_view']}\n\n"
-            f"![{claim['title']}](../publication/substack/{claim['figure']}.png)\n\n"
-        )
+    body += technology_section(summary)
+    index = 0
+    for section, heading in SECTIONS:
+        body += f"## {heading}\n\n"
+        for claim in (c for c in claims if c["section"] == section):
+            index += 1
+            body += (
+                f'<a id="{claim["id"]}"></a>\n\n'
+                f"### {index}. {claim['title']}\n\n{claim['statement']}\n\n"
+                f"**Inference:** {claim['kind']}. **Limit:** {claim['limitation']}\n\n"
+                f"**Counterevidence:** {claim['counterevidence']}\n\n"
+                f"**What would change the interpretation:** {claim['changes_view']}\n\n"
+                f"![{claim['title']}](../publication/substack/{claim['figure']}.png)\n\n"
+            )
     body += era_section(summary)
     body += ledger_section(summary)
     body += prereg_section(summary)
-    body += "## Is there evidence of acceleration?\n\n"
+    body += "## Is there evidence of economy-wide acceleration?\n\n"
     body += (
         "The primary exploratory comparison uses 1997-2011 versus 2011-latest annual "
         "log-growth rates for three macro measures. The weak 2010s versus the post-2019 period "
@@ -435,14 +578,23 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
         raise ValueError("README requires exactly one generated-takeaways block")
     compact = "## Key takeaways\n\n" + conclusion + "\n\n"
     compact += (
-        '<p align="center"><img src="publication/substack/outcomes_overview.png" '
-        'width="1200" alt="Six selected U.S. outcomes in their own units and periods"></p>\n\n'
+        '<p align="center"><img src="publication/substack/technology_rates.png" '
+        'width="1200" alt="Improvement rates of registered technologies, 1995-2011 versus '
+        'since 2011"></p>\n\n'
     )
-    for claim in claims:
+    for claim in (c for c in claims if c["section"] == "technology"):
         compact += (
             f"[**{claim['title']}**](reports/overview.md#{claim['id']}). {claim['statement']}\n\n"
         )
     compact += (
+        "### Does it reach the economy and people?\n\n"
+        "Technology is the subject; these outcomes test how far it spreads and whom it "
+        "benefits. Each links to its evidence, limits and counterevidence.\n\n"
+    )
+    for claim in (c for c in claims if c["section"] == "reach"):
+        compact += f"- [{claim['title']}](reports/overview.md#{claim['id']})\n"
+    compact += (
+        "\n[Technology frontier panel: every series, era and test](reports/technology.md) · "
         "[Full inference-led synthesis, counterevidence and robustness](reports/overview.md) · "
         "[Traceable claim ledger](reports/claims.json) · "
         "[Assessed causal evidence](reports/causal_evidence.md)\n\n"

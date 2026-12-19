@@ -298,13 +298,14 @@ causal identification. No composite progress score is calculated.
 
 | Domain | Measured in this pilot | Evidence still needed |
 | --- | --- | --- |
-| Productivity and households | 1945-onward GDP/person; labor/TFP era tests; Census income and Gini | Equivalised disposable income, survey sampling error, AI share |
+| Technology frontier panel | 13 registered capability/cost series with era trend tests since 1947 | Transport speed, battery prices, delivered fixed-task performance |
+| Productivity and households | 1945-onward GDP/person; labor/TFP era tests; Census income and Gini | Wealth; U.S. equivalised disposable income; AI share |
 | Sector production account | 63 industries / 20 sectors; counts, weights and concentration | Causality, service quality and harmonized postwar sector data |
-| Energy | PV capex/LCOE, deployment, prices, reliability, energy CO2, budget | Firm delivered-system cost, observed bills, rooftop solar |
-| Biotechnology and health | Life expectancy, cancer mortality, sequencing cost, selected RCTs | National treatment uptake, cause-specific attribution, access |
-| Computing and AI | Industry accounts, BEA hardware prices, one writing-task RCT | Fixed-task cost/performance series, representative adoption |
-| Transport and construction | Industry accounts; one-unit build duration and relative airfares | Fixed-quality building costs, journey times, freight, safety |
-| Agriculture, learning and peers | USDA farm TFP; NAEP grade 4; G7/selected-peer GDP and longevity | Food affordability, adult learning, harmonised peer income |
+| Energy | PV capex/LCOE, module price, wind LCOE, fossil heat rate, deployment, prices, reliability, energy CO2, budget | Firm delivered-system cost, observed bills, rooftop solar |
+| Biotechnology and health | Life expectancy, cancer mortality, sequencing cost, FDA approvals, RCTs | National treatment uptake, cause-specific attribution, access |
+| Computing and AI | Transistors, supercomputers, memory/disk prices, BEA prices, AI compute, accelerator price-performance, one writing-task RCT | Delivered fixed-task performance, representative adoption |
+| Transport and construction | Industry accounts; build duration, airfares, vehicle fuel economy, launch cost | Fixed-quality building costs, journey times, freight, safety |
+| Agriculture, learning and peers | USDA farm TFP and corn yield; NAEP grade 4; peer GDP, longevity, disposable income | Food affordability, adult learning, harmonised peer income |
 
 Before a society-wide verdict, pre-specify breadth and persistence criteria,
 extend transport/construction outcomes beyond fares and build duration, and

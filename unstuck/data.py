@@ -235,6 +235,7 @@ def build(root: Path = ROOT) -> dict:
     from .outcome_data import outcome_tables
     from .postwar_data import life_expectancy, postwar_energy, real_gdp_per_person
     from .sector_data import sector_tables
+    from .tech_data import tech_tables
 
     sources = verify_raw(root)
     raw = root / "data" / "raw"
@@ -305,6 +306,7 @@ def build(root: Path = ROOT) -> dict:
     tables.update(outcome_tables(raw, sources, cpi))
     tables.update(holistic_tables(raw, prices, macro))
     tables.update(frontier_tables(raw))
+    tables.update(tech_tables(raw, tables, root))
     files = []
     for name, (rows, units) in tables.items():
         path = root / "data" / "processed" / f"{name}.csv"
@@ -344,8 +346,11 @@ def build(root: Path = ROOT) -> dict:
                 "holistic_sources.py",
                 "frontier_data.py",
                 "frontier_sources.py",
+                "tech_data.py",
+                "tech_sources.py",
             )
         },
+        "config_sha256": {path: sha256(root / path) for path in ("research/technology.toml",)},
         "files": files,
     }
     (root / "data" / "processed" / "manifest.json").write_text(
@@ -362,6 +367,9 @@ def verify_processed(root: Path = ROOT) -> dict:
     for name, digest in manifest["code_sha256"].items():
         if sha256(ROOT / "unstuck" / name) != digest:
             raise ValueError(f"{name} changed; rebuild the processed data")
+    for path, digest in manifest.get("config_sha256", {}).items():
+        if sha256(root / path) != digest:
+            raise ValueError(f"{path} changed; rebuild the processed data")
     for item in manifest["files"]:
         if sha256(root / item["path"]) != item["sha256"]:
             raise ValueError(f"{item['path']}: processed data checksum mismatch")

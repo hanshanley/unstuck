@@ -1,8 +1,8 @@
 {
-  "raw_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+  "raw_manifest_sha256": "5477b3e2d4e4ece725cfa6b1f14924fd93c886046033e6b19cdc7924b5448225",
   "code_sha256": {
-    "sources.py": "57cb05224eef676fec1f681172668b30bfdaf97abdc5dadd47468e2d5a87481a",
-    "data.py": "584655effeb63dcaccc6121bea4ef5c15ca4652e9471c0b81ae7bc4408274908",
+    "sources.py": "cc670636af54390af5012a1295920997d9ecb279455e1e9d3c32912e61e4f63c",
+    "data.py": "bdd7e0e41456cbd81c563644aef534b3279d75969a9029302faf1a52b3eae366",
     "extra_data.py": "f10a880afa64587e25ed2b56de15b90c4d94baf65f1d5232a050b2038ef33b59",
     "postwar_data.py": "d3b55400f7a8a35458096a39a0ab5bc62124905dce4ea3d2a67d237bce0da0e8",
     "sector_data.py": "5fa7e7384897bc8f95ac5cb923cb86b2f5371ff6c41d8d91c1aa12872a4cd663",
@@ -10,7 +10,12 @@
     "holistic_data.py": "0edef86325a8f4748e5b993fb0e3f477a51fdb9d208f831fb8f6061d6b1d8710",
     "holistic_sources.py": "5270d78c1774afd0fca3f4e168dd9cd93f0d8c78757cf30575ac8aa1dd4f9f11",
     "frontier_data.py": "9c29aaabef43625f3a88443abb1553cba39e315db9b66239398fc8eef4f775fb",
-    "frontier_sources.py": "f146d8c19ea07c4afe7ebace390d8b62351a6f14bacd49b4636065881ff508b7"
+    "frontier_sources.py": "f146d8c19ea07c4afe7ebace390d8b62351a6f14bacd49b4636065881ff508b7",
+    "tech_data.py": "f67a9fcb1902f7fdcbc6e2ca3c56c0b84151baa0a8f223f909b202aa68576e0c",
+    "tech_sources.py": "c5d7c4107c0f3274c564ff0b4c5002be1ce9de6c710b3d52cd677d8eac547842"
+  },
+  "config_sha256": {
+    "research/technology.toml": "887f330fbe74ff8807a556f0bd51661633816f5bf8ed2aa3c08ae9c699bfa699"
   },
   "files": [
     {
@@ -429,6 +434,33 @@
       "first_period": 1963,
       "last_period": 2024,
       "units": "World Bank PIP median income per person per day, 2021 PPP, by comparability spell",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/technology_series.csv",
+      "sha256": "3f354c3798ebcc656103ac966974ac19ee87905a1196552c0fde7de8ed675305",
+      "rows": 763,
+      "first_period": 1866,
+      "last_period": 2026,
+      "units": "Technology frontier panel: one value per series-year in native units",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/fossil_heat_rate_annual.csv",
+      "sha256": "73efc2dbc67b95a43cad7d07ad6038341b96f666132cc653da0dbe4718f81411",
+      "rows": 77,
+      "first_period": 1949,
+      "last_period": 2025,
+      "units": "Derived U.S. fossil power plant heat rate from EIA MER Tables 2.6 and 7.2b",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/real_rd_annual.csv",
+      "sha256": "3d79dc85d1a2c93b56a1604bb78d81eae05bbe457574c9e5cc477126f7d3922c",
+      "rows": 97,
+      "first_period": 1929,
+      "last_period": 2025,
+      "units": "BEA real research and development investment, billions of chained 2017 USD",
       "missing_values": {}
     }
   ]

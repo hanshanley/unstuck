@@ -17,9 +17,10 @@ def contract_fixture(root, panel_keys, kind="accounting decomposition"):
         + ('panel_keys=["industry"]\n' if panel_keys else "")
     )
     (root / "research/claims.toml").write_text(
-        '[[claims]]\nid="growth"\nmetrics=["tfp"]\nlimitation="scope"\n'
+        '[[claims]]\nid="growth"\nsection="reach"\nmetrics=["tfp"]\nlimitation="scope"\n'
         'counterevidence="measurement"\nchanges_view="more evidence"\nkind="' + kind + '"\n'
     )
+    (root / "research/technology.toml").write_text('[[series]]\nid="chips"\n')
     write_csv(root / "research/sector_domain_map.csv", [{"sector_code": code} for code in SECTORS])
     write_csv(
         root / "data/processed/panel.csv",

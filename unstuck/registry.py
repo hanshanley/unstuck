@@ -51,9 +51,19 @@ def load_contract(root: Path) -> tuple[dict, list[dict]]:
             for row in rows
         ):
             raise ValueError(f"Non-positive logarithmic metric: {spec['id']}")
+    series_ids = {
+        row["id"]
+        for row in tomllib.loads((root / "research/technology.toml").read_text())["series"]
+    }
     for claim in claims:
         if not set(claim["metrics"]) <= ids:
             raise ValueError(f"Unknown claim metric: {claim['id']}")
+        if claim.get("section") not in {"technology", "reach"}:
+            raise ValueError(f"Claim {claim['id']}: section must be technology or reach")
+        if not set(claim.get("series", [])) <= series_ids:
+            raise ValueError(f"Unknown technology series in claim {claim['id']}")
+        if not claim["metrics"] and not claim.get("series"):
+            raise ValueError(f"Claim {claim['id']} cites no registered evidence")
         if claim["kind"] not in HEADLINE_KINDS:
             raise ValueError(f"Claim {claim['id']}: headline kind must be one of {HEADLINE_KINDS}")
         for field in ("limitation", "counterevidence", "changes_view", "kind"):

@@ -1,7 +1,7 @@
 {
   "file": "unstuck-pilot.zip",
-  "sha256": "6c3222cc5f5116a44ef5e2143592957854e03cba005385da7ee45ae161e1532e",
-  "bytes": 46000886,
+  "sha256": "ae4f9cb9c06b119f2eef2d6b6b1dd997605db84ac10cb6e521fef253fb242609",
+  "bytes": 58323765,
   "code_sha256": "26b68d3a84e07f4281f0c9cdded70f02389bf71692f6750bd90e97d0dbd5bedb",
   "files": [
     {
@@ -21,13 +21,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "8dba09cfc0d313bb82ec16468f0dd939a5d01a9c79824e47cd30aec6cc401c39",
-      "bytes": 12395
+      "sha256": "00a65650f7af25cfb8fa20dfaea5a619fba2a3fcc25394eddd611164387b441f",
+      "bytes": 14182
     },
     {
       "path": "data/README.md",
-      "sha256": "5201f4e020a2bbacf0e32d798c8e41c86d1094d7782dc02ff32dc5fc5a5e9532",
-      "bytes": 33641
+      "sha256": "470274985e021d50c74c119988f52b7d8b5f58b88e3424903da12890df858bbd",
+      "bytes": 34725
     },
     {
       "path": "data/processed/agricultural_productivity_annual.csv",
@@ -110,6 +110,11 @@
       "bytes": 6367
     },
     {
+      "path": "data/processed/fossil_heat_rate_annual.csv",
+      "sha256": "73efc2dbc67b95a43cad7d07ad6038341b96f666132cc653da0dbe4718f81411",
+      "bytes": 3652
+    },
+    {
       "path": "data/processed/g7_real_gdp_annual.csv",
       "sha256": "49f4e426a3c797bb23cc3cd223b9246e9663547e31e6103fb8133590bcd3da87",
       "bytes": 39532
@@ -161,8 +166,8 @@
     },
     {
       "path": "data/processed/manifest.json",
-      "sha256": "83a741d3a7963741a114a2966219962010a507426397bb8a58a8ca0d13651d53",
-      "bytes": 16957
+      "sha256": "1331ee62963aacb8c430d4b2ef3e4831e385a98e9246202ad177d8aeb80df6af",
+      "bytes": 18291
     },
     {
       "path": "data/processed/ml_hardware_price_performance.csv",
@@ -210,6 +215,11 @@
       "bytes": 7478
     },
     {
+      "path": "data/processed/real_rd_annual.csv",
+      "sha256": "3d79dc85d1a2c93b56a1604bb78d81eae05bbe457574c9e5cc477126f7d3922c",
+      "bytes": 2487
+    },
+    {
       "path": "data/processed/residential_electricity_annual.csv",
       "sha256": "a04175a93dee0f797cb6cb2c656cf59d4196d4a274f946946fe5bb49fd196d1c",
       "bytes": 4750
@@ -248,6 +258,11 @@
       "path": "data/processed/solar_lcoe_estimates_annual.csv",
       "sha256": "35ade70f090200203aa4d3f3822811411487bbc75df5bb66171b15a59b3be95e",
       "bytes": 1522
+    },
+    {
+      "path": "data/processed/technology_series.csv",
+      "sha256": "3f354c3798ebcc656103ac966974ac19ee87905a1196552c0fde7de8ed675305",
+      "bytes": 58418
     },
     {
       "path": "data/processed/total_factor_productivity_annual.csv",
@@ -440,6 +455,16 @@
       "bytes": 87689
     },
     {
+      "path": "data/raw/eia_power_fuel.csv",
+      "sha256": "ea5b6e3b3451d60fc30614629ec1bd670b994bb81acc3abe46cca729c2ac2317",
+      "bytes": 1015025
+    },
+    {
+      "path": "data/raw/eia_power_generation.csv",
+      "sha256": "d0f595614f7b1a78e89ffb19a5712603ee13f23b5dfe4bde9353ee54ba9ab22c",
+      "bytes": 1240162
+    },
+    {
       "path": "data/raw/eia_prices.csv",
       "sha256": "6117a405dde5b274622f43b5c7e720ccddc021ae9ccbcf862dbd0d5d1e86f9a8",
       "bytes": 569493
@@ -463,6 +488,21 @@
       "path": "data/raw/eia_reliability.xlsx",
       "sha256": "6c1690b4498158beb01cb6b181d2d019fff9e1fe74a8b5eab5ee3efcc7922252",
       "bytes": 13583
+    },
+    {
+      "path": "data/raw/epa_automotive_trends.pdf",
+      "sha256": "09a1da141acd07678166faee97be20c508fc00a53556306ecd650d2257f2c66b",
+      "bytes": 2392150
+    },
+    {
+      "path": "data/raw/epoch_ai_models.csv",
+      "sha256": "4770af596d5c7354a4e1631c55a73a5908266913c4ed8094f7ad787b2152b2b2",
+      "bytes": 2314856
+    },
+    {
+      "path": "data/raw/epoch_ai_models.html",
+      "sha256": "35a60437e56f771690728de030150b9dc7c673eb3ef642c28ce41013e43d09ea",
+      "bytes": 152382
     },
     {
       "path": "data/raw/epoch_ml_hardware.csv",
@@ -540,6 +580,11 @@
       "bytes": 46752
     },
     {
+      "path": "data/raw/fred_real_rd.html",
+      "sha256": "754cb0cdef8a5713d5f6908db3856424ac4408daa3c0aa04b7ef15c7632fed63",
+      "bytes": 46529
+    },
+    {
       "path": "data/raw/fred_tfp_history.html",
       "sha256": "bfd6ca15e7a23075df223bce02d4f9683a37beba8490a8ed4ce5556f1d44e2ae",
       "bytes": 44715
@@ -551,8 +596,8 @@
     },
     {
       "path": "data/raw/manifest.json",
-      "sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
-      "bytes": 88848
+      "sha256": "5477b3e2d4e4ece725cfa6b1f14924fd93c886046033e6b19cdc7924b5448225",
+      "bytes": 106477
     },
     {
       "path": "data/raw/naep_api_methods.html",
@@ -610,6 +655,26 @@
       "bytes": 2262
     },
     {
+      "path": "data/raw/owid_lcoe.csv",
+      "sha256": "817fc89fb277806c15dd26b88e54ef93d61a6367e20a70888c25b2e7d82d3302",
+      "bytes": 36059
+    },
+    {
+      "path": "data/raw/owid_lcoe.metadata.json",
+      "sha256": "49ad3a69940170448a7b7f977bc42260f5bc98414f68461aec2aac3ca97b33b6",
+      "bytes": 15116
+    },
+    {
+      "path": "data/raw/owid_memory_storage.csv",
+      "sha256": "35c2d5b70bc7a18e999320351663d044b12efc1502edb3b6b56e55fb4c1e5f6b",
+      "bytes": 2705
+    },
+    {
+      "path": "data/raw/owid_memory_storage.metadata.json",
+      "sha256": "ca8e249730afb93d434322e0aba10af1f536db640d1ef0d77cff9d5a2ab7cf8f",
+      "bytes": 7866
+    },
+    {
       "path": "data/raw/owid_peer_gdp.csv",
       "sha256": "18018aea4360d625b274c8a773ebd7a54b7e22e1d79e19587d5af4f0eedac111",
       "bytes": 276698
@@ -650,9 +715,44 @@
       "bytes": 44581
     },
     {
+      "path": "data/raw/owid_solar_module.csv",
+      "sha256": "f683fc4abaa128b19bb55172c64e2e958fd9ce1487527f635b21d7f5c632beb7",
+      "bytes": 1555
+    },
+    {
+      "path": "data/raw/owid_solar_module.metadata.json",
+      "sha256": "eb25cbe49e3ede385969acf7740c508ff83b63625b8ca31e33bf1565e2a24118",
+      "bytes": 3781
+    },
+    {
+      "path": "data/raw/owid_supercomputer.csv",
+      "sha256": "56ecb336245203316b4a9fbac7b377c9add79068ea419ee2c1a77b255976c3da",
+      "bytes": 1015
+    },
+    {
+      "path": "data/raw/owid_supercomputer.metadata.json",
+      "sha256": "ee6af4f93bcde7639845afdeb064635655d3d7633afe6ec38335ef2e298a45c9",
+      "bytes": 2988
+    },
+    {
+      "path": "data/raw/owid_transistors.csv",
+      "sha256": "687935ba2c958178cda38201ec1bd9d4c3d5de1265dd6c840e98e3607d571aab",
+      "bytes": 1224
+    },
+    {
+      "path": "data/raw/owid_transistors.metadata.json",
+      "sha256": "5a7b9bdff0ed7da5130530a4982ca62b123492d48220b23e3bd7573b6eccd94f",
+      "bytes": 1081
+    },
+    {
       "path": "data/raw/seer_all.html",
       "sha256": "ad96a2d77a1addd813ca5e4cc8b8c40e8e455390430ff5944ed8ccb894522d52",
       "bytes": 86535
+    },
+    {
+      "path": "data/raw/usda_feed_grains.xlsx",
+      "sha256": "4835dfe0dfcf0ecfb81b9b6de4566ec094407ebed3abc25de8e5e34d4b67f28c",
+      "bytes": 895134
     },
     {
       "path": "data/raw/usda_national_inputs.xlsx",
@@ -666,8 +766,8 @@
     },
     {
       "path": "publication/captions.json",
-      "sha256": "375e728c901631bffddcc574d6c50661319c5d6b88d64dc5669dd09c1ff94fb7",
-      "bytes": 32988
+      "sha256": "ca274decd5929ab261735dc0e8cadbad9b3bdca535c4e67911f0a0db6467f977",
+      "bytes": 36314
     },
     {
       "path": "publication/data/airline_fares.csv",
@@ -688,6 +788,11 @@
       "path": "publication/data/computer_prices.csv",
       "sha256": "c89e0792e14554c7fdbf36e080f265f39afb2bb95a180a2e14983109cbb4f356",
       "bytes": 2377
+    },
+    {
+      "path": "publication/data/computing_frontier.csv",
+      "sha256": "f1faa8b2ace2243f300a86ca1fc7b4cc3465ea30e5102bfffb8ce682a86dd5de",
+      "bytes": 20567
     },
     {
       "path": "publication/data/construction_time.csv",
@@ -775,6 +880,11 @@
       "bytes": 856
     },
     {
+      "path": "publication/data/physical_frontier.csv",
+      "sha256": "f5bc790df1700f6f28ea9593b04ca3389e795c20ae8a08b57c3202d5d67ab038",
+      "bytes": 27940
+    },
+    {
       "path": "publication/data/postwar_energy.csv",
       "sha256": "584e62d4463d5e8dc8cc28f7cb3a942e26a752bcf3d84036b132d68f5d557fc3",
       "bytes": 10625
@@ -793,6 +903,11 @@
       "path": "publication/data/real_gdp_per_capita.csv",
       "sha256": "9f1ef097e716fcd6685fdb0f167863003a2d80a3951cc6007e294f594ae202bb",
       "bytes": 6279
+    },
+    {
+      "path": "publication/data/research_effort.csv",
+      "sha256": "02b17d9ff4b311a8fdcc90dc8b63855c59eb1529a1afbb6a0c9b3d9669ba7562",
+      "bytes": 587
     },
     {
       "path": "publication/data/sector_contributions.csv",
@@ -815,14 +930,19 @@
       "bytes": 1807
     },
     {
+      "path": "publication/data/technology_rates.csv",
+      "sha256": "d4565cd67aade074cc673b26cbc9a3c7af8a7e4fa9574a0732c1872e332a3fba",
+      "bytes": 2446
+    },
+    {
       "path": "publication/data/total_factor_productivity.csv",
       "sha256": "f5b0f7f2be56e56f20a15924b9f4e979c4837f94b4bc1372a0f2c32d9a65f453",
       "bytes": 2966
     },
     {
       "path": "publication/manifest.json",
-      "sha256": "09c6449ec8adae496bd725b21daf4048e900e8631fd3ffe6f1fe732c641fba5a",
-      "bytes": 94042
+      "sha256": "9a8f3c6e3a59cb5ad77ec357f5e4841fe85b2bb6a8ecf459d898c6e782d6c09c",
+      "bytes": 106536
     },
     {
       "path": "publication/marginoferror/airline_fares.png",
@@ -863,6 +983,16 @@
       "path": "publication/marginoferror/computer_prices.svg",
       "sha256": "e6b03efb254eabccfbd2be71f8102d4b39b2ee03f5da9c4667c88a709044e5ea",
       "bytes": 21310
+    },
+    {
+      "path": "publication/marginoferror/computing_frontier.png",
+      "sha256": "a76c07b69cd1d197ee108289dc80ee1ffc2aa0e7b5cf08a8da7820b3c74a149c",
+      "bytes": 298478
+    },
+    {
+      "path": "publication/marginoferror/computing_frontier.svg",
+      "sha256": "3078d7e6d5c188de34a1e37f5116a3b33226a40002edc236985d5fb112d80452",
+      "bytes": 63724
     },
     {
       "path": "publication/marginoferror/construction_time.png",
@@ -1035,6 +1165,16 @@
       "bytes": 78981
     },
     {
+      "path": "publication/marginoferror/physical_frontier.png",
+      "sha256": "94bb5f23ac2648012c2a38cc0622fa24d6edadd565dfd47c42751387f8da3030",
+      "bytes": 329969
+    },
+    {
+      "path": "publication/marginoferror/physical_frontier.svg",
+      "sha256": "faa43c0d42c10e4d78d709b6b3e35cfa46470cca09b671128b52327e82769ab8",
+      "bytes": 64475
+    },
+    {
       "path": "publication/marginoferror/postwar_energy.png",
       "sha256": "35b9127b42527829e702ba415669068997a9185e352ff305a5395e73becea0ed",
       "bytes": 170928
@@ -1075,6 +1215,16 @@
       "bytes": 20980
     },
     {
+      "path": "publication/marginoferror/research_effort.png",
+      "sha256": "eaff19fae2b408609633ff29c8d7c851ab85f0c45d21212c07650b8d1edf38f3",
+      "bytes": 171879
+    },
+    {
+      "path": "publication/marginoferror/research_effort.svg",
+      "sha256": "c2aee47cb22d557202ae0cec78195c816e456c63f505efc1852dcab1f2318246",
+      "bytes": 22696
+    },
+    {
       "path": "publication/marginoferror/sector_contributions.png",
       "sha256": "9723ca034392d0d4ac03b2e0d350d84e90564b4fdeb51234edeae9fbd2706c26",
       "bytes": 213954
@@ -1113,6 +1263,16 @@
       "path": "publication/marginoferror/solar_costs.svg",
       "sha256": "1de26f230f2d8f40340045485424a3d5c740a72057c34403372c60510120d8ef",
       "bytes": 42583
+    },
+    {
+      "path": "publication/marginoferror/technology_rates.png",
+      "sha256": "b40674c23142f8b2fd96f919f7f4fbea2b17f9820cef1b38287608fa987df936",
+      "bytes": 282765
+    },
+    {
+      "path": "publication/marginoferror/technology_rates.svg",
+      "sha256": "a929e2ea3da95cf4d4ce1a7cf96d80f3e32bce04a434be72f0c31366907721e0",
+      "bytes": 42254
     },
     {
       "path": "publication/marginoferror/total_factor_productivity.png",
@@ -1163,6 +1323,16 @@
       "path": "publication/page_background/computer_prices.svg",
       "sha256": "70b1ae7e2676c3040a4bf004c2215d12c8b3c7b2d75ffbc4116180727bcadf12",
       "bytes": 21310
+    },
+    {
+      "path": "publication/page_background/computing_frontier.png",
+      "sha256": "3c5d3793d3f26663ffee56ac1fec9bfb1ecf8f575af70818d1668402f0c9cfb9",
+      "bytes": 298052
+    },
+    {
+      "path": "publication/page_background/computing_frontier.svg",
+      "sha256": "adeba24f060715078230d4c71e957f93be1eece83f2cae25cecd3ad3e2668318",
+      "bytes": 63724
     },
     {
       "path": "publication/page_background/construction_time.png",
@@ -1335,6 +1505,16 @@
       "bytes": 78981
     },
     {
+      "path": "publication/page_background/physical_frontier.png",
+      "sha256": "c97c550d7e3db828ee5a32e0f9a9bdcd3bb29e279377e81445a3d4514f1b0e22",
+      "bytes": 329648
+    },
+    {
+      "path": "publication/page_background/physical_frontier.svg",
+      "sha256": "619e7a0603493b0fc6881b60b51636efa9045076429a51d05ef5079100321da9",
+      "bytes": 64475
+    },
+    {
       "path": "publication/page_background/postwar_energy.png",
       "sha256": "9287f828856dddfd6b557eb49b330c4b430f2d2ab235c8eb4703ce25e1f70efe",
       "bytes": 170858
@@ -1375,6 +1555,16 @@
       "bytes": 20980
     },
     {
+      "path": "publication/page_background/research_effort.png",
+      "sha256": "57c3539c47b4a39e9019773785069b7298b711a074c3bd967bb78fcde39ecc8e",
+      "bytes": 171769
+    },
+    {
+      "path": "publication/page_background/research_effort.svg",
+      "sha256": "284dfad9fe1e566eaa16cd596bd3a11c5e702ba15e39787321c98162ef1d936b",
+      "bytes": 22696
+    },
+    {
       "path": "publication/page_background/sector_contributions.png",
       "sha256": "687afe148b8574ce1848261f0e48ab793d69205f3b94fc45551dcc56e280db32",
       "bytes": 213691
@@ -1413,6 +1603,16 @@
       "path": "publication/page_background/solar_costs.svg",
       "sha256": "412d9d6e56cdca4892fce6913277d35c098fc8a70cff79937c6a82ecfdfa045b",
       "bytes": 42583
+    },
+    {
+      "path": "publication/page_background/technology_rates.png",
+      "sha256": "97a15f60bc600f98d68b365f4cd836341177114ce31b391667df9981187194c7",
+      "bytes": 282143
+    },
+    {
+      "path": "publication/page_background/technology_rates.svg",
+      "sha256": "94037c84964b7f1f43b363990de0e2988a341505c919c9643a76f0bb50ef6c51",
+      "bytes": 42254
     },
     {
       "path": "publication/page_background/total_factor_productivity.png",
@@ -1463,6 +1663,16 @@
       "path": "publication/previews/marginoferror/computer_prices-640.png",
       "sha256": "8939066392e631031a02b41d16906d576a6ca6cc2182e5c75688da44658148a0",
       "bytes": 81877
+    },
+    {
+      "path": "publication/previews/marginoferror/computing_frontier-1200.png",
+      "sha256": "d1772032c3a9792f4db58820a669fccf8f084f5e26601b3ce44eb8eafdf919ac",
+      "bytes": 354145
+    },
+    {
+      "path": "publication/previews/marginoferror/computing_frontier-640.png",
+      "sha256": "1d80b70a692ac89c216d77cad744dffb0551e9d8aa181336a0a2a6425f3c3dd4",
+      "bytes": 144425
     },
     {
       "path": "publication/previews/marginoferror/construction_time-1200.png",
@@ -1635,6 +1845,16 @@
       "bytes": 83387
     },
     {
+      "path": "publication/previews/marginoferror/physical_frontier-1200.png",
+      "sha256": "ec9501920fa2ac959e93b42091e057f180c2e9b4c1438c97d6b1261f5c195495",
+      "bytes": 382424
+    },
+    {
+      "path": "publication/previews/marginoferror/physical_frontier-640.png",
+      "sha256": "f0d51ebc820b2e93a92217455dfc5aa5453edddf067127777dd7a8461a1b0cb0",
+      "bytes": 151131
+    },
+    {
       "path": "publication/previews/marginoferror/postwar_energy-1200.png",
       "sha256": "1f18eea9de0dc6f1873319bfc92b6d1b7c4ae15e3cda20aaa399b2908876d497",
       "bytes": 211748
@@ -1675,6 +1895,16 @@
       "bytes": 73680
     },
     {
+      "path": "publication/previews/marginoferror/research_effort-1200.png",
+      "sha256": "e83b9b1014ae62f4cd8135061ce7501527c4949a38c5252ca8b5dc5cb3fe9ba8",
+      "bytes": 226608
+    },
+    {
+      "path": "publication/previews/marginoferror/research_effort-640.png",
+      "sha256": "f62385081a4636dad9268b461f70fa7190b563fd147f36bc1d9de7d2c9e72114",
+      "bytes": 90298
+    },
+    {
       "path": "publication/previews/marginoferror/sector_contributions-1200.png",
       "sha256": "4c65685a37011bdd2f95abf1a5356ffa76ee467eb19b89cb4cf9e26285dd4003",
       "bytes": 274489
@@ -1713,6 +1943,16 @@
       "path": "publication/previews/marginoferror/solar_costs-640.png",
       "sha256": "71b83535e313ec93050e4f8156fda7f772cf6048e91a2c0cb256793bd25a2b80",
       "bytes": 75194
+    },
+    {
+      "path": "publication/previews/marginoferror/technology_rates-1200.png",
+      "sha256": "a074436849ae4ef03f561bd957db2b95d3a1138c2e6746549a8155ca0e062fa2",
+      "bytes": 316943
+    },
+    {
+      "path": "publication/previews/marginoferror/technology_rates-640.png",
+      "sha256": "df661b2705395e3f563b3fef862954591f9dd0337951b93d5a383e594b6cb5d5",
+      "bytes": 132833
     },
     {
       "path": "publication/previews/marginoferror/total_factor_productivity-1200.png",
@@ -1763,6 +2003,16 @@
       "path": "publication/previews/page_background/computer_prices-640.png",
       "sha256": "8d1317583c34c05249bd447a54f7f75c8c671c68932a13f06a8184fdd52a8c42",
       "bytes": 79115
+    },
+    {
+      "path": "publication/previews/page_background/computing_frontier-1200.png",
+      "sha256": "4b6d28dbfc763f5898d38b0ceb799ab9cd50b1f5aec1bee94d935fb2771eea3a",
+      "bytes": 354682
+    },
+    {
+      "path": "publication/previews/page_background/computing_frontier-640.png",
+      "sha256": "9e7a3f41527eb4cdb438c4edb5c8a88442392fa41806d30937412431c5825a03",
+      "bytes": 141328
     },
     {
       "path": "publication/previews/page_background/construction_time-1200.png",
@@ -1935,6 +2185,16 @@
       "bytes": 80199
     },
     {
+      "path": "publication/previews/page_background/physical_frontier-1200.png",
+      "sha256": "ab768d6ff7cbe3e71217ac15b703411ecd1d94cdf1f7f0c73820542158336757",
+      "bytes": 382372
+    },
+    {
+      "path": "publication/previews/page_background/physical_frontier-640.png",
+      "sha256": "1fc104ac066e7c7f53d4a09ff2aa0ae07de6e2ea7b334c40967ed5eab84fee4e",
+      "bytes": 148328
+    },
+    {
       "path": "publication/previews/page_background/postwar_energy-1200.png",
       "sha256": "efea462655e7aebe1bb6c773423c4eaa35a31aefc259a69c5f9076f9f5a51405",
       "bytes": 210127
@@ -1975,6 +2235,16 @@
       "bytes": 70346
     },
     {
+      "path": "publication/previews/page_background/research_effort-1200.png",
+      "sha256": "9a5050377e6b2e7066ecc7cdbaec5f5ea65d248e674cb6da490bbdcf150a2ad7",
+      "bytes": 225941
+    },
+    {
+      "path": "publication/previews/page_background/research_effort-640.png",
+      "sha256": "a73ed0ef76efb0ee0bda1505658b716aef038f948352181ce2254c9de686dd37",
+      "bytes": 86928
+    },
+    {
       "path": "publication/previews/page_background/sector_contributions-1200.png",
       "sha256": "c7524c168c1c7900f29e541f580b7ec919cbff171eb3e0b7ba6e135253a136fc",
       "bytes": 275059
@@ -2013,6 +2283,16 @@
       "path": "publication/previews/page_background/solar_costs-640.png",
       "sha256": "58470e23c0d66b65c580657d90a42e0b36f4fc162c810e6a80f26df9e13f7845",
       "bytes": 72855
+    },
+    {
+      "path": "publication/previews/page_background/technology_rates-1200.png",
+      "sha256": "921c824134f07951410ee39cc60b39bb5ed87a706ea1404dc3cf6f5d5796337d",
+      "bytes": 314683
+    },
+    {
+      "path": "publication/previews/page_background/technology_rates-640.png",
+      "sha256": "903d19c9138278473ac2ef6db47b5b2fdb99328c769b2d73686798aafd30479f",
+      "bytes": 128505
     },
     {
       "path": "publication/previews/page_background/total_factor_productivity-1200.png",
@@ -2063,6 +2343,16 @@
       "path": "publication/previews/substack/computer_prices-640.png",
       "sha256": "5a51f9ba3948e0887dfe3f6a52f2c057e3ddaf8480a75a7c0858ae483bba1dbc",
       "bytes": 81955
+    },
+    {
+      "path": "publication/previews/substack/computing_frontier-1200.png",
+      "sha256": "7a27d7d2f5d65357163aee6d8ce6a9815dc197dcc769606387adb2698530bc7f",
+      "bytes": 345797
+    },
+    {
+      "path": "publication/previews/substack/computing_frontier-640.png",
+      "sha256": "d5d302c697c745a4794f0d9a80c618ac8e00f023d0baf6044547808aeb30ac0a",
+      "bytes": 144152
     },
     {
       "path": "publication/previews/substack/construction_time-1200.png",
@@ -2235,6 +2525,16 @@
       "bytes": 83598
     },
     {
+      "path": "publication/previews/substack/physical_frontier-1200.png",
+      "sha256": "0e57cfee6ebaa1076b33d7f82fb80ceefd42baa11cbacc04a46b0a243f917978",
+      "bytes": 372374
+    },
+    {
+      "path": "publication/previews/substack/physical_frontier-640.png",
+      "sha256": "62d2df1641149c6e7835491a1775281bd071732e13931abbf8764cfe50829e2b",
+      "bytes": 151160
+    },
+    {
       "path": "publication/previews/substack/postwar_energy-1200.png",
       "sha256": "06b752449a1e6590da43bc4b71d78b47f3aac97bc76ad17ead6147b25ad3d56d",
       "bytes": 207055
@@ -2275,6 +2575,16 @@
       "bytes": 73666
     },
     {
+      "path": "publication/previews/substack/research_effort-1200.png",
+      "sha256": "e8ec3e1270d9b84b61db8055d2d781a7d41bd2b2f5844e210abb8fb73080acba",
+      "bytes": 221514
+    },
+    {
+      "path": "publication/previews/substack/research_effort-640.png",
+      "sha256": "f677a065c307b27a8a7737cbe44af11dc18f36fb673663a777c69457d423e05c",
+      "bytes": 90646
+    },
+    {
       "path": "publication/previews/substack/sector_contributions-1200.png",
       "sha256": "cb8d9afcffe12325da838ab8b34aa7111e2b063c07b7d13d566aa21e8fe3315f",
       "bytes": 268073
@@ -2313,6 +2623,16 @@
       "path": "publication/previews/substack/solar_costs-640.png",
       "sha256": "0d76ca1a085282ab89106f10c37b3a608cad194046eaaea8fc285c2c9572dcf5",
       "bytes": 74798
+    },
+    {
+      "path": "publication/previews/substack/technology_rates-1200.png",
+      "sha256": "97b0ebc624ea44aee3f0b9db93bfeaacfcfaff70a59871f28467571d41b3b469",
+      "bytes": 312748
+    },
+    {
+      "path": "publication/previews/substack/technology_rates-640.png",
+      "sha256": "7350936400d75bf615b5448b45b39d77a080c28c89f0055e3abb31e3009dcb68",
+      "bytes": 133481
     },
     {
       "path": "publication/previews/substack/total_factor_productivity-1200.png",
@@ -2363,6 +2683,16 @@
       "path": "publication/substack/computer_prices.svg",
       "sha256": "a5938c92399e779fb9ead3be63f39de18ced8b16789573464ec410e4ca5a7f99",
       "bytes": 21310
+    },
+    {
+      "path": "publication/substack/computing_frontier.png",
+      "sha256": "d486aadf740528c97797e7b58f82565a989c1350aa07cfd84e0b8058b13abc8b",
+      "bytes": 288921
+    },
+    {
+      "path": "publication/substack/computing_frontier.svg",
+      "sha256": "337a4bd96883ab74406f43a3831769b403e505d94f178a8f8f18fde3200f2113",
+      "bytes": 63724
     },
     {
       "path": "publication/substack/construction_time.png",
@@ -2535,6 +2865,16 @@
       "bytes": 78981
     },
     {
+      "path": "publication/substack/physical_frontier.png",
+      "sha256": "f1587fd5fb3e12dd6bb8b8762f0b5aa4fd5f749fc2e185d0f1be3b14172c191c",
+      "bytes": 320141
+    },
+    {
+      "path": "publication/substack/physical_frontier.svg",
+      "sha256": "6078911407f726697b3d7b07ce137d325127e88f7b0d16b0c2392fda3e2d844a",
+      "bytes": 64475
+    },
+    {
       "path": "publication/substack/postwar_energy.png",
       "sha256": "545307ed0b777e67b7f78d68136ae859a58ced04059d2ef8d10c454486d4d0cd",
       "bytes": 165712
@@ -2575,6 +2915,16 @@
       "bytes": 20980
     },
     {
+      "path": "publication/substack/research_effort.png",
+      "sha256": "13e9b9661fe8ac70463e385267db33fe9fee3f074fa5350d19b3b7a7cca1f435",
+      "bytes": 164117
+    },
+    {
+      "path": "publication/substack/research_effort.svg",
+      "sha256": "577f9fa9ef9ca95a48d50fb22735ff482edffa51de81dc2536b2d9a3eb2f723e",
+      "bytes": 22696
+    },
+    {
       "path": "publication/substack/sector_contributions.png",
       "sha256": "be22147261b56e1d92ce4c28d522600a5bc330229235999d428c841692680213",
       "bytes": 207072
@@ -2613,6 +2963,16 @@
       "path": "publication/substack/solar_costs.svg",
       "sha256": "c87db18d21f1fd2b8a49bcff5abbb3130c208c9f4d5bfb7e5b6d1eb8309eef01",
       "bytes": 42583
+    },
+    {
+      "path": "publication/substack/technology_rates.png",
+      "sha256": "ebe15945ad3d6e4048f1bcd53fe4d1cbc1741d0c6aee032895d77f374f6984cc",
+      "bytes": 273421
+    },
+    {
+      "path": "publication/substack/technology_rates.svg",
+      "sha256": "594387725e8b8f5b926f939ea38fd74855d71b4228140581a52e696b5922089a",
+      "bytes": 42254
     },
     {
       "path": "publication/substack/total_factor_productivity.png",
@@ -2656,8 +3016,8 @@
     },
     {
       "path": "reports/chapters/README.md",
-      "sha256": "d6852e7977af735b28e46d7f755c27576798d6175c4911c2410da4653a40f3c6",
-      "bytes": 844
+      "sha256": "3a258315175aa4b557482e3409e01df4f7d2a4c24616def4c801ee81eac1673a",
+      "bytes": 853
     },
     {
       "path": "reports/chapters/agriculture.md",
@@ -2671,8 +3031,8 @@
     },
     {
       "path": "reports/chapters/computing.md",
-      "sha256": "6a8d3f78a3b11887c7fd39d78f6d2ad1207e3c187d96f111a4ac5a45f60d3efb",
-      "bytes": 2455
+      "sha256": "21953bad3381070ca876c669e1ab16d38e9e8db0a133494ba16b271fa05d1ef7",
+      "bytes": 2986
     },
     {
       "path": "reports/chapters/economy.md",
@@ -2711,8 +3071,8 @@
     },
     {
       "path": "reports/claims.json",
-      "sha256": "db65aaa572da7b366d5299ef73cfbbbe7fb4409deed96f166e4d4028e2f02b74",
-      "bytes": 20443
+      "sha256": "992c85938a032ab64a78a8913bfa62b34e7c1e2732babce69fd3cfa8e6e08c74",
+      "bytes": 40472
     },
     {
       "path": "reports/contribution_concentration.csv",
@@ -2736,8 +3096,8 @@
     },
     {
       "path": "reports/evidence_matrix.csv",
-      "sha256": "277ca36c35d8dbf08555794063384f56b2045938ba2d3be79bdecd7bfe6526b2",
-      "bytes": 1097
+      "sha256": "f35e96acb4135ce5308ceb51dbdea11d6d20d11cc0774d186f0e45f41606d856",
+      "bytes": 1396
     },
     {
       "path": "reports/farm_growth_accounting.csv",
@@ -2796,8 +3156,8 @@
     },
     {
       "path": "reports/manifest.json",
-      "sha256": "2bb353c2d7c09e1963ed6ce488f86d4d66fe028ba76237722c0167bca0d2d177",
-      "bytes": 9825
+      "sha256": "455e25a3c18b40ac67965562bfd7e35c1fd6339e8461d9e45c8e78bc2ecd581d",
+      "bytes": 10763
     },
     {
       "path": "reports/manufacturing_industry_detail.csv",
@@ -2806,8 +3166,8 @@
     },
     {
       "path": "reports/overview.md",
-      "sha256": "14c1a60180338fb1baffa73e600485641ebe022020e232dcf81a57d3614a62a8",
-      "bytes": 23917
+      "sha256": "33d02f13f825a64e8ec0a3c9f4fb92d80ed5be3c3b756fda0289cbd023f9f912",
+      "bytes": 32823
     },
     {
       "path": "reports/peer_comparisons.csv",
@@ -2821,13 +3181,13 @@
     },
     {
       "path": "reports/pilot.json",
-      "sha256": "11a44d5b38d27a684360c4d3f523a391c250572d116ff99e3510a64ee84143f3",
-      "bytes": 216324
+      "sha256": "68d3e0499db5475aaf4329716f916c2dd5c5ebb7b276004ad706200f4127573f",
+      "bytes": 274311
     },
     {
       "path": "reports/pilot.md",
-      "sha256": "4871154809ba60dbc22f3629ff0987331b716f5a9402e2ba3fc3416aca4778df",
-      "bytes": 18780
+      "sha256": "f67d2f73811eee535df5a0314b6d108bf4d3a6f2e932e7d8d41bf31451d736b9",
+      "bytes": 19083
     },
     {
       "path": "reports/preregistration_status.csv",
@@ -2848,6 +3208,11 @@
       "path": "reports/real_gdp_per_capita_windows.csv",
       "sha256": "3163887c76a6162ab99c4e1f8240c8b03b7a002ae35e011d2784704d6ebdccc3",
       "bytes": 357
+    },
+    {
+      "path": "reports/research_effort.csv",
+      "sha256": "02b17d9ff4b311a8fdcc90dc8b63855c59eb1529a1afbb6a0c9b3d9669ba7562",
+      "bytes": 587
     },
     {
       "path": "reports/rolling_productivity.csv",
@@ -2885,6 +3250,21 @@
       "bytes": 10781
     },
     {
+      "path": "reports/technology.md",
+      "sha256": "edff8bcc445cdb5de7703c52c9860bd604d74510861b5617f807c22dc8915fb6",
+      "bytes": 10463
+    },
+    {
+      "path": "reports/technology_contrasts.csv",
+      "sha256": "bf5521f7dcc4816b3219cb147dae2bd5bc9a8febf3440b41e2c317d15f08afa5",
+      "bytes": 5750
+    },
+    {
+      "path": "reports/technology_era_rates.csv",
+      "sha256": "251e96b80737c783e055429c0375a54e252b5c7e2dfd92e95bb39a759f92647d",
+      "bytes": 10356
+    },
+    {
       "path": "reports/total_factor_productivity_windows.csv",
       "sha256": "42a827a648b2cc944dd5f91a194adbbd69c50b95642e4cab83dceac7a674268b",
       "bytes": 476
@@ -2896,8 +3276,8 @@
     },
     {
       "path": "research/README.md",
-      "sha256": "12262ab6c0561d0cfd99adb4d1296c4629036a36e682bdf2a0a6adab94e0d6bf",
-      "bytes": 14164
+      "sha256": "5e71497593f73695801037ce9503376dd8f7b3c91a65bc10c2e9d1ac226c547f",
+      "bytes": 15976
     },
     {
       "path": "research/causal_studies.toml",
@@ -2906,13 +3286,13 @@
     },
     {
       "path": "research/claims.toml",
-      "sha256": "9e947198fd93eb314081a0c53d6a2c75908ad4bf0820293baddbb3b0008f826c",
-      "bytes": 12349
+      "sha256": "87204335c51a490eb5656bb2f8ff19f37a60e2b35990d75f7764ed535fe8f461",
+      "bytes": 20611
     },
     {
       "path": "research/critique.md",
-      "sha256": "25c8549105a111c027b25e35ec3b2991f6bda0f3e15e52ff47a1ba5f597a04f5",
-      "bytes": 18102
+      "sha256": "43ebd3cddc9ed0d13f19e550ca20a1738b6735227b542eefd743947a631ea710",
+      "bytes": 20362
     },
     {
       "path": "research/inference.md",
@@ -2933,6 +3313,11 @@
       "path": "research/sector_domain_map.csv",
       "sha256": "021240593f65c48e86ab392e8d34c5e4c02daeddb1454e2b05085d9a7a41070f",
       "bytes": 1564
+    },
+    {
+      "path": "research/technology.toml",
+      "sha256": "887f330fbe74ff8807a556f0bd51661633816f5bf8ed2aa3c08ae9c699bfa699",
+      "bytes": 6825
     },
     {
       "path": "sectors/README.md",
@@ -2961,8 +3346,8 @@
     },
     {
       "path": "tests/test_critique_responses.py",
-      "sha256": "93999be33235299198c7a04228433d4f5c419dbb3d643f63f819f7258fa4c737",
-      "bytes": 5424
+      "sha256": "a03e4552a5d13038e19d005c8271e7131a2cbade5a34c849623b1aae73964e5e",
+      "bytes": 6073
     },
     {
       "path": "tests/test_data.py",
@@ -3001,8 +3386,8 @@
     },
     {
       "path": "tests/test_registry_release.py",
-      "sha256": "89b711efe7c9b6f5ce1bb4c260e9b2c3c679b636e99e5fd71487ba7db7a07ebd",
-      "bytes": 2780
+      "sha256": "9a76d6f092de40eafa71d2fe1f9a3378b832f6a4e4e52611daca78f517a84946",
+      "bytes": 2876
     },
     {
       "path": "tests/test_sector_analysis.py",
@@ -3013,6 +3398,11 @@
       "path": "tests/test_sector_data.py",
       "sha256": "0b13b7fe191caecb13586fff4d46dc31ccf4966d76cbb87fe389ea43b0e817fd",
       "bytes": 3054
+    },
+    {
+      "path": "tests/test_technology.py",
+      "sha256": "0504d3bdeec3fa28a2af71d2bc1215a0510541da9d0af5de8ad811b1c99c89e0",
+      "bytes": 3796
     },
     {
       "path": "unstuck/__init__.py",
@@ -3026,8 +3416,8 @@
     },
     {
       "path": "unstuck/analysis.py",
-      "sha256": "a0b67f39b82cfbded2fd1943746e054d9e96cc8b562c492891ee000f821bd6c9",
-      "bytes": 26699
+      "sha256": "cb1e5ef0fa382fdf152cb06c273683376ce83ccc3af53495b8a63e18be76aee7",
+      "bytes": 27456
     },
     {
       "path": "unstuck/baseline_report.py",
@@ -3046,13 +3436,13 @@
     },
     {
       "path": "unstuck/chapters.py",
-      "sha256": "fee5f67f22948333b461736a92befa3f34fbf4f723bf5448e3ebe55152a720aa",
-      "bytes": 25734
+      "sha256": "63f7c6bc2bc675b61009e65dec640e37deaa2e8c210a05e8d5608ea29d469f15",
+      "bytes": 26403
     },
     {
       "path": "unstuck/charts.py",
-      "sha256": "3b2deffd7eecef9c51c8750e3cff6bc8db620bbba6c96ed3df3714ba74019e42",
-      "bytes": 20502
+      "sha256": "eb952efadffdbdb06903368adddcc993635cad8202a650f4ee6a9263070092ad",
+      "bytes": 20863
     },
     {
       "path": "unstuck/crosscheck.py",
@@ -3061,8 +3451,8 @@
     },
     {
       "path": "unstuck/data.py",
-      "sha256": "584655effeb63dcaccc6121bea4ef5c15ca4652e9471c0b81ae7bc4408274908",
-      "bytes": 14758
+      "sha256": "bdd7e0e41456cbd81c563644aef534b3279d75969a9029302faf1a52b3eae366",
+      "bytes": 15195
     },
     {
       "path": "unstuck/extra_charts.py",
@@ -3156,8 +3546,8 @@
     },
     {
       "path": "unstuck/registry.py",
-      "sha256": "c312c55114f2d2350558f4cb93370c770b77932ae9b6cf74804dd3ce85c48cc1",
-      "bytes": 2957
+      "sha256": "576c0054386873b72bcda16f99692bb92c7748327bf8844a6774e938aeb4cf45",
+      "bytes": 3530
     },
     {
       "path": "unstuck/release.py",
@@ -3191,13 +3581,38 @@
     },
     {
       "path": "unstuck/sources.py",
-      "sha256": "57cb05224eef676fec1f681172668b30bfdaf97abdc5dadd47468e2d5a87481a",
-      "bytes": 31840
+      "sha256": "cc670636af54390af5012a1295920997d9ecb279455e1e9d3c32912e61e4f63c",
+      "bytes": 31921
     },
     {
       "path": "unstuck/synthesis.py",
-      "sha256": "9fc7f273181b47d254f621587a4a2bb6b17297587a33eddc36d5cb2f45edad09",
-      "bytes": 23851
+      "sha256": "563f99900876b20e0d9f9193a104f913906db46c8cb34d71a955f8fccf7fbb11",
+      "bytes": 30585
+    },
+    {
+      "path": "unstuck/tech_analysis.py",
+      "sha256": "b85d59c170627c346345161a91b548bc285cb97df63cef87198c8062e2ffb7b8",
+      "bytes": 10525
+    },
+    {
+      "path": "unstuck/tech_charts.py",
+      "sha256": "d7b57e803883df69a9aece2fc2000391a32dc08a51728c9b9b1506975d1457a0",
+      "bytes": 15049
+    },
+    {
+      "path": "unstuck/tech_data.py",
+      "sha256": "f67a9fcb1902f7fdcbc6e2ca3c56c0b84151baa0a8f223f909b202aa68576e0c",
+      "bytes": 10953
+    },
+    {
+      "path": "unstuck/tech_report.py",
+      "sha256": "e07d644547cbc287f83a85849e08657d52c6cd43d85a82867635a4b3f608d08a",
+      "bytes": 7237
+    },
+    {
+      "path": "unstuck/tech_sources.py",
+      "sha256": "c5d7c4107c0f3274c564ff0b4c5002be1ce9de6c710b3d52cd677d8eac547842",
+      "bytes": 5766
     },
     {
       "path": "unstuck/vizstyle.py",

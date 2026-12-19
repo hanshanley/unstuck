@@ -13,9 +13,17 @@ underlying comparisons. There is no composite society-wide progress score.
 
 ## Research question
 
-Have advances since Peter Thiel's 2011 stagnation argument produced sustained,
-broad-based improvements beyond information technology, or do we still have
-exceptional progress in a few fields alongside stagnation elsewhere?
+Has the pace of technological advancement changed since Peter Thiel's 2011
+stagnation argument? Specifically: are technologies improving faster, in their
+own units, than they did before, and is that true beyond computing?
+
+The primary evidence is the [technology frontier panel](../reports/technology.md):
+13 registered series measuring what technologies can do or what they cost at
+roughly fixed quality, in computing and beyond it. The
+[registry](technology.toml) fixed the series, direction, aggregation, eras and
+classification rule before any rate was computed. Productivity, income, health
+and learning are a second question, whether technology reaches the economy and
+people, and are not treated as measures of technology.
 
 The project will test the thesis, not assume its refutation. Thiel's argument
 already recognizes progress in computing, so better computers or AI alone are
@@ -88,6 +96,12 @@ for units, coverage rules, and the source and processed-data manifests.
 | [CSIS launch costs via OWID](https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit) | Cost per kg to low Earth orbit by vehicle | Per-vehicle estimates, 2021 USD; vehicles first launched through 2019 |
 | [Epoch AI ML hardware](https://epoch.ai/data/machine-learning-hardware) | Accelerator peak FLOP/s per release-price dollar | CC BY 4.0; peak throughput at nominal list price |
 | [World Bank PIP via OWID](https://ourworldindata.org/grapher/incomes-across-distribution-wb) | Peer median disposable income per person | 2021 PPP; same survey comparability spell only; the PIP API itself was unavailable |
+| [Our World in Data technology charts](https://ourworldindata.org/technological-change) | Transistors (Rupp), fastest supercomputer (TOP500), memory and disk prices (McCallum), solar module prices and onshore wind LCOE (IRENA) | World frontier or market series; complete CSV and metadata archived for each |
+| [Epoch AI notable models](https://epoch.ai/data/notable-ai-models) | Training compute of the largest notable AI model each year | CC BY 4.0; compute is an input to capability |
+| [EIA Monthly Energy Review Tables 2.6 and 7.2b](https://www.eia.gov/totalenergy/data/monthly/) | Derived fossil power-plant heat rate, 1949 onward | Fuel input / net generation; EIA's own Table A6 is not downloadable as data |
+| [USDA ERS feed grains yearbook](https://www.ers.usda.gov/data-products/feed-grains-database/feed-grains-yearbook-tables) | U.S. corn yield per harvested acre since 1866 | Latest marketing year flagged preliminary |
+| [EPA Automotive Trends Report](https://www.epa.gov/automotive-trends) | New light-duty vehicle real-world fuel economy since 1975 | Fleet average; parsed from the report's Table 2.1 |
+| [BEA real R&D investment via FRED](https://fred.stlouisfed.org/series/Y694RX1A020NBEA) | Research effort for the ideas-getting-harder comparison | Aggregate, not technology-specific |
 
 Additional source candidates to validate before use: BLS industry productivity;
 IRENA observed renewable costs; NREL cost benchmarks; broader CDC/NCHS and SEER

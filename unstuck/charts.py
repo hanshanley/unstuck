@@ -40,6 +40,12 @@ from .outcome_charts import computer_chart, construction_chart, fare_chart
 from .postwar_charts import energy_history_chart, gdp_history_chart, life_history_chart
 from .sector_charts import sector_contribution_chart, sector_history_chart
 from .sources import ROOT, sha256
+from .tech_charts import (
+    computing_frontier,
+    physical_frontier,
+    research_effort_chart,
+    technology_rates,
+)
 from .vizstyle import (
     ACCENT,
     BACKGROUNDS,
@@ -400,6 +406,10 @@ def chart_specs() -> list[tuple]:
         ("launch_costs", launch_chart),
         ("hardware_price_performance", hardware_chart),
         ("peer_median_income", peer_income_chart),
+        ("technology_rates", technology_rates),
+        ("computing_frontier", computing_frontier),
+        ("physical_frontier", physical_frontier),
+        ("research_effort", research_effort_chart),
     ]
 
 
@@ -435,6 +445,7 @@ def charts(root: Path = ROOT) -> dict:
                 "inference_charts.py",
                 "holistic_charts.py",
                 "frontier_charts.py",
+                "tech_charts.py",
                 "vizstyle.py",
             )
         },

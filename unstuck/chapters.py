@@ -116,14 +116,20 @@ def build_chapters(root: Path, s: dict, f: dict) -> tuple[list[dict], list[dict]
             ],
         },
         "computing": {
-            "title": "Computing and AI: task capability versus realised use",
-            "finding": "Peak AI-accelerator performance per release-price dollar doubled every "
+            "title": "Computing and AI: hardware slowed while AI compute accelerated",
+            "finding": f"Transistors per chip doubled every {f['d_transistors_recent']:.1f} "
+            f"years after 2011, against {f['d_transistors_it']:.1f} in 1995-2011, and memory "
+            f"prices halved every {f['d_memory_price_recent']:.1f} years, against "
+            f"{f['d_memory_price_it']:.1f}; {f['computing_slower_n']} of "
+            f"{f['computing_tested']} registered computing measures slowed. Training compute "
+            f"of the largest AI model grew about {f['ai_multiple']:.1f} times a year. "
+            "Peak AI-accelerator performance per release-price dollar doubled every "
             f"{f['hw_best']:.1f} years at each chip's best precision (95% interval "
             f"{f['hw_best_low']:.1f}-{f['hw_best_high']:.1f}), but only every "
             f"{f['hw_fp32']:.1f} years at FP32. A randomized writing experiment found "
             "40% less task time and 18% higher rated quality. Neither is a national AI effect.",
-            "capability": "Epoch AI accelerator price-performance (fixed-task proxy) and one "
-            "controlled writing-task result; the BEA hardware price index is cost context.",
+            "capability": "The technology panel's six computing series, Epoch AI accelerator "
+            "price-performance and one controlled writing-task result.",
             "deployment": "Representative firm workflow use is not established by experimental "
             "exposure or self-reported follow-up adoption.",
             "benefit": "Studied task time/rated quality; not measured GDP spillovers.",
@@ -133,10 +139,12 @@ def build_chapters(root: Path, s: dict, f: dict) -> tuple[list[dict], list[dict]
             "control-group usage and evaluator scores limit transportability. "
             "Peak FLOP/s at list price is not delivered performance or AI capability, and "
             "much of the best-precision trend comes from lower-precision formats. "
-            "Near-flat BEA investment prices do not establish computing stagnation. "
+            "Near-flat BEA investment prices alone would not establish a slowdown; the panel's "
+            "transistor, supercomputer, memory and disk series are needed alongside it. "
             "Computing progress alone cannot refute a thesis that already allows it.",
-            "figures": ["hardware_price_performance", "computer_prices"],
+            "figures": ["computing_frontier", "hardware_price_performance", "computer_prices"],
             "tables": [
+                "technology_series",
                 "ml_hardware_price_performance",
                 "computer_investment_prices_annual",
                 "industry_productivity_annual",

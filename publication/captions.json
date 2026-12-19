@@ -118,5 +118,21 @@
   "peer_median_income": {
     "caption": "Annualised growth in World Bank PIP median income per person per day, 2021 PPP, for 2012-2019, only where both endpoints share one survey comparability spell. Countries with a break are excluded rather than bridged. Bars start at zero. This is a per-person disposable-income median, distinct from Census household money income.",
     "alt_text": "Peer median income growth bars. Annualised growth in World Bank PIP median income per person per day, 2021 PPP, for 2012-2019, only where both endpoints share one survey comparability spell. Countries with a break are excluded rather than bridged. Bars start at zero. This is a per-person disposable-income median, distinct from Census household money income."
+  },
+  "technology_rates": {
+    "caption": "For each registered technology series, the improvement rate in 1995-2011 (blue) and since 2011 (terracotta) with 95% HAC intervals, on a row-specific scale starting at zero improvement. The right column gives the pre-specified result of the change test. Rates are not comparable across rows: a log point a year of corn yield and of memory price describe different technologies.",
+    "alt_text": "Dot-and-interval rows comparing two eras. For each registered technology series, the improvement rate in 1995-2011 (blue) and since 2011 (terracotta) with 95% HAC intervals, on a row-specific scale starting at zero improvement. The right column gives the pre-specified result of the change test. Rates are not comparable across rows: a log point a year of corn yield and of memory price describe different technologies."
+  },
+  "computing_frontier": {
+    "caption": "Six computing measures on log scales with era trend lines for 1995-2011 and since 2011: transistors per microprocessor, the fastest supercomputer, memory and disk prices per terabyte, BEA's quality-adjusted computer investment price index and training compute of the largest notable AI model each year. Each panel states the doubling or halving time in each era.",
+    "alt_text": "Small multiples of computing technology series. Six computing measures on log scales with era trend lines for 1995-2011 and since 2011: transistors per microprocessor, the fastest supercomputer, memory and disk prices per terabyte, BEA's quality-adjusted computer investment price index and training compute of the largest notable AI model each year. Each panel states the doubling or halving time in each era."
+  },
+  "physical_frontier": {
+    "caption": "Seven technology measures beyond computing on log scales with era trend lines: solar module price, onshore wind levelized cost, U.S. fossil power-plant fuel per kWh, U.S. corn yield, new-vehicle fuel economy, the cheapest launch cost to low Earth orbit and the cost of sequencing a human genome. Each panel states the doubling or halving time in 1995-2011 and since 2011.",
+    "alt_text": "Small multiples of non-computing technology series. Seven technology measures beyond computing on log scales with era trend lines: solar module price, onshore wind levelized cost, U.S. fossil power-plant fuel per kWh, U.S. corn yield, new-vehicle fuel economy, the cheapest launch cost to low Earth orbit and the cost of sequencing a human genome. Each panel states the doubling or halving time in 1995-2011 and since 2011."
+  },
+  "research_effort": {
+    "caption": "Left: mean real U.S. R&D investment in each era. Right: TFP growth per real R&D dollar, indexed to the postwar boom. The 1973-1995 era is not computed because it crosses a registered TFP definition break. This aggregate ratio follows the logic of 'Are ideas getting harder to find?' and is not specific to any technology.",
+    "alt_text": "Two bar panels of research effort and productivity. Left: mean real U.S. R&D investment in each era. Right: TFP growth per real R&D dollar, indexed to the postwar boom. The 1973-1995 era is not computed because it crosses a registered TFP definition break. This aggregate ratio follows the logic of 'Are ideas getting harder to find?' and is not specific to any technology."
   }
 }

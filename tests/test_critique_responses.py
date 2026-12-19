@@ -51,7 +51,7 @@ def test_lower_is_better_measures_report_improvement_when_they_fall():
     assert result["direction"] == "improved" and result["change"] == pytest.approx(-20)
 
 
-def conclusion_inputs(*, mixed=True, postwar_high=-0.1, slowdown=(-0.5, 0.5)):
+def conclusion_inputs(*, mixed=True, postwar_high=-0.1, computing_faster=("AI compute",)):
     def row(metric, direction):
         return {
             "metric": metric,
@@ -68,19 +68,38 @@ def conclusion_inputs(*, mixed=True, postwar_high=-0.1, slowdown=(-0.5, 0.5)):
         "tfp_postwar_high": -0.1,
         "lp_postwar_adj_p": 0.07,
         "tfp_postwar_adj_p": 0.07,
-        "lp_slowdown_low": slowdown[0],
-        "lp_slowdown_high": slowdown[1],
+        "tech_tested": 5,
+        "tech_faster": 1 + len(computing_faster),
+        "tech_slower": 2,
+        "tech_same": 1,
+        "rd_recent_ratio": 8.2,
+        "rp_recent": 5.0,
     }
-    return {"robustness": {"ledger": ledger}}, facts
+    tally = {
+        "computing": {"slower": ["Transistors", "Memory price"], "faster": list(computing_faster)},
+        "beyond computing": {"faster": ["Solar price"], "no detectable change": ["Corn yield"]},
+    }
+    summary = {
+        "robustness": {"ledger": ledger},
+        "technology": {"tally": {"primary": tally}},
+    }
+    return summary, facts
 
 
 def test_conclusion_is_generated_from_results_when_its_premises_hold():
     text = overall_conclusion(*conclusion_inputs())
     assert "mortality" in text and "learning" in text and "1.1" in text
+    assert "improvement slowed for transistors and memory price" in text
+    assert "solar price improved faster, corn yield kept their pace" in text
 
 
 @pytest.mark.parametrize(
-    "change", [{"mixed": False}, {"postwar_high": 0.2}, {"slowdown": (0.1, 0.9)}]
+    "change",
+    [
+        {"mixed": False},
+        {"postwar_high": 0.2},
+        {"computing_faster": ("AI compute", "Transistors", "Disk price")},
+    ],
 )
 def test_conclusion_refuses_to_publish_when_a_premise_reverses(change):
     with pytest.raises(ValueError, match="Review the overall conclusion"):

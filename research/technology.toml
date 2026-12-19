@@ -1,0 +1,203 @@
+# Technology frontier registry: the study's primary evidence.
+#
+# Fixed on 2026-12-19, before any era rate or contrast was computed. Each series
+# measures what a technology can do, or what it costs at roughly fixed quality,
+# in its own units. Economic outcomes (productivity, income, health) are kept
+# elsewhere as evidence on diffusion and benefit, not as technology measures.
+#
+# direction: "higher" or "lower" is better. Improvement = growth in the
+#   direction of better, in log points per year.
+# aggregation: how the processed table turns observations into one value a year.
+# realm: "computing" or "beyond computing" - the essay concedes computing, so the
+#   contested question is the second group.
+
+[method]
+estimator = "OLS slope of log value on year within each era, Newey-West HAC standard errors"
+eras = "Postwar boom 1947-1973; Slowdown 1973-1995; IT boom and aftermath 1995-2011; Since the essay 2011-latest"
+minimum_observations = 6
+primary_contrast = "Since the essay minus IT boom and aftermath (did improvement speed up?)"
+secondary_contrast = "Since the essay minus Postwar boom, where both are covered (is it back to postwar pace?)"
+multiple_testing = "Holm adjustment within each contrast family, across series"
+classification = "faster or slower only when the 95% interval of the contrast excludes zero; otherwise no detectable change"
+
+[[series]]
+id = "transistors"
+label = "Transistors per microprocessor"
+short = "Transistors per chip"
+realm = "computing"
+domain = "computing"
+kind = "capability"
+direction = "higher"
+unit = "transistors"
+geography = "World frontier"
+aggregation = "annual (largest chip reported that year)"
+source_id = "owid_transistors"
+limitation = "Counts transistors, not performance; the largest chip each year, not typical chips."
+
+[[series]]
+id = "supercomputer"
+label = "Fastest supercomputer (TOP500 Rmax)"
+short = "Fastest supercomputer"
+realm = "computing"
+domain = "computing"
+kind = "capability"
+direction = "higher"
+unit = "gigaFLOP/s"
+geography = "World frontier"
+aggregation = "annual (number one system)"
+source_id = "owid_supercomputer"
+limitation = "One machine's LINPACK benchmark; starts in 1993."
+
+[[series]]
+id = "memory_price"
+label = "Memory (DRAM) price per terabyte"
+short = "Memory price"
+realm = "computing"
+domain = "computing"
+kind = "cost"
+direction = "lower"
+unit = "constant 2020 USD per TB"
+geography = "U.S. market prices"
+aggregation = "annual (cheapest observed)"
+source_id = "owid_memory_storage"
+limitation = "Compiled retail and list prices; quality beyond capacity is not held fixed."
+
+[[series]]
+id = "disk_price"
+label = "Disk drive price per terabyte"
+short = "Disk price"
+realm = "computing"
+domain = "computing"
+kind = "cost"
+direction = "lower"
+unit = "constant 2020 USD per TB"
+geography = "U.S. market prices"
+aggregation = "annual (cheapest observed)"
+source_id = "owid_memory_storage"
+limitation = "Capacity price only; speed and reliability are not held fixed."
+
+[[series]]
+id = "computer_prices"
+label = "Quality-adjusted computer investment prices"
+short = "Computer prices (BEA)"
+realm = "computing"
+domain = "computing"
+kind = "cost"
+direction = "lower"
+unit = "chained price index, 2017=100"
+geography = "U.S."
+aggregation = "annual"
+source_id = "fred_computer_prices"
+limitation = "Statistical-agency hedonic index; depends on quality-adjustment methods."
+
+[[series]]
+id = "ai_training_compute"
+label = "Training compute of the largest notable AI model"
+short = "AI training compute"
+realm = "computing"
+domain = "computing"
+kind = "capability"
+direction = "higher"
+unit = "FLOP"
+geography = "World frontier"
+aggregation = "annual_max (largest notable model published that year)"
+source_id = "epoch_ai_models"
+limitation = "An input to AI capability, not capability itself; depends on Epoch's notability list."
+
+[[series]]
+id = "solar_module_price"
+label = "Solar photovoltaic module price"
+short = "Solar module price"
+realm = "beyond computing"
+domain = "energy"
+kind = "cost"
+direction = "lower"
+unit = "constant 2025 USD per watt"
+geography = "World"
+aggregation = "annual"
+source_id = "owid_solar_module"
+limitation = "Module price only; installed systems and firm delivered power cost more."
+
+[[series]]
+id = "onshore_wind_cost"
+label = "Onshore wind levelized cost of energy"
+short = "Onshore wind cost"
+realm = "beyond computing"
+domain = "energy"
+kind = "cost"
+direction = "lower"
+unit = "constant 2025 USD per kWh"
+geography = "World (new projects)"
+aggregation = "annual"
+source_id = "owid_lcoe"
+limitation = "Capacity-weighted LCOE of new projects; includes financing and site quality."
+
+[[series]]
+id = "fossil_heat_rate"
+label = "Fossil power plant fuel per kWh (heat rate)"
+short = "Fossil plant fuel per kWh"
+realm = "beyond computing"
+domain = "energy"
+kind = "efficiency"
+direction = "lower"
+unit = "Btu per kWh"
+geography = "U.S. electric power sector"
+aggregation = "annual (derived: fossil fuel input / fossil net generation)"
+source_id = "eia_power_fuel"
+limitation = "Fleet average, so it reflects the mix of old and new plants and of coal versus gas."
+
+[[series]]
+id = "corn_yield"
+label = "Corn yield per harvested acre"
+short = "Corn yield"
+realm = "beyond computing"
+domain = "agriculture"
+kind = "capability"
+direction = "higher"
+unit = "bushels per acre"
+geography = "U.S."
+aggregation = "annual"
+source_id = "usda_feed_grains"
+limitation = "Weather drives year-to-year swings; gains are close to linear in bushels, so log rates fall mechanically."
+
+[[series]]
+id = "vehicle_fuel_economy"
+label = "New light-duty vehicle fuel economy"
+short = "New-vehicle fuel economy"
+realm = "beyond computing"
+domain = "transport"
+kind = "efficiency"
+direction = "higher"
+unit = "real-world miles per gallon"
+geography = "U.S. new fleet"
+aggregation = "annual"
+source_id = "epa_automotive_trends"
+limitation = "Fleet average: shifts to trucks and heavier, more powerful vehicles offset engine gains."
+
+[[series]]
+id = "launch_cost"
+label = "Cheapest launch cost to low Earth orbit"
+short = "Launch cost to orbit"
+realm = "beyond computing"
+domain = "space"
+kind = "cost"
+direction = "lower"
+unit = "constant 2021 USD per kg"
+geography = "World"
+aggregation = "annual (cheapest vehicle available by that year)"
+source_id = "owid_launch_cost"
+limitation = "Per-vehicle CSIS estimates; a step series that changes only when a cheaper vehicle flies."
+
+[[series]]
+id = "sequencing_cost"
+label = "Cost of sequencing a human genome"
+short = "Genome sequencing cost"
+realm = "beyond computing"
+domain = "biotechnology"
+kind = "cost"
+direction = "lower"
+unit = "constant 2025 USD per genome"
+geography = "U.S. (NHGRI-funded centres)"
+aggregation = "annual (cheapest observation), deflated by CPI-U"
+source_id = "nhgri_sequencing"
+limitation = "Production cost at large centres; ends in 2022 and starts in 2001."

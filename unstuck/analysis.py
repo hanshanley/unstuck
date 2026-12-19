@@ -301,6 +301,7 @@ def analyze(root: Path = ROOT) -> dict:
     from .robustness import analyze_robustness
     from .sector_analysis import analyze_sectors
     from .synthesis import claim_facts, render_synthesis
+    from .tech_analysis import analyze_technology
 
     verify_processed(root)
     processed = root / "data" / "processed"
@@ -515,6 +516,7 @@ def analyze(root: Path = ROOT) -> dict:
     summary["preregistration"], prereg_files = evaluate_preregistration(root, contract)
     summary["holistic"], holistic_files = analyze_holistic(root)
     summary["frontier"], frontier_files = analyze_frontier(root)
+    summary["technology"], technology_files = analyze_technology(root)
     summary["international"], international_files = analyze_international(
         root, summary["frontier"]["pip"]
     )
@@ -523,9 +525,14 @@ def analyze(root: Path = ROOT) -> dict:
     synthesis_files = render_synthesis(root, summary, contract, claims)
     evidence = [
         {
+            "domain": "Technology frontier panel",
+            "measured": "13 registered capability/cost series with era trend tests since 1947",
+            "not_yet_measured": "Transport speed, battery prices, delivered fixed-task performance",
+        },
+        {
             "domain": "Productivity and households",
             "measured": "1945-onward GDP/person; labor/TFP era tests; Census income and Gini",
-            "not_yet_measured": "Equivalised disposable income, survey sampling error, AI share",
+            "not_yet_measured": "Wealth; U.S. equivalised disposable income; AI share",
         },
         {
             "domain": "Sector production account",
@@ -534,27 +541,31 @@ def analyze(root: Path = ROOT) -> dict:
         },
         {
             "domain": "Energy",
-            "measured": "PV capex/LCOE, deployment, prices, reliability, energy CO2, budget",
+            "measured": "PV capex/LCOE, module price, wind LCOE, fossil heat rate, deployment, "
+            "prices, reliability, energy CO2, budget",
             "not_yet_measured": "Firm delivered-system cost, observed bills, rooftop solar",
         },
         {
             "domain": "Biotechnology and health",
-            "measured": "Life expectancy, cancer mortality, sequencing cost, selected RCTs",
+            "measured": "Life expectancy, cancer mortality, sequencing cost, FDA approvals, RCTs",
             "not_yet_measured": "National treatment uptake, cause-specific attribution, access",
         },
         {
             "domain": "Computing and AI",
-            "measured": "Industry accounts, BEA hardware prices, one writing-task RCT",
-            "not_yet_measured": "Fixed-task cost/performance series, representative adoption",
+            "measured": "Transistors, supercomputers, memory/disk prices, BEA prices, AI "
+            "compute, accelerator price-performance, one writing-task RCT",
+            "not_yet_measured": "Delivered fixed-task performance, representative adoption",
         },
         {
             "domain": "Transport and construction",
-            "measured": "Industry accounts; one-unit build duration and relative airfares",
+            "measured": "Industry accounts; build duration, airfares, vehicle fuel economy, "
+            "launch cost",
             "not_yet_measured": "Fixed-quality building costs, journey times, freight, safety",
         },
         {
             "domain": "Agriculture, learning and peers",
-            "measured": "USDA farm TFP; NAEP grade 4; G7/selected-peer GDP and longevity",
+            "measured": "USDA farm TFP and corn yield; NAEP grade 4; peer GDP, longevity, "
+            "disposable income",
             "not_yet_measured": "Food affordability, adult learning, harmonised peer income",
         },
     ]
@@ -590,6 +601,9 @@ def analyze(root: Path = ROOT) -> dict:
                 "robustness.py",
                 "frontier_analysis.py",
                 "preregistration.py",
+                "tech_analysis.py",
+                "tech_data.py",
+                "tech_report.py",
             )
         },
         "research_inputs_sha256": {
@@ -600,6 +614,7 @@ def analyze(root: Path = ROOT) -> dict:
                 "research/sector_domain_map.csv",
                 "research/causal_studies.toml",
                 "research/preregistration.toml",
+                "research/technology.toml",
             )
         },
         "requirements_lock_sha256": sha256(root / "requirements.lock"),
@@ -626,6 +641,7 @@ def analyze(root: Path = ROOT) -> dict:
         + breadth_files
         + robustness_files
         + frontier_files
+        + technology_files
         + prereg_files
         + synthesis_files
         + holistic_files

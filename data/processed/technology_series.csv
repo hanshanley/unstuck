@@ -1,0 +1,764 @@
+series,year,value,unit,label,preliminary,source_id
+transistors,1971,2308.2417,transistors,,False,owid_transistors
+transistors,1972,3554.5222,transistors,,False,owid_transistors
+transistors,1974,6097.5625,transistors,,False,owid_transistors
+transistors,1979,29163.777,transistors,,False,owid_transistors
+transistors,1982,135772.72,transistors,,False,owid_transistors
+transistors,1985,273841.94,transistors,,False,owid_transistors
+transistors,1986,273841.94,transistors,,False,owid_transistors
+transistors,1988,273841.94,transistors,,False,owid_transistors
+transistors,1989,1207900.8,transistors,,False,owid_transistors
+transistors,1990,1207900.8,transistors,,False,owid_transistors
+transistors,1992,3105900.2,transistors,,False,owid_transistors
+transistors,1993,3105900.2,transistors,,False,owid_transistors
+transistors,1994,3105900.2,transistors,,False,owid_transistors
+transistors,1995,9646616.0,transistors,,False,owid_transistors
+transistors,1996,9646616.0,transistors,,False,owid_transistors
+transistors,1997,9646616.0,transistors,,False,owid_transistors
+transistors,1998,15261378.0,transistors,,False,owid_transistors
+transistors,1999,21673922.0,transistors,,False,owid_transistors
+transistors,2000,37180264.0,transistors,,False,owid_transistors
+transistors,2001,42550656.0,transistors,,False,owid_transistors
+transistors,2002,220673400.0,transistors,,False,owid_transistors
+transistors,2003,220673400.0,transistors,,False,owid_transistors
+transistors,2004,273842000.0,transistors,,False,owid_transistors
+transistors,2005,305052770.0,transistors,,False,owid_transistors
+transistors,2006,582941600.0,transistors,,False,owid_transistors
+transistors,2007,805842200.0,transistors,,False,owid_transistors
+transistors,2008,805842200.0,transistors,,False,owid_transistors
+transistors,2009,2308241400.0,transistors,,False,owid_transistors
+transistors,2010,2308241400.0,transistors,,False,owid_transistors
+transistors,2011,2600000000.0,transistors,,False,owid_transistors
+transistors,2012,2600000000.0,transistors,,False,owid_transistors
+transistors,2013,5000000000.0,transistors,,False,owid_transistors
+transistors,2014,5700000000.0,transistors,,False,owid_transistors
+transistors,2016,8000000000.0,transistors,,False,owid_transistors
+transistors,2017,19200000000.0,transistors,,False,owid_transistors
+transistors,2018,21100000000.0,transistors,,False,owid_transistors
+transistors,2019,39500000000.0,transistors,,False,owid_transistors
+transistors,2020,39500000000.0,transistors,,False,owid_transistors
+transistors,2021,58200000000.0,transistors,,False,owid_transistors
+supercomputer,1993,124.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,1994,170.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,1995,170.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,1996,368.2,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,1997,1338.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,1998,1338.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,1999,2379.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2000,4938.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2001,7226.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2002,35860.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2003,35860.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2004,70720.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2005,280600.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2006,280600.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2007,478200.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2008,1105000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2009,1759000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2010,2566000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2011,10510000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2012,17590000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2013,33862700.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2014,33862700.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2015,33862700.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2016,93014593.88,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2017,93014594.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2018,143500000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2019,148600000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2020,442010000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2021,442010000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2022,1102000000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2023,1194000000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2024,1742000000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2025,1809000000.0,gigaFLOP/s,,False,owid_supercomputer
+supercomputer,2026,2198400000.0,gigaFLOP/s,,False,owid_supercomputer
+memory_price,1957,3785841300000000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1959,604316800000000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1960,45841725000000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1965,21710640000000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1970,4896085000000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1973,2327900000000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1974,1651418000000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1975,240145830000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1976,104797980000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1977,98399430000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1978,60336312000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1979,23899023000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1980,20353098000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1981,12753204000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1982,5310319000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1983,5145038000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1984,3314640600.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1985,720389300.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1986,447488000.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1987,303009340.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1988,290970940.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1989,236112860.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1990,90098700.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1991,75534056.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1992,48423300.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1993,47015840.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1994,45842030.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1995,44578668.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1996,8660024.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1997,3477017.0,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1998,1339704.2,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,1999,1213540.6,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2000,1045032.1,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2001,215668.22,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2002,192136.88,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2003,107141.97,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2004,104362.74,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2005,100942.766,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2006,93394.086,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2007,30443.953,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2008,11736.104,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2009,11778.007,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2010,11587.933,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2011,5897.5786,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2012,4126.757,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2013,4067.1821,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2014,4002.2583,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2015,3997.5132,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2016,2961.1104,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2017,2899.3442,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2018,2830.2168,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2019,2779.8467,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2020,2745.97,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2021,2477.3057,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2022,1861.9304,constant 2020 USD per TB,,False,owid_memory_storage
+memory_price,2023,1088.4346,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1956,87539016000.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1959,67593253000.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1960,31477012000.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1964,29376050000.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1966,8365506600.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1970,1732299500.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1973,1513811200.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1974,971197500.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1975,889963500.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1979,659504640.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1980,581068400.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1981,526733060.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1982,496166180.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1983,311560640.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1984,93411096.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1985,75509450.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1986,43568096.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1987,34098050.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1988,21804590.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1989,15619105.0,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1990,6473702.5,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1991,5305435.5,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1992,2581653.8,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1993,1285597.1,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1994,756563.3,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1995,363161.03,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1996,210479.83,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1997,78025.63,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1998,39446.848,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,1999,13728.494,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2000,6119.5728,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2001,3784.983,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2002,1750.348,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2003,1054.8236,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2004,834.9087,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2005,538.3613,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2006,280.7894,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2007,249.62152,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2008,120.195786,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2009,84.43383,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2010,53.41057,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2011,42.180378,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2012,41.325172,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2013,40.728596,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2014,38.263657,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2015,30.934978,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2016,29.870232,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2017,26.396357,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2018,24.086998,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2019,18.981318,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2020,16.25,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2021,15.520827,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2022,12.637437,constant 2020 USD per TB,,False,owid_memory_storage
+disk_price,2023,10.617382,constant 2020 USD per TB,,False,owid_memory_storage
+computer_prices,1959,813997.102,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1960,639115.323,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1961,472156.453,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1962,334924.031,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1963,219976.154,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1964,184013.269,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1965,152051.281,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1966,106577.181,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1967,86593.854,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1968,73894.728,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1969,66906.117,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1970,60097.84,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1971,45759.055,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1972,36909.205,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1973,34993.663,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1974,28571.055,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1975,26429.599,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1976,22073.765,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1977,19209.245,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1978,12993.336,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1979,10766.332,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1980,8402.847,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1981,7384.691,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1982,6709.389,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1983,5593.605,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1984,4525.404,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1985,3847.185,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1986,3314.122,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1987,2822.856,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1988,2622.062,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1989,2448.46,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1990,2221.569,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1991,1995.771,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1992,1703.117,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1993,1447.263,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1994,1272.78,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1995,1065.174,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1996,812.282,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1997,626.185,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1998,465.223,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,1999,362.248,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2000,317.007,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2001,262.461,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2002,227.658,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2003,203.344,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2004,188.628,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2005,166.533,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2006,146.358,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2007,132.121,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2008,120.622,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2009,112.275,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2010,108.385,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2011,104.181,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2012,102.375,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2013,101.543,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2014,101.556,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2015,100.913,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2016,99.795,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2017,100.0,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2018,100.678,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2019,98.22,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2020,96.277,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2021,97.773,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2022,101.423,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2023,101.8,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2024,102.12,"chained price index, 2017=100",,False,fred_computer_prices
+computer_prices,2025,103.929,"chained price index, 2017=100",,False,fred_computer_prices
+ai_training_compute,1950,40.0,FLOP,Theseus,False,epoch_ai_models
+ai_training_compute,1957,694894.9377361819,FLOP,Perceptron Mark I,False,epoch_ai_models
+ai_training_compute,1959,600000000.0,FLOP,Pandemonium (morse),False,epoch_ai_models
+ai_training_compute,1960,720000000.0,FLOP,Perceptron (1960),False,epoch_ai_models
+ai_training_compute,1962,1559250.0,FLOP,Linear Decision Functions,False,epoch_ai_models
+ai_training_compute,1963,22500000.0,FLOP,Print Recognition Logic,False,epoch_ai_models
+ai_training_compute,1965,1080000.0,FLOP,Heuristic Reinforcement Learning,False,epoch_ai_models
+ai_training_compute,1966,105917060.0,FLOP,LTE speaker verification system,False,epoch_ai_models
+ai_training_compute,1975,5184000.0,FLOP,Cognitron,False,epoch_ai_models
+ai_training_compute,1980,273738240.0,FLOP,Neocognitron,False,epoch_ai_models
+ai_training_compute,1983,324000000.0,FLOP,ASE+ACE,False,epoch_ai_models
+ai_training_compute,1986,673920000.0,FLOP,MLP with back-propagation,False,epoch_ai_models
+ai_training_compute,1987,28328002560.0,FLOP,NetTalk (transcription),False,epoch_ai_models
+ai_training_compute,1988,296425000.0,FLOP,MLN-ASR,False,epoch_ai_models
+ai_training_compute,1989,1496338054440.0,FLOP,Zip CNN,False,epoch_ai_models
+ai_training_compute,1990,78775200000.0,FLOP,SexNet compression,False,epoch_ai_models
+ai_training_compute,1991,75474000000.0,FLOP,Weight Decay,False,epoch_ai_models
+ai_training_compute,1992,18232157622832.703,FLOP,TD-Gammon,False,epoch_ai_models
+ai_training_compute,1993,12869570138112.0,FLOP,Siamese-TDNN,False,epoch_ai_models
+ai_training_compute,1994,18621900000000.0,FLOP,Predictive Coding NN,False,epoch_ai_models
+ai_training_compute,1995,195544800000.0,FLOP,LISSOM,False,epoch_ai_models
+ai_training_compute,1996,881733600000.0,FLOP,MUSIC perceptron,False,epoch_ai_models
+ai_training_compute,1997,31512000000000.0,FLOP,LSTM,False,epoch_ai_models
+ai_training_compute,1998,2810937600000.0,FLOP,LeNet-5,False,epoch_ai_models
+ai_training_compute,1999,8013600000000.0,FLOP,RECONTRA-categorized,False,epoch_ai_models
+ai_training_compute,2000,6339000000000000.0,FLOP,Neural LM,False,epoch_ai_models
+ai_training_compute,2001,63000000000000.0,FLOP,Decision tree (classification),False,epoch_ai_models
+ai_training_compute,2003,1666869200000000.0,FLOP,NPLM (AP News),False,epoch_ai_models
+ai_training_compute,2004,2782080000000000.0,FLOP,LMICA,False,epoch_ai_models
+ai_training_compute,2005,115848000000000.0,FLOP,Hierarchical LM,False,epoch_ai_models
+ai_training_compute,2006,745200000000000.0,FLOP,SVM-CNN,False,epoch_ai_models
+ai_training_compute,2007,1.4494464e+18,FLOP,SB-LM,False,epoch_ai_models
+ai_training_compute,2008,1614600000.0,FLOP,GNN,False,epoch_ai_models
+ai_training_compute,2009,4181852160000000.0,FLOP,LCNP MNIST,False,epoch_ai_models
+ai_training_compute,2010,5.396e+16,FLOP,RNN LM,False,epoch_ai_models
+ai_training_compute,2011,5.2e+16,FLOP,CNN Committee (MNIST),False,epoch_ai_models
+ai_training_compute,2012,6e+17,FLOP,Unsupervised High-level Feature Learner,False,epoch_ai_models
+ai_training_compute,2013,2.612736e+18,FLOP,DistBelief NNLM,False,epoch_ai_models
+ai_training_compute,2014,2.97600000001e+20,FLOP,SNM-skip,False,epoch_ai_models
+ai_training_compute,2015,3.8e+20,FLOP,AlphaGo Fan,False,epoch_ai_models
+ai_training_compute,2016,6.620000000001e+21,FLOP,GNMT,False,epoch_ai_models
+ai_training_compute,2017,8.43e+20,FLOP,JFT,False,epoch_ai_models
+ai_training_compute,2018,8.74395e+21,FLOP,ResNeXt-101 32x48d,False,epoch_ai_models
+ai_training_compute,2019,1.0773400001e+23,FLOP,AlphaStar,False,epoch_ai_models
+ai_training_compute,2020,3.14e+23,FLOP,GPT-3 175B (davinci),False,epoch_ai_models
+ai_training_compute,2021,2.047e+24,FLOP,FLAN 137B,False,epoch_ai_models
+ai_training_compute,2022,2.7415e+24,FLOP,Minerva (540B),False,epoch_ai_models
+ai_training_compute,2023,5.0000000001e+25,FLOP,Gemini 1.0 Ultra,False,epoch_ai_models
+ai_training_compute,2024,3.8e+25,FLOP,Llama 3.1-405B,False,epoch_ai_models
+ai_training_compute,2025,5.0000000000001e+26,FLOP,Grok 4,False,epoch_ai_models
+ai_training_compute,2026,9.4e+26,FLOP,GPT-6 Astra,False,epoch_ai_models
+solar_module_price,1975,132.3757,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1976,99.59758,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1977,72.66112,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1978,51.408165,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1979,43.19512,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1980,36.604977,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1981,29.266363,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1982,26.295176,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1983,21.2281,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1984,19.725023,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1985,17.220385,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1986,14.24468,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1987,12.110387,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1988,11.311608,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1989,11.690053,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1990,12.091146,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1991,11.200797,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1992,10.435116,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1993,9.758667,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1994,9.231527,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1995,8.535535,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1996,7.9798346,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1997,7.952008,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1998,7.165558,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,1999,6.6192613,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2000,6.495887,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2001,6.284449,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2002,5.747254,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2003,5.463806,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2004,4.695495,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2005,4.7456656,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2006,5.172746,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2007,5.211057,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2008,4.7491965,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2009,3.1742926,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2010,2.5118067,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2011,2.060892,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2012,1.1107162,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2013,0.85660523,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2014,0.79053074,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2015,0.7357285,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2016,0.6802508,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2017,0.57135326,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2018,0.5090506,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2019,0.46694848,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2020,0.32486692,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2021,0.34456873,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2022,0.36692584,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2023,0.2734925,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2024,0.1330806,constant 2025 USD per watt,,False,owid_solar_module
+solar_module_price,2025,0.12021687,constant 2025 USD per watt,,False,owid_solar_module
+onshore_wind_cost,1984,0.36901492,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1985,0.34263808,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1986,0.30412003,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1987,0.29504934,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1988,0.2432522,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1989,0.22499196,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1990,0.23924543,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1991,0.22948527,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1992,0.22991455,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1993,0.24186543,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1994,0.22781546,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1995,0.23817404,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1996,0.21270302,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1997,0.18611467,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1998,0.17446508,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,1999,0.17177014,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2000,0.1839318,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2001,0.16142775,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2002,0.1492411,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2003,0.13073291,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2004,0.13292666,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2005,0.12446395,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2006,0.12805125,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2007,0.11661135,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2008,0.122769095,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2009,0.1203612,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2010,0.113624774,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2011,0.107712924,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2012,0.098840915,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2013,0.09904958,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2014,0.08761301,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2015,0.07600691,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2016,0.069786325,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2017,0.064790785,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2018,0.0556333,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2019,0.049264044,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2020,0.04092597,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2021,0.036080316,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2022,0.03402001,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2023,0.033140354,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2024,0.03428341,constant 2025 USD per kWh,,False,owid_lcoe
+onshore_wind_cost,2025,0.032949988,constant 2025 USD per kWh,,False,owid_lcoe
+fossil_heat_rate,1949,14823.76598411205,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1950,14267.68139215811,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1951,13666.950686631995,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1952,13348.796056961202,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1953,12942.405541575801,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1954,12253.064195089259,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1955,11809.181765422929,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1956,11551.146928271459,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1957,11447.926316079007,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1958,11155.58706128346,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1959,10958.25281282902,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1960,10780.190273508038,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1961,10632.299074548897,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1962,10559.593948915332,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1963,10495.721617486803,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1964,10471.153430879358,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1965,10426.430211509345,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1966,10472.072983696738,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1967,10451.124703160764,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1968,10442.982645373053,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1969,10522.521744816126,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1970,10621.391580918364,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1971,10627.079939465824,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1972,10549.037077011053,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1973,10594.008439103143,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1974,10637.464704658852,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1975,10537.358290136646,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1976,10486.89103261787,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1977,10580.61126080912,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1978,10643.890581602152,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1979,10629.669835621839,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1980,10568.135729789537,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1981,10547.76834546733,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1982,10621.101829464897,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1983,10565.199430450626,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1984,10520.415385552631,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1985,10459.466215461702,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1986,10483.702923589834,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1987,10429.802503561355,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1988,10351.368467161547,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1989,10409.288625930561,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1990,10427.067434889881,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1991,10415.699353521302,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1992,10358.431085604754,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1993,10343.618396840266,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1994,10367.53334469608,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1995,10363.006976869523,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1996,10383.555365819142,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1997,10385.111653461418,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1998,10404.554034351742,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,1999,10393.472290085865,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2000,10387.670999504555,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2001,10304.664808672478,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2002,10165.061318919434,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2003,10113.401380308731,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2004,10040.97410074055,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2005,10017.980259094069,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2006,9940.430258547589,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2007,9901.303447106166,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2008,9879.29025289957,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2009,9790.17698162025,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2010,9780.5070511748,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2011,9745.01723305955,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2012,9543.249436664504,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2013,9568.960190509672,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2014,9537.794661959,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2015,9339.022865089897,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2016,9294.98404004468,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2017,9269.936997439347,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2018,9166.931228867656,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2019,8969.849727440524,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2020,8851.035947720284,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2021,8915.850877923087,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2022,8881.929886042251,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2023,8697.866619792121,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2024,8677.627966302056,Btu per kWh,,False,eia_power_fuel
+fossil_heat_rate,2025,8762.806916955677,Btu per kWh,,False,eia_power_fuel
+corn_yield,1866,24.3,bushels per acre,,False,usda_feed_grains
+corn_yield,1867,24.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1868,26.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1869,21.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1870,29.3,bushels per acre,,False,usda_feed_grains
+corn_yield,1871,27.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1872,29.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1873,22.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1874,22.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1875,27.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1876,26.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1877,25.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1878,26.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1879,28.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1880,27.3,bushels per acre,,False,usda_feed_grains
+corn_yield,1881,19.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1882,26.5,bushels per acre,,False,usda_feed_grains
+corn_yield,1883,24.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1884,28.3,bushels per acre,,False,usda_feed_grains
+corn_yield,1885,28.6,bushels per acre,,False,usda_feed_grains
+corn_yield,1886,24.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1887,21.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1888,29.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1889,29.5,bushels per acre,,False,usda_feed_grains
+corn_yield,1890,22.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1891,29.6,bushels per acre,,False,usda_feed_grains
+corn_yield,1892,24.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1893,23.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1894,20.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1895,28.0,bushels per acre,,False,usda_feed_grains
+corn_yield,1896,30.0,bushels per acre,,False,usda_feed_grains
+corn_yield,1897,25.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1898,26.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1899,28.0,bushels per acre,,False,usda_feed_grains
+corn_yield,1900,28.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1901,18.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1902,28.5,bushels per acre,,False,usda_feed_grains
+corn_yield,1903,26.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1904,28.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1905,30.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1906,31.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1907,27.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1908,26.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1909,26.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1910,27.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1911,24.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1912,29.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1913,22.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1914,25.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1915,28.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1916,24.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1917,26.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1918,23.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1919,26.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1920,29.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1921,27.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1922,26.3,bushels per acre,,False,usda_feed_grains
+corn_yield,1923,27.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1924,22.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1925,27.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1926,25.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1927,26.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1928,26.3,bushels per acre,,False,usda_feed_grains
+corn_yield,1929,25.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1930,20.5,bushels per acre,,False,usda_feed_grains
+corn_yield,1931,24.5,bushels per acre,,False,usda_feed_grains
+corn_yield,1932,26.5,bushels per acre,,False,usda_feed_grains
+corn_yield,1933,22.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1934,18.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1935,24.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1936,18.6,bushels per acre,,False,usda_feed_grains
+corn_yield,1937,28.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1938,27.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1939,29.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1940,28.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1941,31.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1942,35.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1943,32.6,bushels per acre,,False,usda_feed_grains
+corn_yield,1944,33.0,bushels per acre,,False,usda_feed_grains
+corn_yield,1945,33.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1946,37.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1947,28.6,bushels per acre,,False,usda_feed_grains
+corn_yield,1948,43.0,bushels per acre,,False,usda_feed_grains
+corn_yield,1949,38.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1950,38.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1951,36.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1952,41.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1953,40.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1954,39.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1955,42.0,bushels per acre,,False,usda_feed_grains
+corn_yield,1956,47.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1957,48.3,bushels per acre,,False,usda_feed_grains
+corn_yield,1958,52.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1959,53.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1960,54.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1961,62.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1962,64.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1963,67.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1964,62.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1965,74.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1966,73.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1967,80.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1968,79.5,bushels per acre,,False,usda_feed_grains
+corn_yield,1969,85.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1970,72.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1971,88.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1972,97.0,bushels per acre,,False,usda_feed_grains
+corn_yield,1973,91.3,bushels per acre,,False,usda_feed_grains
+corn_yield,1974,71.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1975,86.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1976,87.953,bushels per acre,,False,usda_feed_grains
+corn_yield,1977,90.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1978,101.0,bushels per acre,,False,usda_feed_grains
+corn_yield,1979,109.5,bushels per acre,,False,usda_feed_grains
+corn_yield,1980,91.0,bushels per acre,,False,usda_feed_grains
+corn_yield,1981,108.9,bushels per acre,,False,usda_feed_grains
+corn_yield,1982,113.2,bushels per acre,,False,usda_feed_grains
+corn_yield,1983,81.1,bushels per acre,,False,usda_feed_grains
+corn_yield,1984,106.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1985,118.0,bushels per acre,,False,usda_feed_grains
+corn_yield,1986,119.4,bushels per acre,,False,usda_feed_grains
+corn_yield,1987,119.8,bushels per acre,,False,usda_feed_grains
+corn_yield,1988,84.6,bushels per acre,,False,usda_feed_grains
+corn_yield,1989,116.3,bushels per acre,,False,usda_feed_grains
+corn_yield,1990,118.5,bushels per acre,,False,usda_feed_grains
+corn_yield,1991,108.6,bushels per acre,,False,usda_feed_grains
+corn_yield,1992,131.5,bushels per acre,,False,usda_feed_grains
+corn_yield,1993,100.7,bushels per acre,,False,usda_feed_grains
+corn_yield,1994,138.6,bushels per acre,,False,usda_feed_grains
+corn_yield,1995,113.4803,bushels per acre,,False,usda_feed_grains
+corn_yield,1996,127.0932,bushels per acre,,False,usda_feed_grains
+corn_yield,1997,126.692,bushels per acre,,False,usda_feed_grains
+corn_yield,1998,134.4375,bushels per acre,,False,usda_feed_grains
+corn_yield,1999,133.7922,bushels per acre,,False,usda_feed_grains
+corn_yield,2000,136.8726,bushels per acre,,False,usda_feed_grains
+corn_yield,2001,138.1832,bushels per acre,,False,usda_feed_grains
+corn_yield,2002,129.3349,bushels per acre,,False,usda_feed_grains
+corn_yield,2003,142.1867,bushels per acre,,False,usda_feed_grains
+corn_yield,2004,160.3344,bushels per acre,,False,usda_feed_grains
+corn_yield,2005,147.9317,bushels per acre,,False,usda_feed_grains
+corn_yield,2006,149.0858,bushels per acre,,False,usda_feed_grains
+corn_yield,2007,150.692,bushels per acre,,False,usda_feed_grains
+corn_yield,2008,153.2799,bushels per acre,,False,usda_feed_grains
+corn_yield,2009,164.3874,bushels per acre,,False,usda_feed_grains
+corn_yield,2010,152.5591,bushels per acre,,False,usda_feed_grains
+corn_yield,2011,146.8062,bushels per acre,,False,usda_feed_grains
+corn_yield,2012,123.1055,bushels per acre,,False,usda_feed_grains
+corn_yield,2013,158.1357,bushels per acre,,False,usda_feed_grains
+corn_yield,2014,170.9919,bushels per acre,,False,usda_feed_grains
+corn_yield,2015,168.4391,bushels per acre,,False,usda_feed_grains
+corn_yield,2016,174.6212,bushels per acre,,False,usda_feed_grains
+corn_yield,2017,176.585,bushels per acre,,False,usda_feed_grains
+corn_yield,2018,176.4427,bushels per acre,,False,usda_feed_grains
+corn_yield,2019,167.5286,bushels per acre,,False,usda_feed_grains
+corn_yield,2020,171.4378,bushels per acre,,False,usda_feed_grains
+corn_yield,2021,176.7048,bushels per acre,,False,usda_feed_grains
+corn_yield,2022,173.4392,bushels per acre,,False,usda_feed_grains
+corn_yield,2023,177.3348,bushels per acre,,False,usda_feed_grains
+corn_yield,2024,179.3194,bushels per acre,,False,usda_feed_grains
+corn_yield,2025,186.5201,bushels per acre,,False,usda_feed_grains
+corn_yield,2026,179.5745,bushels per acre,,True,usda_feed_grains
+vehicle_fuel_economy,1975,13.1,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1976,14.2,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1977,15.1,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1978,15.8,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1979,15.9,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1980,19.2,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1981,20.5,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1982,21.1,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1983,21.0,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1984,21.0,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1985,21.3,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1986,21.8,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1987,22.0,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1988,21.9,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1989,21.4,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1990,21.2,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1991,21.3,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1992,20.8,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1993,20.9,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1994,20.4,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1995,20.5,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1996,20.4,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1997,20.2,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1998,20.1,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,1999,19.7,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2000,19.8,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2001,19.6,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2002,19.5,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2003,19.6,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2004,19.3,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2005,19.9,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2006,20.1,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2007,20.6,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2008,21.0,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2009,22.4,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2010,22.6,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2011,22.3,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2012,23.6,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2013,24.2,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2014,24.1,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2015,24.6,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2016,24.7,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2017,24.9,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2018,25.1,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2019,24.9,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2020,25.4,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2021,25.4,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2022,26.0,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2023,27.1,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2024,27.2,real-world miles per gallon,,False,epa_automotive_trends
+vehicle_fuel_economy,2025,28.1,real-world miles per gallon,,True,epa_automotive_trends
+launch_cost,1962,14900.0,constant 2021 USD per kg,Kosmos,False,owid_launch_cost
+launch_cost,1963,14900.0,constant 2021 USD per kg,Kosmos,False,owid_launch_cost
+launch_cost,1964,14900.0,constant 2021 USD per kg,Kosmos,False,owid_launch_cost
+launch_cost,1965,8200.0,constant 2021 USD per kg,Proton,False,owid_launch_cost
+launch_cost,1966,8200.0,constant 2021 USD per kg,Proton,False,owid_launch_cost
+launch_cost,1967,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1968,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1969,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1970,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1971,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1972,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1973,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1974,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1975,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1976,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1977,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1978,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1979,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1980,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1981,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1982,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1983,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1984,5400.0,constant 2021 USD per kg,Saturn V,False,owid_launch_cost
+launch_cost,1985,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1986,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1987,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1988,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1989,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1990,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1991,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1992,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1993,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1994,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1995,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1996,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1997,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1998,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,1999,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2000,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2001,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2002,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2003,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2004,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2005,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2006,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2007,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2008,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2009,5100.0,constant 2021 USD per kg,Zenit 2,False,owid_launch_cost
+launch_cost,2010,2600.0,constant 2021 USD per kg,Falcon 9,False,owid_launch_cost
+launch_cost,2011,2600.0,constant 2021 USD per kg,Falcon 9,False,owid_launch_cost
+launch_cost,2012,2600.0,constant 2021 USD per kg,Falcon 9,False,owid_launch_cost
+launch_cost,2013,2600.0,constant 2021 USD per kg,Falcon 9,False,owid_launch_cost
+launch_cost,2014,2600.0,constant 2021 USD per kg,Falcon 9,False,owid_launch_cost
+launch_cost,2015,2600.0,constant 2021 USD per kg,Falcon 9,False,owid_launch_cost
+launch_cost,2016,2600.0,constant 2021 USD per kg,Falcon 9,False,owid_launch_cost
+launch_cost,2017,2600.0,constant 2021 USD per kg,Falcon 9,False,owid_launch_cost
+launch_cost,2018,1500.0,constant 2021 USD per kg,Falcon Heavy,False,owid_launch_cost
+launch_cost,2019,1500.0,constant 2021 USD per kg,Falcon Heavy,False,owid_launch_cost
+sequencing_cost,2001,173174924.6980638,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2002,109966032.03886345,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2003,70263279.79115763,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2004,31562535.287952527,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2005,22750513.703834705,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2006,16727232.631670909,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2007,11098140.152609449,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2008,512144.0052982671,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2009,105545.07933138323,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2010,42951.718995173906,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2011,11082.763299058719,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2012,8274.95428862894,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2013,7042.700265864746,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2014,5450.721443354638,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2015,1691.5177253249951,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2016,1577.1315327413597,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2017,1333.6158741559204,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2018,1579.8937849796184,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2019,763.520559108521,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2020,636.8537879114639,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2021,539.4581701725506,constant 2025 USD per genome,,False,nhgri_sequencing
+sequencing_cost,2022,577.127486447521,constant 2025 USD per genome,,False,nhgri_sequencing
