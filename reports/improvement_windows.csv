@@ -65,6 +65,12 @@ computer_prices,2011,2019,8,"BEA investment chained price index, 2017=100; not t
 computer_prices,2019,2025,6,"BEA investment chained price index, 2017=100; not task performance",-0.9416352180345628,log-points/year,available
 computer_prices,2021,2025,4,"BEA investment chained price index, 2017=100; not task performance",-1.5264877096842364,log-points/year,available
 computer_prices,2011,2025,14,"BEA investment chained price index, 2017=100; not task performance",0.01729855249401811,log-points/year,available
+fda_nme,1950,1973,23,"approvals per year; definition changes 1951, 1977 and 2004",,units/year,unavailable_or_definition_break
+fda_nme,1997,2011,14,"approvals per year; definition changes 1951, 1977 and 2004",,units/year,unavailable_or_definition_break
+fda_nme,2011,2019,8,"approvals per year; definition changes 1951, 1977 and 2004",2.25,units/year,available
+fda_nme,2019,2022,3,"approvals per year; definition changes 1951, 1977 and 2004",-3.6666666666666665,units/year,available
+fda_nme,2021,2022,1,"approvals per year; definition changes 1951, 1977 and 2004",-13.0,units/year,available
+fda_nme,2011,2022,11,"approvals per year; definition changes 1951, 1977 and 2004",0.6363636363636364,units/year,available
 household_income,1950,1973,23,publisher real USD/household; price base recorded in table,,log-points/year,unavailable_or_definition_break
 household_income,1997,2011,14,publisher real USD/household; price base recorded in table,-0.03301629864697129,log-points/year,available
 household_income,2011,2019,8,publisher real USD/household; price base recorded in table,,log-points/year,unavailable_or_definition_break

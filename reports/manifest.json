@@ -1,23 +1,27 @@
 {
-  "processed_manifest_sha256": "e34a4bf97f6c70f6c68a52a9c88db58a18f484fd02495100718085dbb17dbddd",
+  "processed_manifest_sha256": "83a741d3a7963741a114a2966219962010a507426397bb8a58a8ca0d13651d53",
   "code_sha256": {
-    "analysis.py": "32c34e41600874cd9a8b629a7780a2a0295ceacf761aebc8e6c2f7c003e1f71f",
+    "analysis.py": "a0b67f39b82cfbded2fd1943746e054d9e96cc8b562c492891ee000f821bd6c9",
+    "baseline_report.py": "63b8ab89eb56c92a948567528eb3f0b6134b33c8a7e3b20d2c92741e9c0b5b2f",
     "sector_analysis.py": "543f85ddf6303cdbb38f2f50186d091020996e955b7b43de3d01d881f706d99e",
     "registry.py": "c312c55114f2d2350558f4cb93370c770b77932ae9b6cf74804dd3ce85c48cc1",
     "inference.py": "276a5978f068607045d2b9729f614af6efa0388ed18c9fa152e9217776fbaf46",
     "breadth.py": "a5fe03c594c1683603fb334d1059d15c752ceb20f99e2577ba4a564484bcf92e",
-    "synthesis.py": "2db44dfddceccc82b42d3a37d07dad31ab2a1788ea6ef52f531b60ee723e4ee9",
+    "synthesis.py": "9fc7f273181b47d254f621587a4a2bb6b17297587a33eddc36d5cb2f45edad09",
     "holistic_analysis.py": "b5ec8a3f0b3531b860a7765ad922c278294a6372756c6e516102cdb6475e711a",
-    "international.py": "4afd510e4c7d140ff478d4d5a8f0486ef9091185faaa517d7adb2da2356cc053",
+    "international.py": "a20d705881b3af86fd18abb51af8664294c012702d6f65b80198ce002e5f4e48",
     "causal_analysis.py": "e899839d6d4d6704f011d224ccb46b09ea5021b8a56f11c6f2fdfc627e2ea8c1",
-    "chapters.py": "74a36312789337d905cd4a985ef951fbf202d314d52b1a6c73c4234956fb713b",
-    "robustness.py": "1100ca06acfdd42462e68199c6272eba7d48599c7eb2acc529bb0b502d3fd60c"
+    "chapters.py": "fee5f67f22948333b461736a92befa3f34fbf4f723bf5448e3ebe55152a720aa",
+    "robustness.py": "1100ca06acfdd42462e68199c6272eba7d48599c7eb2acc529bb0b502d3fd60c",
+    "frontier_analysis.py": "3686985369842fb67f1cdb204f24f33b6e612302a6dee17a2a12bd7a1937b6d3",
+    "preregistration.py": "98aa60ecdc5f1d90af3be855152407155cc31998b738048aedc8b1ffe1b3caca"
   },
   "research_inputs_sha256": {
-    "research/metrics.toml": "2c153028b0f43e330541547e32fefce42951c9e067a62fdfcb090424e96164f5",
-    "research/claims.toml": "5214ce806c3ce2eb3b19d2ab2583646e17d7c3f9abf906bba29b8bbc6448fef5",
+    "research/metrics.toml": "583b51ddb9d42cfaca1bd106b682184f267d7fac07de033a31c8cf49b6549da6",
+    "research/claims.toml": "9e947198fd93eb314081a0c53d6a2c75908ad4bf0820293baddbb3b0008f826c",
     "research/sector_domain_map.csv": "021240593f65c48e86ab392e8d34c5e4c02daeddb1454e2b05085d9a7a41070f",
-    "research/causal_studies.toml": "2901307c2a1bc87d0e555ac351fa14a9fc15aceda305d6596a015f09759ce45f"
+    "research/causal_studies.toml": "2901307c2a1bc87d0e555ac351fa14a9fc15aceda305d6596a015f09759ce45f",
+    "research/preregistration.toml": "385c8367b6e2dbc60d3edf818bbe40b6c3d3d0ddcdf8c13c2b1f244856082111"
   },
   "requirements_lock_sha256": "3257a7f69af26c86e67886cb35ebc93fed2f6f9dc19868812021ee575c113999",
   "statistical_environment": {
@@ -29,11 +33,11 @@
   "files": [
     {
       "path": "reports/pilot.json",
-      "sha256": "1444799f21f21977e48f6eee8966c9750523605b821a8c35a54f4e41134a6ccb"
+      "sha256": "11a44d5b38d27a684360c4d3f523a391c250572d116ff99e3510a64ee84143f3"
     },
     {
       "path": "reports/pilot.md",
-      "sha256": "1934ff29d48cbde0f18bf12ec146cd06af097cdeb6608bb5b3239b587d24cc0a"
+      "sha256": "4871154809ba60dbc22f3629ff0987331b716f5a9402e2ba3fc3416aca4778df"
     },
     {
       "path": "reports/productivity_windows.csv",
@@ -89,7 +93,7 @@
     },
     {
       "path": "reports/improvement_windows.csv",
-      "sha256": "58b544d29815ee96f333873f1375ce7c214ffee2df6d121f053a778c60907696"
+      "sha256": "9937b27b54d12858fdfe95c12e5a0fdc9c2a0eb2126d95c322139ca04021ce0c"
     },
     {
       "path": "reports/rate_comparisons.csv",
@@ -113,23 +117,39 @@
     },
     {
       "path": "reports/baseline_sensitivity.csv",
-      "sha256": "a12873005797cda9a8281531c1e025ed4c9fe5c2ca43e1b79df77d8c83f7930f"
+      "sha256": "11009b6bc0bdc5155f334b8e213c351efeeb832f007a9db00483ea4aef158f2b"
     },
     {
       "path": "reports/direction_ledger.csv",
-      "sha256": "e22349ed7d20a93bcc52fa5628501684ebff0418bb5253a67e06213f9ca5f471"
+      "sha256": "a1154c08d85a8559bc9e2f58a1e68e241d69007cdf4454e472e4ccfdea619a06"
+    },
+    {
+      "path": "reports/fda_approval_periods.csv",
+      "sha256": "10c4118526e3e0c12132f9a36e6221f9e64791aee535941df94a3968cae47804"
+    },
+    {
+      "path": "reports/peer_median_income_growth.csv",
+      "sha256": "12e66b01413b87d501af972316041b320f922ba615203f4d2e828cf911987632"
+    },
+    {
+      "path": "reports/income_significance.csv",
+      "sha256": "e0f3809e93b2a83880294b775dafbb3457d369bcc8b5a965a7193e1c1b824e30"
+    },
+    {
+      "path": "reports/preregistration_status.csv",
+      "sha256": "77fd3b6c4ea13ae616523eaf62cfd33941fd5d7c94e95225a7d3f1e756168a74"
     },
     {
       "path": "reports/overview.md",
-      "sha256": "06a1ceef40c93fcfcfd6dbccb69c7b376786dfa6914f23ac90d621b423368569"
+      "sha256": "14c1a60180338fb1baffa73e600485641ebe022020e232dcf81a57d3614a62a8"
     },
     {
       "path": "reports/claims.json",
-      "sha256": "010dcd46a03b69c25d42c289720344366813549fd3778a1b1b7a685aa8e6005b"
+      "sha256": "db65aaa572da7b366d5299ef73cfbbbe7fb4409deed96f166e4d4028e2f02b74"
     },
     {
       "path": "README.md",
-      "sha256": "1a3c45435a23f30477a66356f853b67e8c8e554e98b153c43256756bc221e177"
+      "sha256": "8dba09cfc0d313bb82ec16468f0dd939a5d01a9c79824e47cd30aec6cc401c39"
     },
     {
       "path": "reports/holistic_outcome_comparisons.csv",
@@ -141,7 +161,7 @@
     },
     {
       "path": "reports/international.md",
-      "sha256": "1ebbe7bafad04e8a51e5e8009e40921007614bdebca0d29dde99225dc935cf6c"
+      "sha256": "909c350605da56c52304ef5845f3fffa9dcb213415bf8824cca6602186d50342"
     },
     {
       "path": "reports/peer_comparisons.csv",
@@ -169,7 +189,7 @@
     },
     {
       "path": "reports/chapters/economy.md",
-      "sha256": "8ff32bd6e681c30ed32fd71faa0d8ae949ef49edd0a22ffa881a192ba52602bb"
+      "sha256": "521aae6e2ba539bf8e2d2b431bc75223f0cc76cfde3207f4b7c7264d64c51956"
     },
     {
       "path": "reports/chapters/energy.md",
@@ -177,11 +197,11 @@
     },
     {
       "path": "reports/chapters/health.md",
-      "sha256": "b43994991fa97e46b112dea3258eb6a6eff669e2f897c3ab220bc82ba64ae3b4"
+      "sha256": "43f4c53144d802484aef26441343908b857723ec9bf719a839a054d03e35d27e"
     },
     {
       "path": "reports/chapters/computing.md",
-      "sha256": "2a27bd7eafdc6ba8bee920f976ad3c73c6838dab84f976d721c46b303f9aa531"
+      "sha256": "6a8d3f78a3b11887c7fd39d78f6d2ad1207e3c187d96f111a4ac5a45f60d3efb"
     },
     {
       "path": "reports/chapters/built_environment.md",
@@ -190,6 +210,10 @@
     {
       "path": "reports/chapters/transport.md",
       "sha256": "f983108889bbec1cf5d60021ffd12c76143e04bddbaa70ef819fd81dff8c1b71"
+    },
+    {
+      "path": "reports/chapters/space.md",
+      "sha256": "e0512940e4e4eb97b534cf1f18113bf85b49bf32bf888a31b6a153f09a6cde93"
     },
     {
       "path": "reports/chapters/agriculture.md",
@@ -217,7 +241,7 @@
     },
     {
       "path": "reports/chapters/README.md",
-      "sha256": "5655298f6491ee5ee4476e8ce80d2d690f26abf4108d5aed66563bf51ee533ff"
+      "sha256": "d6852e7977af735b28e46d7f755c27576798d6175c4911c2410da4653a40f3c6"
     }
   ]
 }

@@ -76,6 +76,13 @@ Computer investment price index,computer_prices,capability_context,computing,low
 Computer investment price index,computer_prices,capability_context,computing,lower,2015,2025,100.913,103.929,2.988713049854841,percent,worsened
 Computer investment price index,computer_prices,capability_context,computing,lower,2015,2019,100.913,98.22,-2.668635359170768,percent,improved
 Computer investment price index,computer_prices,capability_context,computing,lower,2019,2025,98.22,103.929,5.812461820403181,percent,worsened
+FDA new molecular entity approvals,fda_nme,capability,health,higher,2007,2022,18.0,37.0,19.0,"approvals per year; definition changes 1951, 1977 and 2004",improved
+FDA new molecular entity approvals,fda_nme,capability,health,higher,2007,2019,18.0,48.0,30.0,"approvals per year; definition changes 1951, 1977 and 2004",improved
+FDA new molecular entity approvals,fda_nme,capability,health,higher,2011,2022,30.0,37.0,7.0,"approvals per year; definition changes 1951, 1977 and 2004",improved
+FDA new molecular entity approvals,fda_nme,capability,health,higher,2011,2019,30.0,48.0,18.0,"approvals per year; definition changes 1951, 1977 and 2004",improved
+FDA new molecular entity approvals,fda_nme,capability,health,higher,2015,2022,45.0,37.0,-8.0,"approvals per year; definition changes 1951, 1977 and 2004",worsened
+FDA new molecular entity approvals,fda_nme,capability,health,higher,2015,2019,45.0,48.0,3.0,"approvals per year; definition changes 1951, 1977 and 2004",improved
+FDA new molecular entity approvals,fda_nme,capability,health,higher,2019,2022,48.0,37.0,-11.0,"approvals per year; definition changes 1951, 1977 and 2004",worsened
 Real median household income,household_income,outcome,households,higher,2007,2025,74810.0,87460.0,,,not_like_for_like
 Real median household income,household_income,outcome,households,higher,2007,2019,74810.0,85320.0,,,not_like_for_like
 Real median household income,household_income,outcome,households,higher,2011,2025,69070.0,87460.0,,,not_like_for_like

@@ -453,9 +453,10 @@ def source_requests(end_year: int) -> list[dict]:
                 "rights": "Federal government data; cite BLS.",
             }
         )
+    from .frontier_sources import source_requests as frontier_requests
     from .holistic_sources import source_requests as holistic_requests
 
-    return sources + holistic_requests()
+    return sources + holistic_requests() + frontier_requests()
 
 
 def extract_workbook(data: bytes, source: dict) -> bytes:
@@ -535,6 +536,14 @@ def validate_download(source: dict, data: bytes) -> None:
         payload = json.loads(data)
         if payload.get("nonRedistributable") is not False or not payload.get("origins"):
             raise ValueError(f"{source['id']}: missing redistribution/provenance declaration")
+    elif source["format"] == "csv_columns":
+        import csv
+        from io import StringIO
+
+        reader = csv.reader(StringIO(data.decode("utf-8-sig")))
+        header = next(reader, [])
+        if not set(source["required_columns"]) <= set(header) or next(reader, None) is None:
+            raise ValueError(f"{source['id']}: missing required columns or rows")
     elif source["format"] == "owid_metadata":
         payload = json.loads(data)
         if not isinstance(payload.get("columns"), dict) or not payload.get("chart"):

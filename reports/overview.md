@@ -78,17 +78,17 @@ Mean one-unit building duration changed +12.1% since 2011, from 6.6 to 7.4 month
 
 <a id="households"></a>
 
-### 6. Output growth and typical-household income tell different stories
+### 6. Typical household income rose, but less than output per person
 
-Real median household money income changed +2.5% in 2019-2025, versus +11.7% for real output per person. The two measures have different populations and deflators; their gap is not an inequality decomposition.
+Real median household money income changed +2.5% in 2019-2025 (95% interval +0.4% to +4.6% from Census margins of error), versus +11.7% for real output per person. Since 2011, bridging Census's own method overlaps, the gain is +23.2% rather than the unadjusted +26.6%.
 
-**Inference:** observed/derived fact. **Limit:** Census pretax household money income is not equivalised disposable income or individual welfare. These are point estimates; no survey significance test is invented.
+**Inference:** observed/derived fact. **Limit:** Census pretax household money income is not equivalised disposable income. The interval treats the 2019 and 2025 samples as independent. The bridged change assumes Census's 2013 and 2017 method effects were constant over time, as Census itself cautions.
 
-**Counterevidence:** Longer income comparisons look stronger but span questionnaire/processing breaks. Household size, hours, taxes/transfers and distribution can change the interpretation.
+**Counterevidence:** The two measures have different populations and deflators, so their gap is not an inequality decomposition. Pandemic-era nonresponse affected income collected in 2020.
 
-**What would change the interpretation:** Comparable disposable-income, percentile, essential-service and distributional outcomes, not GDP alone.
+**What would change the interpretation:** Comparable disposable-income, percentile and essential-service outcomes, not GDP alone.
 
-![Output growth and typical-household income tell different stories](../publication/substack/household_income.png)
+![Typical household income rose, but less than output per person](../publication/substack/income_uncertainty.png)
 
 <a id="agriculture"></a>
 
@@ -108,7 +108,7 @@ USDA accounts estimate farm output at 3.10 times its 1948 level by 2023, with ag
 
 ### 8. U.S. relative performance depends on the outcome
 
-Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. Within the fixed G7, U.S. growth ranks 1 of 7. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.
+Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. Within the fixed G7, U.S. growth ranks 1 of 7. On World Bank median disposable income per person within one survey spell, U.S. growth of 2.75% a year over 2012-2019 ranks 1 of 7 comparable peers. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.
 
 **Inference:** observed/derived fact. **Limit:** These preselected peers are not a representative global sample or an identified policy counterfactual. Country methods/vintages still vary.
 
@@ -131,6 +131,20 @@ NCES grade-4 national means in 2024 were -5.4 scale points in reading and -3.0 i
 **What would change the interpretation:** Recovery across grades and long-term-trend assessments, plus credible evidence on how education technology affects learning.
 
 ![Measured learning has fallen, not risen, alongside new technology](../publication/substack/learning_outcomes.png)
+
+<a id="frontier_examples"></a>
+
+### 10. On the argument's own physical examples, several frontiers moved after 2010
+
+FDA approved 41.6 new molecular entities a year in 2011-2022, versus 23.9 in 2004-2010 under the same definition (rate ratio 1.74, 95% interval 1.33 to 2.28). The cheapest launch to low Earth orbit was $5,400/kg with Saturn V in 1967 and still $5,100 with Zenit 2 in 1985, before Falcon 9 cut it to $2,600 in 2010 and Falcon Heavy to $1,500 in 2018.
+
+**Inference:** observed/derived fact. **Limit:** Approval counts measure output, not therapeutic value or R&D cost per approval. Launch costs are CSIS estimates per vehicle at first launch in constant 2021 dollars, not realised prices with reuse; the series ends with vehicles first launched in 2019.
+
+**Counterevidence:** Approvals vary sharply by year and fell to 37 in 2022. Rising R&D cost per approval is not measured here. The launch break rests on Falcon 9 and Falcon Heavy alone.
+
+**What would change the interpretation:** Value-weighted or cost-per-approval drug evidence, realised launch prices with reuse, and diffusion of these frontiers into ordinary services.
+
+![On the argument's own physical examples, several frontiers moved after 2010](../publication/substack/launch_costs.png)
 
 ## Is growth back to the postwar pace?
 
@@ -182,6 +196,7 @@ Headline takeaways are a selection. To show what the selection leaves out, every
 | One-unit building duration | outcome | 2011-2025 | +0.80 months | worsened | same direction from every comparable baseline | yes |
 | Relative airline fares | outcome | 2011-2025 | -41.14% | improved | same direction from every comparable baseline | yes |
 | Computer investment price index | capability_context | 2011-2025 | -0.24% | improved | direction depends on baseline | no |
+| FDA new molecular entity approvals | capability | 2011-2022 | +7.00 approvals | improved | direction depends on baseline | yes |
 | Real median household income | outcome | 2019-2025 | +2.51% | improved | single comparable baseline; robustness untested | yes |
 | Household income Gini | outcome | 2019-2025 | +0.006 Gini | worsened | single comparable baseline; robustness untested | yes |
 | Fixed-use electricity / income | outcome | 2019-2025 | +0.08 pp | worsened | single comparable baseline; robustness untested | yes |
@@ -194,6 +209,20 @@ Headline takeaways are a selection. To show what the selection leaves out, every
 Endpoint changes in native units for every registered U.S. measure, not only those in the takeaways. Windows crossing a registered definition break are marked not like-for-like rather than computed. A direction is a sign, not a materiality or significance judgement, and directions are never added into a progress score. Roles differ: a capability price falling is not the same kind of evidence as a household outcome improving.
 
 [Full baseline sensitivity](baseline_sensitivity.csv) · [Direction ledger](direction_ledger.csv)
+
+## Registered tests on future data
+
+The era tests above were added after seeing the data, so they cannot confirm themselves. On 2026-12-19 the project registered [confirmatory tests](../research/preregistration.toml) with fixed windows and decision rules, to be evaluated only when the data exist. Editing the registration changes a pinned hash and fails the test suite.
+
+| Test | Question | Needs data through | Status |
+| --- | --- | --- | --- |
+| H1_productivity_pace | Is output-per-hour growth in 2025-2030 still below the 1947-1973 pace? | 2030 | awaiting data |
+| H2_tfp_pace | Is private nonfarm TFP growth in 2025-2030 still below the 1948-1973 pace? | 2030 | awaiting data |
+| H3_life_expectancy | Does NCHS period life expectancy in 2029 exceed its 2019 level by at least 0.5 years? | 2029 | awaiting data |
+| H4_drug_approvals | Do FDA new molecular entity approvals in 2023-2027 exceed the 2004-2010 rate? | 2027 | awaiting data |
+| H5_reading_recovery | Is the 2026 NAEP grade-4 national reading mean not lower than 2024? | 2026 | awaiting data |
+
+[Status table](preregistration_status.csv)
 
 ## Is there evidence of acceleration?
 
@@ -234,6 +263,7 @@ The available evidence contradicts a literal claim of no meaningful progress out
 - [Computing and AI: task capability versus realised use](chapters/computing.md)
 - [Housing, construction and infrastructure delivery](chapters/built_environment.md)
 - [Transport and logistics: a narrow price gain is not the whole system](chapters/transport.md)
+- [Space launch: a long stall, then a break](chapters/space.md)
 - [Agriculture and food: a substantial physical-production counterexample](chapters/agriculture.md)
 - [Manufacturing, materials and automation: inspect the industries](chapters/manufacturing.md)
 - [Learning, public services and market services](chapters/services.md)

@@ -42,7 +42,13 @@ def build_chapters(root: Path, s: dict, f: dict) -> tuple[list[dict], list[dict]
             "and meanings. Their growth gap is not an inequality decomposition. "
             "CPS processing/questionnaire changes limit pre-2017 comparisons. "
             "Source income sampling errors are not supplied in the FRED extract.",
-            "figures": ["era_growth", "productivity", "rate_comparison", "household_income"],
+            "figures": [
+                "era_growth",
+                "productivity",
+                "rate_comparison",
+                "income_uncertainty",
+                "household_income",
+            ],
             "tables": [
                 "productivity_annual",
                 "total_factor_productivity_annual",
@@ -85,8 +91,12 @@ def build_chapters(root: Path, s: dict, f: dict) -> tuple[list[dict], list[dict]
             f"through {f['health_end']}. The pre-pandemic 2011-2019 gain was "
             f"{f['life_gain_precovid']:.1f} years, so the flattening is not solely "
             "a result of choosing the pandemic trough as the endpoint.",
-            "capability": "NHGRI production costs to May 2022; not clinical prices.",
-            "deployment": "National treatment uptake/access are not inferred from cost.",
+            "capability": "NHGRI production costs to May 2022, not clinical prices. FDA "
+            f"approved {f['nme_recent']:.1f} new molecular entities a year in "
+            f"2011-{f['nme_end']} vs {f['nme_prior']:.1f} in 2004-2010 (same definition; "
+            f"rate ratio {f['nme_rr']:.2f}, 95% interval {f['nme_rr_low']:.2f}-"
+            f"{f['nme_rr_high']:.2f}).",
+            "deployment": "National uptake/access are not inferred from approvals or cost.",
             "benefit": "Observed age-adjusted cancer mortality and national period life tables; "
             "selected randomized clinical endpoints are assessed separately.",
             "attribution": "FOURIER/DAPA-HF identify scoped treatment contrasts; EVOLVE supplies "
@@ -97,17 +107,23 @@ def build_chapters(root: Path, s: dict, f: dict) -> tuple[list[dict], list[dict]
             "are not cohort forecasts. International WDI/UN/NCHS differences are "
             "reconciled rather than spliced. Drug-trial benefits do not establish "
             "national uptake, net cost-effectiveness or the absence of harms.",
-            "figures": ["sequencing", "cancer_mortality", "life_expectancy"],
-            "tables": ["sequencing_costs", "cancer_mortality_annual", "life_expectancy_annual"],
+            "figures": ["drug_approvals", "sequencing", "cancer_mortality", "life_expectancy"],
+            "tables": [
+                "fda_new_molecular_entities_annual",
+                "sequencing_costs",
+                "cancer_mortality_annual",
+                "life_expectancy_annual",
+            ],
         },
         "computing": {
             "title": "Computing and AI: task capability versus realised use",
-            "finding": "The published Noy-Zhang randomized writing-task experiment reports "
-            "40% less completion time and 18% higher evaluator-rated quality. "
-            "That is more direct task evidence than treating an investment-price "
-            "index as a compute-performance benchmark, but not a national AI effect.",
-            "capability": "A scoped controlled writing-task result; the BEA hardware price index "
-            "is retained only as accounting/cost context.",
+            "finding": "Peak AI-accelerator performance per release-price dollar doubled every "
+            f"{f['hw_best']:.1f} years at each chip's best precision (95% interval "
+            f"{f['hw_best_low']:.1f}-{f['hw_best_high']:.1f}), but only every "
+            f"{f['hw_fp32']:.1f} years at FP32. A randomized writing experiment found "
+            "40% less task time and 18% higher rated quality. Neither is a national AI effect.",
+            "capability": "Epoch AI accelerator price-performance (fixed-task proxy) and one "
+            "controlled writing-task result; the BEA hardware price index is cost context.",
             "deployment": "Representative firm workflow use is not established by experimental "
             "exposure or self-reported follow-up adoption.",
             "benefit": "Studied task time/rated quality; not measured GDP spillovers.",
@@ -115,11 +131,16 @@ def build_chapters(root: Path, s: dict, f: dict) -> tuple[list[dict], list[dict]
             "Published estimates, not our participant-level reanalysis.",
             "limits": "Short incentivised tasks, selected college-educated participants, "
             "control-group usage and evaluator scores limit transportability. "
-            "There is no stable historical fixed-task performance/cost series here. "
+            "Peak FLOP/s at list price is not delivered performance or AI capability, and "
+            "much of the best-precision trend comes from lower-precision formats. "
             "Near-flat BEA investment prices do not establish computing stagnation. "
             "Computing progress alone cannot refute a thesis that already allows it.",
-            "figures": ["computer_prices"],
-            "tables": ["computer_investment_prices_annual", "industry_productivity_annual"],
+            "figures": ["hardware_price_performance", "computer_prices"],
+            "tables": [
+                "ml_hardware_price_performance",
+                "computer_investment_prices_annual",
+                "industry_productivity_annual",
+            ],
         },
         "built_environment": {
             "title": "Housing, construction and infrastructure delivery",
@@ -155,6 +176,29 @@ def build_chapters(root: Path, s: dict, f: dict) -> tuple[list[dict], list[dict]
             "freight performance or access. Long-run CPI methods also change.",
             "figures": ["airline_fares"],
             "tables": ["airline_fares_annual", "industry_productivity_annual"],
+        },
+        "space": {
+            "title": "Space launch: a long stall, then a break",
+            "finding": "The cheapest launch to low Earth orbit was "
+            f"${f['launch_plateau_cost']:,.0f}/kg with {f['launch_plateau_vehicle']} in "
+            f"{f['launch_plateau_year']} and ${f['launch_stall_cost']:,.0f} with "
+            f"{f['launch_stall_vehicle']} in {f['launch_stall_from']}, then fell to "
+            f"${f['launch_break_cost']:,.0f} with {f['launch_break_vehicle']} in "
+            f"{f['launch_break_year']} and ${f['launch_best_cost']:,.0f} with "
+            f"{f['launch_best_vehicle']} in {f['launch_best_year']} (constant 2021 dollars).",
+            "capability": "CSIS dedicated-launch cost per kg by vehicle, an engineering-cost "
+            "frontier.",
+            "deployment": "Launch counts and realised prices with reuse are not measured here.",
+            "benefit": "Indirect: cheaper launch enables services such as satellite broadband, "
+            "which are not measured.",
+            "attribution": "A descriptive frontier; it does not identify which design, "
+            "management or policy changes caused the break.",
+            "limits": "Estimates at each vehicle's first launch, not prices over its life. The "
+            "series ends with vehicles first launched in 2019, so later reuse gains and "
+            "newer vehicles are absent. The post-stall frontier is "
+            f"{f['launch_post_stall']} alone.",
+            "figures": ["launch_costs"],
+            "tables": ["launch_cost_vehicles"],
         },
         "agriculture": {
             "title": "Agriculture and food: a substantial physical-production counterexample",

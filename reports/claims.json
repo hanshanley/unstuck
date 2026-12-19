@@ -1,5 +1,38 @@
 {
   "facts": {
+    "inc_low": 0.3707721031499998,
+    "inc_high": 4.645636710727168,
+    "inc_p": 0.021450976661360543,
+    "inc_bridged_2011": 23.206712228267957,
+    "inc_unbridged_2011": 26.62516287823946,
+    "nme_recent": 41.583333333333336,
+    "nme_prior": 23.857142857142858,
+    "nme_rr": 1.7430139720558884,
+    "nme_rr_low": 1.3334476580873684,
+    "nme_rr_high": 2.2783779238397273,
+    "nme_end": 2022,
+    "nme_end_count": 37,
+    "nme_rr_low_minus_one": 0.3334476580873684,
+    "launch_plateau_vehicle": "Saturn V",
+    "launch_plateau_year": 1967,
+    "launch_plateau_cost": 5400.0,
+    "launch_stall_vehicle": "Zenit 2",
+    "launch_stall_cost": 5100.0,
+    "launch_stall_from": 1985,
+    "launch_break_vehicle": "Falcon 9",
+    "launch_break_year": 2010,
+    "launch_break_cost": 2600.0,
+    "launch_best_vehicle": "Falcon Heavy",
+    "launch_best_cost": 1500.0,
+    "launch_best_year": 2018,
+    "launch_post_stall": "Falcon 9 and Falcon Heavy",
+    "hw_best": 1.9536499424304297,
+    "hw_best_low": 1.623093434084025,
+    "hw_best_high": 2.45328108691972,
+    "hw_fp32": 4.7359785869814734,
+    "pip_us_growth": 2.7458002561974615,
+    "pip_us_position": 1,
+    "pip_compared": 7,
     "lp_era_recent": 1.6274488635279696,
     "lp_era_postwar": 2.743603800047013,
     "lp_era_slowdown": 1.4250073551926272,
@@ -93,8 +126,8 @@
         "data/processed/total_factor_productivity_annual.csv:index_2017_100",
         "data/processed/real_gdp_per_capita_annual.csv:derived_real_gdp_per_capita_chained_2017_usd"
       ],
-      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
-      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "source_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "snapshot": "2026-12-19T18:17:20.796503+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -118,8 +151,8 @@
         "data/processed/industry_productivity_annual.csv:tfp_index",
         "data/processed/sector_growth_contributions_annual.csv:integrated_tfp_growth_contribution_pp"
       ],
-      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
-      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "source_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "snapshot": "2026-12-19T18:17:20.796503+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -151,8 +184,8 @@
         "data/processed/energy_co2_per_person_annual.csv:energy_co2_metric_tons_per_person",
         "data/processed/electricity_reliability_annual.csv:ieee_all_events_saidi_minutes"
       ],
-      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
-      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "source_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "snapshot": "2026-12-19T18:17:20.796503+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -175,8 +208,8 @@
         "data/processed/cancer_mortality_annual.csv:observed_deaths_per_100k",
         "data/processed/life_expectancy_annual.csv:period_life_expectancy_at_birth_years"
       ],
-      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
-      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "source_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "snapshot": "2026-12-19T18:17:20.796503+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -202,8 +235,8 @@
         "data/processed/construction_time_annual.csv:mean_months_start_to_completion",
         "data/processed/airline_fares_annual.csv:relative_fare_price_2011_100"
       ],
-      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
-      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "source_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "snapshot": "2026-12-19T18:17:20.796503+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -211,27 +244,30 @@
       "require_less_than": [
         "income_change:gdp_2019_change"
       ],
-      "title": "Output growth and typical-household income tell different stories",
+      "require_positive": [
+        "inc_low"
+      ],
+      "title": "Typical household income rose, but less than output per person",
       "kind": "observed/derived fact",
-      "statement": "Real median household money income changed +2.5% in 2019-2025, versus +11.7% for real output per person. The two measures have different populations and deflators; their gap is not an inequality decomposition.",
+      "statement": "Real median household money income changed +2.5% in 2019-2025 (95% interval +0.4% to +4.6% from Census margins of error), versus +11.7% for real output per person. Since 2011, bridging Census's own method overlaps, the gain is +23.2% rather than the unadjusted +26.6%.",
       "metrics": [
         "household_income",
         "household_gini",
         "gdp_person",
         "electricity_budget"
       ],
-      "figure": "household_income",
-      "limitation": "Census pretax household money income is not equivalised disposable income or individual welfare. These are point estimates; no survey significance test is invented.",
-      "counterevidence": "Longer income comparisons look stronger but span questionnaire/processing breaks. Household size, hours, taxes/transfers and distribution can change the interpretation.",
-      "changes_view": "Comparable disposable-income, percentile, essential-service and distributional outcomes, not GDP alone.",
+      "figure": "income_uncertainty",
+      "limitation": "Census pretax household money income is not equivalised disposable income. The interval treats the 2019 and 2025 samples as independent. The bridged change assumes Census's 2013 and 2017 method effects were constant over time, as Census itself cautions.",
+      "counterevidence": "The two measures have different populations and deflators, so their gap is not an inequality decomposition. Pandemic-era nonresponse affected income collected in 2020.",
+      "changes_view": "Comparable disposable-income, percentile and essential-service outcomes, not GDP alone.",
       "metric_refs": [
         "data/processed/household_income_annual.csv:real_median_household_income_usd",
         "data/processed/household_inequality_annual.csv:money_income_gini",
         "data/processed/real_gdp_per_capita_annual.csv:derived_real_gdp_per_capita_chained_2017_usd",
         "data/processed/electricity_affordability_benchmark.csv:fixed_usage_cost_share_of_median_income_pct"
       ],
-      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
-      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "source_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "snapshot": "2026-12-19T18:17:20.796503+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -256,8 +292,8 @@
       "metric_refs": [
         "data/processed/agricultural_productivity_annual.csv:tfp_index"
       ],
-      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
-      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "source_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "snapshot": "2026-12-19T18:17:20.796503+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -269,7 +305,7 @@
       ],
       "title": "U.S. relative performance depends on the outcome",
       "kind": "observed/derived fact",
-      "statement": "Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. Within the fixed G7, U.S. growth ranks 1 of 7. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.",
+      "statement": "Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. Within the fixed G7, U.S. growth ranks 1 of 7. On World Bank median disposable income per person within one survey spell, U.S. growth of 2.75% a year over 2012-2019 ranks 1 of 7 comparable peers. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.",
       "metrics": [
         "peer_gdp",
         "peer_life"
@@ -282,8 +318,8 @@
         "data/processed/peer_real_gdp_annual.csv:value",
         "data/processed/peer_life_expectancy_annual.csv:value"
       ],
-      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
-      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "source_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "snapshot": "2026-12-19T18:17:20.796503+00:00",
       "status": "reviewed_exploratory_interpretation"
     },
     {
@@ -307,8 +343,34 @@
       "metric_refs": [
         "data/processed/learning_outcomes_assessments.csv:mean_scale_score"
       ],
-      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
-      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "source_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "snapshot": "2026-12-19T18:17:20.796503+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    },
+    {
+      "id": "frontier_examples",
+      "require_positive": [
+        "nme_rr_low_minus_one"
+      ],
+      "require_less_than": [
+        "launch_best_cost:launch_break_cost",
+        "launch_break_cost:launch_stall_cost"
+      ],
+      "title": "On the argument's own physical examples, several frontiers moved after 2010",
+      "kind": "observed/derived fact",
+      "statement": "FDA approved 41.6 new molecular entities a year in 2011-2022, versus 23.9 in 2004-2010 under the same definition (rate ratio 1.74, 95% interval 1.33 to 2.28). The cheapest launch to low Earth orbit was $5,400/kg with Saturn V in 1967 and still $5,100 with Zenit 2 in 1985, before Falcon 9 cut it to $2,600 in 2010 and Falcon Heavy to $1,500 in 2018.",
+      "metrics": [
+        "fda_nme"
+      ],
+      "figure": "launch_costs",
+      "limitation": "Approval counts measure output, not therapeutic value or R&D cost per approval. Launch costs are CSIS estimates per vehicle at first launch in constant 2021 dollars, not realised prices with reuse; the series ends with vehicles first launched in 2019.",
+      "counterevidence": "Approvals vary sharply by year and fell to 37 in 2022. Rising R&D cost per approval is not measured here. The launch break rests on Falcon 9 and Falcon Heavy alone.",
+      "changes_view": "Value-weighted or cost-per-approval drug evidence, realised launch prices with reuse, and diffusion of these frontiers into ordinary services.",
+      "metric_refs": [
+        "data/processed/fda_new_molecular_entities_annual.csv:new_molecular_entities"
+      ],
+      "source_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "snapshot": "2026-12-19T18:17:20.796503+00:00",
       "status": "reviewed_exploratory_interpretation"
     }
   ]

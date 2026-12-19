@@ -1,14 +1,16 @@
 {
-  "raw_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
+  "raw_manifest_sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
   "code_sha256": {
-    "sources.py": "3a101c2a6bbd2f87dbd110c0f59b88fad2fd4d12665554dc71e2709e2812011b",
-    "data.py": "753c294e0d3b32149cd2d96816b45f40710694054352da89397c72493551988e",
+    "sources.py": "57cb05224eef676fec1f681172668b30bfdaf97abdc5dadd47468e2d5a87481a",
+    "data.py": "584655effeb63dcaccc6121bea4ef5c15ca4652e9471c0b81ae7bc4408274908",
     "extra_data.py": "f10a880afa64587e25ed2b56de15b90c4d94baf65f1d5232a050b2038ef33b59",
     "postwar_data.py": "d3b55400f7a8a35458096a39a0ab5bc62124905dce4ea3d2a67d237bce0da0e8",
     "sector_data.py": "5fa7e7384897bc8f95ac5cb923cb86b2f5371ff6c41d8d91c1aa12872a4cd663",
     "outcome_data.py": "1288b39514859b18a48736b1075541d7d2ffe3b31fb14d1ba922ed9292b99a5b",
     "holistic_data.py": "0edef86325a8f4748e5b993fb0e3f477a51fdb9d208f831fb8f6061d6b1d8710",
-    "holistic_sources.py": "5270d78c1774afd0fca3f4e168dd9cd93f0d8c78757cf30575ac8aa1dd4f9f11"
+    "holistic_sources.py": "5270d78c1774afd0fca3f4e168dd9cd93f0d8c78757cf30575ac8aa1dd4f9f11",
+    "frontier_data.py": "9c29aaabef43625f3a88443abb1553cba39e315db9b66239398fc8eef4f775fb",
+    "frontier_sources.py": "f146d8c19ea07c4afe7ebace390d8b62351a6f14bacd49b4636065881ff508b7"
   },
   "files": [
     {
@@ -370,6 +372,63 @@
       "first_period": 1973,
       "last_period": 2025,
       "units": "EIA energy CO2 million tonnes x 1000 / BEA population thousands = tonnes/person",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/fda_new_molecular_entities_annual.csv",
+      "sha256": "0106dfcff34f1d1ad2c263645e813f3eb1458d980267fd2bdec6fdf1a4626007",
+      "rows": 85,
+      "first_period": 1938,
+      "last_period": 2022,
+      "units": "FDA new molecular entity approvals per year; definition periods kept separate",
+      "missing_values": {
+        "new_molecular_entities": 2,
+        "nda_approvals": 5
+      }
+    },
+    {
+      "path": "data/processed/census_median_income_moe.csv",
+      "sha256": "8a0e163609da04095da91e90f13bb98b3c55065dc7878721bdac2dab21c741db",
+      "rows": 61,
+      "first_period": 1967,
+      "last_period": 2025,
+      "units": "Census median household income, 2025 C-CPI-U dollars, with 90% MOE",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/census_income_method_bridges.csv",
+      "sha256": "0696247264d66412f4ce787c9b38bcf0960e303449311d2bd1e1d3e7488bb55a",
+      "rows": 2,
+      "first_period": null,
+      "last_period": null,
+      "units": "Published same-year overlaps quantifying the 2013 and 2017 method changes",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/launch_cost_vehicles.csv",
+      "sha256": "e9eb37c9b3576645dbb67b8fa84c1b6817a3296851f1e5363601162c69033d45",
+      "rows": 61,
+      "first_period": null,
+      "last_period": null,
+      "units": "CSIS launch cost per kg to LEO, constant 2021 USD, by vehicle first-launch year",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/ml_hardware_price_performance.csv",
+      "sha256": "d59f120c3475b562f6c1e6619cd418738926616359e9eea4da18aa2f1cccacb0",
+      "rows": 54,
+      "first_period": null,
+      "last_period": null,
+      "units": "Epoch AI ML accelerators: peak FP32 FLOP/s per nominal release-price USD",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/peer_median_income_pip.csv",
+      "sha256": "fe10b2f1034b791abee8994bbfb8b2b7e6667c3391a604e54208d85c2024560a",
+      "rows": 289,
+      "first_period": 1963,
+      "last_period": 2024,
+      "units": "World Bank PIP median income per person per day, 2021 PPP, by comparability spell",
       "missing_values": {}
     }
   ]

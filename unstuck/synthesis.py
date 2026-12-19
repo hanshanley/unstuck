@@ -40,7 +40,43 @@ def claim_facts(s: dict) -> dict:
         (row["subject"], int(row["target_year"])): float(row["difference_points"])
         for row in h["education"]
     }
+    fr = s["frontier"]
+    inc, fda, launch, hw, pip = (fr[k] for k in ("income", "fda", "launch", "hardware", "pip"))
+    frontier_path = launch["frontier"]
     return {
+        "inc_low": inc["since_2019"]["ci95_low_pct"],
+        "inc_high": inc["since_2019"]["ci95_high_pct"],
+        "inc_p": inc["since_2019"]["p_value"],
+        "inc_bridged_2011": inc["bridged_change_2011_pct"],
+        "inc_unbridged_2011": inc["unbridged_change_2011_pct"],
+        "nme_recent": fda["within_definition_test"]["recent_mean"],
+        "nme_prior": fda["within_definition_test"]["prior_mean"],
+        "nme_rr": fda["within_definition_test"]["rate_ratio"],
+        "nme_rr_low": fda["within_definition_test"]["ci95_low"],
+        "nme_rr_high": fda["within_definition_test"]["ci95_high"],
+        "nme_end": fda["latest_year"],
+        "nme_end_count": fda["latest_count"],
+        "nme_rr_low_minus_one": fda["within_definition_test"]["ci95_low"] - 1,
+        "launch_plateau_vehicle": launch["plateau_vehicle"],
+        "launch_plateau_year": launch["plateau_year"],
+        "launch_plateau_cost": launch["plateau_cost"],
+        "launch_stall_vehicle": launch["stall_from_vehicle"],
+        "launch_stall_cost": launch["stall_cost"],
+        "launch_stall_from": launch["stall_from_year"],
+        "launch_break_vehicle": launch["stall_to_vehicle"],
+        "launch_break_year": launch["stall_to_year"],
+        "launch_break_cost": launch["stall_to_cost"],
+        "launch_best_vehicle": frontier_path[-1]["vehicle"],
+        "launch_best_cost": frontier_path[-1]["usd_2021_per_kg_leo"],
+        "launch_best_year": frontier_path[-1]["year"],
+        "launch_post_stall": " and ".join(launch["post_stall_vehicles"]),
+        "hw_best": hw["best_precision"]["doubling_time_years"],
+        "hw_best_low": hw["best_precision"]["doubling_time_ci95"][0],
+        "hw_best_high": hw["best_precision"]["doubling_time_ci95"][1],
+        "hw_fp32": hw["fp32"]["doubling_time_years"],
+        "pip_us_growth": pip["us_growth"],
+        "pip_us_position": pip["us_position"],
+        "pip_compared": pip["compared"],
         "lp_era_recent": era[("labor_productivity", "Since the essay")]["mean_rate"],
         "lp_era_postwar": era[("labor_productivity", "Postwar boom")]["mean_rate"],
         "lp_era_slowdown": era[("labor_productivity", "Slowdown")]["mean_rate"],
@@ -184,6 +220,7 @@ NATIVE_UNITS = {
     "electricity_budget": " pp",
     "reliability": " minutes",
     "learning": " scale points",
+    "fda_nme": " approvals",
 }
 
 
@@ -222,6 +259,23 @@ def ledger_section(summary: dict) -> str:
             "[Direction ledger](direction_ledger.csv)\n\n"
         )
     )
+
+
+def prereg_section(summary: dict) -> str:
+    reg = summary["preregistration"]
+    text = (
+        "## Registered tests on future data\n\n"
+        "The era tests above were added after seeing the data, so they cannot confirm "
+        f"themselves. On {reg['registered']} the project registered "
+        "[confirmatory tests](../research/preregistration.toml) with fixed windows and decision "
+        "rules, to be evaluated only when the data exist. Editing the registration changes a "
+        "pinned hash and fails the test suite.\n\n"
+        "| Test | Question | Needs data through | Status |\n| --- | --- | --- | --- |\n"
+    )
+    for row in reg["hypotheses"]:
+        status = row["status"] if row["verdict"] is None else f"{row['status']}: {row['verdict']}"
+        text += f"| {row['id']} | {row['question']} | {row['required_year']} | {status} |\n"
+    return text + "\n[Status table](preregistration_status.csv)\n\n"
 
 
 def outcome_directions(summary: dict) -> tuple[list[dict], list[dict]]:
@@ -315,6 +369,7 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
         )
     body += era_section(summary)
     body += ledger_section(summary)
+    body += prereg_section(summary)
     body += "## Is there evidence of acceleration?\n\n"
     body += (
         "The primary exploratory comparison uses 1997-2011 versus 2011-latest annual "

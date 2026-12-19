@@ -67,14 +67,15 @@ changes_view = "Fixed-quality construction costs, transport safety/access and in
 [[claims]]
 id = "households"
 require_less_than = ["income_change:gdp_2019_change"]
-title = "Output growth and typical-household income tell different stories"
+require_positive = ["inc_low"]
+title = "Typical household income rose, but less than output per person"
 kind = "observed/derived fact"
-statement = "Real median household money income changed {income_change:+.1f}% in 2019-{income_end}, versus {gdp_2019_change:+.1f}% for real output per person. The two measures have different populations and deflators; their gap is not an inequality decomposition."
+statement = "Real median household money income changed {income_change:+.1f}% in 2019-{income_end} (95% interval {inc_low:+.1f}% to {inc_high:+.1f}% from Census margins of error), versus {gdp_2019_change:+.1f}% for real output per person. Since 2011, bridging Census's own method overlaps, the gain is {inc_bridged_2011:+.1f}% rather than the unadjusted {inc_unbridged_2011:+.1f}%."
 metrics = ["household_income", "household_gini", "gdp_person", "electricity_budget"]
-figure = "household_income"
-limitation = "Census pretax household money income is not equivalised disposable income or individual welfare. These are point estimates; no survey significance test is invented."
-counterevidence = "Longer income comparisons look stronger but span questionnaire/processing breaks. Household size, hours, taxes/transfers and distribution can change the interpretation."
-changes_view = "Comparable disposable-income, percentile, essential-service and distributional outcomes, not GDP alone."
+figure = "income_uncertainty"
+limitation = "Census pretax household money income is not equivalised disposable income. The interval treats the 2019 and {income_end} samples as independent. The bridged change assumes Census's 2013 and 2017 method effects were constant over time, as Census itself cautions."
+counterevidence = "The two measures have different populations and deflators, so their gap is not an inequality decomposition. Pandemic-era nonresponse affected income collected in 2020."
+changes_view = "Comparable disposable-income, percentile and essential-service outcomes, not GDP alone."
 
 [[claims]]
 id = "agriculture"
@@ -94,7 +95,7 @@ id = "peers"
 require_less_than = ["peer_uk_growth:peer_us_growth", "peer_us_growth:peer_korea_growth", "peer_us_life:peer_japan_life"]
 title = "U.S. relative performance depends on the outcome"
 kind = "observed/derived fact"
-statement = "Over the common 2011-{peer_gdp_end} window, real GDP/person changed {peer_us_growth:+.1f}% in the U.S., {peer_uk_growth:+.1f}% in the UK and {peer_korea_growth:+.1f}% in South Korea. Within the fixed G7, U.S. growth ranks {g7_us_position} of {g7_count}. In the matched {peer_life_end} WDI comparison, U.S. life expectancy is {peer_us_life:.1f} years versus Japan's {peer_japan_life:.1f}."
+statement = "Over the common 2011-{peer_gdp_end} window, real GDP/person changed {peer_us_growth:+.1f}% in the U.S., {peer_uk_growth:+.1f}% in the UK and {peer_korea_growth:+.1f}% in South Korea. Within the fixed G7, U.S. growth ranks {g7_us_position} of {g7_count}. On World Bank median disposable income per person within one survey spell, U.S. growth of {pip_us_growth:.2f}% a year over 2012-2019 ranks {pip_us_position} of {pip_compared} comparable peers. In the matched {peer_life_end} WDI comparison, U.S. life expectancy is {peer_us_life:.1f} years versus Japan's {peer_japan_life:.1f}."
 metrics = ["peer_gdp", "peer_life"]
 figure = "peer_gdp_growth"
 limitation = "These preselected peers are not a representative global sample or an identified policy counterfactual. Country methods/vintages still vary."
@@ -112,3 +113,16 @@ figure = "learning_outcomes"
 limitation = "Grade 4 only, repeated cohorts rather than individual learning, and subject-specific scale points rather than percentages. Nothing here attributes the decline to technology, the pandemic or school policy."
 counterevidence = "Scores were broadly flat from 2011 to 2019, so most of the fall is recent. Older students, adults and skills outside reading and mathematics are not measured."
 changes_view = "Recovery across grades and long-term-trend assessments, plus credible evidence on how education technology affects learning."
+
+[[claims]]
+id = "frontier_examples"
+require_positive = ["nme_rr_low_minus_one"]
+require_less_than = ["launch_best_cost:launch_break_cost", "launch_break_cost:launch_stall_cost"]
+title = "On the argument's own physical examples, several frontiers moved after 2010"
+kind = "observed/derived fact"
+statement = "FDA approved {nme_recent:.1f} new molecular entities a year in 2011-{nme_end}, versus {nme_prior:.1f} in 2004-2010 under the same definition (rate ratio {nme_rr:.2f}, 95% interval {nme_rr_low:.2f} to {nme_rr_high:.2f}). The cheapest launch to low Earth orbit was ${launch_plateau_cost:,.0f}/kg with {launch_plateau_vehicle} in {launch_plateau_year} and still ${launch_stall_cost:,.0f} with {launch_stall_vehicle} in {launch_stall_from}, before {launch_break_vehicle} cut it to ${launch_break_cost:,.0f} in {launch_break_year} and {launch_best_vehicle} to ${launch_best_cost:,.0f} in {launch_best_year}."
+metrics = ["fda_nme"]
+figure = "launch_costs"
+limitation = "Approval counts measure output, not therapeutic value or R&D cost per approval. Launch costs are CSIS estimates per vehicle at first launch in constant 2021 dollars, not realised prices with reuse; the series ends with vehicles first launched in 2019."
+counterevidence = "Approvals vary sharply by year and fell to {nme_end_count} in {nme_end}. Rising R&D cost per approval is not measured here. The launch break rests on {launch_post_stall} alone."
+changes_view = "Value-weighted or cost-per-approval drug evidence, realised launch prices with reuse, and diffusion of these frontiers into ordinary services."

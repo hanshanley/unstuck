@@ -23,6 +23,8 @@ GDP/person and household income have different populations, deflators and meanin
 
 ![Economy, productivity and household prosperity](../../publication/substack/rate_comparison.png)
 
+![Economy, productivity and household prosperity](../../publication/substack/income_uncertainty.png)
+
 ![Economy, productivity and household prosperity](../../publication/substack/household_income.png)
 
 

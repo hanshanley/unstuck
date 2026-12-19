@@ -163,6 +163,18 @@ direction = 1
 breaks = []
 panel_keys = ["sector_code"]
 
+[[metrics]]
+id = "fda_nme"
+label = "FDA new molecular entity approvals"
+domain = "health"
+table = "fda_new_molecular_entities_annual"
+field = "new_molecular_entities"
+unit = "approvals per year; definition changes 1951, 1977 and 2004"
+role = "capability"
+change = "difference"
+direction = 1
+breaks = [1951, 1977, 2004]
+
 [digital_groupings]
 core = ["334", "514", "5415"]
 broad = ["334", "511", "513", "514", "5415"]

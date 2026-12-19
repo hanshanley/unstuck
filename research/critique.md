@@ -3,6 +3,8 @@
 This is a self-critique of the study as published at commit `6ca4380`, written
 before the changes it describes. Each item states the weakness, why it matters,
 and the response: **fixed**, **partly addressed** or **accepted limitation**.
+A second round of fixes followed; those responses are marked *Second round*
+and the statuses below are current.
 Numbers quoted here refer to the December 2026 source snapshot; the generated
 [synthesis](../reports/overview.md) is the authoritative, regenerated version.
 
@@ -84,7 +86,7 @@ sensitivity remains, and post-2019 comparisons are labelled too short for
 intervals. The era test still includes pandemic years in 2011–latest, because
 dropping them would be another analyst choice. Only more years can resolve this.
 
-### 6. Forking paths and multiple comparisons — **accepted, disclosed**
+### 6. Forking paths and multiple comparisons — **partly addressed**
 
 *Critique.* With many windows, measures and sensitivities, some comparison will
 look significant by chance; adding tests after a critique compounds this.
@@ -93,6 +95,15 @@ look significant by chance; adding tests after a critique compounds this.
 are labelled post hoc, every contrast and lag sensitivity is published, and no
 claim rests on a single favourable window. A genuinely confirmatory test
 requires out-of-sample years: the registered contracts make that possible.
+
+*Second round.* Five confirmatory tests are now frozen in
+[`preregistration.toml`](preregistration.toml) before their data exist: labor
+productivity growth 2025–2030 against 1947–1973, the same for TFP, life
+expectancy in 2029 against 2019 plus 0.5 years, FDA approvals 2023–2027 against
+2004–2010, and NAEP reading in 2026 against 2024. Each fixes its source,
+estimator, threshold and decision rule. The file's SHA-256 is pinned in the
+tests and printed in the synthesis, so a silent edit fails the build. These
+tests cannot be evaluated yet; everything already published remains exploratory.
 
 ### 7. Productivity is not technology — **accepted limitation**
 
@@ -104,7 +115,7 @@ reallocation. Neither isolates technological progress.
 technology effects. The study pairs them with direct capability, deployment
 and outcome measures for that reason. No data available here can remove this.
 
-### 8. The essay's own examples are only partly tested — **partly addressed**
+### 8. The essay's own examples are only partly tested — **mostly addressed**
 
 *Critique.* The stagnation argument cites specific physical-world examples. A
 fair test should map each to evidence, rather than to whatever data were easiest.
@@ -114,15 +125,34 @@ fair test should map each to evidence, rather than to whatever data were easiest
 | Energy | Solar cost, deployment, real prices, reliability, energy CO2 | Firm delivered-system cost |
 | Transport speed | Relative airline fares only | Journey times, speed, freight |
 | Food and agriculture | USDA farm TFP since 1948 | Food affordability, nutrition |
-| Medicine | Mortality, life expectancy, three assessed RCTs | Drug development cost and approvals |
-| Living standards | GDP/person, median income, Gini | Disposable income, wealth |
-| Computing (conceded) | Hardware prices, one writing RCT | Fixed-task compute-cost series |
-| Space | Not measured | Launch cost and capability |
+| Medicine | Mortality, life expectancy, three assessed RCTs, **FDA new-drug approvals 1946–2022** | Drug development cost per approval |
+| Living standards | GDP/person, median income **with sampling error**, Gini, **peer disposable income** | Wealth |
+| Computing (conceded) | Hardware prices, **ML accelerator price-performance**, one writing RCT | Delivered (not peak) compute per dollar |
+| Space | **Launch cost per kg by vehicle, 1962–2019** | Realised prices with reuse |
 
-Journey times, drug development costs and launch costs remain the most
-important missing tests of the original examples.
+*Second round.* Two of the three most important missing tests are now in the
+study, plus a third that was not on the list:
 
-### 9. The computing chapter is thin — **accepted limitation**
+- **Drug approvals.** FDA approved 41.6 new molecular entities a year in
+  2011–2022, against 23.9 in 2004–2010 under the same definition (rate ratio
+  1.74, 95% interval 1.33–2.28, quasi-Poisson). The FDA series changes
+  definition in 1951, 1977 and 2004, so comparisons stay within a definition.
+  Counts are output, not therapeutic value; R&D cost per approval is still
+  missing because the standard estimates are licensed or paywalled.
+- **Launch cost.** The cheapest dedicated launch to low Earth orbit was
+  $5,400/kg (Saturn V, 1967) and $5,100/kg (Zenit 2, 1985), then $2,600 with
+  Falcon 9 in 2010 and $1,500 with Falcon Heavy in 2018, in 2021 dollars. This
+  is the clearest physical-world plateau-then-break in the study. The CSIS
+  series ends with vehicles first launched in 2019 and gives per-vehicle cost
+  estimates, not realised prices with reuse.
+- **Journey times** are still missing. The ACS commute tables now require a
+  Census API key, and FRED carries only county and state series. Airline fares
+  remain the only transport performance measure.
+
+See the [space](../reports/chapters/space.md) and
+[health](../reports/chapters/health.md) chapters.
+
+### 9. The computing chapter is thin — **partly addressed**
 
 *Critique.* It rests on an investment price index and one short writing
 experiment; there is no fixed-task performance-per-dollar series.
@@ -131,6 +161,14 @@ experiment; there is no fixed-task performance-per-dollar series.
 the central question than physical-world measures. A licensed public hardware
 price-performance series is the natural next addition. Meanwhile no headline
 claims a computing or AI effect.
+
+*Second round.* Epoch AI's machine-learning hardware data (CC BY 4.0) now give
+peak FLOP/s per release-price dollar for 54 priced accelerators, 2008–2025. At
+each chip's best supported precision, price-performance doubled every 2.0 years
+(95% interval 1.6–2.5); at FP32 it doubled every 4.7 years (3.1–10.5). Much of
+the headline gain therefore comes from lower-precision arithmetic rather than
+faster arithmetic at fixed precision. This is peak throughput at list price,
+not delivered performance, total cost of ownership or AI capability.
 
 ### 10. The peer countries were chosen by the analyst — **fixed**
 
@@ -152,7 +190,7 @@ counterexample. The registry rejects any headline takeaway whose kind is
 causal, so assessed studies cannot drive the verdict. Selection within the
 rule is still the analyst's; this is not a systematic review.
 
-### 12. Household income is fragile — **accepted, disclosed**
+### 12. Household income is fragile — **mostly addressed**
 
 *Critique.* Census money income differs from GDP in population, deflator and
 taxes/transfers; survey changes in 2013 and 2017 leave one comparable baseline;
@@ -161,6 +199,27 @@ sampling error is not in the extract.
 *Response.* The takeaway compares 2019–latest only, the ledger marks robustness
 as untested, and no significance is claimed. Equivalised disposable income and
 published Census standard errors are the needed additions.
+
+*Second round.* Both are added.
+
+- **Sampling error.** Census P60 Table 2 publishes 90% margins of error for
+  each year's median. Converted to standard errors, median household income
+  rose 2.5% from 2019 to 2025 (95% interval +0.4% to +4.6%, p = 0.02). The
+  calculation treats the two samples as independent; adjacent CPS samples are
+  positively correlated, so this interval is, if anything, too wide.
+- **Survey breaks.** The same table reports 2017 and 2013 under both the old
+  and new methods. Chaining through those overlaps gives +23.2% from 2011 to
+  2025, against +26.6% from simply joining the published series. The build
+  fails if the overlap ratios change from the published values.
+- **Disposable income abroad.** World Bank PIP median income per person (after
+  taxes and benefits, 2021 PPP) grew 2.75% a year in the U.S. over 2012–2019,
+  first of seven preselected peers. Only countries whose two endpoints share
+  one survey comparability spell are compared; South Korea is excluded rather
+  than bridged. The window ends in 2019 so that no country crosses a pandemic
+  spell break.
+
+Census money income is still pretax and household-based, and PIP is per
+person; the two are never spliced. Wealth is not covered.
 
 ### 13. A direction is not a material change — **accepted, disclosed**
 
@@ -223,7 +282,7 @@ archive remains byte-identical. The corrected claim is in the README.
 Refreshes remain deliberate, but are now safer: claim, conclusion and causal
 guards stop the build if a reviewed direction reverses.
 
-### 18. Code organisation — **accepted limitation**
+### 18. Code organisation — **partly addressed**
 
 *Critique.* `analysis.py` is long and mixes reporting with computation; names
 such as `pilot.md` and `unstuck-pilot.zip` are legacy.
@@ -231,6 +290,25 @@ such as `pilot.md` and `unstuck-pilot.zip` are legacy.
 *Response.* Kept to avoid breaking links and history in the same release as
 substantive fixes. New work lives in focused modules
 (`inference.py`, `robustness.py`, `synthesis.py`) with tests.
+
+*Second round.* The technical-baseline report writer moved out of
+`analysis.py` into [`baseline_report.py`](../unstuck/baseline_report.py), with
+byte-identical output, cutting `analysis.py` by about a third. The new
+evidence lives in its own modules: `frontier_sources.py`, `frontier_data.py`,
+`frontier_analysis.py`, `frontier_charts.py` and `preregistration.py`. The
+legacy `pilot` names are kept so that published links keep working.
+
+## Remaining gaps after the second round
+
+- **Journey times and transport speed.** Blocked by the Census API key
+  requirement; no keyless official series was found.
+- **Drug R&D cost per approval.** The standard estimates are licensed.
+- **Realised launch prices with reuse.** No public series of transacted prices.
+- **Delivered compute per dollar.** Benchmarks at fixed tasks would replace
+  peak throughput at list price.
+- **Productivity is not technology** (item 7). No data can remove this.
+- **Pandemic years** (item 5). Only time resolves it; the preregistered tests
+  are the mechanism.
 
 ## What changed in the answer
 
@@ -240,3 +318,9 @@ productivity growth sits below the postwar pace and near the 1973–1995
 slowdown, and measured outcomes — including learning, which the original
 selection omitted — are mixed. Each part is now guarded so that new data
 which contradict it stop publication rather than leave it stale.
+
+The second round sharpened rather than reversed this. The new frontier
+evidence shows real breaks in specific domains — drug approvals, launch cost
+and AI hardware — while household income growth since 2019 is now shown to be
+statistically distinguishable from zero but modest. Breakthroughs at the
+frontier have not yet been matched by a broad acceleration in productivity.

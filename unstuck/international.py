@@ -33,7 +33,7 @@ def common_history(
     return series, years
 
 
-def analyze_international(root: Path) -> tuple[dict, list[dict]]:
+def analyze_international(root: Path, pip: dict) -> tuple[dict, list[dict]]:
     if set(PEER_ORDER) != PEERS:
         raise ValueError("Peer presentation and source-country definitions differ")
     summary, comparisons = {}, []
@@ -182,6 +182,29 @@ earlier mixed historical sources and later projections are excluded.
     )
     for row in g7_summary["countries"]:
         text += f"| {row['position']} | {row['country']} | {row['change']:+.1f}% |\n"
+    text += (
+        "\n## Household income on a common definition\n\n"
+        "Output growth is not household income. The World Bank Poverty and Inequality "
+        "Platform publishes median income per person after taxes and benefits, in 2021 PPP "
+        "dollars, with survey comparability spells. Annualised growth over "
+        f"{pip['start_year']}-{pip['end_year']} is compared only where both endpoints share "
+        "one spell; the window ends before the pandemic for that reason.\n\n"
+        "| Position | Country | Annualised growth | Status |\n| --- | --- | --- | --- |\n"
+    )
+    for row in sorted(pip["countries"], key=lambda r: r.get("position") or 99):
+        growth = (
+            "N.A."
+            if row["annualized_growth_pct"] is None
+            else f"{row['annualized_growth_pct']:+.2f}%"
+        )
+        text += f"| {row.get('position', '-')} | {row['country']} | {growth} | {row['status']} |\n"
+    text += (
+        "\n![Peer median income growth](../publication/substack/peer_median_income.png)\n\n"
+        "This per-person disposable-income median is a different concept from the Census "
+        "household money-income median in the national chapter; the two are not spliced. "
+        "[Spell-level data](../data/processed/peer_median_income_pip.csv) · "
+        "[Growth comparison](peer_median_income_growth.csv)\n"
+    )
     text += """
 
 ## What this comparison establishes
@@ -189,9 +212,9 @@ earlier mixed historical sources and later projections are excluded.
 Growth and health need not give the same account of relative U.S. performance.
 Peer outcomes help distinguish a general frontier limit from a possible U.S.
 delivery problem, but they do not themselves identify technology, policy or
-healthcare as the cause. Household-equivalised disposable-income comparisons
-are still a distinct gap: U.S. Census household money income cannot be spliced
-onto an OECD disposable-income series or labelled a common international measure.
+healthcare as the cause. The household-income comparison above uses one
+provider's disposable-income definition; U.S. Census household money income is
+never spliced onto it.
 
 All published selected-country observations, including the longer source history,
 remain in the [GDP](../data/processed/peer_real_gdp_annual.csv) and

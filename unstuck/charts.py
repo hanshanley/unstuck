@@ -18,6 +18,13 @@ from PIL import Image, PngImagePlugin
 from .analysis import read_table, verify_analysis
 from .data import number, write_csv
 from .extra_charts import cancer_mortality_chart, solar_cost_chart, tfp_chart
+from .frontier_charts import (
+    drug_chart,
+    hardware_chart,
+    income_uncertainty_chart,
+    launch_chart,
+    peer_income_chart,
+)
 from .holistic_charts import (
     carbon_chart,
     farm_chart,
@@ -388,6 +395,11 @@ def chart_specs() -> list[tuple]:
         ("peer_life_expectancy", peer_life_chart),
         ("learning_outcomes", learning_chart),
         ("outcomes_overview", outcomes_overview),
+        ("income_uncertainty", income_uncertainty_chart),
+        ("drug_approvals", drug_chart),
+        ("launch_costs", launch_chart),
+        ("hardware_price_performance", hardware_chart),
+        ("peer_median_income", peer_income_chart),
     ]
 
 
@@ -422,6 +434,7 @@ def charts(root: Path = ROOT) -> dict:
                 "outcome_charts.py",
                 "inference_charts.py",
                 "holistic_charts.py",
+                "frontier_charts.py",
                 "vizstyle.py",
             )
         },

@@ -61,15 +61,34 @@ The six benchmark countries above were chosen by the analyst. To remove that dis
 | 6 | Italy | +8.4% |
 | 7 | Canada | +8.0% |
 
+## Household income on a common definition
+
+Output growth is not household income. The World Bank Poverty and Inequality Platform publishes median income per person after taxes and benefits, in 2021 PPP dollars, with survey comparability spells. Annualised growth over 2012-2019 is compared only where both endpoints share one spell; the window ends before the pandemic for that reason.
+
+| Position | Country | Annualised growth | Status |
+| --- | --- | --- | --- |
+| 1 | United States | +2.75% | same comparability spell |
+| 2 | Germany | +1.72% | same comparability spell |
+| 3 | United Kingdom | +1.62% | same comparability spell |
+| 4 | Italy | +1.49% | same comparability spell |
+| 5 | Canada | +0.99% | same comparability spell |
+| 6 | France | +0.31% | same comparability spell |
+| 7 | Japan | +0.04% | same comparability spell |
+| - | South Korea | N.A. | excluded: spell break or missing endpoint |
+
+![Peer median income growth](../publication/substack/peer_median_income.png)
+
+This per-person disposable-income median is a different concept from the Census household money-income median in the national chapter; the two are not spliced. [Spell-level data](../data/processed/peer_median_income_pip.csv) · [Growth comparison](peer_median_income_growth.csv)
+
 
 ## What this comparison establishes
 
 Growth and health need not give the same account of relative U.S. performance.
 Peer outcomes help distinguish a general frontier limit from a possible U.S.
 delivery problem, but they do not themselves identify technology, policy or
-healthcare as the cause. Household-equivalised disposable-income comparisons
-are still a distinct gap: U.S. Census household money income cannot be spliced
-onto an OECD disposable-income series or labelled a common international measure.
+healthcare as the cause. The household-income comparison above uses one
+provider's disposable-income definition; U.S. Census household money income is
+never spliced onto it.
 
 All published selected-country observations, including the longer source history,
 remain in the [GDP](../data/processed/peer_real_gdp_annual.csv) and

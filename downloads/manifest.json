@@ -1,7 +1,7 @@
 {
   "file": "unstuck-pilot.zip",
-  "sha256": "f6292a12600744beab31c04a66a639f13177c7c0419742188f6f21228cbfaef7",
-  "bytes": 38497111,
+  "sha256": "6c3222cc5f5116a44ef5e2143592957854e03cba005385da7ee45ae161e1532e",
+  "bytes": 46000886,
   "code_sha256": "26b68d3a84e07f4281f0c9cdded70f02389bf71692f6750bd90e97d0dbd5bedb",
   "files": [
     {
@@ -21,13 +21,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "1a3c45435a23f30477a66356f853b67e8c8e554e98b153c43256756bc221e177",
-      "bytes": 11645
+      "sha256": "8dba09cfc0d313bb82ec16468f0dd939a5d01a9c79824e47cd30aec6cc401c39",
+      "bytes": 12395
     },
     {
       "path": "data/README.md",
-      "sha256": "0613a5d213e3e7666ae407a4d3783978b5d3ba23f90e46e9492f0462218564f8",
-      "bytes": 31746
+      "sha256": "5201f4e020a2bbacf0e32d798c8e41c86d1094d7782dc02ff32dc5fc5a5e9532",
+      "bytes": 33641
     },
     {
       "path": "data/processed/agricultural_productivity_annual.csv",
@@ -43,6 +43,16 @@
       "path": "data/processed/cancer_mortality_annual.csv",
       "sha256": "192d007cb4f247202ab265c0924d98c42422b51355c0508107be2dda5697e170",
       "bytes": 4836
+    },
+    {
+      "path": "data/processed/census_income_method_bridges.csv",
+      "sha256": "0696247264d66412f4ce787c9b38bcf0960e303449311d2bd1e1d3e7488bb55a",
+      "bytes": 314
+    },
+    {
+      "path": "data/processed/census_median_income_moe.csv",
+      "sha256": "8a0e163609da04095da91e90f13bb98b3c55065dc7878721bdac2dab21c741db",
+      "bytes": 5040
     },
     {
       "path": "data/processed/computer_investment_prices_annual.csv",
@@ -95,6 +105,11 @@
       "bytes": 4145
     },
     {
+      "path": "data/processed/fda_new_molecular_entities_annual.csv",
+      "sha256": "0106dfcff34f1d1ad2c263645e813f3eb1458d980267fd2bdec6fdf1a4626007",
+      "bytes": 6367
+    },
+    {
       "path": "data/processed/g7_real_gdp_annual.csv",
       "sha256": "49f4e426a3c797bb23cc3cd223b9246e9663547e31e6103fb8133590bcd3da87",
       "bytes": 39532
@@ -125,6 +140,11 @@
       "bytes": 294413
     },
     {
+      "path": "data/processed/launch_cost_vehicles.csv",
+      "sha256": "e9eb37c9b3576645dbb67b8fa84c1b6817a3296851f1e5363601162c69033d45",
+      "bytes": 2876
+    },
+    {
       "path": "data/processed/learning_official_comparisons.csv",
       "sha256": "13a35226de3cd775f2c0d8134bed977143efb66458725a9909cbd7a6fc88200d",
       "bytes": 1357
@@ -141,8 +161,13 @@
     },
     {
       "path": "data/processed/manifest.json",
-      "sha256": "e34a4bf97f6c70f6c68a52a9c88db58a18f484fd02495100718085dbb17dbddd",
-      "bytes": 14577
+      "sha256": "83a741d3a7963741a114a2966219962010a507426397bb8a58a8ca0d13651d53",
+      "bytes": 16957
+    },
+    {
+      "path": "data/processed/ml_hardware_price_performance.csv",
+      "sha256": "d59f120c3475b562f6c1e6619cd418738926616359e9eea4da18aa2f1cccacb0",
+      "bytes": 7503
     },
     {
       "path": "data/processed/peer_life_expectancy_annual.csv",
@@ -153,6 +178,11 @@
       "path": "data/processed/peer_life_expectancy_un_annual.csv",
       "sha256": "9dd5ae14dcfea8575f2646193df3dac5b590598dd1de402b0b79792e6b57e8f3",
       "bytes": 60997
+    },
+    {
+      "path": "data/processed/peer_median_income_pip.csv",
+      "sha256": "fe10b2f1034b791abee8994bbfb8b2b7e6667c3391a604e54208d85c2024560a",
+      "bytes": 18100
     },
     {
       "path": "data/processed/peer_real_gdp_annual.csv",
@@ -365,6 +395,11 @@
       "bytes": 365765
     },
     {
+      "path": "data/raw/census_p60_table2.xlsx",
+      "sha256": "4e182bd9ef2a28154605bbc447f16b5daf9113f2a3bd7e9131f2f0bdd0a67e72",
+      "bytes": 63860
+    },
+    {
       "path": "data/raw/clinical_dapa_hf.json",
       "sha256": "44edf3d5be71f19202f0fc74c58d8476e19e796ecbe54a309e12cbd80028ac67",
       "bytes": 293340
@@ -428,6 +463,21 @@
       "path": "data/raw/eia_reliability.xlsx",
       "sha256": "6c1690b4498158beb01cb6b181d2d019fff9e1fe74a8b5eab5ee3efcc7922252",
       "bytes": 13583
+    },
+    {
+      "path": "data/raw/epoch_ml_hardware.csv",
+      "sha256": "23a541aa1aa93bcb85110024b34b74e4d489d1ffcf342d9385730a410c1c3a93",
+      "bytes": 104256
+    },
+    {
+      "path": "data/raw/epoch_ml_hardware.html",
+      "sha256": "87bfc0fdc2b0f424a4b685235c27206ae64b0a49fd7dddcc0041085dbd7b05e1",
+      "bytes": 143412
+    },
+    {
+      "path": "data/raw/fda_nda_summary.html",
+      "sha256": "317d1ffa3aa35e7fd53cfb7bdad12168f242a0a98110a1a1fd7fc12716daa89f",
+      "bytes": 91496
     },
     {
       "path": "data/raw/fred_bea_population.html",
@@ -501,8 +551,8 @@
     },
     {
       "path": "data/raw/manifest.json",
-      "sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
-      "bytes": 79795
+      "sha256": "e7971ba0527fd33c3bf64151be39fcace7f6a9e21f729230c5b5e95273671e26",
+      "bytes": 88848
     },
     {
       "path": "data/raw/naep_api_methods.html",
@@ -550,6 +600,16 @@
       "bytes": 86016
     },
     {
+      "path": "data/raw/owid_launch_cost.csv",
+      "sha256": "9df0daa5cba786faf180ae46d2f44058f3be8907135e48520e5a430bc428179f",
+      "bytes": 1704
+    },
+    {
+      "path": "data/raw/owid_launch_cost.metadata.json",
+      "sha256": "7aa0335a256acc3d1d6ddc72124d812f9d9d85bf1cedfa0e66aeec4433d8b495",
+      "bytes": 2262
+    },
+    {
       "path": "data/raw/owid_peer_gdp.csv",
       "sha256": "18018aea4360d625b274c8a773ebd7a54b7e22e1d79e19587d5af4f0eedac111",
       "bytes": 276698
@@ -580,6 +640,16 @@
       "bytes": 46358
     },
     {
+      "path": "data/raw/owid_pip_median.csv",
+      "sha256": "1a96798055f3fad52e6d673becf359f6f694375dad2799cdbdd1f7172138d963",
+      "bytes": 15723
+    },
+    {
+      "path": "data/raw/owid_pip_median.metadata.json",
+      "sha256": "712413afce246074bd345b02ded949b8fd10e76f4b4a2e077004e166c610ed34",
+      "bytes": 44581
+    },
+    {
       "path": "data/raw/seer_all.html",
       "sha256": "ad96a2d77a1addd813ca5e4cc8b8c40e8e455390430ff5944ed8ccb894522d52",
       "bytes": 86535
@@ -596,8 +666,8 @@
     },
     {
       "path": "publication/captions.json",
-      "sha256": "1581b5459b984b46106d70d1c497da3b045eeffceeb197c759a93d88c4ddab9a",
-      "bytes": 28431
+      "sha256": "375e728c901631bffddcc574d6c50661319c5d6b88d64dc5669dd09c1ff94fb7",
+      "bytes": 32988
     },
     {
       "path": "publication/data/airline_fares.csv",
@@ -625,6 +695,11 @@
       "bytes": 8641
     },
     {
+      "path": "publication/data/drug_approvals.csv",
+      "sha256": "417d89fc44944a86b3daa234c6b2443642cc8f17f5aacad9aa754bba32e45d8b",
+      "bytes": 5642
+    },
+    {
       "path": "publication/data/electricity.csv",
       "sha256": "6ea8903f1e230cb7c7ae88da40a71d695e96268faeea1b309ffca96a9239a1f7",
       "bytes": 3345
@@ -650,9 +725,24 @@
       "bytes": 26284
     },
     {
+      "path": "publication/data/hardware_price_performance.csv",
+      "sha256": "d59f120c3475b562f6c1e6619cd418738926616359e9eea4da18aa2f1cccacb0",
+      "bytes": 7503
+    },
+    {
       "path": "publication/data/household_income.csv",
       "sha256": "b5ae33efe5bc8f03639332d25a048bfdcb0cc6e282626646d83e14f5909b9899",
       "bytes": 1303
+    },
+    {
+      "path": "publication/data/income_uncertainty.csv",
+      "sha256": "04b226cdc2dae32141aa739c2e4380ba4298777104a019717d51efd66e905567",
+      "bytes": 739
+    },
+    {
+      "path": "publication/data/launch_costs.csv",
+      "sha256": "e9eb37c9b3576645dbb67b8fa84c1b6817a3296851f1e5363601162c69033d45",
+      "bytes": 2876
     },
     {
       "path": "publication/data/learning_outcomes.csv",
@@ -678,6 +768,11 @@
       "path": "publication/data/peer_life_expectancy.csv",
       "sha256": "1617cb30de4b81c48bcdf1b71f2f20812f103f7f0fcab453468c0bf1c53967b5",
       "bytes": 801
+    },
+    {
+      "path": "publication/data/peer_median_income.csv",
+      "sha256": "a4fa86d9fc73e31dfd637155b462faf0f93e9ac1575f59aceed73204e91f3fcb",
+      "bytes": 856
     },
     {
       "path": "publication/data/postwar_energy.csv",
@@ -726,8 +821,8 @@
     },
     {
       "path": "publication/manifest.json",
-      "sha256": "641c4e28720cd36e42e62af5a9e04407f2c853ec4dd5acfa07999df9efdecf8f",
-      "bytes": 78333
+      "sha256": "09c6449ec8adae496bd725b21daf4048e900e8631fd3ffe6f1fe732c641fba5a",
+      "bytes": 94042
     },
     {
       "path": "publication/marginoferror/airline_fares.png",
@@ -780,6 +875,16 @@
       "bytes": 27648
     },
     {
+      "path": "publication/marginoferror/drug_approvals.png",
+      "sha256": "09c38fa0bf784b285829c32d3511bbb480742ab66bac36f30b4a087b8399666d",
+      "bytes": 203811
+    },
+    {
+      "path": "publication/marginoferror/drug_approvals.svg",
+      "sha256": "2aadcfc466cb2568676ffc87d1755a2a5886aad933d5b441aa3ea5186b6c5751",
+      "bytes": 17211
+    },
+    {
       "path": "publication/marginoferror/electricity.png",
       "sha256": "5bcb013052d1b611540cac6d06d434b674453a34720e86626305815a064dc257",
       "bytes": 171284
@@ -830,6 +935,16 @@
       "bytes": 56400
     },
     {
+      "path": "publication/marginoferror/hardware_price_performance.png",
+      "sha256": "9594a66d9c466a54b10c4f9e94348b5ea6c9a66ed966650541678346bd818dff",
+      "bytes": 182656
+    },
+    {
+      "path": "publication/marginoferror/hardware_price_performance.svg",
+      "sha256": "bfe7d1693a076e3967bf74c46eec9f7649e62bfb28c06c8a55b9b63740a4c0b2",
+      "bytes": 30165
+    },
+    {
       "path": "publication/marginoferror/household_income.png",
       "sha256": "26b8ea601c5830a98005a53e43728468b0136c48cc1fc3b6ffab726d42fd8b40",
       "bytes": 170917
@@ -838,6 +953,26 @@
       "path": "publication/marginoferror/household_income.svg",
       "sha256": "4065e1973171da82ad1b26796b18370f2cba146515d7866b821c0062f1272bc0",
       "bytes": 33985
+    },
+    {
+      "path": "publication/marginoferror/income_uncertainty.png",
+      "sha256": "389c58eb89837721e50e398d6ffa64b64881090f3d3d22924f9ce461e07f9a8b",
+      "bytes": 170653
+    },
+    {
+      "path": "publication/marginoferror/income_uncertainty.svg",
+      "sha256": "3b2a89018ae7c23cc27f82932aff8e117d02f97b53794f82ffdcec19b0652411",
+      "bytes": 20225
+    },
+    {
+      "path": "publication/marginoferror/launch_costs.png",
+      "sha256": "0049700f018fa3421bdbb1458fbb8e369ff843855e422426abbed6bf360d1c79",
+      "bytes": 193563
+    },
+    {
+      "path": "publication/marginoferror/launch_costs.svg",
+      "sha256": "15b2c3b11f243b0641dfc82563156b42ab8dd60d14b0d61204605a8c7a3421c1",
+      "bytes": 111660
     },
     {
       "path": "publication/marginoferror/learning_outcomes.png",
@@ -888,6 +1023,16 @@
       "path": "publication/marginoferror/peer_life_expectancy.svg",
       "sha256": "411a28dbd1fa9a1424b961d963d12403f0a75f6e67e52badb800894dd48815d8",
       "bytes": 64570
+    },
+    {
+      "path": "publication/marginoferror/peer_median_income.png",
+      "sha256": "ebc5dc9b0375e4037a910d496cab8a54709dea3fab15f6f1bd0539c02ab8509e",
+      "bytes": 168443
+    },
+    {
+      "path": "publication/marginoferror/peer_median_income.svg",
+      "sha256": "1756b93b9e9efcbf8c86c6af4f00b85220304c2925f0f67de2fdad1fdacf7626",
+      "bytes": 78981
     },
     {
       "path": "publication/marginoferror/postwar_energy.png",
@@ -1030,6 +1175,16 @@
       "bytes": 27648
     },
     {
+      "path": "publication/page_background/drug_approvals.png",
+      "sha256": "775460e11bd29549ca3f2103bc8ab7ccc285ae16aefe91e8d4279664a5065d92",
+      "bytes": 203394
+    },
+    {
+      "path": "publication/page_background/drug_approvals.svg",
+      "sha256": "a5ba27ee05b222207ebf9c6fc4cd3d4a1de37afb3863d04bc0d1cf39fdf418ab",
+      "bytes": 17211
+    },
+    {
       "path": "publication/page_background/electricity.png",
       "sha256": "91901a31010b45e47d24dc0cb8f03b5dfb6a3b3760df4a2bc06f8e00a526b101",
       "bytes": 170881
@@ -1080,6 +1235,16 @@
       "bytes": 56400
     },
     {
+      "path": "publication/page_background/hardware_price_performance.png",
+      "sha256": "2e827e8f98ff178f6c79681e71fd92dc3c29c1fe6c4d17278228edd65695f005",
+      "bytes": 181859
+    },
+    {
+      "path": "publication/page_background/hardware_price_performance.svg",
+      "sha256": "005f5d1a1010f1847089e18bc56e18f200cff4c9d542d655d0cb4735220149af",
+      "bytes": 30165
+    },
+    {
       "path": "publication/page_background/household_income.png",
       "sha256": "c7f79d9f10feb23a4b0e019dd971da6a650c16eb9531b9494fd6d4ef2272d0a7",
       "bytes": 170843
@@ -1088,6 +1253,26 @@
       "path": "publication/page_background/household_income.svg",
       "sha256": "041e2e4d66ba3019e8b6e194824844a7d9e5181d2f9d0db5a459c9982a3f5746",
       "bytes": 33985
+    },
+    {
+      "path": "publication/page_background/income_uncertainty.png",
+      "sha256": "805b3c8fea7474b3cf53c5aff0000bbbc51dfd2b8eda17342f58d55a0044825e",
+      "bytes": 170320
+    },
+    {
+      "path": "publication/page_background/income_uncertainty.svg",
+      "sha256": "9fad39ba3cfd3329f7e69b2e830af4fd6680efdd2b68c3bb080e60d3a31046a6",
+      "bytes": 20225
+    },
+    {
+      "path": "publication/page_background/launch_costs.png",
+      "sha256": "5311e207ddb21f7dd79ed43eea978c4c04f49cd2e3b2ca1c0f41f098fb03ec5b",
+      "bytes": 193836
+    },
+    {
+      "path": "publication/page_background/launch_costs.svg",
+      "sha256": "46f4fcc602b3794514c611b81979bd3d597f1e46c0a26e43251f170acf8271df",
+      "bytes": 111660
     },
     {
       "path": "publication/page_background/learning_outcomes.png",
@@ -1138,6 +1323,16 @@
       "path": "publication/page_background/peer_life_expectancy.svg",
       "sha256": "58c36faaabdaae722d51719f75bfce974676e9dfe25e754b156eccc5c235e3ed",
       "bytes": 64570
+    },
+    {
+      "path": "publication/page_background/peer_median_income.png",
+      "sha256": "d4bea747260983d3b44105904fa8bb1ba4d15413e1513888cd36d07aae547811",
+      "bytes": 168881
+    },
+    {
+      "path": "publication/page_background/peer_median_income.svg",
+      "sha256": "69d3c60f5c0a6f29c85f005a046def979c6907df85bbf2b2c19bf2c39ba86ebc",
+      "bytes": 78981
     },
     {
       "path": "publication/page_background/postwar_energy.png",
@@ -1280,6 +1475,16 @@
       "bytes": 82592
     },
     {
+      "path": "publication/previews/marginoferror/drug_approvals-1200.png",
+      "sha256": "9c9f7ee67e42da7040dbff70a2ede1874f843efcf388bd3ec37993fc0cc308b8",
+      "bytes": 256133
+    },
+    {
+      "path": "publication/previews/marginoferror/drug_approvals-640.png",
+      "sha256": "79d2c87e229ab2079db5c5ae95c9bbd58e45695a3f68636ada4c3a78fd8546ee",
+      "bytes": 106894
+    },
+    {
       "path": "publication/previews/marginoferror/electricity-1200.png",
       "sha256": "0251ebd42fa3c13f921581c5fcb34aacb0c049618087abcd9693da8a76a62134",
       "bytes": 217610
@@ -1330,6 +1535,16 @@
       "bytes": 102244
     },
     {
+      "path": "publication/previews/marginoferror/hardware_price_performance-1200.png",
+      "sha256": "2815279684c989c82ff9ac1eda0cbb267997500995d31faf7166aea427303561",
+      "bytes": 234451
+    },
+    {
+      "path": "publication/previews/marginoferror/hardware_price_performance-640.png",
+      "sha256": "dd35c737a5042be75069032cc2c9a59a212bc11685c38498012cc152afec41c9",
+      "bytes": 96783
+    },
+    {
       "path": "publication/previews/marginoferror/household_income-1200.png",
       "sha256": "4489d2d89fd328e4cd14bdc152196ed1c49c306f67d54351e683fac269848415",
       "bytes": 217385
@@ -1338,6 +1553,26 @@
       "path": "publication/previews/marginoferror/household_income-640.png",
       "sha256": "5fcb75db746efaeb1ef553376190630a84cb4ccb38a6b2af73e8579860b1e8bb",
       "bytes": 87751
+    },
+    {
+      "path": "publication/previews/marginoferror/income_uncertainty-1200.png",
+      "sha256": "6ad8f3ab2c0670c97f412b2f4ad9315a2a8a417aca2699e37c449d56e42af1ba",
+      "bytes": 216022
+    },
+    {
+      "path": "publication/previews/marginoferror/income_uncertainty-640.png",
+      "sha256": "840aaad3957be98d6170f1c13e52da25f9dcd6c5ed954659012c2cada0235ab6",
+      "bytes": 88149
+    },
+    {
+      "path": "publication/previews/marginoferror/launch_costs-1200.png",
+      "sha256": "9f9b3b3490fbb175b43dd4ae6af12166fcceb82396bc495489f17771949e86b5",
+      "bytes": 218913
+    },
+    {
+      "path": "publication/previews/marginoferror/launch_costs-640.png",
+      "sha256": "69a8ba4065f71e1bc5ad72c7c071708210bcb1ec24060dc97906b7d5069704e7",
+      "bytes": 90395
     },
     {
       "path": "publication/previews/marginoferror/learning_outcomes-1200.png",
@@ -1388,6 +1623,16 @@
       "path": "publication/previews/marginoferror/peer_life_expectancy-640.png",
       "sha256": "c0e39dcc5d157550ac164cca475f5f9be73a04428117a15f19fb8f657ec9d784",
       "bytes": 79982
+    },
+    {
+      "path": "publication/previews/marginoferror/peer_median_income-1200.png",
+      "sha256": "c45b961787eba705c0e23a975db3ac28da881e907bcfd629e72ebf69ef8706a8",
+      "bytes": 205245
+    },
+    {
+      "path": "publication/previews/marginoferror/peer_median_income-640.png",
+      "sha256": "f45e11a777ecc180dd4d442d0c6658229187ceae21b5bf1784419d42f6b6d4ee",
+      "bytes": 83387
     },
     {
       "path": "publication/previews/marginoferror/postwar_energy-1200.png",
@@ -1530,6 +1775,16 @@
       "bytes": 79706
     },
     {
+      "path": "publication/previews/page_background/drug_approvals-1200.png",
+      "sha256": "b32a31f28a7d6f594c90cded9f6478a1c12f8f2b31bb22d4323bd9fca636be8b",
+      "bytes": 256601
+    },
+    {
+      "path": "publication/previews/page_background/drug_approvals-640.png",
+      "sha256": "8fc0e826479c8c4195c5a15e1125e71c75e5cd604c7be131cdf2ec171ad88239",
+      "bytes": 103121
+    },
+    {
       "path": "publication/previews/page_background/electricity-1200.png",
       "sha256": "1b070543ce7807936c5bcc02111b30a40ad99179a762187309aa308fc4e2d252",
       "bytes": 217388
@@ -1580,6 +1835,16 @@
       "bytes": 98989
     },
     {
+      "path": "publication/previews/page_background/hardware_price_performance-1200.png",
+      "sha256": "cb73fb15d5c660f128e79c5b3987b2499b14bc8c1a12190ad136d8808dbf7fa8",
+      "bytes": 234626
+    },
+    {
+      "path": "publication/previews/page_background/hardware_price_performance-640.png",
+      "sha256": "ef161895706d98bc7f285145acca430a9ab5574148af85b3a5ef91777b385a23",
+      "bytes": 93755
+    },
+    {
       "path": "publication/previews/page_background/household_income-1200.png",
       "sha256": "c129bdd4097ac835f5840188aead96f0fef073beec2389a50652b9f4ea9cb526",
       "bytes": 215587
@@ -1588,6 +1853,26 @@
       "path": "publication/previews/page_background/household_income-640.png",
       "sha256": "4806ef20b8515bd8eac5762706931d64fd9dc88b1e79c70f15a9f85b401ad550",
       "bytes": 84730
+    },
+    {
+      "path": "publication/previews/page_background/income_uncertainty-1200.png",
+      "sha256": "6978193f99d49afd5f7f90dba0cf999261e1cc9efa3fce0f7586d43e1c1d0b56",
+      "bytes": 216979
+    },
+    {
+      "path": "publication/previews/page_background/income_uncertainty-640.png",
+      "sha256": "7df561506f2be5a0995ef3c653b050511d999532e0ee7a04d2ec3e711b151f37",
+      "bytes": 86043
+    },
+    {
+      "path": "publication/previews/page_background/launch_costs-1200.png",
+      "sha256": "ead5abb4f1cea2642b589e68faefd8776d86344d9f854e01f71f962e471b0101",
+      "bytes": 216613
+    },
+    {
+      "path": "publication/previews/page_background/launch_costs-640.png",
+      "sha256": "01eba480b85c7aca0f6f8fa8447ef4ac2de1dc6229c0de235020eda823d619f4",
+      "bytes": 85999
     },
     {
       "path": "publication/previews/page_background/learning_outcomes-1200.png",
@@ -1638,6 +1923,16 @@
       "path": "publication/previews/page_background/peer_life_expectancy-640.png",
       "sha256": "193ffccd233dc90fc650a63035430eda730706539cc5d464186f480430c66ee8",
       "bytes": 77357
+    },
+    {
+      "path": "publication/previews/page_background/peer_median_income-1200.png",
+      "sha256": "9d6892b8b02eabd90154407a979fee79687b55f1123e4145bcd788645092b204",
+      "bytes": 204742
+    },
+    {
+      "path": "publication/previews/page_background/peer_median_income-640.png",
+      "sha256": "800d373d2f2f3e2bdbd4a26bc69ac74d5efa48990a536d51e7918d9d78a82f91",
+      "bytes": 80199
     },
     {
       "path": "publication/previews/page_background/postwar_energy-1200.png",
@@ -1780,6 +2075,16 @@
       "bytes": 82995
     },
     {
+      "path": "publication/previews/substack/drug_approvals-1200.png",
+      "sha256": "fd1f1cf6d891ae9e66c7b966a6ff1b71b7f34c57608ca2e97f5527de66669433",
+      "bytes": 250673
+    },
+    {
+      "path": "publication/previews/substack/drug_approvals-640.png",
+      "sha256": "940a457d2b581bde0bbfad1fe20a07f40511ebbbb6af953aef15b940ed8dba58",
+      "bytes": 107428
+    },
+    {
       "path": "publication/previews/substack/electricity-1200.png",
       "sha256": "0141bf240b9a57e90053ecada4604b9b5f5468ca733001d593c9d78552200f58",
       "bytes": 213216
@@ -1830,6 +2135,16 @@
       "bytes": 101770
     },
     {
+      "path": "publication/previews/substack/hardware_price_performance-1200.png",
+      "sha256": "58c9db1fe2e64fe587456e15494f0d3122529a555737f0a2aec72579fc74d768",
+      "bytes": 228905
+    },
+    {
+      "path": "publication/previews/substack/hardware_price_performance-640.png",
+      "sha256": "c0a0727d51a0371e5bf6bc6966595f84361e1ca8a01bccffdb6e073b0391c1f7",
+      "bytes": 96829
+    },
+    {
       "path": "publication/previews/substack/household_income-1200.png",
       "sha256": "fe86271defafed47751abb4220de3e816c9647ce9afa763c98997b37fa8f9a82",
       "bytes": 212481
@@ -1838,6 +2153,26 @@
       "path": "publication/previews/substack/household_income-640.png",
       "sha256": "6b431f63e7c9b450c333ab4e61b9850ab313d9830e4357de78d6436fcfcd2b54",
       "bytes": 88433
+    },
+    {
+      "path": "publication/previews/substack/income_uncertainty-1200.png",
+      "sha256": "de789955c1a252ad4eb39e4a93d9e2e5f8a6066a125540124d1a4ee4ee24fbb2",
+      "bytes": 210941
+    },
+    {
+      "path": "publication/previews/substack/income_uncertainty-640.png",
+      "sha256": "9c4584e56e8345f3ae661ee52d476b3e4da679ffb5c8feec6a877a39f37ea672",
+      "bytes": 88348
+    },
+    {
+      "path": "publication/previews/substack/launch_costs-1200.png",
+      "sha256": "7d3d74ea21b82185232634c1eecd7c94629edfc9555743e13b812d3e1daa4ae1",
+      "bytes": 213475
+    },
+    {
+      "path": "publication/previews/substack/launch_costs-640.png",
+      "sha256": "231fa7e8b259e16fc1bf1e551a647410d8a10b1c514253ad6edbc9af25f331f5",
+      "bytes": 89460
     },
     {
       "path": "publication/previews/substack/learning_outcomes-1200.png",
@@ -1888,6 +2223,16 @@
       "path": "publication/previews/substack/peer_life_expectancy-640.png",
       "sha256": "d1d9dbb801478ccb25ac850b4cc4d4f9cf3bc16e8348b498be4dd0c23da61f1f",
       "bytes": 80278
+    },
+    {
+      "path": "publication/previews/substack/peer_median_income-1200.png",
+      "sha256": "687c7b2235c586b3ab343c3dca5d90c1690b56b44944e651bef74f367413adf4",
+      "bytes": 199331
+    },
+    {
+      "path": "publication/previews/substack/peer_median_income-640.png",
+      "sha256": "f6d30b8b575fb6f139d0a14920454b6e94386d260d3d252d3620823331f7292a",
+      "bytes": 83598
     },
     {
       "path": "publication/previews/substack/postwar_energy-1200.png",
@@ -2030,6 +2375,16 @@
       "bytes": 27648
     },
     {
+      "path": "publication/substack/drug_approvals.png",
+      "sha256": "1ca70ab81a4a77ee796d00811464c9a1b56e9b9b6741f02f841367f467189a07",
+      "bytes": 197335
+    },
+    {
+      "path": "publication/substack/drug_approvals.svg",
+      "sha256": "5d1790db2096df8d89f7d04e499a7e1f2ec1549bcfd68751232c9307f3284dd3",
+      "bytes": 17211
+    },
+    {
       "path": "publication/substack/electricity.png",
       "sha256": "7d1c98cff6322e8c9038f90cfcbad7f91b360ab6753599a13a3c922924938b3c",
       "bytes": 166348
@@ -2080,6 +2435,16 @@
       "bytes": 56400
     },
     {
+      "path": "publication/substack/hardware_price_performance.png",
+      "sha256": "7674d28b6d7f37868b4af3608de8c6a75d9a926fb89d5b143bc960fada6b52d4",
+      "bytes": 177514
+    },
+    {
+      "path": "publication/substack/hardware_price_performance.svg",
+      "sha256": "67c11eb39e502f38a2a6f19d871d6d04ff55a71a29bab1f01f32996507d99241",
+      "bytes": 30165
+    },
+    {
       "path": "publication/substack/household_income.png",
       "sha256": "bcb5b7c14181bd49ea0126f8e516486215056c670ba07c945a9fb370433ebcf5",
       "bytes": 165674
@@ -2088,6 +2453,26 @@
       "path": "publication/substack/household_income.svg",
       "sha256": "aa616be31de65f24a52a9be1458ab458a4aaea0625ae1eaf3c874c976715bd1b",
       "bytes": 33985
+    },
+    {
+      "path": "publication/substack/income_uncertainty.png",
+      "sha256": "ee417703b8cde919eedadf435d52f41da84792ee5822634f0e815b93fec0544a",
+      "bytes": 165052
+    },
+    {
+      "path": "publication/substack/income_uncertainty.svg",
+      "sha256": "353a805c57d14f9bbabb30afa03e906906f7d10fbe6106bc651b62a05a777b4b",
+      "bytes": 20225
+    },
+    {
+      "path": "publication/substack/launch_costs.png",
+      "sha256": "a6fe9477ef10eb201075124965762c4719d8053da7eeac435b60f5132f274256",
+      "bytes": 188095
+    },
+    {
+      "path": "publication/substack/launch_costs.svg",
+      "sha256": "0501cb15fb33b61b97e24bf0b188f35861a755b9c07d55347b8d06d0c159be1d",
+      "bytes": 111660
     },
     {
       "path": "publication/substack/learning_outcomes.png",
@@ -2138,6 +2523,16 @@
       "path": "publication/substack/peer_life_expectancy.svg",
       "sha256": "54b48fbfc42319de3b766e9be57e6700bbe857a102bf69fa054bb36e0b841aa1",
       "bytes": 64570
+    },
+    {
+      "path": "publication/substack/peer_median_income.png",
+      "sha256": "0451fc7ca098238eafed7f6c40ed350e0e95a8046a0b4e9e5beb5e19c7c833d8",
+      "bytes": 162231
+    },
+    {
+      "path": "publication/substack/peer_median_income.svg",
+      "sha256": "04310e5de9c1d681e3899987b749c0cb199719849b3004dfacc5fde9823bfb1a",
+      "bytes": 78981
     },
     {
       "path": "publication/substack/postwar_energy.png",
@@ -2236,8 +2631,8 @@
     },
     {
       "path": "reports/baseline_sensitivity.csv",
-      "sha256": "a12873005797cda9a8281531c1e025ed4c9fe5c2ca43e1b79df77d8c83f7930f",
-      "bytes": 18537
+      "sha256": "11009b6bc0bdc5155f334b8e213c351efeeb832f007a9db00483ea4aef158f2b",
+      "bytes": 19677
     },
     {
       "path": "reports/breadth_coverage.csv",
@@ -2261,8 +2656,8 @@
     },
     {
       "path": "reports/chapters/README.md",
-      "sha256": "5655298f6491ee5ee4476e8ce80d2d690f26abf4108d5aed66563bf51ee533ff",
-      "bytes": 789
+      "sha256": "d6852e7977af735b28e46d7f755c27576798d6175c4911c2410da4653a40f3c6",
+      "bytes": 844
     },
     {
       "path": "reports/chapters/agriculture.md",
@@ -2276,13 +2671,13 @@
     },
     {
       "path": "reports/chapters/computing.md",
-      "sha256": "2a27bd7eafdc6ba8bee920f976ad3c73c6838dab84f976d721c46b303f9aa531",
-      "bytes": 2126
+      "sha256": "6a8d3f78a3b11887c7fd39d78f6d2ad1207e3c187d96f111a4ac5a45f60d3efb",
+      "bytes": 2455
     },
     {
       "path": "reports/chapters/economy.md",
-      "sha256": "8ff32bd6e681c30ed32fd71faa0d8ae949ef49edd0a22ffa881a192ba52602bb",
-      "bytes": 2120
+      "sha256": "521aae6e2ba539bf8e2d2b431bc75223f0cc76cfde3207f4b7c7264d64c51956",
+      "bytes": 2222
     },
     {
       "path": "reports/chapters/energy.md",
@@ -2291,8 +2686,8 @@
     },
     {
       "path": "reports/chapters/health.md",
-      "sha256": "b43994991fa97e46b112dea3258eb6a6eff669e2f897c3ab220bc82ba64ae3b4",
-      "bytes": 2412
+      "sha256": "43f4c53144d802484aef26441343908b857723ec9bf719a839a054d03e35d27e",
+      "bytes": 2754
     },
     {
       "path": "reports/chapters/manufacturing.md",
@@ -2305,14 +2700,19 @@
       "bytes": 2081
     },
     {
+      "path": "reports/chapters/space.md",
+      "sha256": "e0512940e4e4eb97b534cf1f18113bf85b49bf32bf888a31b6a153f09a6cde93",
+      "bytes": 1681
+    },
+    {
       "path": "reports/chapters/transport.md",
       "sha256": "f983108889bbec1cf5d60021ffd12c76143e04bddbaa70ef819fd81dff8c1b71",
       "bytes": 1802
     },
     {
       "path": "reports/claims.json",
-      "sha256": "010dcd46a03b69c25d42c289720344366813549fd3778a1b1b7a685aa8e6005b",
-      "bytes": 17134
+      "sha256": "db65aaa572da7b366d5299ef73cfbbbe7fb4409deed96f166e4d4028e2f02b74",
+      "bytes": 20443
     },
     {
       "path": "reports/contribution_concentration.csv",
@@ -2321,8 +2721,8 @@
     },
     {
       "path": "reports/direction_ledger.csv",
-      "sha256": "e22349ed7d20a93bcc52fa5628501684ebff0418bb5253a67e06213f9ca5f471",
-      "bytes": 5133
+      "sha256": "a1154c08d85a8559bc9e2f58a1e68e241d69007cdf4454e472e4ccfdea619a06",
+      "bytes": 5409
     },
     {
       "path": "reports/era_comparisons.csv",
@@ -2345,6 +2745,11 @@
       "bytes": 1100
     },
     {
+      "path": "reports/fda_approval_periods.csv",
+      "sha256": "10c4118526e3e0c12132f9a36e6221f9e64791aee535941df94a3968cae47804",
+      "bytes": 417
+    },
+    {
       "path": "reports/g7_gdp_comparison.csv",
       "sha256": "c993476b63ab399d29757862d0c1e0bcbd2e04c39143a9009dc77e213357cda4",
       "bytes": 269
@@ -2361,8 +2766,13 @@
     },
     {
       "path": "reports/improvement_windows.csv",
-      "sha256": "58b544d29815ee96f333873f1375ce7c214ffee2df6d121f053a778c60907696",
-      "bytes": 12119
+      "sha256": "9937b27b54d12858fdfe95c12e5a0fdc9c2a0eb2126d95c322139ca04021ce0c",
+      "bytes": 12830
+    },
+    {
+      "path": "reports/income_significance.csv",
+      "sha256": "e0f3809e93b2a83880294b775dafbb3457d369bcc8b5a965a7193e1c1b824e30",
+      "bytes": 494
     },
     {
       "path": "reports/industry_productivity_windows.csv",
@@ -2371,8 +2781,8 @@
     },
     {
       "path": "reports/international.md",
-      "sha256": "1ebbe7bafad04e8a51e5e8009e40921007614bdebca0d29dde99225dc935cf6c",
-      "bytes": 4564
+      "sha256": "909c350605da56c52304ef5845f3fffa9dcb213415bf8824cca6602186d50342",
+      "bytes": 5767
     },
     {
       "path": "reports/life_expectancy_source_comparison.csv",
@@ -2386,8 +2796,8 @@
     },
     {
       "path": "reports/manifest.json",
-      "sha256": "176324dbb374d335e2a768f9c4ef68c045fc3a951114df6530ea13e220ad7408",
-      "bytes": 8707
+      "sha256": "2bb353c2d7c09e1963ed6ce488f86d4d66fe028ba76237722c0167bca0d2d177",
+      "bytes": 9825
     },
     {
       "path": "reports/manufacturing_industry_detail.csv",
@@ -2396,8 +2806,8 @@
     },
     {
       "path": "reports/overview.md",
-      "sha256": "06a1ceef40c93fcfcfd6dbccb69c7b376786dfa6914f23ac90d621b423368569",
-      "bytes": 21075
+      "sha256": "14c1a60180338fb1baffa73e600485641ebe022020e232dcf81a57d3614a62a8",
+      "bytes": 23917
     },
     {
       "path": "reports/peer_comparisons.csv",
@@ -2405,14 +2815,24 @@
       "bytes": 1520
     },
     {
+      "path": "reports/peer_median_income_growth.csv",
+      "sha256": "12e66b01413b87d501af972316041b320f922ba615203f4d2e828cf911987632",
+      "bytes": 962
+    },
+    {
       "path": "reports/pilot.json",
-      "sha256": "1444799f21f21977e48f6eee8966c9750523605b821a8c35a54f4e41134a6ccb",
-      "bytes": 199011
+      "sha256": "11a44d5b38d27a684360c4d3f523a391c250572d116ff99e3510a64ee84143f3",
+      "bytes": 216324
     },
     {
       "path": "reports/pilot.md",
-      "sha256": "1934ff29d48cbde0f18bf12ec146cd06af097cdeb6608bb5b3239b587d24cc0a",
+      "sha256": "4871154809ba60dbc22f3629ff0987331b716f5a9402e2ba3fc3416aca4778df",
       "bytes": 18780
+    },
+    {
+      "path": "reports/preregistration_status.csv",
+      "sha256": "77fd3b6c4ea13ae616523eaf62cfd33941fd5d7c94e95225a7d3f1e756168a74",
+      "bytes": 1258
     },
     {
       "path": "reports/productivity_windows.csv",
@@ -2476,8 +2896,8 @@
     },
     {
       "path": "research/README.md",
-      "sha256": "599fedb5bbf45dc3e64e3e48a4e1b049648af30278eabe7ab140e8a1550c15b3",
-      "bytes": 12977
+      "sha256": "12262ab6c0561d0cfd99adb4d1296c4629036a36e682bdf2a0a6adab94e0d6bf",
+      "bytes": 14164
     },
     {
       "path": "research/causal_studies.toml",
@@ -2486,13 +2906,13 @@
     },
     {
       "path": "research/claims.toml",
-      "sha256": "5214ce806c3ce2eb3b19d2ab2583646e17d7c3f9abf906bba29b8bbc6448fef5",
-      "bytes": 10345
+      "sha256": "9e947198fd93eb314081a0c53d6a2c75908ad4bf0820293baddbb3b0008f826c",
+      "bytes": 12349
     },
     {
       "path": "research/critique.md",
-      "sha256": "9b8d8798bc21ff5924bb9df935380453f082117fdfc5492db481ea3c375c9558",
-      "bytes": 12861
+      "sha256": "25c8549105a111c027b25e35ec3b2991f6bda0f3e15e52ff47a1ba5f597a04f5",
+      "bytes": 18102
     },
     {
       "path": "research/inference.md",
@@ -2501,8 +2921,13 @@
     },
     {
       "path": "research/metrics.toml",
-      "sha256": "2c153028b0f43e330541547e32fefce42951c9e067a62fdfcb090424e96164f5",
-      "bytes": 6935
+      "sha256": "583b51ddb9d42cfaca1bd106b682184f267d7fac07de033a31c8cf49b6549da6",
+      "bytes": 7255
+    },
+    {
+      "path": "research/preregistration.toml",
+      "sha256": "385c8367b6e2dbc60d3edf818bbe40b6c3d3d0ddcdf8c13c2b1f244856082111",
+      "bytes": 3069
     },
     {
       "path": "research/sector_domain_map.csv",
@@ -2548,6 +2973,11 @@
       "path": "tests/test_extra_data.py",
       "sha256": "e40aaf972a7fadb6fb3c82677572f4dffad47a00a3d62d0d70f7c02473f85791",
       "bytes": 4609
+    },
+    {
+      "path": "tests/test_frontier.py",
+      "sha256": "cc0048103911dd2bc9eef78196b290d20ac9889f546992ce1af3f785abdb4d98",
+      "bytes": 4589
     },
     {
       "path": "tests/test_holistic_data.py",
@@ -2596,8 +3026,13 @@
     },
     {
       "path": "unstuck/analysis.py",
-      "sha256": "32c34e41600874cd9a8b629a7780a2a0295ceacf761aebc8e6c2f7c003e1f71f",
-      "bytes": 47304
+      "sha256": "a0b67f39b82cfbded2fd1943746e054d9e96cc8b562c492891ee000f821bd6c9",
+      "bytes": 26699
+    },
+    {
+      "path": "unstuck/baseline_report.py",
+      "sha256": "63b8ab89eb56c92a948567528eb3f0b6134b33c8a7e3b20d2c92741e9c0b5b2f",
+      "bytes": 21309
     },
     {
       "path": "unstuck/breadth.py",
@@ -2611,13 +3046,13 @@
     },
     {
       "path": "unstuck/chapters.py",
-      "sha256": "74a36312789337d905cd4a985ef951fbf202d314d52b1a6c73c4234956fb713b",
-      "bytes": 23256
+      "sha256": "fee5f67f22948333b461736a92befa3f34fbf4f723bf5448e3ebe55152a720aa",
+      "bytes": 25734
     },
     {
       "path": "unstuck/charts.py",
-      "sha256": "5ef61e492f72fe3525247a91d9fb6685a2174a1a8e5f7f3dcd379b1a12905440",
-      "bytes": 20079
+      "sha256": "3b2deffd7eecef9c51c8750e3cff6bc8db620bbba6c96ed3df3714ba74019e42",
+      "bytes": 20502
     },
     {
       "path": "unstuck/crosscheck.py",
@@ -2626,8 +3061,8 @@
     },
     {
       "path": "unstuck/data.py",
-      "sha256": "753c294e0d3b32149cd2d96816b45f40710694054352da89397c72493551988e",
-      "bytes": 14596
+      "sha256": "584655effeb63dcaccc6121bea4ef5c15ca4652e9471c0b81ae7bc4408274908",
+      "bytes": 14758
     },
     {
       "path": "unstuck/extra_charts.py",
@@ -2638,6 +3073,26 @@
       "path": "unstuck/extra_data.py",
       "sha256": "f10a880afa64587e25ed2b56de15b90c4d94baf65f1d5232a050b2038ef33b59",
       "bytes": 9238
+    },
+    {
+      "path": "unstuck/frontier_analysis.py",
+      "sha256": "3686985369842fb67f1cdb204f24f33b6e612302a6dee17a2a12bd7a1937b6d3",
+      "bytes": 10877
+    },
+    {
+      "path": "unstuck/frontier_charts.py",
+      "sha256": "9a62ef6ceec465369fc5c83333535739766b61c176de96a7c8f46a28000feefd",
+      "bytes": 15271
+    },
+    {
+      "path": "unstuck/frontier_data.py",
+      "sha256": "9c29aaabef43625f3a88443abb1553cba39e315db9b66239398fc8eef4f775fb",
+      "bytes": 11411
+    },
+    {
+      "path": "unstuck/frontier_sources.py",
+      "sha256": "f146d8c19ea07c4afe7ebace390d8b62351a6f14bacd49b4636065881ff508b7",
+      "bytes": 4923
     },
     {
       "path": "unstuck/holistic_analysis.py",
@@ -2671,8 +3126,8 @@
     },
     {
       "path": "unstuck/international.py",
-      "sha256": "4afd510e4c7d140ff478d4d5a8f0486ef9091185faaa517d7adb2da2356cc053",
-      "bytes": 9873
+      "sha256": "a20d705881b3af86fd18abb51af8664294c012702d6f65b80198ce002e5f4e48",
+      "bytes": 11194
     },
     {
       "path": "unstuck/outcome_charts.py",
@@ -2693,6 +3148,11 @@
       "path": "unstuck/postwar_data.py",
       "sha256": "d3b55400f7a8a35458096a39a0ab5bc62124905dce4ea3d2a67d237bce0da0e8",
       "bytes": 7295
+    },
+    {
+      "path": "unstuck/preregistration.py",
+      "sha256": "98aa60ecdc5f1d90af3be855152407155cc31998b738048aedc8b1ffe1b3caca",
+      "bytes": 4371
     },
     {
       "path": "unstuck/registry.py",
@@ -2731,13 +3191,13 @@
     },
     {
       "path": "unstuck/sources.py",
-      "sha256": "3a101c2a6bbd2f87dbd110c0f59b88fad2fd4d12665554dc71e2709e2812011b",
-      "bytes": 31378
+      "sha256": "57cb05224eef676fec1f681172668b30bfdaf97abdc5dadd47468e2d5a87481a",
+      "bytes": 31840
     },
     {
       "path": "unstuck/synthesis.py",
-      "sha256": "2db44dfddceccc82b42d3a37d07dad31ab2a1788ea6ef52f531b60ee723e4ee9",
-      "bytes": 20760
+      "sha256": "9fc7f273181b47d254f621587a4a2bb6b17297587a33eddc36d5cb2f45edad09",
+      "bytes": 23851
     },
     {
       "path": "unstuck/vizstyle.py",

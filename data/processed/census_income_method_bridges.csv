@@ -1,0 +1,3 @@
+overlap_year,newer_method,older_method,newer_median,older_median,method_effect_pct,source_id
+2017,current,redesigned_questions_legacy_processing,78600.0,78900.0,-0.38022813688213253,census_p60_table2
+2013,redesigned_questions_legacy_processing,legacy_questions,71670.0,69470.0,3.1668346048654206,census_p60_table2

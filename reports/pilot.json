@@ -1,5 +1,5 @@
 {
-  "snapshot_retrieved_at_utc": "2026-12-18T21:30:36.592175+00:00",
+  "snapshot_retrieved_at_utc": "2026-12-19T18:17:20.796503+00:00",
   "productivity": {
     "latest_complete_year": 2025,
     "windows": [
@@ -1688,6 +1688,66 @@
         "native_unit": "BEA investment chained price index, 2017=100; not task performance",
         "improvement_rate": 0.01729855249401811,
         "rate_scale": "log-points/year",
+        "status": "available"
+      },
+      {
+        "metric": "fda_nme",
+        "start_year": 1950,
+        "end_year": 1973,
+        "elapsed_years": 23,
+        "native_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "fda_nme",
+        "start_year": 1997,
+        "end_year": 2011,
+        "elapsed_years": 14,
+        "native_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "improvement_rate": null,
+        "rate_scale": "units/year",
+        "status": "unavailable_or_definition_break"
+      },
+      {
+        "metric": "fda_nme",
+        "start_year": 2011,
+        "end_year": 2019,
+        "elapsed_years": 8,
+        "native_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "improvement_rate": 2.25,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "fda_nme",
+        "start_year": 2019,
+        "end_year": 2022,
+        "elapsed_years": 3,
+        "native_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "improvement_rate": -3.6666666666666665,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "fda_nme",
+        "start_year": 2021,
+        "end_year": 2022,
+        "elapsed_years": 1,
+        "native_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "improvement_rate": -13.0,
+        "rate_scale": "units/year",
+        "status": "available"
+      },
+      {
+        "metric": "fda_nme",
+        "start_year": 2011,
+        "end_year": 2022,
+        "elapsed_years": 11,
+        "native_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "improvement_rate": 0.6363636363636364,
+        "rate_scale": "units/year",
         "status": "available"
       },
       {
@@ -4001,6 +4061,104 @@
         "direction": "worsened"
       },
       {
+        "metric": "FDA new molecular entity approvals",
+        "metric_id": "fda_nme",
+        "role": "capability",
+        "domain": "health",
+        "improvement_direction": "higher",
+        "start_year": 2007,
+        "end_year": 2022,
+        "start_value": 18.0,
+        "end_value": 37.0,
+        "change": 19.0,
+        "change_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "direction": "improved"
+      },
+      {
+        "metric": "FDA new molecular entity approvals",
+        "metric_id": "fda_nme",
+        "role": "capability",
+        "domain": "health",
+        "improvement_direction": "higher",
+        "start_year": 2007,
+        "end_year": 2019,
+        "start_value": 18.0,
+        "end_value": 48.0,
+        "change": 30.0,
+        "change_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "direction": "improved"
+      },
+      {
+        "metric": "FDA new molecular entity approvals",
+        "metric_id": "fda_nme",
+        "role": "capability",
+        "domain": "health",
+        "improvement_direction": "higher",
+        "start_year": 2011,
+        "end_year": 2022,
+        "start_value": 30.0,
+        "end_value": 37.0,
+        "change": 7.0,
+        "change_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "direction": "improved"
+      },
+      {
+        "metric": "FDA new molecular entity approvals",
+        "metric_id": "fda_nme",
+        "role": "capability",
+        "domain": "health",
+        "improvement_direction": "higher",
+        "start_year": 2011,
+        "end_year": 2019,
+        "start_value": 30.0,
+        "end_value": 48.0,
+        "change": 18.0,
+        "change_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "direction": "improved"
+      },
+      {
+        "metric": "FDA new molecular entity approvals",
+        "metric_id": "fda_nme",
+        "role": "capability",
+        "domain": "health",
+        "improvement_direction": "higher",
+        "start_year": 2015,
+        "end_year": 2022,
+        "start_value": 45.0,
+        "end_value": 37.0,
+        "change": -8.0,
+        "change_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "direction": "worsened"
+      },
+      {
+        "metric": "FDA new molecular entity approvals",
+        "metric_id": "fda_nme",
+        "role": "capability",
+        "domain": "health",
+        "improvement_direction": "higher",
+        "start_year": 2015,
+        "end_year": 2019,
+        "start_value": 45.0,
+        "end_value": 48.0,
+        "change": 3.0,
+        "change_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "direction": "improved"
+      },
+      {
+        "metric": "FDA new molecular entity approvals",
+        "metric_id": "fda_nme",
+        "role": "capability",
+        "domain": "health",
+        "improvement_direction": "higher",
+        "start_year": 2019,
+        "end_year": 2022,
+        "start_value": 48.0,
+        "end_value": 37.0,
+        "change": -11.0,
+        "change_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "direction": "worsened"
+      },
+      {
         "metric": "Real median household income",
         "metric_id": "household_income",
         "role": "outcome",
@@ -4996,6 +5154,25 @@
         "in_headline_takeaway": false
       },
       {
+        "metric": "FDA new molecular entity approvals",
+        "metric_id": "fda_nme",
+        "role": "capability",
+        "domain": "health",
+        "unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "change_type": "difference",
+        "latest_year": 2022,
+        "direction_2011_to_latest": "improved",
+        "change_2011_to_latest": 7.0,
+        "change_unit": "approvals per year; definition changes 1951, 1977 and 2004",
+        "direction_2011_to_2019": "improved",
+        "reference_baseline": 2011,
+        "direction_from_reference": "improved",
+        "change_from_reference": 7.0,
+        "comparable_baselines": 4,
+        "baseline_robustness": "direction depends on baseline",
+        "in_headline_takeaway": true
+      },
+      {
         "metric": "Real median household income",
         "metric_id": "household_income",
         "role": "outcome",
@@ -5150,6 +5327,82 @@
     ],
     "qualification": "Endpoint changes in native units for every registered U.S. measure, not only those in the takeaways. Windows crossing a registered definition break are marked not like-for-like rather than computed. A direction is a sign, not a materiality or significance judgement, and directions are never added into a progress score. Roles differ: a capability price falling is not the same kind of evidence as a household outcome improving."
   },
+  "preregistration": {
+    "registered": "2026-12-19",
+    "hypotheses": [
+      {
+        "id": "H1_productivity_pace",
+        "question": "Is output-per-hour growth in 2025-2030 still below the 1947-1973 pace?",
+        "metric": "labor_productivity",
+        "required_year": 2030,
+        "latest_available": 2025,
+        "status": "awaiting data",
+        "estimate": null,
+        "ci95_low": null,
+        "ci95_high": null,
+        "verdict": null,
+        "rule_confirmed": "upper 95% bound below zero: still below the postwar pace",
+        "rule_rejected": "lower 95% bound above -0.5: consistent with a return to the postwar pace"
+      },
+      {
+        "id": "H2_tfp_pace",
+        "question": "Is private nonfarm TFP growth in 2025-2030 still below the 1948-1973 pace?",
+        "metric": "tfp",
+        "required_year": 2030,
+        "latest_available": 2025,
+        "status": "awaiting data",
+        "estimate": null,
+        "ci95_low": null,
+        "ci95_high": null,
+        "verdict": null,
+        "rule_confirmed": "upper 95% bound below zero: still below the postwar pace",
+        "rule_rejected": "lower 95% bound above -0.5: consistent with a return to the postwar pace"
+      },
+      {
+        "id": "H3_life_expectancy",
+        "question": "Does NCHS period life expectancy in 2029 exceed its 2019 level by at least 0.5 years?",
+        "metric": "life_expectancy",
+        "required_year": 2029,
+        "latest_available": 2024,
+        "status": "awaiting data",
+        "estimate": null,
+        "ci95_low": null,
+        "ci95_high": null,
+        "verdict": null,
+        "rule_confirmed": "difference of at least 0.5 years",
+        "rule_rejected": "difference below 0.5 years"
+      },
+      {
+        "id": "H4_drug_approvals",
+        "question": "Do FDA new molecular entity approvals in 2023-2027 exceed the 2004-2010 rate?",
+        "metric": "fda_nme",
+        "required_year": 2027,
+        "latest_available": 2022,
+        "status": "awaiting data",
+        "estimate": null,
+        "ci95_low": null,
+        "ci95_high": null,
+        "verdict": null,
+        "rule_confirmed": "lower 95% bound above one",
+        "rule_rejected": "upper 95% bound below one"
+      },
+      {
+        "id": "H5_reading_recovery",
+        "question": "Is the 2026 NAEP grade-4 national reading mean not lower than 2024?",
+        "metric": "learning",
+        "required_year": 2026,
+        "latest_available": 2024,
+        "status": "awaiting data",
+        "estimate": null,
+        "ci95_low": null,
+        "ci95_high": null,
+        "verdict": null,
+        "rule_confirmed": "NCES classifies 2026 as HIGHER or not significantly different (EQUAL)",
+        "rule_rejected": "NCES classifies 2026 as LOWER"
+      }
+    ],
+    "file_sha256": "385c8367b6e2dbc60d3edf818bbe40b6c3d3d0ddcdf8c13c2b1f244856082111"
+  },
   "holistic": {
     "income": {
       "start_year": 2019,
@@ -5284,6 +5537,282 @@
         "source_id": "naep_grade4_comparison_RED"
       }
     ]
+  },
+  "frontier": {
+    "income": {
+      "since_2019": {
+        "start_year": 2019,
+        "end_year": 2025,
+        "start_median": 85320.0,
+        "end_median": 87460.0,
+        "change_usd": 2140.0,
+        "change_pct": 2.5082044069385843,
+        "ci95_low_pct": 0.3707721031499998,
+        "ci95_high_pct": 4.645636710727168,
+        "z": 2.299951345710791,
+        "p_value": 0.021450976661360543,
+        "basis": "published 90% MOEs converted to SEs; independent samples assumed"
+      },
+      "since_2024": {
+        "start_year": 2024,
+        "end_year": 2025,
+        "start_median": 85210.0,
+        "end_median": 87460.0,
+        "change_usd": 2250.0,
+        "change_pct": 2.640535148456754,
+        "ci95_low_pct": 0.5551116665613621,
+        "ci95_high_pct": 4.725958630352146,
+        "z": 2.4816800212605292,
+        "p_value": 0.01307646397224227,
+        "basis": "published 90% MOEs converted to SEs; independent samples assumed"
+      },
+      "bridge_factor_2011": 1.0277456527176707,
+      "bridged_2011_median": 70986.39223320951,
+      "bridged_change_2011_pct": 23.206712228267957,
+      "unbridged_change_2011_pct": 26.62516287823946,
+      "bridges": {
+        "2017": -0.38022813688213253,
+        "2013": 3.1668346048654206
+      },
+      "latest_year": 2025
+    },
+    "fda": {
+      "periods": [
+        {
+          "period": "Postwar, de Haen compilation",
+          "start_year": 1946,
+          "end_year": 1950,
+          "mean_new_molecular_entities": 28.8,
+          "years": 5
+        },
+        {
+          "period": "Before the 1962 efficacy amendments",
+          "start_year": 1951,
+          "end_year": 1962,
+          "mean_new_molecular_entities": 19,
+          "years": 12
+        },
+        {
+          "period": "After the 1962 amendments, fiscal years",
+          "start_year": 1963,
+          "end_year": 1976,
+          "mean_new_molecular_entities": 14.642857142857142,
+          "years": 14
+        },
+        {
+          "period": "Calendar years",
+          "start_year": 1977,
+          "end_year": 2003,
+          "mean_new_molecular_entities": 24.925925925925927,
+          "years": 27
+        },
+        {
+          "period": "Includes biologics, before 2011",
+          "start_year": 2004,
+          "end_year": 2010,
+          "mean_new_molecular_entities": 23.857142857142858,
+          "years": 7
+        },
+        {
+          "period": "Includes biologics, since the essay",
+          "start_year": 2011,
+          "end_year": 2022,
+          "mean_new_molecular_entities": 41.583333333333336,
+          "years": 12
+        }
+      ],
+      "latest_year": 2022,
+      "latest_count": 37,
+      "within_definition_test": {
+        "recent_mean": 41.583333333333336,
+        "prior_mean": 23.857142857142858,
+        "rate_ratio": 1.7430139720558884,
+        "ci95_low": 1.3334476580873684,
+        "ci95_high": 2.2783779238397273,
+        "dispersion": 2.3368095825324477,
+        "recent": "2011-2022",
+        "prior": "2004-2010"
+      }
+    },
+    "launch": {
+      "frontier": [
+        {
+          "year": 1962,
+          "vehicle": "Kosmos",
+          "usd_2021_per_kg_leo": 14900.0
+        },
+        {
+          "year": 1965,
+          "vehicle": "Proton",
+          "usd_2021_per_kg_leo": 8200.0
+        },
+        {
+          "year": 1967,
+          "vehicle": "Saturn V",
+          "usd_2021_per_kg_leo": 5400.0
+        },
+        {
+          "year": 1985,
+          "vehicle": "Zenit 2",
+          "usd_2021_per_kg_leo": 5100.0
+        },
+        {
+          "year": 2010,
+          "vehicle": "Falcon 9",
+          "usd_2021_per_kg_leo": 2600.0
+        },
+        {
+          "year": 2018,
+          "vehicle": "Falcon Heavy",
+          "usd_2021_per_kg_leo": 1500.0
+        }
+      ],
+      "longest_stall_years": 25,
+      "stall_from_vehicle": "Zenit 2",
+      "stall_from_year": 1985,
+      "stall_cost": 5100.0,
+      "stall_to_vehicle": "Falcon 9",
+      "stall_to_year": 2010,
+      "stall_to_cost": 2600.0,
+      "plateau_vehicle": "Saturn V",
+      "plateau_year": 1967,
+      "plateau_cost": 5400.0,
+      "post_stall_vehicles": [
+        "Falcon 9",
+        "Falcon Heavy"
+      ],
+      "pre_2011_cheapest": "Falcon 9",
+      "pre_2011_cheapest_year": 2010,
+      "pre_2011_cheapest_usd_per_kg": 2600.0,
+      "since_2011_cheapest": "Falcon Heavy",
+      "since_2011_cheapest_year": 2018,
+      "since_2011_cheapest_usd_per_kg": 1500.0,
+      "last_first_launch_year": 2019,
+      "vehicles": 61
+    },
+    "hardware": {
+      "fp32": {
+        "doubling_time_years": 4.7359785869814734,
+        "doubling_time_ci95": [
+          3.061781065969206,
+          10.450202886274122
+        ],
+        "entries": 54,
+        "intercept": -394.12720446797766,
+        "slope": 0.2111496033256689
+      },
+      "best_precision": {
+        "doubling_time_years": 1.9536499424304297,
+        "doubling_time_ci95": [
+          1.623093434084025,
+          2.45328108691972
+        ],
+        "entries": 54,
+        "intercept": -999.655810097781,
+        "slope": 0.511862426467228
+      },
+      "first_release": "2008-06-16",
+      "last_release": "2025-08-22"
+    },
+    "pip": {
+      "start_year": 2012,
+      "end_year": 2019,
+      "countries": [
+        {
+          "country_code": "CAN",
+          "country": "Canada",
+          "start_year": 2012,
+          "end_year": 2019,
+          "start_median_per_day": 58.6829719543457,
+          "end_median_per_day": 62.880577087402344,
+          "annualized_growth_pct": 0.9918541145108373,
+          "status": "same comparability spell",
+          "position": 5
+        },
+        {
+          "country_code": "DEU",
+          "country": "Germany",
+          "start_year": 2012,
+          "end_year": 2019,
+          "start_median_per_day": 55.90007400512695,
+          "end_median_per_day": 62.988922119140625,
+          "annualized_growth_pct": 1.72024537140274,
+          "status": "same comparability spell",
+          "position": 2
+        },
+        {
+          "country_code": "FRA",
+          "country": "France",
+          "start_year": 2012,
+          "end_year": 2019,
+          "start_median_per_day": 54.46165084838867,
+          "end_median_per_day": 55.670719146728516,
+          "annualized_growth_pct": 0.31417134854232476,
+          "status": "same comparability spell",
+          "position": 6
+        },
+        {
+          "country_code": "GBR",
+          "country": "United Kingdom",
+          "start_year": 2012,
+          "end_year": 2019,
+          "start_median_per_day": 49.08062744140625,
+          "end_median_per_day": 54.92105484008789,
+          "annualized_growth_pct": 1.6191452705894172,
+          "status": "same comparability spell",
+          "position": 3
+        },
+        {
+          "country_code": "ITA",
+          "country": "Italy",
+          "start_year": 2012,
+          "end_year": 2019,
+          "start_median_per_day": 44.0242919921875,
+          "end_median_per_day": 48.8311882019043,
+          "annualized_growth_pct": 1.4914069599081925,
+          "status": "same comparability spell",
+          "position": 4
+        },
+        {
+          "country_code": "JPN",
+          "country": "Japan",
+          "start_year": 2012,
+          "end_year": 2019,
+          "start_median_per_day": 40.05585861206055,
+          "end_median_per_day": 40.175350189208984,
+          "annualized_growth_pct": 0.04256166799616601,
+          "status": "same comparability spell",
+          "position": 7
+        },
+        {
+          "country_code": "KOR",
+          "country": "South Korea",
+          "start_year": 2012,
+          "end_year": 2019,
+          "start_median_per_day": 37.30855941772461,
+          "end_median_per_day": 49.87660598754883,
+          "annualized_growth_pct": null,
+          "status": "excluded: spell break or missing endpoint"
+        },
+        {
+          "country_code": "USA",
+          "country": "United States",
+          "start_year": 2012,
+          "end_year": 2019,
+          "start_median_per_day": 58.336185455322266,
+          "end_median_per_day": 70.51582336425781,
+          "annualized_growth_pct": 2.7458002561974615,
+          "status": "same comparability spell",
+          "position": 1
+        }
+      ],
+      "us_position": 1,
+      "compared": 7,
+      "excluded": [
+        "South Korea"
+      ],
+      "us_growth": 2.7458002561974615
+    }
   },
   "international": {
     "gdp": {
@@ -5731,6 +6260,11 @@
       "id": "transport",
       "title": "Transport and logistics: a narrow price gain is not the whole system",
       "path": "reports/chapters/transport.md"
+    },
+    {
+      "id": "space",
+      "title": "Space launch: a long stall, then a break",
+      "path": "reports/chapters/space.md"
     },
     {
       "id": "agriculture",

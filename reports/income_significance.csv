@@ -1,0 +1,3 @@
+start_year,end_year,start_median,end_median,change_usd,change_pct,ci95_low_pct,ci95_high_pct,z,p_value,basis
+2019,2025,85320.0,87460.0,2140.0,2.5082044069385843,0.3707721031499998,4.645636710727168,2.299951345710791,0.021450976661360543,published 90% MOEs converted to SEs; independent samples assumed
+2024,2025,85210.0,87460.0,2250.0,2.640535148456754,0.5551116665613621,4.725958630352146,2.4816800212605292,0.01307646397224227,published 90% MOEs converted to SEs; independent samples assumed

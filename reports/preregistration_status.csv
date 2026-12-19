@@ -1,0 +1,6 @@
+id,question,metric,required_year,latest_available,status,estimate,ci95_low,ci95_high,verdict,rule_confirmed,rule_rejected
+H1_productivity_pace,Is output-per-hour growth in 2025-2030 still below the 1947-1973 pace?,labor_productivity,2030,2025,awaiting data,,,,,upper 95% bound below zero: still below the postwar pace,lower 95% bound above -0.5: consistent with a return to the postwar pace
+H2_tfp_pace,Is private nonfarm TFP growth in 2025-2030 still below the 1948-1973 pace?,tfp,2030,2025,awaiting data,,,,,upper 95% bound below zero: still below the postwar pace,lower 95% bound above -0.5: consistent with a return to the postwar pace
+H3_life_expectancy,Does NCHS period life expectancy in 2029 exceed its 2019 level by at least 0.5 years?,life_expectancy,2029,2024,awaiting data,,,,,difference of at least 0.5 years,difference below 0.5 years
+H4_drug_approvals,Do FDA new molecular entity approvals in 2023-2027 exceed the 2004-2010 rate?,fda_nme,2027,2022,awaiting data,,,,,lower 95% bound above one,upper 95% bound below one
+H5_reading_recovery,Is the 2026 NAEP grade-4 national reading mean not lower than 2024?,learning,2026,2024,awaiting data,,,,,NCES classifies 2026 as HIGHER or not significantly different (EQUAL),NCES classifies 2026 as LOWER

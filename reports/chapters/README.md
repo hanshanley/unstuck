@@ -6,6 +6,7 @@
 - [Computing and AI: task capability versus realised use](computing.md)
 - [Housing, construction and infrastructure delivery](built_environment.md)
 - [Transport and logistics: a narrow price gain is not the whole system](transport.md)
+- [Space launch: a long stall, then a break](space.md)
 - [Agriculture and food: a substantial physical-production counterexample](agriculture.md)
 - [Manufacturing, materials and automation: inspect the industries](manufacturing.md)
 - [Learning, public services and market services](services.md)

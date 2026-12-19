@@ -1,0 +1,86 @@
+year,new_molecular_entities,nda_approvals,source_cell,comparability_period,source_id
+1938,,,,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1939,,,,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1940,14,,14 (1940 only),de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1941,17,807,17,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1942,13,,13,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1943,10,,10,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1944,13,137,13,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1945,13,132,13,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1946,19,114,19,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1947,26,145,26,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1948,29,194,29,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1949,38,360,38,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1950,32,233,32,de Haen compilation from 1940; fiscal/calendar basis unknown,fda_nda_summary
+1951,10,256,10,FDA CDER statistical report; fiscal years,fda_nda_summary
+1952,14,194,14,FDA CDER statistical report; fiscal years,fda_nda_summary
+1953,19,454,19,FDA CDER statistical report; fiscal years,fda_nda_summary
+1954,25,226,25,FDA CDER statistical report; fiscal years,fda_nda_summary
+1955,19,343,19,FDA CDER statistical report; fiscal years,fda_nda_summary
+1956,19,346,19,FDA CDER statistical report; fiscal years,fda_nda_summary
+1957,16,334,16,FDA CDER statistical report; fiscal years,fda_nda_summary
+1958,20,280,20,FDA CDER statistical report; fiscal years,fda_nda_summary
+1959,26,225,26,FDA CDER statistical report; fiscal years,fda_nda_summary
+1960,21,222,21,FDA CDER statistical report; fiscal years,fda_nda_summary
+1961,23,155,23,FDA CDER statistical report; fiscal years,fda_nda_summary
+1962,16,109,16,FDA CDER statistical report; fiscal years,fda_nda_summary
+1963,13,67,13,FDA CDER statistical report; fiscal years,fda_nda_summary
+1964,15,83,15,FDA CDER statistical report; fiscal years,fda_nda_summary
+1965,18,53,18,FDA CDER statistical report; fiscal years,fda_nda_summary
+1966,10,40,10,FDA CDER statistical report; fiscal years,fda_nda_summary
+1967,16,189,16,FDA CDER statistical report; fiscal years,fda_nda_summary
+1968,14,59,14,FDA CDER statistical report; fiscal years,fda_nda_summary
+1969,5,38,5,FDA CDER statistical report; fiscal years,fda_nda_summary
+1970,15,51,15,FDA CDER statistical report; fiscal years,fda_nda_summary
+1971,12,26,12,FDA CDER statistical report; fiscal years,fda_nda_summary
+1972,10,57,10,FDA CDER statistical report; fiscal years,fda_nda_summary
+1973,14,50,14,FDA CDER statistical report; fiscal years,fda_nda_summary
+1974,21,85,21,FDA CDER statistical report; fiscal years,fda_nda_summary
+1975,20,71,20,FDA CDER statistical report; fiscal years,fda_nda_summary
+1976,22,72,22,FDA CDER statistical report; fiscal years,fda_nda_summary
+1977,25,63,25,FDA; calendar years,fda_nda_summary
+1978,17,86,17,FDA; calendar years,fda_nda_summary
+1979,14,94,14,FDA; calendar years,fda_nda_summary
+1980,12,114,12,FDA; calendar years,fda_nda_summary
+1981,27,96,27,FDA; calendar years,fda_nda_summary
+1982,28,116,28,FDA; calendar years,fda_nda_summary
+1983,14,94,14,FDA; calendar years,fda_nda_summary
+1984,22,142,22,FDA; calendar years,fda_nda_summary
+1985,30,100,30,FDA; calendar years,fda_nda_summary
+1986,20,98,20,FDA; calendar years,fda_nda_summary
+1987,21,69,21,FDA; calendar years,fda_nda_summary
+1988,21,67,21,FDA; calendar years,fda_nda_summary
+1989,22,87,22,FDA; calendar years,fda_nda_summary
+1990,23,64,23,FDA; calendar years,fda_nda_summary
+1991,30,63,30,FDA; calendar years,fda_nda_summary
+1992,26,91,26,FDA; calendar years,fda_nda_summary
+1993,25,70,25,FDA; calendar years,fda_nda_summary
+1994,22,62,22,FDA; calendar years,fda_nda_summary
+1995,28,82,28,FDA; calendar years,fda_nda_summary
+1996,53,131,53,FDA; calendar years,fda_nda_summary
+1997,39,121,39,FDA; calendar years,fda_nda_summary
+1998,30,90,30,FDA; calendar years,fda_nda_summary
+1999,35,83,35,FDA; calendar years,fda_nda_summary
+2000,27,98,27,FDA; calendar years,fda_nda_summary
+2001,24,66,24,FDA; calendar years,fda_nda_summary
+2002,17,78,17,FDA; calendar years,fda_nda_summary
+2003,21,72,21,FDA; calendar years,fda_nda_summary
+2004,36,119,36 e,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2005,20,80,20,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2006,22,101,22,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2007,18,78,18,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2008,24,89,24,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2009,26,90,26,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2010,21,93,21,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2011,30,99,30,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2012,39,100,39,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2013,29,102,29,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2014,41,115,41,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2015,45,127,45,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2016,22,102,22,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2017,46,149,46,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2018,59,151,59,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2019,48,125,48,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2020,53,130,53,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2021,50,125,50,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary
+2022,37,118,37,Calendar years; includes therapeutic biologics transferred to CDER,fda_nda_summary

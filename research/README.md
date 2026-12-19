@@ -83,11 +83,17 @@ for units, coverage rules, and the source and processed-data manifests.
 | [NCHS final 2024 life tables](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf) | Period life expectancy back through 1945 | Table 19's single historical compilation; national/state geography and methods changes retained; not a birth-cohort forecast |
 | [Integrated BEA-BLS industry account](https://www.bea.gov/data/special-topics/integrated-industry-level-production-account-klems) | Current sector-wide production/productivity comparisons, 1997-2024 | All 63 industries and 20 non-overlapping groups; integrated gross-output measures differ from official BLS series |
 | Historical BEA-BLS research tables from that catalogue | Postwar sector context, 1947-2016 | Experimental, explicitly lower-quality 2020 vintage; not spliced to the current account |
+| [Census P60 Table 2](https://www2.census.gov/programs-surveys/demo/tables/p60/289/table2.xlsx) | Median household income with its sampling error | Published 90% MOEs; 2013 and 2017 method overlaps used only to bridge breaks |
+| [FDA NDA approvals summary](https://www.fda.gov/about-fda/histories-product-regulation/summary-nda-approvals-receipts-1938-present) | New molecular entities approved per year | Definition changes in 1951, 1977 and 2004; counts are output, not therapeutic value |
+| [CSIS launch costs via OWID](https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit) | Cost per kg to low Earth orbit by vehicle | Per-vehicle estimates, 2021 USD; vehicles first launched through 2019 |
+| [Epoch AI ML hardware](https://epoch.ai/data/machine-learning-hardware) | Accelerator peak FLOP/s per release-price dollar | CC BY 4.0; peak throughput at nominal list price |
+| [World Bank PIP via OWID](https://ourworldindata.org/grapher/incomes-across-distribution-wb) | Peer median disposable income per person | 2021 PPP; same survey comparability spell only; the PIP API itself was unavailable |
 
 Additional source candidates to validate before use: BLS industry productivity;
 IRENA observed renewable costs; NREL cost benchmarks; broader CDC/NCHS and SEER
 outcomes; representative workflow adoption; fixed-quality construction costs;
-and U.S. DOT safety/journey/freight statistics. Published projections, vendor claims,
+and U.S. DOT safety/journey/freight statistics. ACS commute times now require a
+Census API key and remain unmeasured. Published projections, vendor claims,
 and isolated technology demonstrations must remain separate from observations.
 
 The current edition also archives Census income/Gini definitions, USDA farm

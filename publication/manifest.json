@@ -1,14 +1,15 @@
 {
-  "analysis_manifest_sha256": "176324dbb374d335e2a768f9c4ef68c045fc3a951114df6530ea13e220ad7408",
-  "processed_manifest_sha256": "e34a4bf97f6c70f6c68a52a9c88db58a18f484fd02495100718085dbb17dbddd",
+  "analysis_manifest_sha256": "2bb353c2d7c09e1963ed6ce488f86d4d66fe028ba76237722c0167bca0d2d177",
+  "processed_manifest_sha256": "83a741d3a7963741a114a2966219962010a507426397bb8a58a8ca0d13651d53",
   "code_sha256": {
-    "charts.py": "5ef61e492f72fe3525247a91d9fb6685a2174a1a8e5f7f3dcd379b1a12905440",
+    "charts.py": "3b2deffd7eecef9c51c8750e3cff6bc8db620bbba6c96ed3df3714ba74019e42",
     "extra_charts.py": "008b9d72356bfc2078cdf3d38e4b5f983722fd9cec7b2badac48f958883fe626",
     "postwar_charts.py": "cdc04e72248b8922aa1254e11024ce6830981b9ac83b6ebd113d9329a1ae7ea1",
     "sector_charts.py": "f8b0fb3763bf5edbe97c9e28679a5900843b92124d08bb0ce6ed887ae3f0322c",
     "outcome_charts.py": "e28717ee75a672a260b2d2ef212f16cef8a464092603ccdd3f5de6c5007d6d00",
     "inference_charts.py": "699e3bf1075dcf874e99ce69f12d7012f4e7760eac7163d5ddf8836897bc71c4",
     "holistic_charts.py": "6fda4731ac2347a37b56651b369c6885386d8c52634199b19297f7fabb85eefd",
+    "frontier_charts.py": "9a62ef6ceec465369fc5c83333535739766b61c176de96a7c8f46a28000feefd",
     "vizstyle.py": "d720483a155865e22fbc02c162772980dbc4eec8f5fdf81fcc2b13bf854f4d06"
   },
   "export_dpi": 200,
@@ -37,7 +38,12 @@
     "peer_gdp_growth",
     "peer_life_expectancy",
     "learning_outcomes",
-    "outcomes_overview"
+    "outcomes_overview",
+    "income_uncertainty",
+    "drug_approvals",
+    "launch_costs",
+    "hardware_price_performance",
+    "peer_median_income"
   ],
   "style_reference": "UK Decline README and vizstyle; self-contained local implementation",
   "paper_variant_svg_content_matches": true,
@@ -1793,8 +1799,358 @@
       "sha256": "2fd3eb803da743baa61f6341c7017bd84d3a96e90309885ec9281c5defc1331e"
     },
     {
+      "path": "substack/income_uncertainty.png",
+      "sha256": "ee417703b8cde919eedadf435d52f41da84792ee5822634f0e815b93fec0544a"
+    },
+    {
+      "path": "substack/income_uncertainty.svg",
+      "sha256": "353a805c57d14f9bbabb30afa03e906906f7d10fbe6106bc651b62a05a777b4b"
+    },
+    {
+      "path": "previews/substack/income_uncertainty-1200.png",
+      "sha256": "de789955c1a252ad4eb39e4a93d9e2e5f8a6066a125540124d1a4ee4ee24fbb2",
+      "source_png": "substack/income_uncertainty.png",
+      "source_png_sha256": "ee417703b8cde919eedadf435d52f41da84792ee5822634f0e815b93fec0544a",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/income_uncertainty-640.png",
+      "sha256": "9c4584e56e8345f3ae661ee52d476b3e4da679ffb5c8feec6a877a39f37ea672",
+      "source_png": "substack/income_uncertainty.png",
+      "source_png_sha256": "ee417703b8cde919eedadf435d52f41da84792ee5822634f0e815b93fec0544a",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/income_uncertainty.png",
+      "sha256": "389c58eb89837721e50e398d6ffa64b64881090f3d3d22924f9ce461e07f9a8b"
+    },
+    {
+      "path": "marginoferror/income_uncertainty.svg",
+      "sha256": "3b2a89018ae7c23cc27f82932aff8e117d02f97b53794f82ffdcec19b0652411"
+    },
+    {
+      "path": "previews/marginoferror/income_uncertainty-1200.png",
+      "sha256": "6ad8f3ab2c0670c97f412b2f4ad9315a2a8a417aca2699e37c449d56e42af1ba",
+      "source_png": "marginoferror/income_uncertainty.png",
+      "source_png_sha256": "389c58eb89837721e50e398d6ffa64b64881090f3d3d22924f9ce461e07f9a8b",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/income_uncertainty-640.png",
+      "sha256": "840aaad3957be98d6170f1c13e52da25f9dcd6c5ed954659012c2cada0235ab6",
+      "source_png": "marginoferror/income_uncertainty.png",
+      "source_png_sha256": "389c58eb89837721e50e398d6ffa64b64881090f3d3d22924f9ce461e07f9a8b",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/income_uncertainty.png",
+      "sha256": "805b3c8fea7474b3cf53c5aff0000bbbc51dfd2b8eda17342f58d55a0044825e"
+    },
+    {
+      "path": "page_background/income_uncertainty.svg",
+      "sha256": "9fad39ba3cfd3329f7e69b2e830af4fd6680efdd2b68c3bb080e60d3a31046a6"
+    },
+    {
+      "path": "previews/page_background/income_uncertainty-1200.png",
+      "sha256": "6978193f99d49afd5f7f90dba0cf999261e1cc9efa3fce0f7586d43e1c1d0b56",
+      "source_png": "page_background/income_uncertainty.png",
+      "source_png_sha256": "805b3c8fea7474b3cf53c5aff0000bbbc51dfd2b8eda17342f58d55a0044825e",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/income_uncertainty-640.png",
+      "sha256": "7df561506f2be5a0995ef3c653b050511d999532e0ee7a04d2ec3e711b151f37",
+      "source_png": "page_background/income_uncertainty.png",
+      "source_png_sha256": "805b3c8fea7474b3cf53c5aff0000bbbc51dfd2b8eda17342f58d55a0044825e",
+      "preview_width": 640
+    },
+    {
+      "path": "data/income_uncertainty.csv",
+      "sha256": "04b226cdc2dae32141aa739c2e4380ba4298777104a019717d51efd66e905567"
+    },
+    {
+      "path": "substack/drug_approvals.png",
+      "sha256": "1ca70ab81a4a77ee796d00811464c9a1b56e9b9b6741f02f841367f467189a07"
+    },
+    {
+      "path": "substack/drug_approvals.svg",
+      "sha256": "5d1790db2096df8d89f7d04e499a7e1f2ec1549bcfd68751232c9307f3284dd3"
+    },
+    {
+      "path": "previews/substack/drug_approvals-1200.png",
+      "sha256": "fd1f1cf6d891ae9e66c7b966a6ff1b71b7f34c57608ca2e97f5527de66669433",
+      "source_png": "substack/drug_approvals.png",
+      "source_png_sha256": "1ca70ab81a4a77ee796d00811464c9a1b56e9b9b6741f02f841367f467189a07",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/drug_approvals-640.png",
+      "sha256": "940a457d2b581bde0bbfad1fe20a07f40511ebbbb6af953aef15b940ed8dba58",
+      "source_png": "substack/drug_approvals.png",
+      "source_png_sha256": "1ca70ab81a4a77ee796d00811464c9a1b56e9b9b6741f02f841367f467189a07",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/drug_approvals.png",
+      "sha256": "09c38fa0bf784b285829c32d3511bbb480742ab66bac36f30b4a087b8399666d"
+    },
+    {
+      "path": "marginoferror/drug_approvals.svg",
+      "sha256": "2aadcfc466cb2568676ffc87d1755a2a5886aad933d5b441aa3ea5186b6c5751"
+    },
+    {
+      "path": "previews/marginoferror/drug_approvals-1200.png",
+      "sha256": "9c9f7ee67e42da7040dbff70a2ede1874f843efcf388bd3ec37993fc0cc308b8",
+      "source_png": "marginoferror/drug_approvals.png",
+      "source_png_sha256": "09c38fa0bf784b285829c32d3511bbb480742ab66bac36f30b4a087b8399666d",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/drug_approvals-640.png",
+      "sha256": "79d2c87e229ab2079db5c5ae95c9bbd58e45695a3f68636ada4c3a78fd8546ee",
+      "source_png": "marginoferror/drug_approvals.png",
+      "source_png_sha256": "09c38fa0bf784b285829c32d3511bbb480742ab66bac36f30b4a087b8399666d",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/drug_approvals.png",
+      "sha256": "775460e11bd29549ca3f2103bc8ab7ccc285ae16aefe91e8d4279664a5065d92"
+    },
+    {
+      "path": "page_background/drug_approvals.svg",
+      "sha256": "a5ba27ee05b222207ebf9c6fc4cd3d4a1de37afb3863d04bc0d1cf39fdf418ab"
+    },
+    {
+      "path": "previews/page_background/drug_approvals-1200.png",
+      "sha256": "b32a31f28a7d6f594c90cded9f6478a1c12f8f2b31bb22d4323bd9fca636be8b",
+      "source_png": "page_background/drug_approvals.png",
+      "source_png_sha256": "775460e11bd29549ca3f2103bc8ab7ccc285ae16aefe91e8d4279664a5065d92",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/drug_approvals-640.png",
+      "sha256": "8fc0e826479c8c4195c5a15e1125e71c75e5cd604c7be131cdf2ec171ad88239",
+      "source_png": "page_background/drug_approvals.png",
+      "source_png_sha256": "775460e11bd29549ca3f2103bc8ab7ccc285ae16aefe91e8d4279664a5065d92",
+      "preview_width": 640
+    },
+    {
+      "path": "data/drug_approvals.csv",
+      "sha256": "417d89fc44944a86b3daa234c6b2443642cc8f17f5aacad9aa754bba32e45d8b"
+    },
+    {
+      "path": "substack/launch_costs.png",
+      "sha256": "a6fe9477ef10eb201075124965762c4719d8053da7eeac435b60f5132f274256"
+    },
+    {
+      "path": "substack/launch_costs.svg",
+      "sha256": "0501cb15fb33b61b97e24bf0b188f35861a755b9c07d55347b8d06d0c159be1d"
+    },
+    {
+      "path": "previews/substack/launch_costs-1200.png",
+      "sha256": "7d3d74ea21b82185232634c1eecd7c94629edfc9555743e13b812d3e1daa4ae1",
+      "source_png": "substack/launch_costs.png",
+      "source_png_sha256": "a6fe9477ef10eb201075124965762c4719d8053da7eeac435b60f5132f274256",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/launch_costs-640.png",
+      "sha256": "231fa7e8b259e16fc1bf1e551a647410d8a10b1c514253ad6edbc9af25f331f5",
+      "source_png": "substack/launch_costs.png",
+      "source_png_sha256": "a6fe9477ef10eb201075124965762c4719d8053da7eeac435b60f5132f274256",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/launch_costs.png",
+      "sha256": "0049700f018fa3421bdbb1458fbb8e369ff843855e422426abbed6bf360d1c79"
+    },
+    {
+      "path": "marginoferror/launch_costs.svg",
+      "sha256": "15b2c3b11f243b0641dfc82563156b42ab8dd60d14b0d61204605a8c7a3421c1"
+    },
+    {
+      "path": "previews/marginoferror/launch_costs-1200.png",
+      "sha256": "9f9b3b3490fbb175b43dd4ae6af12166fcceb82396bc495489f17771949e86b5",
+      "source_png": "marginoferror/launch_costs.png",
+      "source_png_sha256": "0049700f018fa3421bdbb1458fbb8e369ff843855e422426abbed6bf360d1c79",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/launch_costs-640.png",
+      "sha256": "69a8ba4065f71e1bc5ad72c7c071708210bcb1ec24060dc97906b7d5069704e7",
+      "source_png": "marginoferror/launch_costs.png",
+      "source_png_sha256": "0049700f018fa3421bdbb1458fbb8e369ff843855e422426abbed6bf360d1c79",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/launch_costs.png",
+      "sha256": "5311e207ddb21f7dd79ed43eea978c4c04f49cd2e3b2ca1c0f41f098fb03ec5b"
+    },
+    {
+      "path": "page_background/launch_costs.svg",
+      "sha256": "46f4fcc602b3794514c611b81979bd3d597f1e46c0a26e43251f170acf8271df"
+    },
+    {
+      "path": "previews/page_background/launch_costs-1200.png",
+      "sha256": "ead5abb4f1cea2642b589e68faefd8776d86344d9f854e01f71f962e471b0101",
+      "source_png": "page_background/launch_costs.png",
+      "source_png_sha256": "5311e207ddb21f7dd79ed43eea978c4c04f49cd2e3b2ca1c0f41f098fb03ec5b",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/launch_costs-640.png",
+      "sha256": "01eba480b85c7aca0f6f8fa8447ef4ac2de1dc6229c0de235020eda823d619f4",
+      "source_png": "page_background/launch_costs.png",
+      "source_png_sha256": "5311e207ddb21f7dd79ed43eea978c4c04f49cd2e3b2ca1c0f41f098fb03ec5b",
+      "preview_width": 640
+    },
+    {
+      "path": "data/launch_costs.csv",
+      "sha256": "e9eb37c9b3576645dbb67b8fa84c1b6817a3296851f1e5363601162c69033d45"
+    },
+    {
+      "path": "substack/hardware_price_performance.png",
+      "sha256": "7674d28b6d7f37868b4af3608de8c6a75d9a926fb89d5b143bc960fada6b52d4"
+    },
+    {
+      "path": "substack/hardware_price_performance.svg",
+      "sha256": "67c11eb39e502f38a2a6f19d871d6d04ff55a71a29bab1f01f32996507d99241"
+    },
+    {
+      "path": "previews/substack/hardware_price_performance-1200.png",
+      "sha256": "58c9db1fe2e64fe587456e15494f0d3122529a555737f0a2aec72579fc74d768",
+      "source_png": "substack/hardware_price_performance.png",
+      "source_png_sha256": "7674d28b6d7f37868b4af3608de8c6a75d9a926fb89d5b143bc960fada6b52d4",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/hardware_price_performance-640.png",
+      "sha256": "c0a0727d51a0371e5bf6bc6966595f84361e1ca8a01bccffdb6e073b0391c1f7",
+      "source_png": "substack/hardware_price_performance.png",
+      "source_png_sha256": "7674d28b6d7f37868b4af3608de8c6a75d9a926fb89d5b143bc960fada6b52d4",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/hardware_price_performance.png",
+      "sha256": "9594a66d9c466a54b10c4f9e94348b5ea6c9a66ed966650541678346bd818dff"
+    },
+    {
+      "path": "marginoferror/hardware_price_performance.svg",
+      "sha256": "bfe7d1693a076e3967bf74c46eec9f7649e62bfb28c06c8a55b9b63740a4c0b2"
+    },
+    {
+      "path": "previews/marginoferror/hardware_price_performance-1200.png",
+      "sha256": "2815279684c989c82ff9ac1eda0cbb267997500995d31faf7166aea427303561",
+      "source_png": "marginoferror/hardware_price_performance.png",
+      "source_png_sha256": "9594a66d9c466a54b10c4f9e94348b5ea6c9a66ed966650541678346bd818dff",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/hardware_price_performance-640.png",
+      "sha256": "dd35c737a5042be75069032cc2c9a59a212bc11685c38498012cc152afec41c9",
+      "source_png": "marginoferror/hardware_price_performance.png",
+      "source_png_sha256": "9594a66d9c466a54b10c4f9e94348b5ea6c9a66ed966650541678346bd818dff",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/hardware_price_performance.png",
+      "sha256": "2e827e8f98ff178f6c79681e71fd92dc3c29c1fe6c4d17278228edd65695f005"
+    },
+    {
+      "path": "page_background/hardware_price_performance.svg",
+      "sha256": "005f5d1a1010f1847089e18bc56e18f200cff4c9d542d655d0cb4735220149af"
+    },
+    {
+      "path": "previews/page_background/hardware_price_performance-1200.png",
+      "sha256": "cb73fb15d5c660f128e79c5b3987b2499b14bc8c1a12190ad136d8808dbf7fa8",
+      "source_png": "page_background/hardware_price_performance.png",
+      "source_png_sha256": "2e827e8f98ff178f6c79681e71fd92dc3c29c1fe6c4d17278228edd65695f005",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/hardware_price_performance-640.png",
+      "sha256": "ef161895706d98bc7f285145acca430a9ab5574148af85b3a5ef91777b385a23",
+      "source_png": "page_background/hardware_price_performance.png",
+      "source_png_sha256": "2e827e8f98ff178f6c79681e71fd92dc3c29c1fe6c4d17278228edd65695f005",
+      "preview_width": 640
+    },
+    {
+      "path": "data/hardware_price_performance.csv",
+      "sha256": "d59f120c3475b562f6c1e6619cd418738926616359e9eea4da18aa2f1cccacb0"
+    },
+    {
+      "path": "substack/peer_median_income.png",
+      "sha256": "0451fc7ca098238eafed7f6c40ed350e0e95a8046a0b4e9e5beb5e19c7c833d8"
+    },
+    {
+      "path": "substack/peer_median_income.svg",
+      "sha256": "04310e5de9c1d681e3899987b749c0cb199719849b3004dfacc5fde9823bfb1a"
+    },
+    {
+      "path": "previews/substack/peer_median_income-1200.png",
+      "sha256": "687c7b2235c586b3ab343c3dca5d90c1690b56b44944e651bef74f367413adf4",
+      "source_png": "substack/peer_median_income.png",
+      "source_png_sha256": "0451fc7ca098238eafed7f6c40ed350e0e95a8046a0b4e9e5beb5e19c7c833d8",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/peer_median_income-640.png",
+      "sha256": "f6d30b8b575fb6f139d0a14920454b6e94386d260d3d252d3620823331f7292a",
+      "source_png": "substack/peer_median_income.png",
+      "source_png_sha256": "0451fc7ca098238eafed7f6c40ed350e0e95a8046a0b4e9e5beb5e19c7c833d8",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/peer_median_income.png",
+      "sha256": "ebc5dc9b0375e4037a910d496cab8a54709dea3fab15f6f1bd0539c02ab8509e"
+    },
+    {
+      "path": "marginoferror/peer_median_income.svg",
+      "sha256": "1756b93b9e9efcbf8c86c6af4f00b85220304c2925f0f67de2fdad1fdacf7626"
+    },
+    {
+      "path": "previews/marginoferror/peer_median_income-1200.png",
+      "sha256": "c45b961787eba705c0e23a975db3ac28da881e907bcfd629e72ebf69ef8706a8",
+      "source_png": "marginoferror/peer_median_income.png",
+      "source_png_sha256": "ebc5dc9b0375e4037a910d496cab8a54709dea3fab15f6f1bd0539c02ab8509e",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/peer_median_income-640.png",
+      "sha256": "f45e11a777ecc180dd4d442d0c6658229187ceae21b5bf1784419d42f6b6d4ee",
+      "source_png": "marginoferror/peer_median_income.png",
+      "source_png_sha256": "ebc5dc9b0375e4037a910d496cab8a54709dea3fab15f6f1bd0539c02ab8509e",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/peer_median_income.png",
+      "sha256": "d4bea747260983d3b44105904fa8bb1ba4d15413e1513888cd36d07aae547811"
+    },
+    {
+      "path": "page_background/peer_median_income.svg",
+      "sha256": "69d3c60f5c0a6f29c85f005a046def979c6907df85bbf2b2c19bf2c39ba86ebc"
+    },
+    {
+      "path": "previews/page_background/peer_median_income-1200.png",
+      "sha256": "9d6892b8b02eabd90154407a979fee79687b55f1123e4145bcd788645092b204",
+      "source_png": "page_background/peer_median_income.png",
+      "source_png_sha256": "d4bea747260983d3b44105904fa8bb1ba4d15413e1513888cd36d07aae547811",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/peer_median_income-640.png",
+      "sha256": "800d373d2f2f3e2bdbd4a26bc69ac74d5efa48990a536d51e7918d9d78a82f91",
+      "source_png": "page_background/peer_median_income.png",
+      "source_png_sha256": "d4bea747260983d3b44105904fa8bb1ba4d15413e1513888cd36d07aae547811",
+      "preview_width": 640
+    },
+    {
+      "path": "data/peer_median_income.csv",
+      "sha256": "a4fa86d9fc73e31dfd637155b462faf0f93e9ac1575f59aceed73204e91f3fcb"
+    },
+    {
       "path": "captions.json",
-      "sha256": "1581b5459b984b46106d70d1c497da3b045eeffceeb197c759a93d88c4ddab9a"
+      "sha256": "375e728c901631bffddcc574d6c50661319c5d6b88d64dc5669dd09c1ff94fb7"
     }
   ]
 }

@@ -29,13 +29,15 @@
 
 [**Physical-world delivery is neither uniformly stuck nor uniformly improving**](reports/overview.md#physical_services). Mean one-unit building duration changed +12.1% since 2011, from 6.6 to 7.4 months. Relative airline fares changed -41.1%. These are different final-service outcomes, not votes in a technology score.
 
-[**Output growth and typical-household income tell different stories**](reports/overview.md#households). Real median household money income changed +2.5% in 2019-2025, versus +11.7% for real output per person. The two measures have different populations and deflators; their gap is not an inequality decomposition.
+[**Typical household income rose, but less than output per person**](reports/overview.md#households). Real median household money income changed +2.5% in 2019-2025 (95% interval +0.4% to +4.6% from Census margins of error), versus +11.7% for real output per person. Since 2011, bridging Census's own method overlaps, the gain is +23.2% rather than the unadjusted +26.6%.
 
 [**Substantial physical productivity progress predates the AI boom**](reports/overview.md#agriculture). USDA accounts estimate farm output at 3.10 times its 1948 level by 2023, with aggregate inputs changing +9.1%. Farm TFP is 2.84 times its initial level, but its 2011-2023 growth rate is slower than in 1948-1973.
 
-[**U.S. relative performance depends on the outcome**](reports/overview.md#peers). Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. Within the fixed G7, U.S. growth ranks 1 of 7. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.
+[**U.S. relative performance depends on the outcome**](reports/overview.md#peers). Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. Within the fixed G7, U.S. growth ranks 1 of 7. On World Bank median disposable income per person within one survey spell, U.S. growth of 2.75% a year over 2012-2019 ranks 1 of 7 comparable peers. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.
 
 [**Measured learning has fallen, not risen, alongside new technology**](reports/overview.md#learning). NCES grade-4 national means in 2024 were -5.4 scale points in reading and -3.0 in mathematics relative to 2019, and -6.2 and -3.2 relative to 2011. NCES classifies all four differences as statistically lower.
+
+[**On the argument's own physical examples, several frontiers moved after 2010**](reports/overview.md#frontier_examples). FDA approved 41.6 new molecular entities a year in 2011-2022, versus 23.9 in 2004-2010 under the same definition (rate ratio 1.74, 95% interval 1.33 to 2.28). The cheapest launch to low Earth orbit was $5,400/kg with Saturn V in 1967 and still $5,100 with Zenit 2 in 1985, before Falcon 9 cut it to $2,600 in 2010 and Falcon Heavy to $1,500 in 2018.
 
 [Full inference-led synthesis, counterevidence and robustness](reports/overview.md) · [Traceable claim ledger](reports/claims.json) · [Assessed causal evidence](reports/causal_evidence.md)
 
@@ -47,6 +49,7 @@
 - [Computing and AI: task capability versus realised use](reports/chapters/computing.md)
 - [Housing, construction and infrastructure delivery](reports/chapters/built_environment.md)
 - [Transport and logistics: a narrow price gain is not the whole system](reports/chapters/transport.md)
+- [Space launch: a long stall, then a break](reports/chapters/space.md)
 - [Agriculture and food: a substantial physical-production counterexample](reports/chapters/agriculture.md)
 - [Manufacturing, materials and automation: inspect the industries](reports/chapters/manufacturing.md)
 - [Learning, public services and market services](reports/chapters/services.md)

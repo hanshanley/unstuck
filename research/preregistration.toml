@@ -1,0 +1,68 @@
+# Confirmatory tests registered before the data exist
+#
+# Registered 2026-12-19, after the exploratory analysis in reports/overview.md.
+# The hypotheses, windows and decision rules below are fixed. They may be
+# evaluated only when every required observation is published. Do not edit an
+# entry: append a dated amendment instead. tests/test_preregistration.py pins
+# this file's SHA-256 so any change is visible in review.
+
+registered = "2026-12-19"
+alpha = 0.05
+
+[[hypotheses]]
+id = "H1_productivity_pace"
+metric = "labor_productivity"
+question = "Is output-per-hour growth in 2025-2030 still below the 1947-1973 pace?"
+window = [2025, 2030]
+reference = [1947, 1973]
+estimand = "window mean minus reference mean of annual log growth (log points/year)"
+method = "Independent-era HAC contrast, lag 1, t reference with the smaller era's df minus one"
+rule_confirmed = "upper 95% bound below zero: still below the postwar pace"
+rule_rejected = "lower 95% bound above -0.5: consistent with a return to the postwar pace"
+rule_otherwise = "inconclusive"
+
+[[hypotheses]]
+id = "H2_tfp_pace"
+metric = "tfp"
+question = "Is private nonfarm TFP growth in 2025-2030 still below the 1948-1973 pace?"
+window = [2025, 2030]
+reference = [1948, 1973]
+estimand = "window mean minus reference mean of annual log growth (log points/year)"
+method = "Independent-era HAC contrast, lag 1, t reference with the smaller era's df minus one"
+rule_confirmed = "upper 95% bound below zero: still below the postwar pace"
+rule_rejected = "lower 95% bound above -0.5: consistent with a return to the postwar pace"
+rule_otherwise = "inconclusive"
+
+[[hypotheses]]
+id = "H3_life_expectancy"
+metric = "life_expectancy"
+question = "Does NCHS period life expectancy in 2029 exceed its 2019 level by at least 0.5 years?"
+window = [2019, 2029]
+estimand = "2029 minus 2019 period life expectancy at birth, NCHS final life tables (years)"
+method = "Published point estimates; no sampling interval is computed"
+rule_confirmed = "difference of at least 0.5 years"
+rule_rejected = "difference below 0.5 years"
+rule_otherwise = "not applicable"
+
+[[hypotheses]]
+id = "H4_drug_approvals"
+metric = "fda_nme"
+question = "Do FDA new molecular entity approvals in 2023-2027 exceed the 2004-2010 rate?"
+window = [2023, 2027]
+reference = [2004, 2010]
+estimand = "rate ratio of mean annual approvals, same post-2004 definition"
+method = "Quasi-Poisson rate ratio with Pearson dispersion, 95% interval"
+rule_confirmed = "lower 95% bound above one"
+rule_rejected = "upper 95% bound below one"
+rule_otherwise = "inconclusive"
+
+[[hypotheses]]
+id = "H5_reading_recovery"
+metric = "learning"
+question = "Is the 2026 NAEP grade-4 national reading mean not lower than 2024?"
+window = [2024, 2026]
+estimand = "2026 minus 2024 mean scale score, NCES official paired-year comparison"
+method = "NCES published significance classification; no project-computed test"
+rule_confirmed = "NCES classifies 2026 as HIGHER or not significantly different (EQUAL)"
+rule_rejected = "NCES classifies 2026 as LOWER"
+rule_otherwise = "not applicable"
