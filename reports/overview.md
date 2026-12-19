@@ -1,6 +1,6 @@
 # Has technological progress become unstuck?
 
-**Real progress is evident, but it is uneven across technologies, industries and final outcomes. The evidence supports sectoral advances more clearly than a durable, broad-based post-2011 acceleration.** This is not a verdict that nothing improved: it distinguishes cheaper capabilities, actual deployment and improvements in people's lives. Computing alone cannot settle an argument that already allows computing progress.
+**Real progress is evident, but it is uneven and it is not a return to postwar dynamism.** Since 2011, output-per-hour and TFP growth have averaged 1.1 and 1.0 percentage points a year below their 1947-1973 pace (unadjusted approximate 95% intervals exclude zero; Holm-adjusted p = 0.07 across the three macro measures), and output-per-hour growth is statistically indistinguishable from the 1973-1995 slowdown. Outcomes are mixed. From 2011, or the first later comparable year after a definition break, these improved: output per hour, real GDP per person, period life expectancy, cancer mortality (age-adjusted), relative airline fares, real median household income and energy CO2 per person. These worsened: real residential electricity price, one-unit building duration, household income Gini, fixed-use electricity / income, grade 4 NAEP score, mathematics and grade 4 NAEP score, reading. The direction of outage duration (SAIDI, all events) depends on the baseline year. That is evidence of sectoral advances, not of a durable, broad-based acceleration. Computing alone cannot settle an argument that already allows computing progress.
 
 The main study is U.S.-focused and framed from 1945, not a reconstruction of every measure back to that year. This synthesis is exploratory and source-backed; its claims have different scopes and are not votes in a composite index. [Technical baseline](pilot.md) · [All sectors](../sectors/README.md) · [Research contract](../research/README.md)
 
@@ -8,17 +8,17 @@ The main study is U.S.-focused and framed from 1945, not a reconstruction of eve
 
 <a id="pace"></a>
 
-### 1. Rising output is not the same as a new growth regime
+### 1. Productivity growth since 2011 is below the postwar pace and close to the slowdown era
 
-Output/hour grew 2.25% a year in 2019-2025, against 1.19% in 2011-2019 and 2.78% in 1947-1973. Recent improvement must be tested against temporary shocks and longer windows.
+Since 2011, annual log growth in output per hour averaged 1.63 points, against 2.74 in 1947-1973: a gap of -1.12 (approximate 95% interval -2.09 to -0.14). For TFP the gap is -1.02 (-1.87 to -0.16). Output-per-hour growth is statistically indistinguishable from the 1973-1995 slowdown (1.43). The faster 2.25% a year in 2019-2025 is too short to test as a new regime.
 
-**Inference:** observed/derived fact. **Limit:** The recent period contains pandemic composition effects; neither productivity nor GDP identifies the causal contribution of technology.
+**Inference:** statistical trend inference. **Limit:** Approximate HAC intervals; unadjusted intervals exclude zero but Holm-adjusted p-values across the three macro measures are 0.069 (output/hour) and 0.069 (TFP). The era test was added after a project critique and is exploratory. Productivity is not a pure technology measure.
 
-**Counterevidence:** Shorter and longer recent windows disagree about the pace; postwar growth provides a more demanding comparator than the weak 2010s.
+**Counterevidence:** Real GDP per person since 2011 is not statistically distinguishable from its postwar pace, and 2019-2025 productivity growth was faster than in the 2010s. A longer post-2019 record could change the comparison.
 
-**What would change the interpretation:** A persistent, robust acceleration in improvement rates, corroborated across output, inputs and final outcomes.
+**What would change the interpretation:** Several more years of sustained productivity growth near postwar rates, corroborated by TFP and by outcomes outside computing.
 
-![Rising output is not the same as a new growth regime](../publication/substack/productivity.png)
+![Productivity growth since 2011 is below the postwar pace and close to the slowdown era](../publication/substack/era_growth.png)
 
 <a id="breadth"></a>
 
@@ -108,7 +108,7 @@ USDA accounts estimate farm output at 3.10 times its 1948 level by 2023, with ag
 
 ### 8. U.S. relative performance depends on the outcome
 
-Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.
+Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. Within the fixed G7, U.S. growth ranks 1 of 7. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.
 
 **Inference:** observed/derived fact. **Limit:** These preselected peers are not a representative global sample or an identified policy counterfactual. Country methods/vintages still vary.
 
@@ -117,6 +117,83 @@ Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +1
 **What would change the interpretation:** Harmonised, source-robust evidence about deployment and final benefits, with international household definitions kept distinct.
 
 ![U.S. relative performance depends on the outcome](../publication/substack/peer_gdp_growth.png)
+
+<a id="learning"></a>
+
+### 9. Measured learning has fallen, not risen, alongside new technology
+
+NCES grade-4 national means in 2024 were -5.4 scale points in reading and -3.0 in mathematics relative to 2019, and -6.2 and -3.2 relative to 2011. NCES classifies all four differences as statistically lower.
+
+**Inference:** observed/derived fact. **Limit:** Grade 4 only, repeated cohorts rather than individual learning, and subject-specific scale points rather than percentages. Nothing here attributes the decline to technology, the pandemic or school policy.
+
+**Counterevidence:** Scores were broadly flat from 2011 to 2019, so most of the fall is recent. Older students, adults and skills outside reading and mathematics are not measured.
+
+**What would change the interpretation:** Recovery across grades and long-term-trend assessments, plus credible evidence on how education technology affects learning.
+
+![Measured learning has fallen, not risen, alongside new technology](../publication/substack/learning_outcomes.png)
+
+## Is growth back to the postwar pace?
+
+Comparing only adjacent recent windows asks a weak question: whether the 2010s were better than the 2000s. The argument being tested is about the postwar benchmark. Mean annual log growth by era, with approximate 95% HAC intervals:
+
+| Measure | Era | Years | Mean growth (log points/year) | Approx. 95% interval |
+| --- | --- | --- | --- | --- |
+| Output per hour | Postwar boom | 1947-1973 | 2.74 | 2.23 to 3.25 |
+| Output per hour | Slowdown | 1973-1995 | 1.43 | 0.83 to 2.02 |
+| Output per hour | IT boom and aftermath | 1995-2011 | 2.54 | 1.88 to 3.21 |
+| Output per hour | Since the essay | 2011-2025 | 1.63 | 0.81 to 2.44 |
+| Private nonfarm TFP | Postwar boom | 1948-1973 | 1.86 | 1.14 to 2.58 |
+| Private nonfarm TFP | Slowdown | 1973-1995 | N.A. | Not reported |
+| Private nonfarm TFP | IT boom and aftermath | 1995-2011 | 1.07 | 0.47 to 1.67 |
+| Private nonfarm TFP | Since the essay | 2011-2025 | 0.84 | 0.44 to 1.25 |
+| Real GDP per person | Postwar boom | 1947-1973 | 2.47 | 1.48 to 3.47 |
+| Real GDP per person | Slowdown | 1973-1995 | 1.80 | 0.71 to 2.89 |
+| Real GDP per person | IT boom and aftermath | 1995-2011 | 1.52 | 0.25 to 2.79 |
+| Real GDP per person | Since the essay | 2011-2025 | 1.78 | 1.23 to 2.32 |
+
+| Measure | Since 2011 minus | Difference | Approx. 95% interval | Holm-adjusted p |
+| --- | --- | --- | --- | --- |
+| Output per hour | Postwar boom (1947-1973) | -1.12 | -2.09 to -0.14 | 0.069 |
+| Output per hour | Slowdown (1973-1995) | +0.20 | -0.82 to +1.22 | 1.000 |
+| Private nonfarm TFP | Postwar boom (1948-1973) | -1.02 | -1.87 to -0.16 | 0.069 |
+| Real GDP per person | Postwar boom (1947-1973) | -0.69 | -1.87 to +0.48 | 0.225 |
+| Real GDP per person | Slowdown (1973-1995) | -0.02 | -1.28 to +1.23 | 1.000 |
+
+TFP has a SIC/NAICS link around 1987 that is registered as a definition break, so its slowdown-era mean is not computed rather than bridged. Era means of annual log growth with HAC standard errors per era. Era contrasts treat separated eras as independent and use a t reference with the smaller era's degrees of freedom, a conservative approximation. Holm correction is applied within each three-measure family. These era tests were added after the original analysis in response to the project critique: exploratory, not preregistered. 1947 is used instead of the 1945 wartime peak.
+
+![Growth by era](../publication/substack/era_growth.png)
+
+[Era means](era_growth_rates.csv) · [Era comparisons](era_comparisons.csv)
+
+## Every registered measure, not only the takeaways
+
+Headline takeaways are a selection. To show what the selection leaves out, every registered U.S. measure is listed with its change from 2011 (or the first later comparable year after a registered definition break) and whether that direction holds from 2007, 2011, 2015 and 2019. Directions are signs, not significance tests, and are not added up.
+
+| Measure | Role | Window | Change | Direction | Baseline check | In takeaways |
+| --- | --- | --- | --- | --- | --- | --- |
+| Output per hour | outcome | 2011-2025 | +25.59% | improved | same direction from every comparable baseline | yes |
+| Private nonfarm TFP | accounting | 2011-2025 | +12.54% | improved | same direction from every comparable baseline | yes |
+| Real GDP per person | outcome | 2011-2025 | +28.24% | improved | same direction from every comparable baseline | yes |
+| Period life expectancy | outcome | 2011-2024 | +0.30 years | improved | same direction from every comparable baseline | yes |
+| Cancer mortality (age-adjusted) | outcome | 2011-2024 | -17.86% | improved | same direction from every comparable baseline | yes |
+| Solar installation cost | capability | 2011-2025 | -72.30% | improved | same direction from every comparable baseline | yes |
+| Wind and utility solar share | deployment | 2011-2025 | +14.18 pp | improved | same direction from every comparable baseline | yes |
+| Real residential electricity price | outcome | 2011-2025 | +3.13% | worsened | same direction from every comparable baseline | yes |
+| One-unit building duration | outcome | 2011-2025 | +0.80 months | worsened | same direction from every comparable baseline | yes |
+| Relative airline fares | outcome | 2011-2025 | -41.14% | improved | same direction from every comparable baseline | yes |
+| Computer investment price index | capability_context | 2011-2025 | -0.24% | improved | direction depends on baseline | no |
+| Real median household income | outcome | 2019-2025 | +2.51% | improved | single comparable baseline; robustness untested | yes |
+| Household income Gini | outcome | 2019-2025 | +0.006 Gini | worsened | single comparable baseline; robustness untested | yes |
+| Fixed-use electricity / income | outcome | 2019-2025 | +0.08 pp | worsened | single comparable baseline; robustness untested | yes |
+| Farm TFP | accounting | 2011-2023 | +8.96% | improved | same direction from every comparable baseline | yes |
+| Energy CO2 per person | outcome | 2011-2025 | -17.67% | improved | same direction from every comparable baseline | yes |
+| Outage duration (SAIDI, all events) | outcome | 2015-2025 | +60.20 minutes | worsened | direction depends on baseline | yes |
+| Grade 4 NAEP score, mathematics | outcome | 2011-2024 | -3.19 scale points | worsened | same direction from every comparable baseline | yes |
+| Grade 4 NAEP score, reading | outcome | 2011-2024 | -6.17 scale points | worsened | same direction from every comparable baseline | yes |
+
+Endpoint changes in native units for every registered U.S. measure, not only those in the takeaways. Windows crossing a registered definition break are marked not like-for-like rather than computed. A direction is a sign, not a materiality or significance judgement, and directions are never added into a progress score. Roles differ: a capability price falling is not the same kind of evidence as a household outcome improving.
+
+[Full baseline sensitivity](baseline_sensitivity.csv) · [Direction ledger](direction_ledger.csv)
 
 ## Is there evidence of acceleration?
 
@@ -147,7 +224,7 @@ Nominal accounting weights, not real-output, population or welfare weights. Excl
 
 The available evidence contradicts a literal claim of no meaningful progress outside computing, but that is weaker than disproving a claim about slower, uneven or poorly distributed progress. Household and learning outcomes, selected peer comparisons and scoped randomized evidence now sharpen that distinction. Representative uptake and direct quality measures remain incomplete. No regression here identifies AI's contribution or the causal effect of a national technology regime. Experimental findings are assessed in [causal evidence](causal_evidence.md), including a primary-null trial and a mortality counterexample. [International benchmarks](international.md) retain matched periods and publish the provider reconciliation, not an unexplained confidence badge.
 
-[Claim ledger with exact metric references](claims.json) · [Complete data, code and figures](../downloads/unstuck-pilot.zip)
+[Claim ledger with exact metric references](claims.json) · [Complete data, code and figures](https://github.com/hanshanley/unstuck/releases/latest/download/unstuck-pilot.zip)
 
 ## Thematic chapters and all-sector coverage
 

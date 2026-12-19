@@ -3,15 +3,16 @@ status = "Exploratory synthesis of inspected data; not a retrospective preregist
 
 [[claims]]
 id = "pace"
-require_less_than = ["lp_recent:lp_postwar"]
-title = "Rising output is not the same as a new growth regime"
-kind = "observed/derived fact"
-statement = "Output/hour grew {lp_recent:.2f}% a year in 2019-{end}, against {lp_prior:.2f}% in 2011-2019 and {lp_postwar:.2f}% in 1947-1973. Recent improvement must be tested against temporary shocks and longer windows."
+require_negative = ["lp_postwar_high", "tfp_postwar_high", "lp_slowdown_low"]
+require_positive = ["lp_slowdown_high"]
+title = "Productivity growth since 2011 is below the postwar pace and close to the slowdown era"
+kind = "statistical trend inference"
+statement = "Since 2011, annual log growth in output per hour averaged {lp_era_recent:.2f} points, against {lp_era_postwar:.2f} in 1947-1973: a gap of {lp_postwar_diff:+.2f} (approximate 95% interval {lp_postwar_low:+.2f} to {lp_postwar_high:+.2f}). For TFP the gap is {tfp_postwar_diff:+.2f} ({tfp_postwar_low:+.2f} to {tfp_postwar_high:+.2f}). Output-per-hour growth is statistically indistinguishable from the 1973-1995 slowdown ({lp_era_slowdown:.2f}). The faster {lp_recent:.2f}% a year in 2019-{end} is too short to test as a new regime."
 metrics = ["labor_productivity", "tfp", "gdp_person"]
-figure = "productivity"
-limitation = "The recent period contains pandemic composition effects; neither productivity nor GDP identifies the causal contribution of technology."
-counterevidence = "Shorter and longer recent windows disagree about the pace; postwar growth provides a more demanding comparator than the weak 2010s."
-changes_view = "A persistent, robust acceleration in improvement rates, corroborated across output, inputs and final outcomes."
+figure = "era_growth"
+limitation = "Approximate HAC intervals; unadjusted intervals exclude zero but Holm-adjusted p-values across the three macro measures are {lp_postwar_adj_p:.3f} (output/hour) and {tfp_postwar_adj_p:.3f} (TFP). The era test was added after a project critique and is exploratory. Productivity is not a pure technology measure."
+counterevidence = "Real GDP per person since 2011 is not statistically distinguishable from its postwar pace, and 2019-{end} productivity growth was faster than in the 2010s. A longer post-2019 record could change the comparison."
+changes_view = "Several more years of sustained productivity growth near postwar rates, corroborated by TFP and by outcomes outside computing."
 
 [[claims]]
 id = "breadth"
@@ -93,9 +94,21 @@ id = "peers"
 require_less_than = ["peer_uk_growth:peer_us_growth", "peer_us_growth:peer_korea_growth", "peer_us_life:peer_japan_life"]
 title = "U.S. relative performance depends on the outcome"
 kind = "observed/derived fact"
-statement = "Over the common 2011-{peer_gdp_end} window, real GDP/person changed {peer_us_growth:+.1f}% in the U.S., {peer_uk_growth:+.1f}% in the UK and {peer_korea_growth:+.1f}% in South Korea. In the matched {peer_life_end} WDI comparison, U.S. life expectancy is {peer_us_life:.1f} years versus Japan's {peer_japan_life:.1f}."
+statement = "Over the common 2011-{peer_gdp_end} window, real GDP/person changed {peer_us_growth:+.1f}% in the U.S., {peer_uk_growth:+.1f}% in the UK and {peer_korea_growth:+.1f}% in South Korea. Within the fixed G7, U.S. growth ranks {g7_us_position} of {g7_count}. In the matched {peer_life_end} WDI comparison, U.S. life expectancy is {peer_us_life:.1f} years versus Japan's {peer_japan_life:.1f}."
 metrics = ["peer_gdp", "peer_life"]
 figure = "peer_gdp_growth"
 limitation = "These preselected peers are not a representative global sample or an identified policy counterfactual. Country methods/vintages still vary."
 counterevidence = "The U.S. outperforms several mature peers on output, while South Korea is an explicit catch-up comparator. Longevity magnitudes depend on the provider; the reconciliation is published."
 changes_view = "Harmonised, source-robust evidence about deployment and final benefits, with international household definitions kept distinct."
+
+[[claims]]
+id = "learning"
+require_negative = ["read_2019", "math_2019", "read_2011", "math_2011"]
+title = "Measured learning has fallen, not risen, alongside new technology"
+kind = "observed/derived fact"
+statement = "NCES grade-4 national means in 2024 were {read_2019:+.1f} scale points in reading and {math_2019:+.1f} in mathematics relative to 2019, and {read_2011:+.1f} and {math_2011:+.1f} relative to 2011. NCES classifies all four differences as statistically lower."
+metrics = ["learning"]
+figure = "learning_outcomes"
+limitation = "Grade 4 only, repeated cohorts rather than individual learning, and subject-specific scale points rather than percentages. Nothing here attributes the decline to technology, the pandemic or school policy."
+counterevidence = "Scores were broadly flat from 2011 to 2019, so most of the fall is recent. Older students, adults and skills outside reading and mathematics are not measured."
+changes_view = "Recovery across grades and long-term-trend assessments, plus credible evidence on how education technology affects learning."

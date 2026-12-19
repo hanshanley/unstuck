@@ -9,6 +9,14 @@ from pathlib import Path
 from .data import number, unique
 from .sector_data import SECTORS
 
+# Causal estimates live in the separate assessed-evidence report, never in headlines.
+HEADLINE_KINDS = {
+    "observed/derived fact",
+    "statistical trend inference",
+    "accounting decomposition",
+    "hypothesis",
+}
+
 
 def load_contract(root: Path) -> tuple[dict, list[dict]]:
     contract = tomllib.loads((root / "research/metrics.toml").read_text())
@@ -23,6 +31,8 @@ def load_contract(root: Path) -> tuple[dict, list[dict]]:
     for spec in contract["metrics"]:
         if spec["change"] not in {"log", "difference"} or spec["direction"] not in {-1, 1}:
             raise ValueError(f"Invalid change specification: {spec['id']}")
+        if not spec.get("label"):
+            raise ValueError(f"Metric {spec['id']} needs a readable label")
         if spec["role"] not in {
             "capability",
             "capability_context",
@@ -44,6 +54,8 @@ def load_contract(root: Path) -> tuple[dict, list[dict]]:
     for claim in claims:
         if not set(claim["metrics"]) <= ids:
             raise ValueError(f"Unknown claim metric: {claim['id']}")
+        if claim["kind"] not in HEADLINE_KINDS:
+            raise ValueError(f"Claim {claim['id']}: headline kind must be one of {HEADLINE_KINDS}")
         for field in ("limitation", "counterevidence", "changes_view", "kind"):
             if not claim.get(field):
                 raise ValueError(f"Claim {claim['id']} needs {field}")

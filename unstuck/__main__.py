@@ -66,7 +66,9 @@ def main() -> None:
         if (ROOT / "downloads" / "manifest.json").exists():
             from .release import verify_bundle
 
-            print(f"Verified {len(verify_bundle()['files'])} files in the download bundle")
+            result = verify_bundle()
+            where = "archive and manifest" if result["archive_verified"] else "manifest only"
+            print(f"Verified {len(result['files'])} download members ({where})")
 
 
 if __name__ == "__main__":

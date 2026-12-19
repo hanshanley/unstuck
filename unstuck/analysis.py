@@ -295,6 +295,7 @@ def analyze(root: Path = ROOT) -> dict:
     from .inference import analyze_inference
     from .international import analyze_international
     from .registry import load_contract
+    from .robustness import analyze_robustness
     from .sector_analysis import analyze_sectors
     from .synthesis import claim_facts, render_synthesis
 
@@ -507,6 +508,7 @@ def analyze(root: Path = ROOT) -> dict:
     contract, claims = load_contract(root)
     summary["inference"], inference_files = analyze_inference(root, contract)
     summary["breadth"], breadth_files = analyze_breadth(root, contract)
+    summary["robustness"], robustness_files = analyze_robustness(root, contract, claims)
     summary["holistic"], holistic_files = analyze_holistic(root)
     summary["international"], international_files = analyze_international(root)
     summary["causal"], causal_files = analyze_causal(root)
@@ -514,40 +516,39 @@ def analyze(root: Path = ROOT) -> dict:
     synthesis_files = render_synthesis(root, summary, contract, claims)
     evidence = [
         {
-            "domain": "Productivity",
-            "measured": "1945-onward real GDP/person; labor productivity and private nonfarm TFP",
-            "not_yet_measured": "Distributional outcomes and causal technology/AI contribution",
+            "domain": "Productivity and households",
+            "measured": "1945-onward GDP/person; labor/TFP era tests; Census income and Gini",
+            "not_yet_measured": "Equivalised disposable income, survey sampling error, AI share",
         },
         {
             "domain": "Sector production account",
-            "measured": "63 industries / 20 sectors; within-industry growth and contributions",
+            "measured": "63 industries / 20 sectors; counts, weights and concentration",
             "not_yet_measured": "Causality, service quality and harmonized postwar sector data",
         },
         {
             "domain": "Energy",
-            "measured": (
-                "Postwar generation/person and prices; PV capex, modeled LCOE and deployment"
-            ),
-            "not_yet_measured": (
-                "Full system costs, reliability, rooftop solar, income access, causal attribution"
-            ),
+            "measured": "PV capex/LCOE, deployment, prices, reliability, energy CO2, budget",
+            "not_yet_measured": "Firm delivered-system cost, observed bills, rooftop solar",
         },
         {
-            "domain": "Biotechnology",
-            "measured": "1945-onward period life expectancy; sequencing costs and cancer mortality",
-            "not_yet_measured": (
-                "Treatment uptake, other diseases, causal links to sequencing and new therapies"
-            ),
+            "domain": "Biotechnology and health",
+            "measured": "Life expectancy, cancer mortality, sequencing cost, selected RCTs",
+            "not_yet_measured": "National treatment uptake, cause-specific attribution, access",
         },
         {
             "domain": "Computing and AI",
-            "measured": "Industry measures and BEA computer/peripheral investment price index",
-            "not_yet_measured": "Fixed-task cost and quality, actual use, realized productivity",
+            "measured": "Industry accounts, BEA hardware prices, one writing-task RCT",
+            "not_yet_measured": "Fixed-task cost/performance series, representative adoption",
         },
         {
             "domain": "Transport and construction",
-            "measured": "Industry accounts; one-unit build duration and relative airline fares",
-            "not_yet_measured": "Fixed-quality building costs, journey times, access, full freight",
+            "measured": "Industry accounts; one-unit build duration and relative airfares",
+            "not_yet_measured": "Fixed-quality building costs, journey times, freight, safety",
+        },
+        {
+            "domain": "Agriculture, learning and peers",
+            "measured": "USDA farm TFP; NAEP grade 4; G7/selected-peer GDP and longevity",
+            "not_yet_measured": "Food affordability, adult learning, harmonised peer income",
         },
     ]
     write_csv(reports / "productivity_windows.csv", windows)
@@ -578,6 +579,7 @@ def analyze(root: Path = ROOT) -> dict:
                 "international.py",
                 "causal_analysis.py",
                 "chapters.py",
+                "robustness.py",
             )
         },
         "research_inputs_sha256": {
@@ -611,6 +613,7 @@ def analyze(root: Path = ROOT) -> dict:
         + sector_files
         + inference_files
         + breadth_files
+        + robustness_files
         + synthesis_files
         + holistic_files
         + international_files

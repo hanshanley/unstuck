@@ -9,7 +9,7 @@ from pathlib import Path
 from .analysis import annualized_growth, read_table
 from .data import number, write_csv
 from .sector_data import MEASUREMENT_CAUTION_SECTORS, SECTORS
-from .sources import sha256
+from .sources import RELEASE_URL, sha256
 
 PERIODS = [(1997, 2011), (2011, 2019), (2019, 2024), (2021, 2024), (1997, 2024)]
 
@@ -516,7 +516,7 @@ sector inputs are not silently reweighted.
 
 Rebuild with the normal `build`, `analyze`, `charts`, `bundle`, and `verify`
 commands from the repository root; see [setup and methods](../data/README.md).
-The [full replayable download](../downloads/unstuck-pilot.zip) includes the data,
+The [full replayable download]({RELEASE_URL}) includes the data,
 source workbooks, exact plotted CSVs, reports and code, not metadata alone.
 
 Sources: [BEA-BLS KLEMS catalogue](https://www.bea.gov/data/special-topics/integrated-industry-level-production-account-klems),

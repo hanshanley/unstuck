@@ -1,0 +1,134 @@
+metric,metric_id,role,domain,improvement_direction,start_year,end_year,start_value,end_value,change,change_unit,direction
+Output per hour,labor_productivity,outcome,economy,higher,2007,2025,86.642,118.434,36.69352046351655,percent,improved
+Output per hour,labor_productivity,outcome,economy,higher,2007,2019,86.642,103.631,19.60827312388911,percent,improved
+Output per hour,labor_productivity,outcome,economy,higher,2011,2025,94.303,118.434,25.58879356966375,percent,improved
+Output per hour,labor_productivity,outcome,economy,higher,2011,2019,94.303,103.631,9.891519888020529,percent,improved
+Output per hour,labor_productivity,outcome,economy,higher,2015,2025,97.93,118.434,20.937404268354932,percent,improved
+Output per hour,labor_productivity,outcome,economy,higher,2015,2019,97.93,103.631,5.8215051567446,percent,improved
+Output per hour,labor_productivity,outcome,economy,higher,2019,2025,103.631,118.434,14.284335768254675,percent,improved
+Private nonfarm TFP,tfp,accounting,economy,higher,2007,2025,95.319,108.854,14.199687365582925,percent,improved
+Private nonfarm TFP,tfp,accounting,economy,higher,2007,2019,95.319,101.94,6.946149246215327,percent,improved
+Private nonfarm TFP,tfp,accounting,economy,higher,2011,2025,96.725,108.854,12.539674334453355,percent,improved
+Private nonfarm TFP,tfp,accounting,economy,higher,2011,2019,96.725,101.94,5.391574050142167,percent,improved
+Private nonfarm TFP,tfp,accounting,economy,higher,2015,2025,99.394,108.854,9.517677123367596,percent,improved
+Private nonfarm TFP,tfp,accounting,economy,higher,2015,2019,99.394,101.94,2.561522828339724,percent,improved
+Private nonfarm TFP,tfp,accounting,economy,higher,2019,2025,101.94,108.854,6.782421031979591,percent,improved
+Real GDP per person,gdp_person,outcome,economy,higher,2007,2025,55560.7134333899,70021.12919074469,26.026332031698885,percent,improved
+Real GDP per person,gdp_person,outcome,economy,higher,2007,2019,55560.7134333899,62677.32585405112,12.808713173190478,percent,improved
+Real GDP per person,gdp_person,outcome,economy,higher,2011,2025,54603.531916937514,70021.12919074469,28.235531169046556,percent,improved
+Real GDP per person,gdp_person,outcome,economy,higher,2011,2019,54603.531916937514,62677.32585405112,14.786211905477842,percent,improved
+Real GDP per person,gdp_person,outcome,economy,higher,2015,2025,58363.43767559832,70021.12919074469,19.974305797309878,percent,improved
+Real GDP per person,gdp_person,outcome,economy,higher,2015,2019,58363.43767559832,62677.32585405112,7.391422353204602,percent,improved
+Real GDP per person,gdp_person,outcome,economy,higher,2019,2025,62677.32585405112,70021.12919074469,11.71684215404174,percent,improved
+Period life expectancy,life_expectancy,outcome,health,higher,2007,2024,78.1,79.0,0.9000000000000057,"period life expectancy, years",improved
+Period life expectancy,life_expectancy,outcome,health,higher,2007,2019,78.1,78.8,0.7000000000000028,"period life expectancy, years",improved
+Period life expectancy,life_expectancy,outcome,health,higher,2011,2024,78.7,79.0,0.29999999999999716,"period life expectancy, years",improved
+Period life expectancy,life_expectancy,outcome,health,higher,2011,2019,78.7,78.8,0.09999999999999432,"period life expectancy, years",improved
+Period life expectancy,life_expectancy,outcome,health,higher,2015,2024,78.7,79.0,0.29999999999999716,"period life expectancy, years",improved
+Period life expectancy,life_expectancy,outcome,health,higher,2015,2019,78.7,78.8,0.09999999999999432,"period life expectancy, years",improved
+Period life expectancy,life_expectancy,outcome,health,higher,2019,2024,78.8,79.0,0.20000000000000284,"period life expectancy, years",improved
+Cancer mortality (age-adjusted),cancer_mortality,outcome,health,lower,2007,2024,179.34,139.1,-22.437827590052418,percent,improved
+Cancer mortality (age-adjusted),cancer_mortality,outcome,health,lower,2007,2019,179.34,149.36,-16.716850674696104,percent,improved
+Cancer mortality (age-adjusted),cancer_mortality,outcome,health,lower,2011,2024,169.34,139.1,-17.857564662808556,percent,improved
+Cancer mortality (age-adjusted),cancer_mortality,outcome,health,lower,2011,2019,169.34,149.36,-11.798748080784216,percent,improved
+Cancer mortality (age-adjusted),cancer_mortality,outcome,health,lower,2015,2024,160.93,139.1,-13.564903995526013,percent,improved
+Cancer mortality (age-adjusted),cancer_mortality,outcome,health,lower,2015,2019,160.93,149.36,-7.189461256446894,percent,improved
+Cancer mortality (age-adjusted),cancer_mortality,outcome,health,lower,2019,2024,149.36,139.1,-6.869309051955019,percent,improved
+Solar installation cost,solar_capex,capability,energy,lower,2007,2025,10.73,1.31,-87.79123951537746,percent,improved
+Solar installation cost,solar_capex,capability,energy,lower,2007,2019,10.73,1.53,-85.74091332712023,percent,improved
+Solar installation cost,solar_capex,capability,energy,lower,2011,2025,4.73,1.31,-72.3044397463002,percent,improved
+Solar installation cost,solar_capex,capability,energy,lower,2011,2019,4.73,1.53,-67.65327695560254,percent,improved
+Solar installation cost,solar_capex,capability,energy,lower,2015,2025,3.1,1.31,-57.74193548387097,percent,improved
+Solar installation cost,solar_capex,capability,energy,lower,2015,2019,3.1,1.53,-50.645161290322584,percent,improved
+Solar installation cost,solar_capex,capability,energy,lower,2019,2025,1.53,1.31,-14.379084967320255,percent,improved
+Wind and utility solar share,renewables,deployment,energy,higher,2007,2025,0.8434898539129053,17.1590860767188,16.315596222805894,percent of utility-scale generation,improved
+Wind and utility solar share,renewables,deployment,energy,higher,2007,2019,0.8434898539129053,8.904799107478985,8.06130925356608,percent of utility-scale generation,improved
+Wind and utility solar share,renewables,deployment,energy,higher,2011,2025,2.975368339089287,17.1590860767188,14.183717737629514,percent of utility-scale generation,improved
+Wind and utility solar share,renewables,deployment,energy,higher,2011,2019,2.975368339089287,8.904799107478985,5.929430768389698,percent of utility-scale generation,improved
+Wind and utility solar share,renewables,deployment,energy,higher,2015,2025,5.286260914587595,17.1590860767188,11.872825162131205,percent of utility-scale generation,improved
+Wind and utility solar share,renewables,deployment,energy,higher,2015,2019,5.286260914587595,8.904799107478985,3.618538192891389,percent of utility-scale generation,improved
+Wind and utility solar share,renewables,deployment,energy,higher,2019,2025,8.904799107478985,17.1590860767188,8.254286969239816,percent of utility-scale generation,improved
+Real residential electricity price,electricity_price,outcome,energy,lower,2007,2025,16.53641302775125,17.3,4.617609459604721,percent,worsened
+Real residential electricity price,electricity_price,outcome,energy,lower,2007,2019,16.53641302775125,16.383194788329675,-0.9265506320170314,percent,improved
+Real residential electricity price,electricity_price,outcome,energy,lower,2011,2025,16.77420082777998,17.3,3.134570627944555,percent,worsened
+Real residential electricity price,electricity_price,outcome,energy,lower,2011,2019,16.77420082777998,16.383194788329675,-2.3309965313086822,percent,improved
+Real residential electricity price,electricity_price,outcome,energy,lower,2015,2025,17.182644915765536,17.3,0.682986145670661,percent,worsened
+Real residential electricity price,electricity_price,outcome,energy,lower,2015,2019,17.182644915765536,16.383194788329675,-4.65266046848436,percent,improved
+Real residential electricity price,electricity_price,outcome,energy,lower,2019,2025,16.383194788329675,17.3,5.596009957248382,percent,worsened
+One-unit building duration,construction_time,outcome,built_environment,lower,2007,2025,7.1,7.4,0.3000000000000007,"months, one-unit completion cohorts in permit areas",worsened
+One-unit building duration,construction_time,outcome,built_environment,lower,2007,2019,7.1,7.0,-0.09999999999999964,"months, one-unit completion cohorts in permit areas",improved
+One-unit building duration,construction_time,outcome,built_environment,lower,2011,2025,6.6,7.4,0.8000000000000007,"months, one-unit completion cohorts in permit areas",worsened
+One-unit building duration,construction_time,outcome,built_environment,lower,2011,2019,6.6,7.0,0.40000000000000036,"months, one-unit completion cohorts in permit areas",worsened
+One-unit building duration,construction_time,outcome,built_environment,lower,2015,2025,6.3,7.4,1.1000000000000005,"months, one-unit completion cohorts in permit areas",worsened
+One-unit building duration,construction_time,outcome,built_environment,lower,2015,2019,6.3,7.0,0.7000000000000002,"months, one-unit completion cohorts in permit areas",worsened
+One-unit building duration,construction_time,outcome,built_environment,lower,2019,2025,7.0,7.4,0.40000000000000036,"months, one-unit completion cohorts in permit areas",worsened
+Relative airline fares,airfares,outcome,transport,lower,2007,2025,89.81023023346368,58.85930769235439,-34.462580109918086,percent,improved
+Relative airline fares,airfares,outcome,transport,lower,2007,2019,89.81023023346368,76.80666373032132,-14.47893683084801,percent,improved
+Relative airline fares,airfares,outcome,transport,lower,2011,2025,100.0,58.85930769235439,-41.14069230764561,percent,improved
+Relative airline fares,airfares,outcome,transport,lower,2011,2019,100.0,76.80666373032132,-23.193336269678678,percent,improved
+Relative airline fares,airfares,outcome,transport,lower,2015,2025,91.22101017287162,58.85930769235439,-35.47615008778025,percent,improved
+Relative airline fares,airfares,outcome,transport,lower,2015,2019,91.22101017287162,76.80666373032132,-15.801564151979763,percent,improved
+Relative airline fares,airfares,outcome,transport,lower,2019,2025,76.80666373032132,58.85930769235439,-23.36692568887323,percent,improved
+Computer investment price index,computer_prices,capability_context,computing,lower,2007,2025,132.121,103.929,-21.33801590965857,percent,improved
+Computer investment price index,computer_prices,capability_context,computing,lower,2007,2019,132.121,98.22,-25.659054957198336,percent,improved
+Computer investment price index,computer_prices,capability_context,computing,lower,2011,2025,104.181,103.929,-0.241886716387818,percent,improved
+Computer investment price index,computer_prices,capability_context,computing,lower,2011,2019,104.181,98.22,-5.721772684078674,percent,improved
+Computer investment price index,computer_prices,capability_context,computing,lower,2015,2025,100.913,103.929,2.988713049854841,percent,worsened
+Computer investment price index,computer_prices,capability_context,computing,lower,2015,2019,100.913,98.22,-2.668635359170768,percent,improved
+Computer investment price index,computer_prices,capability_context,computing,lower,2019,2025,98.22,103.929,5.812461820403181,percent,worsened
+Real median household income,household_income,outcome,households,higher,2007,2025,74810.0,87460.0,,,not_like_for_like
+Real median household income,household_income,outcome,households,higher,2007,2019,74810.0,85320.0,,,not_like_for_like
+Real median household income,household_income,outcome,households,higher,2011,2025,69070.0,87460.0,,,not_like_for_like
+Real median household income,household_income,outcome,households,higher,2011,2019,69070.0,85320.0,,,not_like_for_like
+Real median household income,household_income,outcome,households,higher,2015,2025,74590.0,87460.0,,,not_like_for_like
+Real median household income,household_income,outcome,households,higher,2015,2019,74590.0,85320.0,,,not_like_for_like
+Real median household income,household_income,outcome,households,higher,2019,2025,85320.0,87460.0,2.5082044069385745,percent,improved
+Household income Gini,household_gini,outcome,households,lower,2007,2025,0.463,0.49,,,not_like_for_like
+Household income Gini,household_gini,outcome,households,lower,2007,2019,0.463,0.484,,,not_like_for_like
+Household income Gini,household_gini,outcome,households,lower,2011,2025,0.477,0.49,,,not_like_for_like
+Household income Gini,household_gini,outcome,households,lower,2011,2019,0.477,0.484,,,not_like_for_like
+Household income Gini,household_gini,outcome,households,lower,2015,2025,0.479,0.49,,,not_like_for_like
+Household income Gini,household_gini,outcome,households,lower,2015,2019,0.479,0.484,,,not_like_for_like
+Household income Gini,household_gini,outcome,households,lower,2019,2025,0.484,0.49,0.006000000000000005,"money-income Gini coefficient, 0-1",worsened
+Fixed-use electricity / income,electricity_budget,outcome,energy,lower,2007,2025,2.120246864423651,1.9780471072490282,,,not_like_for_like
+Fixed-use electricity / income,electricity_budget,outcome,energy,lower,2007,2019,2.120246864423651,1.8937409024745269,,,not_like_for_like
+Fixed-use electricity / income,electricity_budget,outcome,energy,lower,2011,2025,2.341658341658342,1.9780471072490282,,,not_like_for_like
+Fixed-use electricity / income,electricity_budget,outcome,energy,lower,2011,2019,2.341658341658342,1.8937409024745269,,,not_like_for_like
+Fixed-use electricity / income,electricity_budget,outcome,energy,lower,2015,2025,2.2381457891012033,1.9780471072490282,,,not_like_for_like
+Fixed-use electricity / income,electricity_budget,outcome,energy,lower,2015,2019,2.2381457891012033,1.8937409024745269,,,not_like_for_like
+Fixed-use electricity / income,electricity_budget,outcome,energy,lower,2019,2025,1.8937409024745269,1.9780471072490282,0.08430620477450135,"10,000 kWh benchmark / pretax median household income, percent",worsened
+Farm TFP,farm_tfp,accounting,agriculture,higher,2007,2023,0.9066,1.092,20.45003309066844,percent,improved
+Farm TFP,farm_tfp,accounting,agriculture,higher,2007,2019,0.9066,0.96322,6.245312155305527,percent,improved
+Farm TFP,farm_tfp,accounting,agriculture,higher,2011,2023,1.00219,1.092,8.961374589648695,percent,improved
+Farm TFP,farm_tfp,accounting,agriculture,higher,2011,2019,1.00219,0.96322,-3.888484219559163,percent,worsened
+Farm TFP,farm_tfp,accounting,agriculture,higher,2015,2023,1.0,1.092,9.200000000000008,percent,improved
+Farm TFP,farm_tfp,accounting,agriculture,higher,2015,2019,1.0,0.96322,-3.6780000000000035,percent,worsened
+Farm TFP,farm_tfp,accounting,agriculture,higher,2019,2023,0.96322,1.092,13.369739000436054,percent,improved
+Energy CO2 per person,energy_co2,outcome,energy,lower,2007,2025,19.938156289775137,14.379752240132888,-27.878224891299297,percent,improved
+Energy CO2 per person,energy_co2,outcome,energy,lower,2007,2019,19.938156289775137,15.572739952740134,-21.894784420331348,percent,improved
+Energy CO2 per person,energy_co2,outcome,energy,lower,2011,2025,17.466981539890167,14.379752240132888,-17.674658284299603,percent,improved
+Energy CO2 per person,energy_co2,outcome,energy,lower,2011,2019,17.466981539890167,15.572739952740134,-10.844699084521636,percent,improved
+Energy CO2 per person,energy_co2,outcome,energy,lower,2015,2025,16.33650302844033,14.379752240132888,-11.977782423208449,percent,improved
+Energy CO2 per person,energy_co2,outcome,energy,lower,2015,2019,16.33650302844033,15.572739952740134,-4.675193181616377,percent,improved
+Energy CO2 per person,energy_co2,outcome,energy,lower,2019,2025,15.572739952740134,14.379752240132888,-7.660743814047521,percent,improved
+"Outage duration (SAIDI, all events)",reliability,outcome,energy,lower,2007,2025,,269.2,,,unavailable
+"Outage duration (SAIDI, all events)",reliability,outcome,energy,lower,2007,2019,,295.5,,,unavailable
+"Outage duration (SAIDI, all events)",reliability,outcome,energy,lower,2011,2025,,269.2,,,unavailable
+"Outage duration (SAIDI, all events)",reliability,outcome,energy,lower,2011,2019,,295.5,,,unavailable
+"Outage duration (SAIDI, all events)",reliability,outcome,energy,lower,2015,2025,209.0,269.2,60.19999999999999,IEEE SAIDI minutes/customer/year; reporting utilities,worsened
+"Outage duration (SAIDI, all events)",reliability,outcome,energy,lower,2015,2019,209.0,295.5,86.5,IEEE SAIDI minutes/customer/year; reporting utilities,worsened
+"Outage duration (SAIDI, all events)",reliability,outcome,energy,lower,2019,2025,295.5,269.2,-26.30000000000001,IEEE SAIDI minutes/customer/year; reporting utilities,improved
+"Grade 4 NAEP score, mathematics",learning,outcome,education,higher,2007,2024,,237.490934055562,,,unavailable
+"Grade 4 NAEP score, mathematics",learning,outcome,education,higher,2007,2019,,240.526149981042,,,unavailable
+"Grade 4 NAEP score, mathematics",learning,outcome,education,higher,2011,2024,240.6832058282,237.490934055562,-3.19227177263798,NAEP grade 4 subject-specific scale points; not percentages,worsened
+"Grade 4 NAEP score, mathematics",learning,outcome,education,higher,2011,2019,240.6832058282,240.526149981042,-0.15705584715797727,NAEP grade 4 subject-specific scale points; not percentages,worsened
+"Grade 4 NAEP score, mathematics",learning,outcome,education,higher,2015,2024,240.389287044695,237.490934055562,-2.898352989133002,NAEP grade 4 subject-specific scale points; not percentages,worsened
+"Grade 4 NAEP score, mathematics",learning,outcome,education,higher,2015,2019,240.389287044695,240.526149981042,0.13686293634700064,NAEP grade 4 subject-specific scale points; not percentages,improved
+"Grade 4 NAEP score, mathematics",learning,outcome,education,higher,2019,2024,240.526149981042,237.490934055562,-3.035215925480003,NAEP grade 4 subject-specific scale points; not percentages,worsened
+"Grade 4 NAEP score, reading",learning,outcome,education,higher,2007,2024,,215.044096718576,,,unavailable
+"Grade 4 NAEP score, reading",learning,outcome,education,higher,2007,2019,,220.474059149004,,,unavailable
+"Grade 4 NAEP score, reading",learning,outcome,education,higher,2011,2024,221.214563315162,215.044096718576,-6.17046659658601,NAEP grade 4 subject-specific scale points; not percentages,worsened
+"Grade 4 NAEP score, reading",learning,outcome,education,higher,2011,2019,221.214563315162,220.474059149004,-0.7405041661579901,NAEP grade 4 subject-specific scale points; not percentages,worsened
+"Grade 4 NAEP score, reading",learning,outcome,education,higher,2015,2024,222.51778238114,215.044096718576,-7.473685662564009,NAEP grade 4 subject-specific scale points; not percentages,worsened
+"Grade 4 NAEP score, reading",learning,outcome,education,higher,2015,2019,222.51778238114,220.474059149004,-2.0437232321359886,NAEP grade 4 subject-specific scale points; not percentages,worsened
+"Grade 4 NAEP score, reading",learning,outcome,education,higher,2019,2024,220.474059149004,215.044096718576,-5.42996243042802,NAEP grade 4 subject-specific scale points; not percentages,worsened

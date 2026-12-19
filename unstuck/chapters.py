@@ -28,10 +28,11 @@ def build_chapters(root: Path, s: dict, f: dict) -> tuple[list[dict], list[dict]
     topics = {
         "economy": {
             "title": "Economy, productivity and household prosperity",
-            "finding": f"Output/hour growth rose from {f['lp_prior']:.2f}% in 2011-2019 to "
-            f"{f['lp_recent']:.2f}% in 2019-{f['end']}, but this is not yet a "
-            "demonstrated persistent new regime. The broader post-2011 macro "
-            "comparisons have wide conditional intervals.",
+            "finding": f"Since 2011, output-per-hour growth has averaged {f['lp_era_recent']:.2f} "
+            f"log points a year versus {f['lp_era_postwar']:.2f} in 1947-1973 and "
+            f"{f['lp_era_slowdown']:.2f} in the 1973-1995 slowdown. The faster "
+            f"{f['lp_recent']:.2f}% pace in 2019-{f['end']} is too short to establish a "
+            "new regime.",
             "capability": "GDP/productivity cross-checks, not frontier capability.",
             "deployment": "All 63 industries; counts, fixed/end-period weights and concentration.",
             "benefit": f"Real median household income: {income['change_pct']:+.1f}% in "
@@ -41,7 +42,7 @@ def build_chapters(root: Path, s: dict, f: dict) -> tuple[list[dict], list[dict]
             "and meanings. Their growth gap is not an inequality decomposition. "
             "CPS processing/questionnaire changes limit pre-2017 comparisons. "
             "Source income sampling errors are not supplied in the FRED extract.",
-            "figures": ["productivity", "rate_comparison", "household_income"],
+            "figures": ["era_growth", "productivity", "rate_comparison", "household_income"],
             "tables": [
                 "productivity_annual",
                 "total_factor_productivity_annual",

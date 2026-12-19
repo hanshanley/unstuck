@@ -134,6 +134,8 @@ def analyze_causal(root: Path) -> tuple[dict, list[dict]]:
     ]
     text = """# What can we actually attribute to an intervention?
 
+**Inclusion rule.** {selection}
+
 These are **selected assessed examples**, not a systematic review, a random
 sample of innovations or an estimate of the fraction of research that succeeds.
 They include a primary-null trial and a mortality counterexample, not successes
@@ -152,6 +154,7 @@ percentage-point risk changes, absolute benefits or national mortality effects.
 | Study | Endpoint | Estimate | Reported 95% interval | Units |
 | --- | --- | --- | --- | --- |
 """
+    text = text.replace("{selection}", contract["selection_rule"])
     for row in estimates:
         interval = (
             f"[{row['ci95_low']:.2f}, {row['ci95_high']:.2f}]"

@@ -6,14 +6,16 @@ from pathlib import Path
 
 from .analysis import read_table
 from .data import number, write_csv
-from .holistic_data import PEERS
+from .holistic_data import G7, PEERS
 from .sources import sha256
 
 PEER_ORDER = ["USA", "GBR", "DEU", "FRA", "JPN", "KOR"]
 
 
-def common_history(rows: list[dict], baseline: int = 2011) -> tuple[dict, list[int]]:
-    series = {code: {} for code in PEER_ORDER}
+def common_history(
+    rows: list[dict], baseline: int = 2011, codes: list[str] = PEER_ORDER
+) -> tuple[dict, list[int]]:
+    series = {code: {} for code in codes}
     for row in rows:
         series[row["country_code"]][int(row["year"])] = number(row["value"])
     common = set.intersection(
@@ -61,6 +63,30 @@ def analyze_international(root: Path) -> tuple[dict, list[dict]]:
             )
         comparisons.extend(countries)
         summary[key] = {"first_year": years[0], "last_year": years[-1], "countries": countries}
+    g7_rows = read_table(root / "data/processed/g7_real_gdp_annual.csv")
+    g7_codes = sorted(G7)
+    g7_series, g7_years = common_history(g7_rows, codes=g7_codes)
+    g7_names = {row["country_code"]: row["country"] for row in g7_rows}
+    g7 = sorted(
+        (
+            {
+                "country_code": code,
+                "country": g7_names[code],
+                "change": 100 * (g7_series[code][g7_years[-1]] / g7_series[code][g7_years[0]] - 1),
+            }
+            for code in g7_codes
+        ),
+        key=lambda row: -row["change"],
+    )
+    for position, row in enumerate(g7, start=1):
+        row["position"] = position
+    summary["g7_gdp"] = {
+        "first_year": g7_years[0],
+        "last_year": g7_years[-1],
+        "countries": g7,
+        "us_position": next(r["position"] for r in g7 if r["country_code"] == "USA"),
+        "median_change": sorted(r["change"] for r in g7)[len(g7) // 2],
+    }
     national = {
         int(row["year"]): number(row["period_life_expectancy_at_birth_years"])
         for row in read_table(root / "data/processed/life_expectancy_annual.csv")
@@ -144,6 +170,18 @@ earlier mixed historical sources and later projections are excluded.
         "The main national analysis retains NCHS; the selected-country comparison "
         "retains WDI consistently for all countries.\n"
     )
+    g7_summary = summary["g7_gdp"]
+    text += (
+        "\n## Sensitivity: the predefined G7 instead of chosen peers\n\n"
+        "The six benchmark countries above were chosen by the analyst. To remove that "
+        "discretion, the same provider file is compared across the fixed G7 membership "
+        f"over {g7_summary['first_year']}-{g7_summary['last_year']}. Positions are a "
+        "descriptive ordering of real output growth within a fixed club, not a technology "
+        "ranking or welfare comparison.\n\n| Position | Country | Real GDP/person change |\n"
+        "| --- | --- | --- |\n"
+    )
+    for row in g7_summary["countries"]:
+        text += f"| {row['position']} | {row['country']} | {row['change']:+.1f}% |\n"
     text += """
 
 ## What this comparison establishes
@@ -166,10 +204,12 @@ are needed for or included in the selected life-expectancy input.
 """
     report, table = root / "reports/international.md", root / "reports/peer_comparisons.csv"
     reconciliation_path = root / "reports/life_expectancy_source_comparison.csv"
+    g7_path = root / "reports/g7_gdp_comparison.csv"
     report.write_text(text)
     write_csv(table, comparisons)
     write_csv(reconciliation_path, reconciliation)
+    write_csv(g7_path, g7_summary["countries"])
     return summary, [
         {"path": path.relative_to(root).as_posix(), "sha256": sha256(path)}
-        for path in (report, table, reconciliation_path)
+        for path in (report, table, reconciliation_path, g7_path)
     ]

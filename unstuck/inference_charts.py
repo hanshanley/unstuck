@@ -160,3 +160,90 @@ def breadth_chart(root: Path, summary: dict) -> tuple:
         caption,
         "Counts and nominal weights give different views of breadth. " + caption,
     )
+
+
+def era_growth_chart(root: Path, summary: dict) -> tuple:
+    rows = summary["inference"]["eras"]
+    labels = {
+        "labor_productivity": "Output per hour",
+        "tfp": "Private nonfarm TFP",
+        "gdp_person": "Real GDP per person",
+    }
+    colors = {
+        "Postwar boom": TEXT,
+        "Slowdown": MUTED,
+        "IT boom and aftermath": BLUE,
+        "Since the essay": ACCENT,
+    }
+    end = max(row["end_year"] for row in rows)
+    lp = {row["era"]: row["mean_rate"] for row in rows if row["metric"] == "labor_productivity"}
+    closer = abs(lp["Since the essay"] - lp["Slowdown"]) < abs(
+        lp["Since the essay"] - lp["Postwar boom"]
+    )
+    title = (
+        "Productivity growth since 2011 resembles the slowdown"
+        if closer
+        else "U.S. growth by era since 1947"
+    )
+    fig = canvas(
+        title,
+        f"Mean annual log growth by era, 1947-{end} | Dots: means; lines: approx. 95% intervals",
+        "Sources: BLS output/hour and TFP (FRED for pre-1987 TFP); BEA real GDP, population. "
+        "HAC standard errors within each era.\n"
+        "TFP's 1973-1995 era crosses the registered 1987 SIC/NAICS link and is not computed. "
+        "1947 replaces the 1945 wartime peak.\n"
+        "Exploratory test added after a project critique; productivity is not pure technology "
+        "and the measures differ in sector coverage.",
+    )
+    ax = fig.add_axes((0.25, 0.27, 0.68, 0.49))
+    ax.grid(axis="x")
+    ax.set_axisbelow(True)
+    ax.axvline(0, color=TEXT, linewidth=0.8)
+    metrics = list(labels)
+    offsets = {era: offset for era, offset in zip(colors, [0.27, 0.09, -0.09, -0.27], strict=True)}
+    points = []
+    for index, metric in enumerate(metrics):
+        y = len(metrics) - index - 1
+        for row in rows:
+            if row["metric"] != metric or row["mean_rate"] is None:
+                continue
+            yy = y + offsets[row["era"]]
+            color = colors[row["era"]]
+            if row["ci95_low"] is not None:
+                ax.plot([row["ci95_low"], row["ci95_high"]], [yy, yy], color=color, linewidth=1.6)
+                points.extend([row["ci95_low"], row["ci95_high"]])
+            ax.scatter(row["mean_rate"], yy, color=color, s=30, zorder=3)
+            points.append(row["mean_rate"])
+    ax.set_yticks(range(len(metrics) - 1, -1, -1), [labels[m] for m in metrics])
+    ax.set_ylim(-0.55, len(metrics) - 0.45)
+    ax.set_xlim(min(0, min(points)) - 0.2, max(points) + 0.3)
+    ax.spines["left"].set_visible(False)
+    ax.xaxis.set_major_locator(ticker.MultipleLocator(1))
+    ax.set_xlabel("Mean annual log growth (percentage points)", labelpad=10)
+    handles = [
+        plt.Line2D([], [], marker="o", color=color, linewidth=1.6, label=label)
+        for label, color in [
+            ("1947-1973", TEXT),
+            ("1973-1995", MUTED),
+            ("1995-2011", BLUE),
+            (f"2011-{end}", ACCENT),
+        ]
+    ]
+    ax.legend(
+        handles=handles,
+        loc="lower left",
+        bbox_to_anchor=(0, 1.02),
+        ncol=4,
+        frameon=False,
+        fontsize=10.5,
+    )
+    caption = (
+        "Mean annual first differences of log levels for three macro measures in four eras: "
+        f"1947-1973, 1973-1995, 1995-2011 and 2011-{end}. Lines are approximate 95% intervals "
+        "from HAC standard errors within each era with a t reference. Since 2011, output per "
+        "hour and TFP growth are below their postwar means; output per hour is close to its "
+        "1973-1995 mean. TFP's slowdown-era mean is not computed across the registered 1987 "
+        "series link. These are descriptive era comparisons, added in response to a project "
+        "critique and not preregistered; they do not identify causes or a technology effect."
+    )
+    return fig, rows, caption, "Era growth means with intervals for three measures. " + caption

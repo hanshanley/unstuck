@@ -427,7 +427,7 @@ sector inputs are not silently reweighted.
 
 Rebuild with the normal `build`, `analyze`, `charts`, `bundle`, and `verify`
 commands from the repository root; see [setup and methods](../data/README.md).
-The [full replayable download](../downloads/unstuck-pilot.zip) includes the data,
+The [full replayable download](https://github.com/hanshanley/unstuck/releases/latest/download/unstuck-pilot.zip) includes the data,
 source workbooks, exact plotted CSVs, reports and code, not metadata alone.
 
 Sources: [BEA-BLS KLEMS catalogue](https://www.bea.gov/data/special-topics/integrated-industry-level-production-account-klems),

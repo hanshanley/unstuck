@@ -285,9 +285,14 @@ content and all non-background PNG pixels are checked for equality across
 variants, including transparency and dimensions. Inspect the exported images as well as running
 the automated text-bound and hash checks before publishing a new vintage.
 
-`downloads/unstuck-pilot.zip` contains complete source responses and all analysis
-inputs, outputs, and code. Its separate manifest checks every archived member
-against the working files; it is not a metadata-only download.
+The complete download, `unstuck-pilot.zip`, contains complete source responses and
+all analysis inputs, outputs, code and figures; it is not a metadata-only download.
+It is published as a GitHub Release asset:
+https://github.com/hanshanley/unstuck/releases/latest/download/unstuck-pilot.zip.
+The committed `downloads/manifest.json` records the archive's SHA-256, size and every
+member's hash, so a checkout can verify all members without the binary in Git history.
+`python -m unstuck bundle` rebuilds the archive locally and `python -m unstuck.replay`
+regenerates it from an extracted copy.
 
 ## Holistic outcome and benchmark additions
 

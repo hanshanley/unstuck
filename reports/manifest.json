@@ -1,22 +1,23 @@
 {
-  "processed_manifest_sha256": "8571d3fe7a3164c269c007de32be123621c7094149a5e276e95c8cb329889546",
+  "processed_manifest_sha256": "e34a4bf97f6c70f6c68a52a9c88db58a18f484fd02495100718085dbb17dbddd",
   "code_sha256": {
-    "analysis.py": "f69c1c978def962819b075b15ac634ba712975336ba3a10aa7ba6e2ce94af067",
-    "sector_analysis.py": "de6f6407ce8f73aca8fd78b6445f27059d0271003b85441efc19749d3de95adf",
-    "registry.py": "2cf06e5973feb94acf45dbfd53f15f868be4d6bb6054a34e6b5c378db5a76282",
-    "inference.py": "8cba69d2486f73c922cf08496b4138572e7d95a23716af4e80b21f064715539f",
+    "analysis.py": "32c34e41600874cd9a8b629a7780a2a0295ceacf761aebc8e6c2f7c003e1f71f",
+    "sector_analysis.py": "543f85ddf6303cdbb38f2f50186d091020996e955b7b43de3d01d881f706d99e",
+    "registry.py": "c312c55114f2d2350558f4cb93370c770b77932ae9b6cf74804dd3ce85c48cc1",
+    "inference.py": "276a5978f068607045d2b9729f614af6efa0388ed18c9fa152e9217776fbaf46",
     "breadth.py": "a5fe03c594c1683603fb334d1059d15c752ceb20f99e2577ba4a564484bcf92e",
-    "synthesis.py": "46ff458485e297bcb56e6f1bbf0b12d157ae9b8e5620cf5d1252c29d0b97ba4c",
+    "synthesis.py": "2db44dfddceccc82b42d3a37d07dad31ab2a1788ea6ef52f531b60ee723e4ee9",
     "holistic_analysis.py": "b5ec8a3f0b3531b860a7765ad922c278294a6372756c6e516102cdb6475e711a",
-    "international.py": "fd92dc3a9cbe76346faa8116f19cea1349405026ca1a3707295a075a371069eb",
-    "causal_analysis.py": "75413af6a1084506b35f2a0b99b1b7536b56770a2b9b03104a68548011271fde",
-    "chapters.py": "44422e6660ee6dfeec0c864c0b69b61f38d6df3b3cd2e0e7cb4b5a60a0f48650"
+    "international.py": "4afd510e4c7d140ff478d4d5a8f0486ef9091185faaa517d7adb2da2356cc053",
+    "causal_analysis.py": "e899839d6d4d6704f011d224ccb46b09ea5021b8a56f11c6f2fdfc627e2ea8c1",
+    "chapters.py": "74a36312789337d905cd4a985ef951fbf202d314d52b1a6c73c4234956fb713b",
+    "robustness.py": "1100ca06acfdd42462e68199c6272eba7d48599c7eb2acc529bb0b502d3fd60c"
   },
   "research_inputs_sha256": {
-    "research/metrics.toml": "65b2014c626ec3f6de4519033b9c38273e6d8df2e15ec35edcd702fcf718b92f",
-    "research/claims.toml": "9b2c230a216c44b5f4fd8f8f040c28c054f4b0f297d30decce55154a12b81e59",
+    "research/metrics.toml": "2c153028b0f43e330541547e32fefce42951c9e067a62fdfcb090424e96164f5",
+    "research/claims.toml": "5214ce806c3ce2eb3b19d2ab2583646e17d7c3f9abf906bba29b8bbc6448fef5",
     "research/sector_domain_map.csv": "021240593f65c48e86ab392e8d34c5e4c02daeddb1454e2b05085d9a7a41070f",
-    "research/causal_studies.toml": "0d4dc21bf41d1cbfde4cf1ec54cc4ec3a04dca46c7aae1f1d4fed43c61ceb27a"
+    "research/causal_studies.toml": "2901307c2a1bc87d0e555ac351fa14a9fc15aceda305d6596a015f09759ce45f"
   },
   "requirements_lock_sha256": "3257a7f69af26c86e67886cb35ebc93fed2f6f9dc19868812021ee575c113999",
   "statistical_environment": {
@@ -28,11 +29,11 @@
   "files": [
     {
       "path": "reports/pilot.json",
-      "sha256": "0cdba2a33d51893cc7190c81c26ef9cf161496212e39cfb5056a6a772378c32a"
+      "sha256": "1444799f21f21977e48f6eee8966c9750523605b821a8c35a54f4e41134a6ccb"
     },
     {
       "path": "reports/pilot.md",
-      "sha256": "989badb3d3869fecfc43db4c68c50ae599287fa610a18861e3d3c4df7f4935f7"
+      "sha256": "1934ff29d48cbde0f18bf12ec146cd06af097cdeb6608bb5b3239b587d24cc0a"
     },
     {
       "path": "reports/productivity_windows.csv",
@@ -52,7 +53,7 @@
     },
     {
       "path": "reports/evidence_matrix.csv",
-      "sha256": "00a6b97b7ac80dba203f96f32bf9a3aac2152fb0b45bb096969557c2d859ea8f"
+      "sha256": "277ca36c35d8dbf08555794063384f56b2045938ba2d3be79bdecd7bfe6526b2"
     },
     {
       "path": "reports/historical_coverage.csv",
@@ -84,7 +85,7 @@
     },
     {
       "path": "sectors/README.md",
-      "sha256": "eb070ecc2b0bd0b18cea5a6e1213850401fbf92853c2c81120be747b18a4dfdd"
+      "sha256": "b3bc35f9ea5930aee2842513749d96be1629743a2fa017952f178f2e62fcea14"
     },
     {
       "path": "reports/improvement_windows.csv",
@@ -95,6 +96,14 @@
       "sha256": "7ea2396b7f2759f9e1a00ef7aa4d9ff946bfa6a882b7689b875899448df068fa"
     },
     {
+      "path": "reports/era_growth_rates.csv",
+      "sha256": "f0a108ddb80b4f53418a94a971683059812a79861be450a48629808c62279296"
+    },
+    {
+      "path": "reports/era_comparisons.csv",
+      "sha256": "c48b38ef4fa155fd429fcf9f48b6d11052841e46c7bd9c7a52c26ea2fe3f9b68"
+    },
+    {
       "path": "reports/breadth_coverage.csv",
       "sha256": "1753c5b8d35b066a55dd06323e85262ec33b65b43034e29aa3e7d7e81e4fdcfe"
     },
@@ -103,16 +112,24 @@
       "sha256": "76b11a81ecd18a76d16ebd193d93b1731314262576dd06bb0aaeb364a8ee0e70"
     },
     {
+      "path": "reports/baseline_sensitivity.csv",
+      "sha256": "a12873005797cda9a8281531c1e025ed4c9fe5c2ca43e1b79df77d8c83f7930f"
+    },
+    {
+      "path": "reports/direction_ledger.csv",
+      "sha256": "e22349ed7d20a93bcc52fa5628501684ebff0418bb5253a67e06213f9ca5f471"
+    },
+    {
       "path": "reports/overview.md",
-      "sha256": "cafadd681b9db48a4b022a40fc0a02ae11c8fe3b40e711f3878251b8f0a290b8"
+      "sha256": "06a1ceef40c93fcfcfd6dbccb69c7b376786dfa6914f23ac90d621b423368569"
     },
     {
       "path": "reports/claims.json",
-      "sha256": "7bc416342a03335638471e2aa3f06f204e1de6e317a86c1e1d9344eaf9e9391f"
+      "sha256": "010dcd46a03b69c25d42c289720344366813549fd3778a1b1b7a685aa8e6005b"
     },
     {
       "path": "README.md",
-      "sha256": "5815c9ab11856976d36c08e235a10524d5f14b7c43c718ff897834dc8be4d957"
+      "sha256": "27da50f7e502f11f404db9f52a7df8ee58fdac90e0d9412b3e5e7948edce64eb"
     },
     {
       "path": "reports/holistic_outcome_comparisons.csv",
@@ -124,7 +141,7 @@
     },
     {
       "path": "reports/international.md",
-      "sha256": "e8a0650b860176aa60036313d79d003b7c308972a09751720c86b43b59c66f65"
+      "sha256": "1ebbe7bafad04e8a51e5e8009e40921007614bdebca0d29dde99225dc935cf6c"
     },
     {
       "path": "reports/peer_comparisons.csv",
@@ -133,6 +150,10 @@
     {
       "path": "reports/life_expectancy_source_comparison.csv",
       "sha256": "19083a443fca59e00f41b032002259e2705714b172fa841d88ed16b8c39a8f20"
+    },
+    {
+      "path": "reports/g7_gdp_comparison.csv",
+      "sha256": "c993476b63ab399d29757862d0c1e0bcbd2e04c39143a9009dc77e213357cda4"
     },
     {
       "path": "reports/causal_evidence.csv",
@@ -144,11 +165,11 @@
     },
     {
       "path": "reports/causal_evidence.md",
-      "sha256": "597d2550197733ff38d391fcdb66d01719f655093a8c9841324c6413905b1d5a"
+      "sha256": "56906675e3273b38acf4a7ff4dd7548587ee52bc41db86f0c413fc3b48849d72"
     },
     {
       "path": "reports/chapters/economy.md",
-      "sha256": "3596603402dae25154dfdbdac047f15fb25e63e936b8f6efc56bdfab0ec6d639"
+      "sha256": "8ff32bd6e681c30ed32fd71faa0d8ae949ef49edd0a22ffa881a192ba52602bb"
     },
     {
       "path": "reports/chapters/energy.md",

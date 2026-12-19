@@ -7,7 +7,7 @@ import zipfile
 from pathlib import Path
 
 from .charts import verify_charts
-from .sources import ROOT, sha256
+from .sources import RELEASE_URL, ROOT, sha256
 
 
 def bundle_paths(root: Path) -> list[Path]:
@@ -66,27 +66,39 @@ def bundle(root: Path = ROOT) -> dict:
         "files": files,
     }
     (directory / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
-    verify_bundle(root)
+    verify_bundle(root, require_archive=True)
     return manifest
 
 
-def verify_bundle(root: Path = ROOT) -> dict:
+def verify_bundle(root: Path = ROOT, *, require_archive: bool = False) -> dict:
+    """Verify the release manifest against working files, and the archive when present.
+
+    The archive is published as a GitHub Release asset rather than committed, so a fresh
+    checkout verifies every member's bytes through the committed manifest; the archive's
+    own bytes are checked whenever it exists locally (after `bundle` or a download).
+    """
     verify_charts(root)
     directory = root / "downloads"
     manifest = json.loads((directory / "manifest.json").read_text())
-    target = directory / manifest["file"]
-    if sha256(target) != manifest["sha256"]:
-        raise ValueError("Download bundle checksum mismatch")
     if sha256(ROOT / "unstuck" / "release.py") != manifest["code_sha256"]:
         raise ValueError("Packaging code changed; rebuild the download bundle")
     expected = {path.relative_to(root).as_posix() for path in bundle_paths(root)}
     if {item["path"] for item in manifest["files"]} != expected:
         raise ValueError("Download bundle manifest omits current research artifacts")
+    for item in manifest["files"]:
+        if sha256(root / item["path"]) != item["sha256"]:
+            raise ValueError(f"{item['path']}: download manifest is stale")
+    target = directory / manifest["file"]
+    if not target.exists():
+        if require_archive:
+            raise ValueError(f"Missing {target}; run bundle or download it from {RELEASE_URL}")
+        return {**manifest, "archive_verified": False}
+    if sha256(target) != manifest["sha256"]:
+        raise ValueError("Download bundle checksum mismatch")
     with zipfile.ZipFile(target) as archive:
         if len(archive.namelist()) != len(expected) or set(archive.namelist()) != expected:
             raise ValueError("Download bundle omits artifacts or includes unexpected files")
         for item in manifest["files"]:
-            path = root / item["path"]
-            if sha256(path) != item["sha256"] or archive.read(item["path"]) != path.read_bytes():
+            if archive.read(item["path"]) != (root / item["path"]).read_bytes():
                 raise ValueError(f"{item['path']}: download bundle is stale or incomplete")
-    return manifest
+    return {**manifest, "archive_verified": True}

@@ -8,17 +8,17 @@ from unstuck.release import bundle_paths
 from unstuck.sector_data import SECTORS
 
 
-def contract_fixture(root, panel_keys):
+def contract_fixture(root, panel_keys, kind="accounting decomposition"):
     (root / "research").mkdir()
     (root / "research/metrics.toml").write_text(
         "minimum_regime_observations=8\nhac_lags=2\n[[metrics]]\n"
-        'id="tfp"\ntable="panel"\nfield="value"\nunit="index"\n'
+        'id="tfp"\nlabel="TFP"\ntable="panel"\nfield="value"\nunit="index"\n'
         'change="log"\ndirection=1\nrole="accounting"\n'
         + ('panel_keys=["industry"]\n' if panel_keys else "")
     )
     (root / "research/claims.toml").write_text(
         '[[claims]]\nid="growth"\nmetrics=["tfp"]\nlimitation="scope"\n'
-        'counterevidence="measurement"\nchanges_view="more evidence"\nkind="accounting"\n'
+        'counterevidence="measurement"\nchanges_view="more evidence"\nkind="' + kind + '"\n'
     )
     write_csv(root / "research/sector_domain_map.csv", [{"sector_code": code} for code in SECTORS])
     write_csv(
@@ -63,3 +63,9 @@ def test_bundle_inventory_contains_nested_code_and_research_contracts(tmp_path):
         path.write_text(json.dumps({"sources": [], "files": []}))
     paths = bundle_paths(tmp_path)
     assert nested in paths and config in paths
+
+
+def test_headline_claims_cannot_be_labelled_causal(tmp_path):
+    contract_fixture(tmp_path, panel_keys=True, kind="causal estimate")
+    with pytest.raises(ValueError, match="headline kind"):
+        load_contract(tmp_path)

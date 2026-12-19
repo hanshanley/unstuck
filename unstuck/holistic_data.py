@@ -14,6 +14,8 @@ from .extra_data import clean
 from .postwar_data import fred_annual
 
 PEERS = {"USA", "GBR", "DEU", "FRA", "JPN", "KOR"}
+# Predefined membership, used as a sensitivity that removes analyst choice of peers.
+G7 = {"USA", "GBR", "DEU", "FRA", "JPN", "CAN", "ITA"}
 PEER_NAMES = {
     "USA": "United States",
     "GBR": "United Kingdom",
@@ -219,7 +221,7 @@ def reliability(path: Path) -> list[dict]:
     return rows
 
 
-def peer_series(raw: Path, identifier: str) -> list[dict]:
+def peer_series(raw: Path, identifier: str, codes: set[str] = PEERS) -> list[dict]:
     metadata = json.loads((raw / f"{identifier}.metadata.json").read_text())
     if identifier == "owid_peer_gdp":
         spec = metadata["columns"]["GDP per capita, PPP (constant 2021 international $)"]
@@ -241,7 +243,7 @@ def peer_series(raw: Path, identifier: str) -> list[dict]:
     with (raw / f"{identifier}.csv").open(newline="") as handle:
         for row in csv.DictReader(handle):
             year = int(row["Year"])
-            if row["Code"] not in PEERS or not start <= year <= end:
+            if row["Code"] not in codes or not start <= year <= end:
                 continue
             value = number(row[column])
             if value is not None and value <= 0:
@@ -260,9 +262,9 @@ def peer_series(raw: Path, identifier: str) -> list[dict]:
                 }
             )
     unique(output, ("country_code", "year"))
-    if {row["country_code"] for row in output} != PEERS:
+    if {row["country_code"] for row in output} != codes:
         raise ValueError("Incomplete selected peer-country coverage")
-    for code in PEERS:
+    for code in codes:
         observed = {
             row["year"]
             for row in output
@@ -402,6 +404,10 @@ def holistic_tables(raw: Path, prices: list[dict], macro: list[dict]) -> dict:
         "peer_real_gdp_annual": (
             peer_series(raw, "owid_peer_gdp"),
             "Selected peers, constant-2021-PPP output/person; not median income",
+        ),
+        "g7_real_gdp_annual": (
+            peer_series(raw, "owid_peer_gdp", G7),
+            "Predefined G7 sensitivity, constant-2021-PPP output/person; same provider file",
         ),
         "peer_life_expectancy_un_annual": (
             peer_series(raw, "owid_peer_life"),

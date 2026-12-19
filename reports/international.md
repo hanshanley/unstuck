@@ -47,6 +47,20 @@ earlier mixed historical sources and later projections are excluded.
 
 In 2023, U.S. period life expectancy is 78.40 in NCHS, 78.39 in WDI and 79.30 in UN WPP 2024. These are distinct provider estimates/vintages, not three observations of a change in the same year. The full overlap is in the [source reconciliation](life_expectancy_source_comparison.csv). The main national analysis retains NCHS; the selected-country comparison retains WDI consistently for all countries.
 
+## Sensitivity: the predefined G7 instead of chosen peers
+
+The six benchmark countries above were chosen by the analyst. To remove that discretion, the same provider file is compared across the fixed G7 membership over 2011-2025. Positions are a descriptive ordering of real output growth within a fixed club, not a technology ranking or welfare comparison.
+
+| Position | Country | Real GDP/person change |
+| --- | --- | --- |
+| 1 | United States | +27.7% |
+| 2 | Japan | +16.0% |
+| 3 | United Kingdom | +13.2% |
+| 4 | France | +10.1% |
+| 5 | Germany | +8.4% |
+| 6 | Italy | +8.4% |
+| 7 | Canada | +8.0% |
+
 
 ## What this comparison establishes
 

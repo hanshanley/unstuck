@@ -15,7 +15,7 @@ from .sources import ROOT, sha256
 
 
 def replay(root: Path = ROOT) -> dict:
-    manifest = verify_bundle(root)
+    manifest = verify_bundle(root, require_archive=True)
     target = root / "downloads" / manifest["file"]
     expected = target.read_bytes()
     stages = ["build", "analyze", "charts", "bundle", "verify"]

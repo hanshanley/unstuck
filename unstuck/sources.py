@@ -16,6 +16,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "UnstuckResearch/0.1 (https://github.com/hanshanley/unstuck)"
+# The complete archive is a GitHub Release asset; downloads/manifest.json is committed.
+RELEASE_URL = "https://github.com/hanshanley/unstuck/releases/latest/download/unstuck-pilot.zip"
 
 
 def open_download(source: dict, request, cache: Path):

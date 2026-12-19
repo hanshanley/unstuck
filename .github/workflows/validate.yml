@@ -28,7 +28,7 @@ jobs:
           ruff check .
           ruff format --check .
           python -m pip check
-      - name: Verify the checked-in complete release
+      - name: Verify committed outputs against the release manifest
         run: python -m unstuck verify
       - name: Test without live source access
         run: python -m pytest -q
@@ -39,5 +39,7 @@ jobs:
           python -m unstuck charts
           python -m unstuck bundle
           python -m unstuck verify
+      - name: Confirm the rebuild reproduces every committed output and the archive hash
+        run: git diff --exit-code --stat
       - name: Replay the extracted download byte-for-byte
         run: python -m unstuck.replay

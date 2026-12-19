@@ -8,7 +8,7 @@ counterevidence and inference limits, with [thematic chapters](../reports/chapte
 [international benchmarks](../reports/international.md) and
 [assessed causal evidence](../reports/causal_evidence.md). The
 [technical baseline](../reports/pilot.md), [figures](../publication/substack/)
-and [complete replayable download](../downloads/unstuck-pilot.zip) retain the
+and [complete replayable download](https://github.com/hanshanley/unstuck/releases/latest/download/unstuck-pilot.zip) retain the
 underlying comparisons. There is no composite society-wide progress score.
 
 ## Research question
@@ -100,6 +100,7 @@ every current sector has a measured welfare outcome.
 
 ## Analysis rules
 
+The [project critique and responses](critique.md) records known weaknesses.
 The [question/claim map and inference methods](inference.md) operationalise the
 argument without treating a descriptive comparison as causal. Machine-readable
 contracts are `metrics.toml`, `claims.toml` and `sector_domain_map.csv`; the

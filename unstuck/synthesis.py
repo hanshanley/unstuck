@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from .sources import sha256
+from .sources import RELEASE_URL, sha256
 
 START = "<!-- BEGIN GENERATED TAKEAWAYS -->"
 END = "<!-- END GENERATED TAKEAWAYS -->"
@@ -32,7 +32,34 @@ def claim_facts(s: dict) -> dict:
     farms = h["agriculture"]
     peer_gdp = {row["country_code"]: row for row in international["gdp"]["countries"]}
     peer_life = {row["country_code"]: row for row in international["life"]["countries"]}
+    era = {(row["metric"], row["era"]): row for row in s["inference"]["eras"]}
+    era_cmp = {(row["metric"], row["family"]): row for row in s["inference"]["era_comparisons"]}
+    lp_pw, tfp_pw = (era_cmp[(key, "postwar_pace")] for key in ("labor_productivity", "tfp"))
+    lp_slow = era_cmp[("labor_productivity", "slowdown_comparison")]
+    learning = {
+        (row["subject"], int(row["target_year"])): float(row["difference_points"])
+        for row in h["education"]
+    }
     return {
+        "lp_era_recent": era[("labor_productivity", "Since the essay")]["mean_rate"],
+        "lp_era_postwar": era[("labor_productivity", "Postwar boom")]["mean_rate"],
+        "lp_era_slowdown": era[("labor_productivity", "Slowdown")]["mean_rate"],
+        "lp_postwar_diff": lp_pw["recent_minus_reference"],
+        "lp_postwar_low": lp_pw["ci95_low"],
+        "lp_postwar_high": lp_pw["ci95_high"],
+        "lp_postwar_adj_p": lp_pw["adjusted_p_value"],
+        "lp_slowdown_low": lp_slow["ci95_low"],
+        "lp_slowdown_high": lp_slow["ci95_high"],
+        "tfp_postwar_diff": tfp_pw["recent_minus_reference"],
+        "tfp_postwar_low": tfp_pw["ci95_low"],
+        "tfp_postwar_high": tfp_pw["ci95_high"],
+        "tfp_postwar_adj_p": tfp_pw["adjusted_p_value"],
+        "g7_us_position": international["g7_gdp"]["us_position"],
+        "g7_count": len(international["g7_gdp"]["countries"]),
+        "read_2019": learning[("RED", 2019)],
+        "math_2019": learning[("MAT", 2019)],
+        "read_2011": learning[("RED", 2011)],
+        "math_2011": learning[("MAT", 2011)],
         "end": end,
         "lp_recent": windows[(2019, end)],
         "lp_prior": windows[(2011, 2019)],
@@ -98,6 +125,154 @@ def validate_claim_direction(claim: dict, facts: dict) -> None:
             raise ValueError(f"Review stale claim {claim['id']}: changed comparison")
 
 
+def era_section(summary: dict) -> str:
+    labels = {
+        "labor_productivity": "Output per hour",
+        "tfp": "Private nonfarm TFP",
+        "gdp_person": "Real GDP per person",
+    }
+    text = (
+        "## Is growth back to the postwar pace?\n\n"
+        "Comparing only adjacent recent windows asks a weak question: whether the 2010s "
+        "were better than the 2000s. The argument being tested is about the postwar "
+        "benchmark. Mean annual log growth by era, with approximate 95% HAC intervals:\n\n"
+        "| Measure | Era | Years | Mean growth (log points/year) | Approx. 95% interval |\n"
+        "| --- | --- | --- | --- | --- |\n"
+    )
+    for row in summary["inference"]["eras"]:
+        mean = "N.A." if row["mean_rate"] is None else f"{row['mean_rate']:.2f}"
+        interval = (
+            "Not reported"
+            if row["ci95_low"] is None
+            else f"{row['ci95_low']:.2f} to {row['ci95_high']:.2f}"
+        )
+        text += (
+            f"| {labels[row['metric']]} | {row['era']} | {row['start_year']}-"
+            f"{row['end_year']} | {mean} | {interval} |\n"
+        )
+    text += (
+        "\n| Measure | Since 2011 minus | Difference | Approx. 95% interval | "
+        "Holm-adjusted p |\n| --- | --- | --- | --- | --- |\n"
+    )
+    for row in summary["inference"]["era_comparisons"]:
+        if row["recent_minus_reference"] is None:
+            continue
+        interval = (
+            "Not reported"
+            if row["ci95_low"] is None
+            else f"{row['ci95_low']:+.2f} to {row['ci95_high']:+.2f}"
+        )
+        adjusted = "N.A." if row["adjusted_p_value"] is None else f"{row['adjusted_p_value']:.3f}"
+        text += (
+            f"| {labels[row['metric']]} | {row['reference_era']} ({row['reference_years']}) "
+            f"| {row['recent_minus_reference']:+.2f} | {interval} | {adjusted} |\n"
+        )
+    return text + (
+        "\nTFP has a SIC/NAICS link around 1987 that is registered as a definition break, so "
+        "its slowdown-era mean is not computed rather than bridged. "
+        + summary["inference"]["era_qualification"]
+        + "\n\n![Growth by era](../publication/substack/era_growth.png)\n\n"
+        "[Era means](era_growth_rates.csv) · [Era comparisons](era_comparisons.csv)\n\n"
+    )
+
+
+NATIVE_UNITS = {
+    "life_expectancy": " years",
+    "renewables": " pp",
+    "construction_time": " months",
+    "household_gini": " Gini",
+    "electricity_budget": " pp",
+    "reliability": " minutes",
+    "learning": " scale points",
+}
+
+
+def ledger_section(summary: dict) -> str:
+    text = (
+        "## Every registered measure, not only the takeaways\n\n"
+        "Headline takeaways are a selection. To show what the selection leaves out, every "
+        "registered U.S. measure is listed with its change from 2011 (or the first later "
+        "comparable year after a registered definition break) and whether that direction "
+        "holds from 2007, 2011, 2015 and 2019. Directions are signs, not significance tests, "
+        "and are not added up.\n\n"
+        "| Measure | Role | Window | Change | Direction | Baseline check | In takeaways |\n"
+        "| --- | --- | --- | --- | --- | --- | --- |\n"
+    )
+    for row in summary["robustness"]["ledger"]:
+        change = row["change_from_reference"]
+        unit = "%" if row["change_type"] == "log" else NATIVE_UNITS.get(row["metric_id"], "")
+        window = (
+            "None comparable"
+            if row["reference_baseline"] is None
+            else f"{row['reference_baseline']}-{row['latest_year']}"
+        )
+        digits = 3 if row["metric_id"] == "household_gini" else 2
+        value = "N.A." if change is None else f"{change:+.{digits}f}{unit}"
+        text += (
+            f"| {row['metric']} | {row['role']} | {window} | {value} | "
+            f"{row['direction_from_reference']} | {row['baseline_robustness']} | "
+            f"{'yes' if row['in_headline_takeaway'] else 'no'} |\n"
+        )
+    return (
+        text
+        + "\n"
+        + summary["robustness"]["qualification"]
+        + (
+            "\n\n[Full baseline sensitivity](baseline_sensitivity.csv) · "
+            "[Direction ledger](direction_ledger.csv)\n\n"
+        )
+    )
+
+
+def outcome_directions(summary: dict) -> tuple[list[dict], list[dict]]:
+    outcomes = [row for row in summary["robustness"]["ledger"] if row["role"] == "outcome"]
+    robust = [
+        row for row in outcomes if row["baseline_robustness"] != "direction depends on baseline"
+    ]
+    improved = [row for row in robust if row["direction_from_reference"] == "improved"]
+    worsened = [row for row in robust if row["direction_from_reference"] == "worsened"]
+    sensitive = [
+        row for row in outcomes if row["baseline_robustness"] == "direction depends on baseline"
+    ]
+    return improved, worsened, sensitive
+
+
+def overall_conclusion(summary: dict, facts: dict) -> str:
+    """Generated from results; refuses to publish if its stated premises stop holding."""
+    improved, worsened, sensitive = outcome_directions(summary)
+    if not improved or not worsened:
+        raise ValueError("Review the overall conclusion: registered outcomes are no longer mixed")
+    if facts["lp_postwar_high"] >= 0 or facts["tfp_postwar_high"] >= 0:
+        raise ValueError("Review the overall conclusion: the postwar-pace gap changed")
+    if not facts["lp_slowdown_low"] < 0 < facts["lp_slowdown_high"]:
+        raise ValueError("Review the overall conclusion: the slowdown comparison changed")
+
+    def names(rows: list[dict]) -> str:
+        labels = [row["metric"][0].lower() + row["metric"][1:] for row in rows]
+        return labels[0] if len(labels) == 1 else ", ".join(labels[:-1]) + " and " + labels[-1]
+
+    return (
+        "**Real progress is evident, but it is uneven and it is not a return to postwar "
+        "dynamism.** Since 2011, output-per-hour and TFP growth have averaged "
+        f"{abs(facts['lp_postwar_diff']):.1f} and {abs(facts['tfp_postwar_diff']):.1f} "
+        "percentage points a year below their 1947-1973 pace (unadjusted approximate 95% "
+        "intervals exclude zero; Holm-adjusted p = "
+        f"{max(facts['lp_postwar_adj_p'], facts['tfp_postwar_adj_p']):.2f} across the three "
+        "macro measures), and output-per-hour growth is "
+        "statistically indistinguishable from the 1973-1995 slowdown. Outcomes are mixed. "
+        "From 2011, or the first later comparable year after a definition break, these improved: "
+        f"{names(improved)}. These worsened: {names(worsened)}."
+        + (
+            f" The direction of {names(sensitive)} depends on the baseline year."
+            if sensitive
+            else ""
+        )
+        + " That is evidence of sectoral advances, not of a durable, "
+        "broad-based acceleration. Computing alone cannot settle an argument that already "
+        "allows computing progress."
+    )
+
+
 def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict]) -> list[dict]:
     facts = claim_facts(summary)
     metrics = {row["id"]: row for row in contract["metrics"]}
@@ -107,7 +282,10 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
         claims.append(
             {
                 **spec,
-                "statement": spec["statement"].format(**facts),
+                **{
+                    field: spec[field].format(**facts)
+                    for field in ("statement", "limitation", "counterevidence", "changes_view")
+                },
                 "metric_refs": [
                     f"data/processed/{metrics[key]['table']}.csv:{metrics[key]['field']}"
                     for key in spec["metrics"]
@@ -117,13 +295,7 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
                 "status": "reviewed_exploratory_interpretation",
             }
         )
-    conclusion = (
-        "**Real progress is evident, but it is uneven across technologies, industries and final "
-        "outcomes. The evidence supports sectoral advances more clearly than a durable, "
-        "broad-based post-2011 acceleration.** This is not a verdict that nothing improved: "
-        "it distinguishes cheaper capabilities, actual deployment and improvements in people's "
-        "lives. Computing alone cannot settle an argument that already allows computing progress."
-    )
+    conclusion = overall_conclusion(summary, facts)
     body = "# Has technological progress become unstuck?\n\n" + conclusion + "\n\n"
     body += (
         "The main study is U.S.-focused and framed from 1945, not a reconstruction of every "
@@ -141,6 +313,8 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
             f"**What would change the interpretation:** {claim['changes_view']}\n\n"
             f"![{claim['title']}](../publication/substack/{claim['figure']}.png)\n\n"
         )
+    body += era_section(summary)
+    body += ledger_section(summary)
     body += "## Is there evidence of acceleration?\n\n"
     body += (
         "The primary exploratory comparison uses 1997-2011 versus 2011-latest annual "
@@ -190,7 +364,7 @@ def render_synthesis(root: Path, summary: dict, contract: dict, specs: list[dict
         "counterexample. [International benchmarks](international.md) retain matched periods "
         "and publish the provider reconciliation, not an unexplained confidence badge.\n\n"
         "[Claim ledger with exact metric references](claims.json) · "
-        "[Complete data, code and figures](../downloads/unstuck-pilot.zip)\n"
+        f"[Complete data, code and figures]({RELEASE_URL})\n"
     )
     body += "\n## Thematic chapters and all-sector coverage\n\n"
     for chapter in summary["chapters"]:

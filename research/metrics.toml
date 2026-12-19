@@ -7,6 +7,7 @@ scope = "United States; international comparisons must use harmonized provider d
 
 [[metrics]]
 id = "labor_productivity"
+label = "Output per hour"
 domain = "economy"
 table = "productivity_annual"
 field = "index_2017_100"
@@ -18,6 +19,7 @@ breaks = []
 
 [[metrics]]
 id = "tfp"
+label = "Private nonfarm TFP"
 domain = "economy"
 table = "total_factor_productivity_annual"
 field = "index_2017_100"
@@ -29,6 +31,7 @@ breaks = [1987]
 
 [[metrics]]
 id = "gdp_person"
+label = "Real GDP per person"
 domain = "economy"
 table = "real_gdp_per_capita_annual"
 field = "derived_real_gdp_per_capita_chained_2017_usd"
@@ -40,6 +43,7 @@ breaks = []
 
 [[metrics]]
 id = "life_expectancy"
+label = "Period life expectancy"
 domain = "health"
 table = "life_expectancy_annual"
 field = "period_life_expectancy_at_birth_years"
@@ -51,6 +55,7 @@ breaks = [1970, 1997]
 
 [[metrics]]
 id = "cancer_mortality"
+label = "Cancer mortality (age-adjusted)"
 domain = "health"
 table = "cancer_mortality_annual"
 field = "observed_deaths_per_100k"
@@ -62,6 +67,7 @@ breaks = [1979, 1999]
 
 [[metrics]]
 id = "solar_capex"
+label = "Solar installation cost"
 domain = "energy"
 table = "solar_capex_annual"
 field = "weighted_mean_usd_per_w_dc"
@@ -73,6 +79,7 @@ breaks = []
 
 [[metrics]]
 id = "renewables"
+label = "Wind and utility solar share"
 domain = "energy"
 table = "electricity_mix_annual"
 field = "wind_solar_share_pct"
@@ -84,6 +91,7 @@ breaks = [1989]
 
 [[metrics]]
 id = "electricity_price"
+label = "Real residential electricity price"
 domain = "energy"
 table = "residential_electricity_annual"
 field = "real_cents_per_kwh"
@@ -95,6 +103,7 @@ breaks = [1980, 1983, 1984, 1996]
 
 [[metrics]]
 id = "construction_time"
+label = "One-unit building duration"
 domain = "built_environment"
 table = "construction_time_annual"
 field = "mean_months_start_to_completion"
@@ -106,6 +115,7 @@ breaks = []
 
 [[metrics]]
 id = "airfares"
+label = "Relative airline fares"
 domain = "transport"
 table = "airline_fares_annual"
 field = "relative_fare_price_2011_100"
@@ -117,6 +127,7 @@ breaks = []
 
 [[metrics]]
 id = "computer_prices"
+label = "Computer investment price index"
 domain = "computing"
 table = "computer_investment_prices_annual"
 field = "published_price_index_2017_100"
@@ -128,6 +139,7 @@ breaks = []
 
 [[metrics]]
 id = "industry_tfp"
+label = "Industry TFP"
 domain = "sectors"
 table = "industry_productivity_annual"
 field = "tfp_index"
@@ -140,6 +152,7 @@ panel_keys = ["industry_code"]
 
 [[metrics]]
 id = "sector_tfp_contribution"
+label = "Sector TFP contributions"
 domain = "sectors"
 table = "sector_growth_contributions_annual"
 field = "integrated_tfp_growth_contribution_pp"
@@ -157,6 +170,7 @@ qualification = "Analyst-defined production-account groupings, not all AI or all
 
 [[metrics]]
 id = "household_income"
+label = "Real median household income"
 domain = "households"
 table = "household_income_annual"
 field = "real_median_household_income_usd"
@@ -168,6 +182,7 @@ breaks = [2013, 2017]
 
 [[metrics]]
 id = "household_gini"
+label = "Household income Gini"
 domain = "households"
 table = "household_inequality_annual"
 field = "money_income_gini"
@@ -179,6 +194,7 @@ breaks = [2013, 2017]
 
 [[metrics]]
 id = "electricity_budget"
+label = "Fixed-use electricity / income"
 domain = "energy"
 table = "electricity_affordability_benchmark"
 field = "fixed_usage_cost_share_of_median_income_pct"
@@ -190,6 +206,7 @@ breaks = [1996, 2013, 2017]
 
 [[metrics]]
 id = "farm_tfp"
+label = "Farm TFP"
 domain = "agriculture"
 table = "agricultural_productivity_annual"
 field = "tfp_index"
@@ -201,6 +218,7 @@ breaks = []
 
 [[metrics]]
 id = "energy_co2"
+label = "Energy CO2 per person"
 domain = "energy"
 table = "energy_co2_per_person_annual"
 field = "energy_co2_metric_tons_per_person"
@@ -212,6 +230,7 @@ breaks = []
 
 [[metrics]]
 id = "reliability"
+label = "Outage duration (SAIDI, all events)"
 domain = "energy"
 table = "electricity_reliability_annual"
 field = "ieee_all_events_saidi_minutes"
@@ -223,6 +242,7 @@ breaks = []
 
 [[metrics]]
 id = "peer_gdp"
+label = "Peer real GDP per person"
 domain = "international"
 table = "peer_real_gdp_annual"
 field = "value"
@@ -235,6 +255,7 @@ panel_keys = ["country_code"]
 
 [[metrics]]
 id = "peer_life"
+label = "Peer life expectancy"
 domain = "international"
 table = "peer_life_expectancy_annual"
 field = "value"
@@ -247,6 +268,7 @@ panel_keys = ["country_code"]
 
 [[metrics]]
 id = "learning"
+label = "Grade 4 NAEP score"
 domain = "education"
 table = "learning_outcomes_assessments"
 field = "mean_scale_score"

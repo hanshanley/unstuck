@@ -1,5 +1,7 @@
 # What can we actually attribute to an intervention?
 
+**Inclusion rule.** Included only if (1) randomized with a registered or published primary endpoint, (2) complete public results are available without a licence barrier, (3) the outcome is a final health or task outcome rather than a surrogate alone, and (4) the set contains at least one primary-null or mortality counterexample. Studies were chosen by the analyst within these rules; the rules limit, but do not remove, selection bias. No assessed study feeds a headline takeaway.
+
 These are **selected assessed examples**, not a systematic review, a random
 sample of innovations or an estimate of the fraction of research that succeeds.
 They include a primary-null trial and a mortality counterexample, not successes

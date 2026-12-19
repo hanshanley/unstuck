@@ -1,13 +1,13 @@
 {
-  "analysis_manifest_sha256": "5d85cc40aabb1e17cb217d2c4122e76f1ad6ca84e5ed04232ca418cb3d7768fc",
-  "processed_manifest_sha256": "8571d3fe7a3164c269c007de32be123621c7094149a5e276e95c8cb329889546",
+  "analysis_manifest_sha256": "a78425bdd3fd4fdfbebe2928fd2f0d63f56b069bc47041e95090fbd091fb6f73",
+  "processed_manifest_sha256": "e34a4bf97f6c70f6c68a52a9c88db58a18f484fd02495100718085dbb17dbddd",
   "code_sha256": {
-    "charts.py": "a936d79507b9bffa968be43b056db7cbdcfed4c252420c7689e3742f3043859d",
+    "charts.py": "5ef61e492f72fe3525247a91d9fb6685a2174a1a8e5f7f3dcd379b1a12905440",
     "extra_charts.py": "008b9d72356bfc2078cdf3d38e4b5f983722fd9cec7b2badac48f958883fe626",
     "postwar_charts.py": "cdc04e72248b8922aa1254e11024ce6830981b9ac83b6ebd113d9329a1ae7ea1",
     "sector_charts.py": "f8b0fb3763bf5edbe97c9e28679a5900843b92124d08bb0ce6ed887ae3f0322c",
     "outcome_charts.py": "e28717ee75a672a260b2d2ef212f16cef8a464092603ccdd3f5de6c5007d6d00",
-    "inference_charts.py": "1c50b0da94a94f4d7fe3df393dd92780ad59d68ae103c29ae726a1a626617b46",
+    "inference_charts.py": "699e3bf1075dcf874e99ce69f12d7012f4e7760eac7163d5ddf8836897bc71c4",
     "holistic_charts.py": "6fda4731ac2347a37b56651b369c6885386d8c52634199b19297f7fabb85eefd",
     "vizstyle.py": "d720483a155865e22fbc02c162772980dbc4eec8f5fdf81fcc2b13bf854f4d06"
   },
@@ -28,6 +28,7 @@
     "airline_fares",
     "computer_prices",
     "rate_comparison",
+    "era_growth",
     "breadth_diffusion",
     "household_income",
     "farm_productivity",
@@ -1092,6 +1093,76 @@
       "sha256": "6ceaa37b3ed8858ea70a16450309add6622e4c3c46afec11194b8bce8353a4c7"
     },
     {
+      "path": "substack/era_growth.png",
+      "sha256": "ff954ecd3aba385d7a9aebbf2084d8fb4cd2249dedd61fc5ff7f046a1a5be766"
+    },
+    {
+      "path": "substack/era_growth.svg",
+      "sha256": "11af267242f125e7315a74bc97099e15201010da13dc18952289a21c255bebe1"
+    },
+    {
+      "path": "previews/substack/era_growth-1200.png",
+      "sha256": "b363b14ce79dc79777e384ab963a9a49e357e4cb4b85801612dccabff741c1e5",
+      "source_png": "substack/era_growth.png",
+      "source_png_sha256": "ff954ecd3aba385d7a9aebbf2084d8fb4cd2249dedd61fc5ff7f046a1a5be766",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/substack/era_growth-640.png",
+      "sha256": "e329182122ad3019e81d95d0801d7eb1926e5a813824d1c3fd05fec4bcabc474",
+      "source_png": "substack/era_growth.png",
+      "source_png_sha256": "ff954ecd3aba385d7a9aebbf2084d8fb4cd2249dedd61fc5ff7f046a1a5be766",
+      "preview_width": 640
+    },
+    {
+      "path": "marginoferror/era_growth.png",
+      "sha256": "df9e507aee7de284335f5ddcee6ed8a23f6a68c37ee8b9d4fe355a6c53ffba03"
+    },
+    {
+      "path": "marginoferror/era_growth.svg",
+      "sha256": "08f79e037228929aee3a08eb0a21d8137b27ab5159dc7a7841813d1064d21329"
+    },
+    {
+      "path": "previews/marginoferror/era_growth-1200.png",
+      "sha256": "c999d9ff9729a4c6c48b03971aa7a947ac68449c3215a29fd6dc6b9d222fc6a7",
+      "source_png": "marginoferror/era_growth.png",
+      "source_png_sha256": "df9e507aee7de284335f5ddcee6ed8a23f6a68c37ee8b9d4fe355a6c53ffba03",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/marginoferror/era_growth-640.png",
+      "sha256": "06c40ba2ca8c22239800078537d5a00b220312c0267417635d36735fb1799e85",
+      "source_png": "marginoferror/era_growth.png",
+      "source_png_sha256": "df9e507aee7de284335f5ddcee6ed8a23f6a68c37ee8b9d4fe355a6c53ffba03",
+      "preview_width": 640
+    },
+    {
+      "path": "page_background/era_growth.png",
+      "sha256": "cea7c6808fcffd27894046b75693cd4b5c0bc539b9bc5db85feea738c760cdd3"
+    },
+    {
+      "path": "page_background/era_growth.svg",
+      "sha256": "b27d73667c0dc48d6d623840592f9ce2484fdcac4b36b44d1286d9850862e3ef"
+    },
+    {
+      "path": "previews/page_background/era_growth-1200.png",
+      "sha256": "f7bdc18629ef3b191b0a476e80118df21eefda0aa1d3571ed5e8bef0c4fd2cc8",
+      "source_png": "page_background/era_growth.png",
+      "source_png_sha256": "cea7c6808fcffd27894046b75693cd4b5c0bc539b9bc5db85feea738c760cdd3",
+      "preview_width": 1200
+    },
+    {
+      "path": "previews/page_background/era_growth-640.png",
+      "sha256": "07bb282461e02cb3546d5db5e315e698cd616511fe33a453156e42b690147345",
+      "source_png": "page_background/era_growth.png",
+      "source_png_sha256": "cea7c6808fcffd27894046b75693cd4b5c0bc539b9bc5db85feea738c760cdd3",
+      "preview_width": 640
+    },
+    {
+      "path": "data/era_growth.csv",
+      "sha256": "f0a108ddb80b4f53418a94a971683059812a79861be450a48629808c62279296"
+    },
+    {
       "path": "substack/breadth_diffusion.png",
       "sha256": "9338f3a3103b32727fcdfe54700f97c6546c1514cc3fd2360845ed033189c169"
     },
@@ -1723,7 +1794,7 @@
     },
     {
       "path": "captions.json",
-      "sha256": "a66abd352fd4e970bf99a99b598c7b3682545ae1fa3abea43838a763079d6fe6"
+      "sha256": "1581b5459b984b46106d70d1c497da3b045eeffceeb197c759a93d88c4ddab9a"
     }
   ]
 }

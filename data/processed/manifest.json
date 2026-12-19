@@ -1,13 +1,13 @@
 {
   "raw_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
   "code_sha256": {
-    "sources.py": "d60f79f6f472bcff6e49916acc77856ad6b5d08789999d388c7f9b8f18b116e4",
+    "sources.py": "3a101c2a6bbd2f87dbd110c0f59b88fad2fd4d12665554dc71e2709e2812011b",
     "data.py": "753c294e0d3b32149cd2d96816b45f40710694054352da89397c72493551988e",
     "extra_data.py": "f10a880afa64587e25ed2b56de15b90c4d94baf65f1d5232a050b2038ef33b59",
     "postwar_data.py": "d3b55400f7a8a35458096a39a0ab5bc62124905dce4ea3d2a67d237bce0da0e8",
     "sector_data.py": "5fa7e7384897bc8f95ac5cb923cb86b2f5371ff6c41d8d91c1aa12872a4cd663",
     "outcome_data.py": "1288b39514859b18a48736b1075541d7d2ffe3b31fb14d1ba922ed9292b99a5b",
-    "holistic_data.py": "a6c05807c365c3a2d1b79d0f40763c45c8e7509c915909bd691e494c8e35f8d4",
+    "holistic_data.py": "0edef86325a8f4748e5b993fb0e3f477a51fdb9d208f831fb8f6061d6b1d8710",
     "holistic_sources.py": "5270d78c1774afd0fca3f4e168dd9cd93f0d8c78757cf30575ac8aa1dd4f9f11"
   },
   "files": [
@@ -298,6 +298,15 @@
       "first_period": 1990,
       "last_period": 2025,
       "units": "Selected peers, constant-2021-PPP output/person; not median income",
+      "missing_values": {}
+    },
+    {
+      "path": "data/processed/g7_real_gdp_annual.csv",
+      "sha256": "49f4e426a3c797bb23cc3cd223b9246e9663547e31e6103fb8133590bcd3da87",
+      "rows": 252,
+      "first_period": 1990,
+      "last_period": 2025,
+      "units": "Predefined G7 sensitivity, constant-2021-PPP output/person; same provider file",
       "missing_values": {}
     },
     {

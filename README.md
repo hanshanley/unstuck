@@ -5,7 +5,8 @@
     <a href="#explore-the-thematic-evidence">Chapters</a> ·
     <a href="#historical-frame-and-sector-coverage">Scope</a> ·
     <a href="#setup">Setup</a> ·
-    <a href="downloads/unstuck-pilot.zip">Complete download</a>
+    <a href="research/critique.md">Critique</a> ·
+    <a href="https://github.com/hanshanley/unstuck/releases/latest/download/unstuck-pilot.zip">Complete download</a>
   </p>
 </div>
 
@@ -14,11 +15,11 @@
 <!-- BEGIN GENERATED TAKEAWAYS -->
 ## Key takeaways
 
-**Real progress is evident, but it is uneven across technologies, industries and final outcomes. The evidence supports sectoral advances more clearly than a durable, broad-based post-2011 acceleration.** This is not a verdict that nothing improved: it distinguishes cheaper capabilities, actual deployment and improvements in people's lives. Computing alone cannot settle an argument that already allows computing progress.
+**Real progress is evident, but it is uneven and it is not a return to postwar dynamism.** Since 2011, output-per-hour and TFP growth have averaged 1.1 and 1.0 percentage points a year below their 1947-1973 pace (unadjusted approximate 95% intervals exclude zero; Holm-adjusted p = 0.07 across the three macro measures), and output-per-hour growth is statistically indistinguishable from the 1973-1995 slowdown. Outcomes are mixed. From 2011, or the first later comparable year after a definition break, these improved: output per hour, real GDP per person, period life expectancy, cancer mortality (age-adjusted), relative airline fares, real median household income and energy CO2 per person. These worsened: real residential electricity price, one-unit building duration, household income Gini, fixed-use electricity / income, grade 4 NAEP score, mathematics and grade 4 NAEP score, reading. The direction of outage duration (SAIDI, all events) depends on the baseline year. That is evidence of sectoral advances, not of a durable, broad-based acceleration. Computing alone cannot settle an argument that already allows computing progress.
 
 <p align="center"><img src="publication/substack/outcomes_overview.png" width="1200" alt="Six selected U.S. outcomes in their own units and periods"></p>
 
-[**Rising output is not the same as a new growth regime**](reports/overview.md#pace). Output/hour grew 2.25% a year in 2019-2025, against 1.19% in 2011-2019 and 2.78% in 1947-1973. Recent improvement must be tested against temporary shocks and longer windows.
+[**Productivity growth since 2011 is below the postwar pace and close to the slowdown era**](reports/overview.md#pace). Since 2011, annual log growth in output per hour averaged 1.63 points, against 2.74 in 1947-1973: a gap of -1.12 (approximate 95% interval -2.09 to -0.14). For TFP the gap is -1.02 (-1.87 to -0.16). Output-per-hour growth is statistically indistinguishable from the 1973-1995 slowdown (1.43). The faster 2.25% a year in 2019-2025 is too short to test as a new regime.
 
 [**Breadth looks different when industries are counted or economically weighted**](reports/overview.md#breadth). 37 of 63 industries had positive measured TFP growth in 2019-2024, versus 39 in 2011-2019. With fixed 2011 nominal weights, positive industries cover 66.7% of the account versus 77.8% before. The mean TFP contribution moved from 0.464 to 0.860 pp/year.
 
@@ -32,7 +33,9 @@
 
 [**Substantial physical productivity progress predates the AI boom**](reports/overview.md#agriculture). USDA accounts estimate farm output at 3.10 times its 1948 level by 2023, with aggregate inputs changing +9.1%. Farm TFP is 2.84 times its initial level, but its 2011-2023 growth rate is slower than in 1948-1973.
 
-[**U.S. relative performance depends on the outcome**](reports/overview.md#peers). Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.
+[**U.S. relative performance depends on the outcome**](reports/overview.md#peers). Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. Within the fixed G7, U.S. growth ranks 1 of 7. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.
+
+[**Measured learning has fallen, not risen, alongside new technology**](reports/overview.md#learning). NCES grade-4 national means in 2024 were -5.4 scale points in reading and -3.0 in mathematics relative to 2019, and -6.2 and -3.2 relative to 2011. NCES classifies all four differences as statistically lower.
 
 [Full inference-led synthesis, counterevidence and robustness](reports/overview.md) · [Traceable claim ledger](reports/claims.json) · [Assessed causal evidence](reports/causal_evidence.md)
 
@@ -137,13 +140,17 @@ parameters, retrieval times and checksums are retained. Missing observations are
 not zero, forecasts are not silently presented as historical observations, and
 an accounting residual is not relabelled pure technology.
 
-The [complete download](downloads/unstuck-pilot.zip) contains data, reports,
-research contracts, code, tests and figures—not metadata alone. Its legacy filename
-is retained for compatibility; it contains the current verified release.
-Verification checks every member, and releases are replayed from an extracted
-archive and checked against the hosted downloadable bytes.
-The validation workflow rebuilds from archived inputs and replays its own
-generated bundle; it does not refresh live sources or publish revised conclusions.
+The [complete download](https://github.com/hanshanley/unstuck/releases/latest/download/unstuck-pilot.zip)
+contains data, reports, research contracts, code, tests and figures—not metadata
+alone. It is a GitHub Release asset rather than a file committed on every
+release, which kept growing the repository history. The committed
+[`downloads/manifest.json`](downloads/manifest.json) records the archive SHA-256
+and every member hash. The validation workflow rebuilds from archived inputs,
+checks that the rebuild reproduces the committed outputs and manifest, and
+replays an extracted copy; it does not refresh live sources.
+
+Known weaknesses of this project, and what was done about each, are in the
+[critique](research/critique.md).
 
 ```bash
 ./.venv/bin/python -m pytest -q

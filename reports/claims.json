@@ -1,5 +1,24 @@
 {
   "facts": {
+    "lp_era_recent": 1.6274488635279696,
+    "lp_era_postwar": 2.743603800047013,
+    "lp_era_slowdown": 1.4250073551926272,
+    "lp_postwar_diff": -1.1161549365190433,
+    "lp_postwar_low": -2.0885046608904503,
+    "lp_postwar_high": -0.14380521214763653,
+    "lp_postwar_adj_p": 0.06921448933835819,
+    "lp_slowdown_low": -0.8172339157017354,
+    "lp_slowdown_high": 1.2221169323724201,
+    "tfp_postwar_diff": -1.0193741181700695,
+    "tfp_postwar_low": -1.8745861414707372,
+    "tfp_postwar_high": -0.1641620948694017,
+    "tfp_postwar_adj_p": 0.06921448933835819,
+    "g7_us_position": 1,
+    "g7_count": 7,
+    "read_2019": -5.42996243042802,
+    "math_2019": -3.03521592548,
+    "read_2011": -6.17046659658601,
+    "math_2011": -3.19227177263798,
     "end": 2025,
     "lp_recent": 2.250267161110273,
     "lp_prior": 1.1860220000409287,
@@ -49,21 +68,26 @@
   "claims": [
     {
       "id": "pace",
-      "require_less_than": [
-        "lp_recent:lp_postwar"
+      "require_negative": [
+        "lp_postwar_high",
+        "tfp_postwar_high",
+        "lp_slowdown_low"
       ],
-      "title": "Rising output is not the same as a new growth regime",
-      "kind": "observed/derived fact",
-      "statement": "Output/hour grew 2.25% a year in 2019-2025, against 1.19% in 2011-2019 and 2.78% in 1947-1973. Recent improvement must be tested against temporary shocks and longer windows.",
+      "require_positive": [
+        "lp_slowdown_high"
+      ],
+      "title": "Productivity growth since 2011 is below the postwar pace and close to the slowdown era",
+      "kind": "statistical trend inference",
+      "statement": "Since 2011, annual log growth in output per hour averaged 1.63 points, against 2.74 in 1947-1973: a gap of -1.12 (approximate 95% interval -2.09 to -0.14). For TFP the gap is -1.02 (-1.87 to -0.16). Output-per-hour growth is statistically indistinguishable from the 1973-1995 slowdown (1.43). The faster 2.25% a year in 2019-2025 is too short to test as a new regime.",
       "metrics": [
         "labor_productivity",
         "tfp",
         "gdp_person"
       ],
-      "figure": "productivity",
-      "limitation": "The recent period contains pandemic composition effects; neither productivity nor GDP identifies the causal contribution of technology.",
-      "counterevidence": "Shorter and longer recent windows disagree about the pace; postwar growth provides a more demanding comparator than the weak 2010s.",
-      "changes_view": "A persistent, robust acceleration in improvement rates, corroborated across output, inputs and final outcomes.",
+      "figure": "era_growth",
+      "limitation": "Approximate HAC intervals; unadjusted intervals exclude zero but Holm-adjusted p-values across the three macro measures are 0.069 (output/hour) and 0.069 (TFP). The era test was added after a project critique and is exploratory. Productivity is not a pure technology measure.",
+      "counterevidence": "Real GDP per person since 2011 is not statistically distinguishable from its postwar pace, and 2019-2025 productivity growth was faster than in the 2010s. A longer post-2019 record could change the comparison.",
+      "changes_view": "Several more years of sustained productivity growth near postwar rates, corroborated by TFP and by outcomes outside computing.",
       "metric_refs": [
         "data/processed/productivity_annual.csv:index_2017_100",
         "data/processed/total_factor_productivity_annual.csv:index_2017_100",
@@ -245,7 +269,7 @@
       ],
       "title": "U.S. relative performance depends on the outcome",
       "kind": "observed/derived fact",
-      "statement": "Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.",
+      "statement": "Over the common 2011-2025 window, real GDP/person changed +27.7% in the U.S., +13.2% in the UK and +36.8% in South Korea. Within the fixed G7, U.S. growth ranks 1 of 7. In the matched 2024 WDI comparison, U.S. life expectancy is 78.9 years versus Japan's 84.0.",
       "metrics": [
         "peer_gdp",
         "peer_life"
@@ -257,6 +281,31 @@
       "metric_refs": [
         "data/processed/peer_real_gdp_annual.csv:value",
         "data/processed/peer_life_expectancy_annual.csv:value"
+      ],
+      "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
+      "snapshot": "2026-12-18T21:30:36.592175+00:00",
+      "status": "reviewed_exploratory_interpretation"
+    },
+    {
+      "id": "learning",
+      "require_negative": [
+        "read_2019",
+        "math_2019",
+        "read_2011",
+        "math_2011"
+      ],
+      "title": "Measured learning has fallen, not risen, alongside new technology",
+      "kind": "observed/derived fact",
+      "statement": "NCES grade-4 national means in 2024 were -5.4 scale points in reading and -3.0 in mathematics relative to 2019, and -6.2 and -3.2 relative to 2011. NCES classifies all four differences as statistically lower.",
+      "metrics": [
+        "learning"
+      ],
+      "figure": "learning_outcomes",
+      "limitation": "Grade 4 only, repeated cohorts rather than individual learning, and subject-specific scale points rather than percentages. Nothing here attributes the decline to technology, the pandemic or school policy.",
+      "counterevidence": "Scores were broadly flat from 2011 to 2019, so most of the fall is recent. Older students, adults and skills outside reading and mathematics are not measured.",
+      "changes_view": "Recovery across grades and long-term-trend assessments, plus credible evidence on how education technology affects learning.",
+      "metric_refs": [
+        "data/processed/learning_outcomes_assessments.csv:mean_scale_score"
       ],
       "source_manifest_sha256": "34c263de8bd0ba329b10dde1bbd924ca85003fe4a53c981760f29ab46531ac2c",
       "snapshot": "2026-12-18T21:30:36.592175+00:00",

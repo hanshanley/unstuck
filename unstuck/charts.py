@@ -28,7 +28,7 @@ from .holistic_charts import (
     peer_life_chart,
     reliability_chart,
 )
-from .inference_charts import breadth_chart, rate_comparison_chart
+from .inference_charts import breadth_chart, era_growth_chart, rate_comparison_chart
 from .outcome_charts import computer_chart, construction_chart, fare_chart
 from .postwar_charts import energy_history_chart, gdp_history_chart, life_history_chart
 from .sector_charts import sector_contribution_chart, sector_history_chart
@@ -378,6 +378,7 @@ def chart_specs() -> list[tuple]:
         ("airline_fares", fare_chart),
         ("computer_prices", computer_chart),
         ("rate_comparison", rate_comparison_chart),
+        ("era_growth", era_growth_chart),
         ("breadth_diffusion", breadth_chart),
         ("household_income", household_chart),
         ("farm_productivity", farm_chart),
