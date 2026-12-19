@@ -196,13 +196,24 @@ the manifest; the archive bytes are checked whenever it is present. Earlier
 archives remain in Git history. The previous `raw.githubusercontent.com/.../downloads/unstuck-pilot.zip`
 link no longer serves the current release.
 
-### 16. CI proved reproducibility within a run, not of the published outputs — **fixed**
+### 16. "Byte-identical replay" was only shown on one platform — **fixed, and a claim corrected**
 
 *Critique.* CI rebuilt and replayed its own bundle, which shows internal
-consistency but not that the committed outputs reproduce on another platform.
+consistency but not that the committed outputs reproduce elsewhere. Earlier
+release notes described the replay as byte-identical without that qualification.
 
-*Response.* CI now fails if the Linux rebuild changes any committed file,
-including `downloads/manifest.json` and therefore the archive's SHA-256.
+*Response.* A strict check was added first: fail if a Linux rebuild changes any
+committed file. It failed, and the failure was informative. Raw and processed
+data and every Markdown report reproduced exactly. Analysis CSV/JSON outputs
+differed only in trailing floating-point digits from platform math libraries.
+Every rendered PNG differed because Linux and macOS rasterise fonts
+differently, so the archive hash cannot be identical across operating systems.
+
+[`crosscheck.py`](../unstuck/crosscheck.py) now encodes exactly that: data and
+prose must match byte-for-byte, numeric results must agree within a 1e-9
+relative tolerance, and only images and the manifests that hash them may
+differ. Any other difference fails CI. Same-platform replay from an extracted
+archive remains byte-identical. The corrected claim is in the README.
 
 ### 17. Manual refresh means data age — **accepted limitation**
 

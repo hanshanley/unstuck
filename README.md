@@ -145,9 +145,13 @@ contains data, reports, research contracts, code, tests and figures—not metada
 alone. It is a GitHub Release asset rather than a file committed on every
 release, which kept growing the repository history. The committed
 [`downloads/manifest.json`](downloads/manifest.json) records the archive SHA-256
-and every member hash. The validation workflow rebuilds from archived inputs,
-checks that the rebuild reproduces the committed outputs and manifest, and
-replays an extracted copy; it does not refresh live sources.
+and every member hash. The validation workflow rebuilds on Linux from archived
+inputs and runs `python -m unstuck.crosscheck`: source data, processed data and
+every Markdown report must match exactly, analysis CSV/JSON results must agree
+within a 1e-9 relative tolerance, and only rendered images and the manifests
+that hash them may differ. An extracted archive replays byte-for-byte on the
+same platform; across operating systems font rasterisation changes image bytes,
+so the archive hash is platform-specific. CI never refreshes live sources.
 
 Known weaknesses of this project, and what was done about each, are in the
 [critique](research/critique.md).

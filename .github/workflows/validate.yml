@@ -39,7 +39,7 @@ jobs:
           python -m unstuck charts
           python -m unstuck bundle
           python -m unstuck verify
-      - name: Confirm the rebuild reproduces every committed output and the archive hash
-        run: git diff --exit-code --stat
+      - name: Confirm the Linux rebuild reproduces the committed release
+        run: python -m unstuck.crosscheck
       - name: Replay the extracted download byte-for-byte
         run: python -m unstuck.replay

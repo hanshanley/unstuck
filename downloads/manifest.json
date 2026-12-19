@@ -1,7 +1,7 @@
 {
   "file": "unstuck-pilot.zip",
-  "sha256": "f45e54c7df4df5991d4e273824f590e12f622875e3842ef222d3b171da14ee8e",
-  "bytes": 38494519,
+  "sha256": "f6292a12600744beab31c04a66a639f13177c7c0419742188f6f21228cbfaef7",
+  "bytes": 38497111,
   "code_sha256": "26b68d3a84e07f4281f0c9cdded70f02389bf71692f6750bd90e97d0dbd5bedb",
   "files": [
     {
@@ -11,8 +11,8 @@
     },
     {
       "path": ".github/workflows/validate.yml",
-      "sha256": "ba02ae200a3505e093ef8d3dce27407e32811619eccb41e68df7177738660f00",
-      "bytes": 1322
+      "sha256": "9e3b639c00516f8df87998740e14370aa82dfe5a4c35774b464f648c64e44d0b",
+      "bytes": 1307
     },
     {
       "path": ".gitignore",
@@ -21,8 +21,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "27da50f7e502f11f404db9f52a7df8ee58fdac90e0d9412b3e5e7948edce64eb",
-      "bytes": 11312
+      "sha256": "1a3c45435a23f30477a66356f853b67e8c8e554e98b153c43256756bc221e177",
+      "bytes": 11645
     },
     {
       "path": "data/README.md",
@@ -726,7 +726,7 @@
     },
     {
       "path": "publication/manifest.json",
-      "sha256": "41cbe25a52b2929c15370588634e7efcb956d8ab9222d7ee5b816754a51341d0",
+      "sha256": "641c4e28720cd36e42e62af5a9e04407f2c853ec4dd5acfa07999df9efdecf8f",
       "bytes": 78333
     },
     {
@@ -2386,7 +2386,7 @@
     },
     {
       "path": "reports/manifest.json",
-      "sha256": "a78425bdd3fd4fdfbebe2928fd2f0d63f56b069bc47041e95090fbd091fb6f73",
+      "sha256": "176324dbb374d335e2a768f9c4ef68c045fc3a951114df6530ea13e220ad7408",
       "bytes": 8707
     },
     {
@@ -2491,8 +2491,8 @@
     },
     {
       "path": "research/critique.md",
-      "sha256": "a3273563bc4a07156fc637d882ec7f0a2bf6c3577b7d008582bff0c262de7cad",
-      "bytes": 12086
+      "sha256": "9b8d8798bc21ff5924bb9df935380453f082117fdfc5492db481ea3c375c9558",
+      "bytes": 12861
     },
     {
       "path": "research/inference.md",
@@ -2536,8 +2536,8 @@
     },
     {
       "path": "tests/test_critique_responses.py",
-      "sha256": "9d92bad23f255a2daca0955322f3bd408909126e8784e23fee693f4dec3a703e",
-      "bytes": 4892
+      "sha256": "93999be33235299198c7a04228433d4f5c419dbb3d643f63f819f7258fa4c737",
+      "bytes": 5424
     },
     {
       "path": "tests/test_data.py",
@@ -2618,6 +2618,11 @@
       "path": "unstuck/charts.py",
       "sha256": "5ef61e492f72fe3525247a91d9fb6685a2174a1a8e5f7f3dcd379b1a12905440",
       "bytes": 20079
+    },
+    {
+      "path": "unstuck/crosscheck.py",
+      "sha256": "7f3e249660bcc2707a0b6981d4fbb1779426ea2127646e6ee70b4ed9ec6d1ce1",
+      "bytes": 4736
     },
     {
       "path": "unstuck/data.py",

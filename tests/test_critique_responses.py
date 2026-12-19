@@ -7,6 +7,7 @@ import zipfile
 import pytest
 
 from unstuck import release
+from unstuck.crosscheck import compare_csv, compare_values
 from unstuck.inference import compare_eras, era_rates
 from unstuck.robustness import endpoint_change
 from unstuck.synthesis import overall_conclusion
@@ -119,3 +120,12 @@ def test_present_archive_must_match_its_recorded_checksum(tmp_path, monkeypatch)
         archive.writestr("member.txt", "data")
     with pytest.raises(ValueError, match="checksum mismatch"):
         release.verify_bundle(tmp_path)
+
+
+def test_crosscheck_tolerates_only_floating_point_noise_in_results():
+    worst = []
+    assert compare_csv("a,b\n1.0000000000000002,x\n", "a,b\n1.0,x\n", "t.csv", worst) == []
+    assert compare_csv("a,b\n1.001,x\n", "a,b\n1.0,x\n", "t.csv", worst)
+    assert compare_csv("a,b\n1,x\n", "a,b\n1,y\n", "t.csv", worst)
+    assert compare_values({"v": [0.3]}, {"v": [0.1 + 0.2]}, "j", worst) == []
+    assert compare_values({"v": "improved"}, {"v": "worsened"}, "j", worst)
